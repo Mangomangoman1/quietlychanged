@@ -1,0 +1,313 @@
+{
+ "title": "Microsoft 365 plans and prices (November 2026): Personal, Family, Premium and the 2 TB shared storage change",
+ "short": "Microsoft 365 prices",
+ "desc": "Microsoft 365 costs $99.99 a year for Personal, $129.99 for Family and $199.99 for Premium (US, Nov 2026). Family and Premium storage moves to 2 TB shared. Plans, offers and every price increase.",
+ "dek": "Short answer: as of November 28, 2026, Microsoft 365 Personal is $9.99 a month or $99.99 a year, Family is $12.99 or $129.99, and Premium is $19.99 or $199.99 (US). Personal and Family last went up by $3 a month in January 2025. Family and Premium plans started since October 8, 2026 get 2 TB of storage shared by everyone, not 1 TB per person, and existing plans switch when they renew on or after May 2, 2027.",
+ "published": "2026-11-28",
+ "modified": "2026-11-28",
+ "services": [
+  "Microsoft 365"
+ ],
+ "changes": [
+  "2026-11-11-microsoft-365-microsoft-365-runs-a-30-off-first-term-on-personal-and-premium"
+ ],
+ "body": [
+  {
+   "h": "How much does Microsoft 365 cost in 2026?"
+  },
+  {
+   "p": "Microsoft's US \"Compare all Microsoft 365 plans\" page lists three subscriptions for home users plus a one-time Office purchase. We save that page every day (since October 13, 2026), and these are the regular prices on it as of November 28, 2026:"
+  },
+  {
+   "table": {
+    "headers": [
+     "Plan",
+     "Monthly",
+     "Yearly",
+     "People",
+     "Cloud storage (new subscriptions)"
+    ],
+    "rows": [
+     [
+      "**Microsoft 365 Basic**",
+      "$1.99",
+      "$19.99",
+      "1",
+      "100 GB (no Office desktop apps, no AI)"
+     ],
+     [
+      "**Microsoft 365 Personal**",
+      "$9.99",
+      "$99.99",
+      "1",
+      "1 TB"
+     ],
+     [
+      "**Microsoft 365 Family**",
+      "$12.99",
+      "$129.99",
+      "1 to 6",
+      "2 TB shared by everyone on the plan"
+     ],
+     [
+      "**Microsoft 365 Premium**",
+      "$19.99",
+      "$199.99",
+      "1 to 6",
+      "2 TB shared by everyone on the plan"
+     ],
+     [
+      "**Office Home 2024** (one-time purchase)",
+      "n/a",
+      "$179.99 once",
+      "1 PC or Mac",
+      "None included"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "Basic's price comes from Microsoft's Microsoft 365 Basic page; the others are from the compare page. Prices are in US dollars before tax."
+  },
+  {
+   "p": "**Black Friday 2026 (running now):** Microsoft's compare page has shown a \"Limited-time offer\" since our November 11 snapshot: 30% off the first billing period of Personal and Premium. Personal is \"$69.99/first year\" (or \"$6.99/first month\") and Premium is \"$139.99/first year\" (or \"$13.99/first month\"). Family is not discounted. The fine print says: \"Offer available while advertised. Discount on first billing period. After that, subscription automatically renews at the regular price based on the billing period selected, unless cancelled in Microsoft account.\" It also says \"Customers who have redeemed a Microsoft 365 trial offer are not eligible\" and \"Limited-time offer and 1 month trial cannot be combined.\" Microsoft gives no end date. More verified deals: [Subscription Black Friday deals 2026](../subscription-black-friday-deals-2026-when-prices-go-back-up/)."
+  },
+  {
+   "h": "The big 2026 change: Family and Premium storage drops from up to 6 TB to 2 TB shared"
+  },
+  {
+   "p": "Until this fall, every person on a Microsoft 365 Family plan got their own 1 TB of OneDrive storage, so a full six-person plan had up to 6 TB. Microsoft's own October 2025 Premium announcement still listed Family and Premium at \"Up to 6 TB (1 TB per person)\". That is changing:"
+  },
+  {
+   "ul": [
+    "**New subscriptions since October 8, 2026:** Microsoft's \"Microsoft storage quotas\" support page says: \"Starting October 8, 2026, new Microsoft 365 Family and Premium subscriptions, including expired subscriptions that you repurchase, include 2 TB of shared OneDrive cloud storage.\"",
+    "**Existing Family and Premium subscribers:** \"Starting May 2, 2027, existing Microsoft 365 Family and Premium subscriptions include 2 TB of shared cloud storage when the subscription renews.\" Microsoft's storage FAQ adds: \"Nothing changes before then, and you'll receive an email before your renewal.\"",
+    "**Upgrading moves you early:** \"If you're an existing subscriber and upgrade before May 2, 2027, your subscription moves to the shared storage model.\" Downgrading alone doesn't, according to the same page.",
+    "**Personal and Basic are not affected:** \"Microsoft 365 Basic and Personal storage remains dedicated to the account holder.\""
+   ]
+  },
+  {
+   "p": "Files stay private: \"While storage quotas are shared, files remain private. Each member can access only their own files unless they explicitly share content with others.\" Once your plan moves over, you can see your own usage in detail but only the total for everyone else."
+  },
+  {
+   "p": "**If your family is over 2 TB:** Microsoft says \"If your subscription exceeds the limit, you can continue to access your files for up to one year while you manage your storage.\" You can buy more storage, \"up to a total of 10 TB\", and Microsoft says some existing subscribers in supported markets \"might receive bonus storage\" when they renew, without saying how much. Microsoft's FAQ answers \"Is this change a reduction in storage?\" by saying the pool \"gives you more flexibility\". For a full six-person plan, the total goes from 6 TB to 2 TB."
+  },
+  {
+   "p": "The support pages also list a **Microsoft 365 Pro** plan with \"5 TB shared\" storage (existing Pro subscriptions move on November 1, 2027). Pro is not on Microsoft's US compare page, so we have no US price for it."
+  },
+  {
+   "h": "What to do before May 2, 2027 if you're on Family"
+  },
+  {
+   "ol": [
+    "Ask everyone on your plan how much OneDrive storage they use (Microsoft says you'll need to \"check with the other members\" before the switch, because you can't see their usage yet).",
+    "Add it up. If the total is under 2 TB, nothing practical changes for you.",
+    "If it's over 2 TB, plan now: clean out old backups and videos, move archives elsewhere, or price extra OneDrive storage.",
+    "Don't upgrade Family to Premium before you've checked, because upgrading moves you to the 2 TB pool right away.",
+    "Watch for Microsoft's email before your first renewal on or after May 2, 2027."
+   ]
+  },
+  {
+   "h": "What each plan includes"
+  },
+  {
+   "ul": [
+    "**Basic ($19.99/year):** 100 GB of cloud storage and ad-free Outlook. \"AI features are not available in Microsoft 365 Basic.\" No desktop Word or Excel.",
+    "**Personal ($99.99/year):** one person, \"Sign into 5 devices at once\", 1 TB, desktop Word, Excel, PowerPoint, Outlook and OneNote with Copilot, Copilot usage \"higher than free\", Microsoft Defender security.",
+    "**Family ($129.99/year):** \"Everything in Microsoft 365 Personal, plus\" sharing with up to six people, \"For 1 to 6 people (AI for subscription owner only)\", 2 TB shared storage on new plans.",
+    "**Premium ($199.99/year):** \"Everything in Microsoft 365 Family, plus\" Copilot \"with extensive usage\" and \"Agentic AI features that get things done for you, including advanced research and analytics\". It replaced Copilot Pro: Microsoft said in October 2025 \"we'll no longer sell Copilot Pro\".",
+    "**Office Home 2024 ($179.99 once):** \"A one-time purchase for 1 PC or Mac. Includes classic 2024 desktop versions of Word, Excel, PowerPoint, Outlook, and OneNote.\" No Copilot and no included cloud storage."
+   ]
+  },
+  {
+   "p": "On Family and Premium, Copilot features are for the account owner only. The compare page says: \"AI features only available to subscription owner and cannot be shared; usage limits apply.\" The Verge reported on October 9, 2026 that Microsoft emailed subscribers saying it plans to let Family members share AI features. Microsoft's plan page hasn't changed to say that yet."
+  },
+  {
+   "h": "Monthly vs yearly"
+  },
+  {
+   "p": "Paying yearly saves about 17% on every plan, and our math matches the savings Microsoft listed on its compare page in October (\"Save $19.89 with a yearly plan\" for Personal):"
+  },
+  {
+   "ul": [
+    "**Personal:** $119.88 over 12 months, or $99.99 a year. You save $19.89.",
+    "**Family:** $155.88 over 12 months, or $129.99 a year. You save $25.89.",
+    "**Premium:** $239.88 over 12 months, or $199.99 a year. You save $39.89."
+   ]
+  },
+  {
+   "p": "Family costs $30 a year more than Personal, and Premium costs $70 a year more than Family. If you only need Office for one person and don't use Copilot much, Personal is the cheapest plan with the desktop apps. If two or more people need the apps, Family costs less than two Personal plans ($129.99 vs $199.98)."
+  },
+  {
+   "h": "Every Microsoft 365 price increase"
+  },
+  {
+   "table": {
+    "headers": [
+     "Date",
+     "What changed",
+     "Personal",
+     "Family"
+    ],
+    "rows": [
+     [
+      "Dec 2024 (before the increase)",
+      "Prices on Microsoft's compare page (Internet Archive copy, Dec 15, 2024)",
+      "$6.99/mo, $69.99/yr",
+      "$9.99/mo, $99.99/yr (up to 6 TB)"
+     ],
+     [
+      "Jan 16, 2025",
+      "Copilot added; first US price increase \"since its release\", $3 a month",
+      "$9.99/mo, $99.99/yr (+43% yearly)",
+      "$12.99/mo, $129.99/yr (+30% yearly)"
+     ],
+     [
+      "Oct 1, 2025",
+      "Premium launched at $19.99/mo; Copilot Pro no longer sold",
+      "No change",
+      "No change"
+     ],
+     [
+      "Oct 8, 2026",
+      "New Family and Premium plans get 2 TB shared instead of 1 TB per person",
+      "No change (1 TB)",
+      "Same price, less total storage"
+     ],
+     [
+      "May 2, 2027",
+      "Existing Family and Premium plans move to 2 TB shared at renewal",
+      "No change",
+      "Same price, less total storage"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "In its January 2025 announcement Microsoft said \"we're increasing the prices of Microsoft 365 Personal and Family in the US for the first time since its release by $3 USD per month\" and \"Existing subscribers won't experience the price increase until their next renewal.\" It also offered a way out: subscribers with recurring billing \"can switch to plans without Copilot or AI credits like our Basic plan, or, for a limited time, to new Personal Classic or Family Classic plans.\" Classic plans aren't listed on today's compare page; if you have one, it shows in your Microsoft account."
+  },
+  {
+   "p": "Office Home, the one-time purchase, has also gone up: $149.99 on Microsoft's compare page in December 2024, and $179.99 for Office Home 2024 in every snapshot we've taken since October 13, 2026."
+  },
+  {
+   "h": "Microsoft 365 for business: price increase on July 1, 2026"
+  },
+  {
+   "p": "Business plans went up on July 1, 2026. Microsoft's licensing page says \"Pricing updates take effect July 1, 2026\" and \"Existing customers remain on current pricing until renewal.\" US list prices with Teams:"
+  },
+  {
+   "table": {
+    "headers": [
+     "Plan",
+     "Before July 1, 2026",
+     "From July 1, 2026"
+    ],
+    "rows": [
+     [
+      "Microsoft 365 Business Basic",
+      "$6.00",
+      "$7.00 (+16%)"
+     ],
+     [
+      "Microsoft 365 Business Standard",
+      "$12.50",
+      "$14.00 (+12%)"
+     ],
+     [
+      "Microsoft 365 Business Premium",
+      "$22.00",
+      "$22.00 (no change)"
+     ],
+     [
+      "Office 365 E3",
+      "$23.00",
+      "$26.00"
+     ],
+     [
+      "Microsoft 365 E3",
+      "$36.00",
+      "$39.00"
+     ],
+     [
+      "Microsoft 365 E5",
+      "$57.00",
+      "$60.00"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "These are per user, per month list prices. If your business renewed after July 1, you're paying the new rate. If you're on an annual contract signed before then, the increase applies at your next renewal."
+  },
+  {
+   "h": "How to pay less"
+  },
+  {
+   "ul": [
+    "**New subscriber?** Take the 30% first-year offer on Personal ($69.99) or Premium ($139.99) while it's live. Set a reminder: Personal renews at $99.99 and Premium at $199.99.",
+    "**Pick the offer or the free month, not both:** Microsoft says the two \"cannot be combined\", and people who already used a trial can't get the discount.",
+    "**Don't need the Office apps?** Basic is $19.99 a year for 100 GB of storage. Free Microsoft accounts get 5 GB.",
+    "**Only want Word and Excel on one computer?** Office Home 2024 is $179.99 once, which is less than two years of Personal. It has no Copilot, no included cloud storage, and it doesn't get the ongoing feature updates subscribers do.",
+    "**Cancel or change plans** in your Microsoft account. The compare page says subscriptions renew \"unless cancelled in Microsoft account.\""
+   ]
+  },
+  {
+   "h": "Checklist"
+  },
+  {
+   "ul": [
+    "Know your price: Personal $99.99, Family $129.99, Premium $199.99 a year (US, Nov 2026).",
+    "On Family or Premium since before Oct 8, 2026? Check your group's total storage before your first renewal on or after May 2, 2027.",
+    "Thinking about Family → Premium? Upgrading moves you to the 2 TB shared pool now.",
+    "Took the Black Friday deal? Note the renewal date and the full price.",
+    "Business admin? Check whether your renewal falls after July 1, 2026."
+   ]
+  }
+ ],
+ "sources": [
+  [
+   "Microsoft: Compare all Microsoft 365 plans (our daily snapshots since October 13, 2026; checked November 28, 2026)",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft: Microsoft 365 Basic (checked November 28, 2026)",
+   "https://www.microsoft.com/en-us/microsoft-365/basic"
+  ],
+  [
+   "Microsoft Support: Microsoft storage quotas (checked November 28, 2026)",
+   "https://support.microsoft.com/en-us/onedrive/microsoft-storage-quotas"
+  ],
+  [
+   "Microsoft Support: Changes to Microsoft 365 storage (checked November 28, 2026)",
+   "https://support.microsoft.com/en-us/onedrive/changes-to-microsoft-365-storage"
+  ],
+  [
+   "Microsoft Support: Microsoft 365 Personal, Family, Premium, and Pro subscription benefits",
+   "https://support.microsoft.com/en-us/accounts-billing/subscriptions/microsoft-365-personal-family-and-premium-subscription-benefits"
+  ],
+  [
+   "Microsoft: Copilot is now included in Microsoft 365 Personal and Family (Jan 16, 2025)",
+   "https://www.microsoft.com/en-us/copilot/blog/2025/01/16/copilot-is-now-included-in-microsoft-365-personal-and-family/"
+  ],
+  [
+   "Microsoft: Meet Microsoft 365 Premium (Oct 1, 2025)",
+   "https://www.microsoft.com/en-us/copilot/blog/2025/10/01/meet-microsoft-365-premium-your-ai-and-productivity-powerhouse/"
+  ],
+  [
+   "Microsoft Licensing: Microsoft 365 pricing and packaging updates, effective July 2026",
+   "https://www.microsoft.com/en-us/licensing/news/2026-m365-packaging-pricing-updates"
+  ],
+  [
+   "Microsoft: Advancing Microsoft 365: new capabilities and pricing update (Dec 4, 2025)",
+   "https://www.microsoft.com/en-us/copilot/blog/2025/12/04/advancing-microsoft-365-new-capabilities-and-pricing-update/"
+  ],
+  [
+   "Internet Archive: Microsoft 365 compare page, Dec 15, 2024 (pre-increase prices)",
+   "https://web.archive.org/web/20241215185042/https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "The Verge: Microsoft 365 Family subscribers will be able to share AI benefits (Oct 9, 2026)",
+   "https://www.theverge.com/news/1008581/microsoft-365-family-premium-shared-ai-features-storage-changes"
+  ]
+ ]
+}
