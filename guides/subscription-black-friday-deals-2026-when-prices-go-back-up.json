@@ -3,7 +3,7 @@
  "desc": "Every subscription Black Friday deal we could verify on official pages on Nov 23, 2026: HBO Max $5.49 for 12 months, Disney+, Hulu Bundle $4.99 for 12 months, Peacock from $2.99, Paramount+ $2.99, Apple TV $6.99, STARZ $12 a year, BritBox $2.99, YouTube TV, PS Plus, Microsoft 365, Spotify, Audible, cPanel. Real prices after, end dates, and who qualifies.",
  "dek": "Short answer: as of November 23, 2026 the biggest subscription Black Friday deals on official pages are HBO Max Basic With Ads at $5.49 a month for 12 months (then $10.99), Peacock Select at $29.99 for a year or $2.99 a month for 3 months, Paramount+ at $2.99 a month for 2 months, Apple TV at $6.99 a month for 6 months (then $14.99) and PlayStation Plus 12-month plans at 20% to 33% off. Most end November 30. Almost all are for new or lapsed subscribers only, and every one renews at full price unless you cancel. Disney+ added the Disney+, Hulu Bundle at $4.99 a month for 12 months on November 24, and Dropbox added 3 free months on yearly plans until December 1 on November 25. STARZ was offering a year for $11.99 (then $69.99 a year) when we checked on November 27, and BritBox added $2.99 a month for 2 months (or $25 off a year of Premier) by November 28. Amazon Prime and Netflix showed no Black Friday discount on their own sites when we checked.",
  "published": "2026-11-23",
- "modified": "2026-11-28",
+ "modified": "2026-11-29",
  "services": [
   "HBO Max",
   "Peacock",
@@ -149,7 +149,7 @@
       "**Audible**",
       "$0.99/mo for 3 months + $20 bonus; or $99 for a year of Premium",
       "$8.99/mo; Premium $14.95/mo",
-      "No date given",
+      "Dec 28 ($0.99 deal); $99 year: no date given",
       "See Audible's terms"
      ],
      [
@@ -282,7 +282,7 @@
    "h": "Audible: $0.99 a month for 3 months, or $99 for a year of Premium"
   },
   {
-   "p": "Audible's plans page has two offers. The banner: \"This Season's Biggest Deal | $0.99/mo for 3 months + $20 Audible bonus\", then \"$8.99/mo thereafter—terms apply.\" ($8.99 is Standard, which lets you pick 1 audiobook a month and listen while subscribed.) Further down: \"LIMITED TIME OFFER | $99 for a year of Premium\" (\"That's like $8.25/mo.\"). Our math: that's $50.50 less than Audible's regular Premium Annual at $149.50 (12 audiobooks) and $80.40 less than 12 months of Premium at $14.95. Audible doesn't say how many credits the $99 year includes, or when either offer ends, so check the checkout page. [We first logged the $99 offer on October 16](../../changes/2026-10-16-audible-limited-time-offer-99-for-a-year-of-premium/)."
+   "p": "Audible's plans page has two offers. The banner: \"This Season's Biggest Deal | $0.99/mo for 3 months + $20 Audible bonus\", then \"$8.99/mo thereafter—terms apply.\" ($8.99 is Standard, which lets you pick 1 audiobook a month and listen while subscribed.) **Update Nov 29:** Audible's home page now gives the end date: \"Auto-renews at $8.99/mo after 3 months. Offer ends December 28, 2026. Cancel anytime.\" Further down: \"LIMITED TIME OFFER | $99 for a year of Premium\" (\"That's like $8.25/mo.\"). Our math: that's $50.50 less than Audible's regular Premium Annual at $149.50 (12 audiobooks) and $80.40 less than 12 months of Premium at $14.95. Audible doesn't say how many credits the $99 year includes, or when that offer ends, so check the checkout page. [We first logged the $99 offer on October 16](../../changes/2026-10-16-audible-limited-time-offer-99-for-a-year-of-premium/). Standard vs Premium, what you keep and every Audible price: [Audible plans and prices](../audible-plans-and-prices-2026-standard-vs-premium/)."
   },
   {
    "h": "cPanel: 50% off new licenses until December 7, then a price increase"
@@ -366,7 +366,7 @@
    "https://www.spotify.com/us/premium/"
   ],
   [
-   "Audible: Membership plans and pricing (checked Nov 23, 2026)",
+   "Audible: Membership plans and pricing (checked Nov 23 and Nov 29, 2026)",
    "https://www.audible.com/ep/memberbenefits"
   ],
   [
@@ -404,6 +404,10 @@
   [
    "BritBox US: home page Black Friday offer (checked Nov 28, 2026)",
    "https://www.britbox.com/us/"
+  ],
+  [
+   "Audible: home page, $0.99 offer ending Dec 28, 2026 (checked Nov 29, 2026)",
+   "https://www.audible.com/"
   ]
  ]
 }
