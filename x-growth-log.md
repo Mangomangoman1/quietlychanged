@@ -2082,3 +2082,59 @@ Replies are done growing (+0 to +3 since Saturday). Parent-quotes (tracked apart
 - O1 Hinge Chat Insights original: o1.txt (279) + o1-selfreply.txt (link); images ../../2026-11-14/deepdive/01-04. Today's slot (nothing of ours posted today); post ~6:45-7:30 PM MT tonight, or Mon ~9:45 AM. The Verizon original (2026-11-14/am/o1*) stays on hold.
 - R2 MarioNawfal diesel https://x.com/MarioNawfal/status/2122119960197583076 (15.8K / 14 replies / ~22 min at draft, posted 5:10 PM MT, slow): r2.txt (200), text-only. Post only if it passes ~20K by 5:55 PM MT.
 - No parent-quote: no in-lane parent at 500K+.
+
+## Session 2026-11-16 ~9:45 AM MT (Monday AM)
+Account (public X read 9:36 AM MT): **24 followers** (flat), 14 following, 251 posts, 125 media. pinned_tweet_id still returns 2119832006922215798 but the lookup says "not found" (the Nov 9 roundup); this session drafts the replacement. Nothing posted since the Fort reply (Nov 14, 8:35 PM MT): the Nov 15 PM packet (BLS reply r1, MarioNawfal r2, Hinge original o1 + self-reply) did **not** go out.
+
+| When (MT) | Post | Type | Mins after parent | Parent imp | Impressions | Likes | RT | Replies | BM |
+|---|---|---|---|---|---|---|---|---|---|
+| Nov 14 8:35 PM | Fort branding reply 2121809373039386873 | reply (off-format) | days | – | 10 | 0 | 0 | 0 | 0 |
+| Nov 13 10:02 AM | Game Pass price-history reply under Pirat_Nation 2121287610098503968 | reply | ~59 | – | 288 | 1 | 0 | 0 | 0 |
+| Nov 13 9:35 AM | MS365 SLA reply under Dexerto 2121280812070936876 | reply | ~65 | – | **367** | 2 | 0 | 0 | 0 |
+| Nov 13 9:20 AM | Costco quote of jaxoncoder 2121277053274391017 | parent-quote | ~5.5 h | – | 215 | 0 | 0 | 0 | 0 |
+| Nov 13 6:21 AM | Pinterest original 2121231924672987348 | original | – | – | 18 | 0 | 0 | 1 | 0 |
+| Nov 13 6:21 AM | Pinterest self-reply 2121231993815916776 | self-reply | – | – | 13 | 0 | 0 | 0 | 0 |
+| Nov 12 5:26 PM | MS365 SLA reply under Pirat_Nation 2121036988593873390 | reply | ~60 | – | 257 | 0 | 0 | 0 | 0 |
+
+Reach per tier: no new replies (nothing posted in 3 days), so no new tier data. Parent-quotes (tracked apart from replies): Costco 215, flat. All figures are final; nothing grew since Sunday.
+
+### What we learned
+1. Day 3 without on-format posts; followers flat at 24. Last week's replies held at 215-367 and then stopped growing after day 2.
+2. Monday AM feed is off-lane: Robert Pattinson as Bond (DiscussingFilm 1.16M, PopBase 615K), Grammys, GTA VI launch week, Nvidia/Huang. Earlier lessons say GTA refund/pre-load caveats flop (13-30), so we skipped GTA.
+3. The in-lane mass-appeal story is **Thanksgiving travel cost**. AAA's forecast came out today (81.5M travelers, the first dip after 3 record years; domestic roundtrip booked averages $800, +17%), and Delta CEO Bastian said "ticket pricing is up 15 to 20%" (Fortune, 1.9K). No big parent yet, so it goes in as a chart original with a reply on standby. Last chart original was in October, so a chart is due.
+
+### Topic log
+- AAA (newsroom.aaa.com, Nov 16, re-fetched 9:4x AM): 81.5M travelers Nov 24-30 (-0.1%); 5.96M flying; "roundtrip domestic flights are 17% more expensive, averaging $800 per ticket"; Thanksgiving Day gas has never been above $4, record $3.58 (2022). gasprices.aaa.com Nov 16: regular $3.8118 (year ago $3.0723).
+- BLS CPI-U NSA via API, Sep 2025 to Sep 2026: airline fares (CUUR0000SETG01) 258.027 to 315.948 = +22.4%; gasoline (SETB01) +34.2%; lodging away from home (SEHB) +4.4%; all items (SA0) 324.800 to 336.940 = +3.7%. Oct 2025 is missing (not collected), so September is the latest YoY. Data saved in social/2026-11-16/am/bls_airfare_sa.json (SA series).
+- Tesla Cybercab Autonomy Subscription ($299/mo, "will not operate without an active Autonomy Subscription", reprice on 1 month's notice): the primary (tesla.com/configurator/api/v4/terms?...model=cc) returns 403 to curl, Chrome, and WebFetch, so it's unverified first-hand (Electrek, NotATeslaKiller, and Carindust all quote it). Parents are stale (DennisCW_ 68.7K at 22 h) or slow (MorePerfectUS 2.9K at 12 min). Skipped.
+- Flock Safety: San Diego council votes 2 PM PT today (agenda Item 200, Subitem-B ALPR use policy under the TRUST Ordinance, verified in the sandiego.gov agenda PDF). Polymarket post 9.25K / 14 replies at ~20 min, flat. Skipped (below the bar).
+- Wario64 Best Buy $5 reward certificates (38.5K / 6 replies / 13 min): a deal post. Skipped per the Nov 12 rule (Wario64 deal replies land at ~25).
+- Hinge help pages re-checked via the Zendesk API at 9:4x AM: Chat Insights (updated 2026-11-13T15:19Z) "We use OpenAI to look for patterns"; How Does Hinge Use My Messages (2026-11-13T15:21Z) says "training the specific models behind these features" and "may require Hinge to process raw messages"; Convo Starters (2026-08-07) still "do not ... process ... private messages". Article URL 200.
+- Roundup items re-verified on primary sources this morning: Robinhood Customer Agreement §36A ("effective on or after November 18, 2026", auto-enrolled, unenroll via Platform/Customer Service) + RHF Fee Schedule ("Class Action Service Fee: 20% of the class action settlement proceeds"); FCC Federal Register 2026-21821 (effective Nov 25, 2026; "allow callers to designate an exclusive means to revoke consent"); Temu US terms effective Dec 7, 2026 (rejected settlement offer + less favorable award means paying the offering party's post-offer costs incl. attorney's fees); Dropbox terms effective Jan 1, 2027 (can close free accounts not accessed for 6 consecutive months, with notice; 18+).
+
+### Drafted (social/2026-11-16/am/)
+- O1 (post first, ~9:55-10:15 AM MT) Thanksgiving travel cost chart original: o1.txt (254 chars), image o1-01-travel-cost-chart.png (BLS bar chart); self-reply o1-selfreply.txt (link to /price-changes/). Takes today's original slot. The Hinge original (2026-11-15/pm/o1*) moves to the next slot (tonight or Tue AM); it's still accurate as of this morning.
+- O2 pinned roundup "This week's fine print": o2-roundup.txt (279 chars); images o2-01-logo-grid.png (Robinhood, FCC, Temu, Dropbox), o2-02-robinhood-20pct.png (fee-schedule crop); self-reply o2-selfreply.txt (Robinhood unenroll step + /due-soon/). Pin it, replacing 2119832006922215798.
+- R1 (conditional) reply to the first Delta-fares parent past ~20K and climbing: r1.txt (Delta CEO quote parents; images r1-01-delta-logo.png, r1-02-travel-cpi-chart.png) or r1-alt-travel.txt (AAA/Thanksgiving-cost parents, chart only). No qualifying parent at 9:45 AM MT (Fortune 1.9K, AAA local TV ≤1.8K).
+- No parent-quote (no in-lane 500K+ parent). The Verizon Dollars original stays on hold.
+
+
+## Nov 16, 2026, PM session (5:28 PM MT)
+
+### Status
+- Box browser still signed in only as @Missum_AI (checked 5:3x PM MT; account switcher shows no @QuietlyChanged). Nothing from the AM drafts posted. Samuel already told (Nov 15 5:34 PM MT); not re-pinged.
+- Followers 24 (flat). No new @QuietlyChanged posts since the hand-posted @Fort reply (Nov 14 8:36 PM MT, 12 impressions). Nov 13 replies final: Dexerto MS365 367, Pirat_Nation Game Pass 288, Costco parent-quote 216.
+
+### Feed scan
+- Big live story: **United system-wide outage, flights grounded** (afternoon Nov 16, days after Friday's nationwide FAA ground stop, a week before Thanksgiving). Parents at 5:3x PM MT: DailyMail 28.1K / 8 replies / 135 min (past the 90-min image window), DD_Geopolitics 8.6K / 111 min, reply under spectatorindex 25.6K. Every parent was either too old or too small, and we can't post anyway.
+- Price-hike / terms searches: nothing in lane past 20K.
+- Thanksgiving travel cost (AAA) still has no big parent (The Hill 7.7K).
+
+### Drafted (social/2026-11-16/pm/)
+- R1 (conditional) united-refund-reply.txt (263 chars): automatic refund rule for United cancellations and 3h+ delays. Verified against eCFR 14 CFR 260 (fetched 5:4x PM MT): "Significantly delayed or changed flight" means departing or arriving 3+ hours off (domestic) or 6+ (international); refunds are owed for "Airfare including nonrefundable airfare for a flight that is cancelled or significantly changed where the consumer does not accept" rebooking or a voucher, plus ancillary fees for services not provided. Use it under the next fresh United outage/cancellation parent past ~20K (fresh copies are likely tonight and Tue). Text-only, so it has to land within about 45 min.
+- Original slot: still today's AM Thanksgiving chart (2026-11-16/am/o1*), which never posted. If posting is restored, post it first, then the pinned roundup (am/o2*); Hinge original (2026-11-15/pm/o1*) goes next.
+
+
+## Nov 18, 2026, PM session (5:3x PM MT)
+- No new @QuietlyChanged posts since the hand-posted @Fort reply (Nov 14 8:36 PM MT, 19 impressions). Followers 24 (flat), 251 posts.
+- Publishing is still blocked: the box browser has only @Missum_AI signed in (since Nov 15), and the X plugin is connected as @ItsGrey, not @QuietlyChanged. Nov 17 and Nov 18 AM runs failed. No new drafts made. The routine is paused until @QuietlyChanged is signed in. Queued drafts: 2026-11-16/am (Thanksgiving chart + pinned roundup), 2026-11-15/pm (Hinge original); re-verify before posting.
