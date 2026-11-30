@@ -1403,7 +1403,7 @@ Samuel approved at 5:09 PM MT Nov 15 ("Send the 5 Hinge pitches now as drafted")
 - Deploy: create_deployment gitSource (teamId team_r6G6NiBTTNruKJSsAJYcvWNW) -> **dpl_4QMqd2gz1crPxh9oJr3SDjfuxs5W** READY, aliased to quietlychanged.com. Live 200: home, 3 new change pages, /reports/2026-11-30.html, sitemap.
 - X: 1 original drafted (Canva) in social/2026-11-30/o1-canva.txt + 01-canva-ai-assistants-designs.png; not posted (needs Samuel's OK / X session).
 
-## 2026-11-30 SEO session (~10:25–11:15 AM MT): Cyber Monday update to the Black Friday roundup
+## 2026-11-30 SEO session (~10:25–10:35 AM MT): Cyber Monday update to the Black Friday roundup
 - GSC (connector, sc-domain:quietlychanged.com): Nov 18–30 daily impressions (dataState all; Nov 29–30 incomplete) **0, 0, 2, 2, 1, 0, 1, 1, 2, 0, 0, 0, 0** = 9 impressions, 2 clicks (Nov 24, Nov 25). Home: Submitted and indexed, last crawl **Nov 29, 4:50 AM MT**. **/guides/, the BF roundup and the Audible guide still "URL is unknown to Google".** Sitemap last downloaded Nov 29, 10:43 AM MT, 221 submitted, 0 errors; resubmitted today (204).
 - Shipped (commit **8c8e6c88**, edited by hand, pushed): https://quietlychanged.com/guides/subscription-black-friday-deals-2026-when-prices-go-back-up/
   1. Title/desc/og now "Subscription Black Friday **and Cyber Monday** deals 2026 …"; `short` footer label "Black Friday & Cyber Monday deals 2026"; modified 2026-11-30; dek leads with what ends tonight.
