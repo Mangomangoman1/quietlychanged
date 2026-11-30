@@ -1,0 +1,125 @@
+[
+ {
+  "service": "Canva",
+  "page": "terms",
+  "headline": "Canva's Nov 30 terms let you run Canva from AI assistants and authorize it to share your designs with them, but it isn't responsible once they have them",
+  "tldr": "Canva's new terms say you can use Canva through AI assistants, authorize Canva to share your designs with those services on your instructions, and say Canva isn't responsible for your information once it's handed over.",
+  "impact": 2,
+  "effective": "2026-11-30",
+  "deadline": "Took effect",
+  "themes": [
+   "ai-and-your-data",
+   "not-our-problem"
+  ],
+  "url": "https://www.canva.com/policies/terms-of-use/",
+  "who": "Canva users who connect Canva to AI assistants or other outside apps and integrations, or who use Canva's AI features",
+  "seo_title": "Canva Terms Nov 30, 2026: AI assistants, design sharing with third-party services",
+  "seo_desc": "Canva's Terms of Use effective Nov 30, 2026 add use of Canva through AI assistants, authorize Canva to share your Designs with third-party services on your instructions, and disclaim responsibility once it does.",
+  "redline": [
+   {
+    "before": "Canva mobile apps, Canva desktop applications, and in other forms provided or made available by Canva.",
+    "after": "Canva mobile apps, Canva desktop applications, through certain Third Party Services (such as AI assistants), and in other forms provided or made available by Canva.",
+    "label": "Terms of Use · 1. Introduction",
+    "note": "AI assistants are now an official way to use Canva.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "You authorise us to access, retrieve, use and share your information, including your Designs, with or from those services as necessary to carry out your instructions.",
+    "label": "Terms of Use · 12. Third Party Services",
+    "note": "Asking an assistant to do something in Canva counts as telling Canva to share your work with it.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "Canva is not responsible for Third Party Services or for your information once it has been provided to them.",
+    "label": "Terms of Use · 12. Third Party Services",
+    "note": "After the hand-off, what happens to your designs depends on the other service's terms.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "Before connecting Canva to an AI assistant or outside app, read that service's own terms: Canva says it is \"not responsible\" for your information once it has been provided to them",
+   "Review which apps and integrations are connected to your Canva account and disconnect any you no longer use",
+   "If you use Canva's AI features, read the AI Product Terms: where they conflict with the main Terms, they now win for that feature"
+  ],
+  "what": "Canva's [Terms of Use](https://www.canva.com/policies/terms-of-use/) now say \"These Terms of Use are effective as of 30 November 2026\" (previously 16 November 2026), fetched November 30, 2026. The main change is about using Canva from inside other services, such as AI assistants.\n\n## Change 1: AI assistants become a way to use Canva\n\nThe list of places the Service is made available now includes \"through certain Third Party Services (such as AI assistants)\". The Third Party Services section was rewritten to cover both directions: apps you use inside Canva (\"including those available at canva.com/apps\") \"and using the Service through Third Party Services (such as AI assistants).\" The definition now also covers \"integrations\", and services owned by Canva's affiliates get their own name, \"Affiliate Services\".\n\n## Change 2: you authorize Canva to share your designs with them\n\nTwo new sentences: \"You may direct or instruct us to take certain actions in connection with Third Party Services or Affiliate Services, such as sharing or publishing your Designs on a Third Party Service or responding to a request made through a Third Party Service. You authorise us to access, retrieve, use and share your information, including your Designs, with or from those services as necessary to carry out your instructions.\" In other words, a request you make through a connected assistant or integration is treated as your instruction to Canva to pass your work along.\n\n## Change 3: Canva isn't responsible after the hand-off\n\nCanva already disclaimed \"all liability arising from your use of Third Party Services\". It now adds: \"Canva is not responsible for Third Party Services or for your information once it has been provided to them.\" The plain-language summary changed from \"we can't be responsible for them\" to \"we are not responsible for them.\" Your use of those services \"is also subject to the terms and conditions applicable to that Third Party Service\".\n\nOther changes: section 6 is now \"Use of Specific Features and AI Products\" and adds \"If these Terms conflict with the Feature-Specific Terms or AI Product Terms (as applicable), the Feature-Specific Terms or AI Product Terms will apply in relation to the relevant product or feature.\" Content moderation now applies to breaches of \"any other terms, policies or guidelines\" (previously \"terms or guidelines\"), and you now warrant you have \"all necessary rights and permissions\" in your uploads. The rest are capitalization and punctuation edits, plus an \"[Archive] Terms of Use\" link under Other policies.\n\nWhat stays the same: the November 16 Teams seat-billing rules we covered earlier are unchanged, as is the ban on scraping Canva \"for any purpose (including but not limited to AI, machine learning, and data science purposes)\"."
+ },
+ {
+  "service": "Google",
+  "page": "privacy",
+  "headline": "Google's Nov 30 privacy policy renames a Search personalization setting and spells out that visits to ad-partner websites can be saved to your account",
+  "tldr": "Google's Nov 30 privacy policy renames \"Personalized Recommendations in Search services\" to \"Search Services Personalization\" and says visits to sites that partner with Google on ads can be saved with Web & App Activity.",
+  "impact": 1,
+  "effective": "2026-11-30",
+  "deadline": "Took effect",
+  "themes": [
+   "ads-and-tracking"
+  ],
+  "url": "https://policies.google.com/privacy?hl=en",
+  "who": "Google Account users, especially those with Web & App Activity or Search personalization turned on",
+  "seo_title": "Google Privacy Policy Nov 30, 2026: Search Services Personalization, ad-partner site visits",
+  "seo_desc": "Google's privacy policy effective Nov 30, 2026 renames 'Personalized Recommendations in Search services' to 'Search Services Personalization' and says visits to websites that partner with Google to run ads can be saved with Web & App Activity.",
+  "redline": [
+   {
+    "before": "is saved with Web & App Activity in your Google Account and used to improve Google services.",
+    "after": ", such as visits to websites that partner with Google to run ads, is saved with Web & App Activity in your Google Account and used to improve Google services.",
+    "label": "Privacy Policy · Personalization and Activity Controls",
+    "note": "The example makes explicit that the activity from other sites includes ad-partner websites.",
+    "src": "raw"
+   },
+   {
+    "before": "When Personalized Recommendations in Search services is on, these services can provide results, curated feeds, and AI responses that are personalized to you",
+    "after": "When Search Services Personalization is on, these services can provide results, curated feeds, and AI responses that are personalized to you",
+    "label": "Privacy Policy · Personalization and Activity Controls",
+    "note": "Same control, new name: look for \"Search Services Personalization\" in your settings.",
+    "src": "raw"
+   },
+   {
+    "before": "When you search for something using a general area, your search will use an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people.",
+    "after": "Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people.",
+    "label": "Privacy Policy · Activity on Google Services",
+    "note": "The 3 sq km / 1,000-people rule is now described as applying to location saved in your history.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "Check Web & App Activity at myactivity.google.com and its subsetting for activity from other sites, apps and devices if you don't want partner-site visits saved",
+   "Look for the renamed \"Search Services Personalization\" control in your Google Account settings to turn personalized Search results, feeds and AI responses off"
+  ],
+  "what": "Google's [Privacy Policy](https://policies.google.com/privacy?hl=en) has a new version, \"Effective November 30, 2026\" (the archive lists it after October 16, 2026), fetched November 30, 2026. The edits are mostly wording, with one clarification about tracking.\n\n## Change 1: ad-partner site visits named as an example\n\nWeb & App Activity \"also has a subsetting that lets you control whether some information about your activity on other sites, apps, and devices that use Google services\" is saved. That sentence now adds \", such as visits to websites that partner with Google to run ads,\" before \"is saved with Web & App Activity in your Google Account and used to improve Google services.\"\n\n## Change 2: a renamed Search setting\n\nEvery mention of \"Personalized Recommendations in Search services\" now says \"Search Services Personalization\". The policy still says that when it's on, Search services \"can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History.\"\n\n## Change 3: general-area location wording\n\n\"When you search for something using a general area, your search will use an area of at least 3 sq km\" became \"Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people.\"\n\nOther changes: \"history and personalization controls\" became \"history and personalization settings\", the Google app now uses saved data \"to personalize your experience\" (previously \"to show you personalized content\"), and a few punctuation fixes. What stays the same: the October 16, 2026 ads change we covered earlier (Gmail, Photos and Drive data shared with Search or Gemini can shape ads) is unchanged."
+ },
+ {
+  "service": "Cash App",
+  "page": "terms",
+  "headline": "Cash App adds an opt-in setting that turns all of your monthly savings interest into bitcoin",
+  "tldr": "Cash App's terms add \"Automated Buy from Savings Yield\": if you turn it on, 100% of each month's savings interest is moved out of savings and used to buy bitcoin.",
+  "impact": 1,
+  "themes": [],
+  "url": "https://cash.app/legal/us/en-us/tos",
+  "who": "Cash App Savings users who also buy bitcoin in Cash App and turn on the new setting",
+  "seo_title": "Cash App terms: Automated Buy from Savings Yield turns savings interest into bitcoin",
+  "seo_desc": "Cash App's Terms of Service add 'Automated Buy from Savings Yield': an opt-in monthly market Buy of bitcoin with 100% of the interest credited to your Savings Balance.",
+  "redline": [
+   {
+    "before": "",
+    "after": "Eligible customers may enable automatic purchases of bitcoin using the Customer-Retained Interest (as defined in the Cash App Savings Terms of Service) credited to their Savings Balance",
+    "label": "Terms of Service · IX. Virtual Currency Services · Automated Buy from Savings Yield",
+    "note": "It's opt-in: nothing happens unless you enable it.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "to transfer Fiat Currency equal to 100% of that interest from your Savings Balance to your Cash App Balance and debit that amount from your Cash App Balance to place a market Buy on your behalf.",
+    "label": "Terms of Service · Automated Buy from Savings Yield",
+    "note": "All of the interest, every month, at the market price.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you turn it on, remember the interest leaves savings: failed buys sit in your Cash App Balance, \"where they will not earn Savings Yield\"",
+   "To stop it, cancel in Cash App or call Cash App Support at (800) 969-1940; to stop one scheduled transfer, notify Cash App at least three business days before its date"
+  ],
+  "what": "Cash App's [Terms of Service](https://cash.app/legal/us/en-us/tos) add a new paragraph to the Virtual Currency (bitcoin) section, fetched November 30, 2026. The page still says \"Last Updated: November 25, 2026\", the version we covered on November 26; this text was added since.\n\n## The new setting\n\nThe new paragraph is headed \"Automated Buy from Savings Yield\": \"Eligible customers may enable automatic purchases of bitcoin using the Customer-Retained Interest (as defined in the Cash App Savings Terms of Service) credited to their Savings Balance (“Savings Interest Bitcoin Conversions”).\" If you enable it, you authorize Cash App, \"on a recurring monthly basis after that interest is credited (typically on the first day of the month), to transfer Fiat Currency equal to 100% of that interest from your Savings Balance to your Cash App Balance and debit that amount from your Cash App Balance to place a market Buy on your behalf.\" Each buy uses \"the then-effective Conversion Rate when the order is placed\".\n\n## The fine print\n\n\"If a Buy fails, the transferred funds will remain in your Cash App Balance, where they will not earn Savings Yield.\" The authorization \"continues until canceled, and you may cancel it in Cash App or by contacting Cash App Support, including by calling (800) 969-1940.\" You can also \"stop a scheduled transfer by notifying us orally or in writing at least three business days before its scheduled date\". Elsewhere the same terms say \"FDIC pass-through insurance does not cover Bitcoin or Investing holdings\", so interest converted to bitcoin leaves the insured balance.\n\nOther changes: the rest of the bitcoin section was renumbered (\"a. Eligibility.\", \"b. Deposits.\" and so on), cross-references now read \"Section III(6)(f)\" and \"Section IX(2)\", and \"cancelation\" became \"cancellation\"; the wording of those rules is unchanged."
+ }
+]

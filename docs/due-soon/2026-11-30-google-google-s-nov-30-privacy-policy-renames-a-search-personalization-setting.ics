@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Google · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-11-30-google-google-s-nov-30-privacy-policy-renames-a-search-pers
+ onalization-setting@quietlychanged.com
+DTSTAMP:20261130T132212Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Google: Took effect
+DESCRIPTION:Google's Nov 30 privacy policy renames "Personalized Recommend
+ ations in Search services" to "Search Services Personalization" and says 
+ visits to sites that partner with Google on ads can be saved with Web & A
+ pp Activity.\n\nhttps://quietlychanged.com/changes/2026-11-30-google-goog
+ le-s-nov-30-privacy-policy-renames-a-search-personalization-setting/
+URL:https://quietlychanged.com/changes/2026-11-30-google-google-s-nov-30-p
+ rivacy-policy-renames-a-search-personalization-setting/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Google — Took effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

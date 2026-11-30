@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Canva · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-11-30-canva-canva-s-nov-30-terms-let-you-run-canva-from-ai-assist
+ ants-and-authorize-i@quietlychanged.com
+DTSTAMP:20261130T132212Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Canva: Took effect
+DESCRIPTION:Canva's new terms say you can use Canva through AI assistants\
+ , authorize Canva to share your designs with those services on your instr
+ uctions\, and say Canva isn't responsible for your information once it's 
+ handed over.\n\nhttps://quietlychanged.com/changes/2026-11-30-canva-canva
+ -s-nov-30-terms-let-you-run-canva-from-ai-assistants-and-authorize-i/
+URL:https://quietlychanged.com/changes/2026-11-30-canva-canva-s-nov-30-ter
+ ms-let-you-run-canva-from-ai-assistants-and-authorize-i/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Canva — Took effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

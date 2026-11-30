@@ -986,5 +986,29 @@
    "note",
    "173 ok / 6 failed, 9 changed, all noise. Grindr privacy fetched OK again. No swap."
   ]
+ ],
+ "flaky_2026-11-30": [
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars) continues; kept"
+  ],
+  [
+   "note",
+   "176 ok / 3 failed, 12 changed; 3 real changes (Canva terms, Google privacy, Cash App terms). Roblox terms and Fitbit terms/privacy fetched OK again. No swap."
+  ]
  ]
 }

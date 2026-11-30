@@ -1,0 +1,1003 @@
+{
+ "date": "2026-11-30",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  ],
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ]
+ ],
+ "failed": [
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -28,4 +28,3 @@\n New\n-New\n-New\n+Finale\n New\n@@ -38,12 +37,13 @@\n Animation\n+Super Heroes, Action and Adventure, Science Fiction, Fantasy\n Action and Adventure, Comedy, Animation, Family\n+Comedy, Fantasy\n Drama, Romance, Fantasy\n-Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+Reality\n Drama, Coming of Age, Comedy, Horror, Fantasy\n-Reality\n-Comedy, Fantasy\n Top 10 Movies in the US today\n Top 10 Movies in the US Today\n+Comedy\n Animation, Musicals\n-Comedy\n+Romantic Comedy, Comedy, Romance\n Comedy\n@@ -54,4 +54,3 @@\n Super Heroes, Action and Adventure, Science Fiction, Fantasy\n-Action and Adventure, Comedy, Animation\n-Animation, Musicals\n+Comedy, Fantasy\n Choose your plan",
+   "added": 7,
+   "removed": 8
+  },
+  {
+   "service": "Google",
+   "page": "privacy",
+   "url": "https://policies.google.com/privacy?hl=en",
+   "diff": "@@ -66,3 +66,3 @@\n Chrome Incognito\n-mode, which helps keep your browsing private from other people who use your device. And across our services, you can adjust your privacy settings (like history and personalization controls) to make choices about whether we save some types of data to your Google account and how we use it.\n+mode, which helps keep your browsing private from other people who use your device. And across our services, you can adjust your privacy settings (like history and personalization settings) to make choices about whether we save some types of data to your Google Account and how we use it.\n To help explain things as clearly as possible, we\u2019ve added examples, explanatory videos, and definitions for\n@@ -133,4 +133,4 @@\n Activity on Google services\n-, such as from your searches or\n-places you label like home or work\n+, such as from your searches\n+Places you label like home or work\n Information about things near your device\n@@ -172,3 +172,3 @@\n Provide personalized services, including content and ads\n-We use the information we collect to tailor our services for you, including providing customized and personalized experiences and recommendations, including things like content, and\n+We use the information we collect to tailor our services for you, including providing customized and personalized experiences and recommendations, including things like content and\n search results\n@@ -228,5 +228,5 @@\n Personalization and Activity Controls\n-Across many of our services, you can adjust history and personalization controls to make choices about whether we save some types of data in your Google Account and how we use it to personalize your experience. For example, if you have YouTube History turned on, the videos you watch and the things you search for are saved in your account so you can get better recommendations and remember where you left off. Saving activity from services like Search, Maps, and Shopping to your Search Services History lets you do things like resume an AI Mode interaction where you left off or see past searches as Autocomplete suggestions. When Personalized Recommendations in Search services is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History. And if you have Web & App Activity turned on, your activity from some other Google services are saved in your account so you can get more personalized experiences. Web & App Activity also has a subsetting that lets you control whether some\n+Across many of our services, you can adjust history and personalization controls to make choices about whether we save some types of data in your Google Account and how we use it to personalize your experience. For example, if you have YouTube History turned on, the videos you watch and the things you search for are saved in your account so you can get better recommendations and remember where you left off. Saving activity from services like Search, Maps, and Shopping to your Search Services History lets you do things like resume an AI Mode interaction where you left off or see past searches as Autocomplete suggestions. When Search Services Personalization is on, these services can provide results, curated feeds, and AI responses that are personalized to you based on info in your Google Account, including Search Services History. And if you have Web & App Activity turned on, your activity from some other Google services is saved in your account so you can get more personalized experiences. Web & App Activity also has a subsetting that lets you control whether some\n information about your activity on other sites, apps, and devices that use Google services\n-is saved with Web & App Activity in your Google Account and used to improve Google services.\n+, such as visits to websites that partner with Google to run ads, is saved with Web & App Activity in your Google Account and used to improve Google services.\n Go to\n@@ -607,6 +607,6 @@\n Activity on Google Services\n-For example, if you\u2019re signed in to your Google Account and have Search Services History or Web & App Activity turned on, your activity data on Google sites, apps, and services that use those settings may be saved as history in your Google Account. Some activity may include information about the general area you were in when using the Google service. When you search for something using a general area, your search will use an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people. This helps protect your privacy.\n+For example, if you\u2019re signed in to your Google Account and have Search Services History or Web & App Activity turned on, your activity data on Google sites, apps, and services that use those settings may be saved as history in your Google Account. Some activity may include information about the general area you were in when using the Google service. Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people. This helps protect your privacy.\n In some cases, depending on your\n personalization settings\n-like Personalized Recommendations in Search services, areas that you have searched from in the past may be used to estimate a relevant location for your search. For example, if you search for coffee shops while in Chelsea, Google might show results for Chelsea in future searches.\n+like Search Services Personalization, areas that you have searched from in the past may be used to estimate a relevant location for your search. For example, if you search for coffee shops while in Chelsea, Google might show results for Chelsea in future searches.\n You can view and control your Search Services History and Web & App Activity at\n@@ -692,4 +692,4 @@\n search results\n-For example, when you\u2019re signed in to your Google Account and have the Personalized Recommendations in Search services control enabled, you can get more relevant search results that are based on your previous searches and activity from other Google services.\n-Learn more about Personalized Recommendations in Search services\n+For example, when you\u2019re signed in to your Google Account and have the Search Services Personalization control enabled, you can get more relevant search results that are based on your previous searches and activity from other Google services. You can\n+learn more here\n . You may also get customized search results even when you\u2019re signed out. If you don\u2019t want this level of search customization, you can\n@@ -773,3 +773,3 @@\n Learn more\n-The Google app can use data that you have stored in other Google products to show you personalized content, depending on your settings. For example, if you have searches stored in your Search Services History and have turned on your Personalized Recommendations in Search services setting, the Google app can show you news articles and other information about your interests, like sports scores, based on your activity.\n+The Google app can use data that you have saved in other Google products to personalize your experience, depending on your settings. For example, if you have searches stored in your Search Services History and have turned on your Search Services Personalization setting, the Google app can show you news articles and other information about your interests, like sports scores, based on your activity.\n If you connect your Google Account to your Google Home, you can manage your information and get things done through the Google Assistant. For example, you can add events to your Google Calendar or get your schedule for the day, ask for status updates on your upcoming flight, or send information like driving directions to your phone.",
+   "added": 11,
+   "removed": 11
+  },
+  {
+   "service": "Slack",
+   "page": "pricing",
+   "url": "https://slack.com/pricing",
+   "diff": "@@ -99,5 +99,3 @@\n Maximize performance on the most comprehensive work OS\n-$45\n-USD\n-per user / month, when paying annually\n+Contact sales for pricing\n Contact Sales",
+   "added": 1,
+   "removed": 3
+  },
+  {
+   "service": "Canva",
+   "page": "terms",
+   "url": "https://www.canva.com/policies/terms-of-use/",
+   "diff": "@@ -4,3 +4,3 @@\n Terms of Use\n-These Terms of Use are effective as of 16 November 2026. See previous versions of the Terms of Use and other policies in our\n+These Terms of Use are effective as of 30 November 2026. See previous versions of the Terms of Use and other policies in our\n Policy Archives\n@@ -15,3 +15,3 @@\n . You also have the option to upload your own content (\u201cUser Content\u201d), such as videos, images, and files, which you have full control and responsibility over. You can use Licensed Content, your User Content, and tools available in Canva to create your Designs.\n-The Service is made available on Canva websites (such as Canva.com and affinity.studio), Canva mobile apps, Canva desktop applications, and in other forms provided or made available by Canva. Your use of the Service is subject to these Terms and Canva\u2019s\n+The Service is made available on Canva websites (such as Canva.com and affinity.studio), Canva mobile apps, Canva desktop applications, through certain Third Party Services (such as AI assistants), and in other forms provided or made available by Canva. Your use of the Service is subject to these Terms and Canva\u2019s\n Acceptable Use Policy\n@@ -27,3 +27,3 @@\n You may use the Service only if you're legally able to form a binding contract with Canva. By using the Service, you represent and warrant that you have the full right, power and authority to agree to and be bound by these Terms and to fully perform all of your obligations.\n-b. Signing up with a managed email address.\n+b. Signing up with a Managed Email Address.\n If you sign up for the Service using an email address associated with your employer or another organization (\u201cAdmin Entity\u201d), (i) you represent and warrant that you have the authority to bind the Admin Entity to these Terms; (ii) your use of the Service will bind your employer or the organization to these Terms; and (iii) \u201cyou\u201d and \u201cyour\u201d in these Terms will refer to both you and the Admin Entity. The Canva account you create using an email address associated with an Admin Entity will be an \u201cAdministered Account\u201d.\n@@ -38,4 +38,4 @@\n Companies or organizations may choose to bring everyone that uses Canva with an email address they manage onto one centrally-managed Canva account.\n-C. Using Canva with a team.\n-Some of our plans are able to be used by teams, businesses and organizations of all sizes who want to work and design together. If you create a team on behalf of an organization or employer, you're binding them to these Terms and all the obligations set out in them. If they haven\u2019t authorized you to do this, you\u2019ll need someone who is authorized to create the team.\n+c. Using Canva with a Team.\n+Some of our plans are able to be used by teams, businesses and organizations of all sizes who want to work and design together. If you create a team on behalf of an organization or employer, you're binding them to these Terms and all of the obligations set out in them. If they haven\u2019t authorized you to do this, you\u2019ll need someone who is authorized to create the team.\n 2. Using the Service\n@@ -63,3 +63,3 @@\n (opens in a new tab or window)\n-, or any other terms or guidelines Canva makes available to you for use of the Service, Canva may delete or otherwise restrict the violating User Content and/or Designs or suspend or terminate your account with immediate effect. For more details on our content moderation processes and complaints procedures, see our\n+, or any other terms, policies or guidelines Canva makes available to you for use of the Service, Canva may delete or otherwise restrict the violating User Content and/or Designs or suspend or terminate your account with immediate effect. For more details on our content moderation processes and complaints procedures, see our\n Trust Centre\n@@ -67,6 +67,6 @@\n d. Anti-discrimination.\n-Canva doesn't support and won't tolerate its Service being used to discriminate against others, especially when based on race, religion, sex, sexual orientation, age, disability, ancestry or national origin. You're not permitted to use the Service in a manner which would or would likely incite, promote or support such discrimination and you must not use the Service to incite or promote hostility or violence.\n+Canva doesn't support and won't tolerate the Service being used to discriminate against others, especially when based on race, religion, sex, sexual orientation, age, disability, ancestry or national origin. You're not permitted to use the Service in a manner which would or would likely incite, promote or support such discrimination and you must not use the Service to incite or promote hostility or violence.\n We believe in Being a Force for Good in the world and that means we don\u2019t tolerate Canva being used in inappropriate ways.\n e. Restrictions on Use of the Service.\n-You will not yourself or through any third party (i) rent, lease, sell, distribute, offer in a service bureau, sublicense, or otherwise make available the Service or the Licensed Content to any third party (except as permitted under these Terms); (ii) copy, replicate, decompile, reverse-engineer, attempt to derive the source code of, modify, or create derivative works of the Service, or any part thereof; (iii) access the Service for purposes of performance benchmarking; (iv) access the Service for purposes of building or marketing a competitive product; (v) use the Service to create, store or transmit a virus or malicious code; (vi) use a virtual private network (VPN) to circumvent geographic-based pricing or content access; (vii) use the Service to transmit unsolicited emails or engage in spamming or phishing; (viii) use any form of data mining, extraction, or scraping on the Service and/or the contents available in it for any purpose (including but not limited to AI, machine learning, and data science purposes); or (ix) bypass the measures we may use to prevent or restrict access to the Service, including without limitation features that prevent or restrict use or copying of any content or enforce limitations on use of the Service or the Licensed Content.\n+You will not yourself or through any third party (i) rent, lease, sell, distribute, offer in a service bureau, sublicense, or otherwise make available the Service or the Licensed Content to any third party (except as permitted under these Terms); (ii) copy, replicate, decompile, reverse-engineer, attempt to derive the source code of, modify, or create derivative works of the Service, or any part thereof; (iii) access the Service for purposes of performance benchmarking; (iv) access the Service for purposes of building or marketing a competitive product; (v) use the Service to create, store or transmit a virus or malicious code; (vi) use a virtual private network (VPN) to circumvent geographic-based pricing or content access; (vii) use the Service to transmit unsolicited emails or engage in spamming or phishing; (viii) use any form of data mining, extraction, or scraping on the Service and/or the content available in it for any purpose (including but not limited to AI, machine learning, and data science purposes); or (ix) bypass the measures we may use to prevent or restrict access to the Service, including without limitation features that prevent or restrict use or copying of any content or enforce limitations on use of the Service or the Licensed Content.\n We work hard to make Canva available to everyone, so we can\u2019t allow you to bring harm to Canva or the platform.\n@@ -78,3 +78,6 @@\n b. Data Privacy\n-. Canva\u2019s Privacy Policy applies to the personal data that Canva collects, uses, transfers, discloses and stores about your accounts, use of the Service, User Content and Designs (except for personal data that Canva processes on your behalf as a data processor as described below).\n+. Canva\u2019s\n+Privacy Policy\n+(opens in a new tab or window)\n+applies to the personal data that Canva collects, uses, transfers, discloses and stores about your accounts, use of the Service, User Content and Designs (except for personal data that Canva processes on your behalf as a data processor as described below).\n If you are part of a subscription that enables you to create a Team, or you\u2019re a Canva Pro user collecting personal data subject to Applicable Privacy Laws (as defined in the Data Processing Addendum) through a Canva Site or other Design type where the primary functionality of the Design type is to collect information from end users, then Canva collects, uses, transfers, discloses and stores certain personal data on your behalf as a data processor in connection with your use of the Service. In those cases, our\n@@ -91,3 +94,3 @@\n a. User Content\n-. You represent and warrant that you own all rights, title, and interest in and to your User Content or that you have otherwise secured all necessary rights in your User Content as may be necessary to permit the access, use and distribution thereof as contemplated by these Terms. As between you and Canva, you own all right, title and interest in and to your User Content. You grant Canva a royalty-free and sublicensable license to display, host, copy, store and use your User Content to provide the Service to you, including to keep the Service safe and secure, and to enforce our\n+. You represent and warrant that you own all rights, title, and interest in and to your User Content or that you have otherwise secured all necessary rights and permissions in your User Content as may be necessary to permit the access, use and distribution thereof as contemplated by these Terms. As between you and Canva, you own all right, title and interest in and to your User Content. You grant Canva a royalty-free and sublicensable license to display, host, copy, store and use your User Content to provide the Service to you, including to keep the Service safe and secure, and to enforce our\n Acceptable Use Policy\n@@ -160,11 +163,15 @@\n You can purchase a domain from us via a third party or bring your own domain name. There are rules that apply to everyone\u2019s use of domain services and certain responsibilities you have in relation to your domain.\n-6. Use of Products\n-Your use of certain Canva products and features may be subject to additional obligations and restrictions in the\n+6. Use of Specific Features and AI Products\n+Some Canva products and features have their own additional terms. Your use of these products and features is subject to the\n Feature Specific Terms\n (opens in a new tab or window)\n-You may use AI-powered features and functionality Canva may make available on the Service from time to time (collectively, \"\n-AI Products\"\n-). Your use of AI Products is subject to additional obligations and restrictions in the\n+, in addition to these Terms.\n+Canva may also make AI-powered features and functionality available on the Service from time to time (collectively, \"\n+AI Products\n+\"). Your use of AI Products is subject to the obligations and restrictions in the\n AI Product Terms\n (opens in a new tab or window)\n+in addition to these Terms.\n+If these Terms conflict with the Feature-Specific Terms or AI Product Terms (as applicable), the Feature-Specific Terms or AI Product Terms will apply in relation to the relevant product or feature.\n+Some features, including our AI-powered features, come with extra terms. If you choose to use them, those extra terms apply alongside these Terms.\n 7. Use of Canva Desktop Applications\n@@ -212,11 +219,13 @@\n We get great ideas about how to improve Canva from our users. If you share feedback or ideas with us, you\u2019re letting us use that information to improve Canva, and we own any of those improvements we make.\n-11. Warranty Disclaimer.\n+11. Warranty Disclaimer\n The Service is provided on an \u201cas-is\u201d and \u201cas-available\u201d basis. To the maximum extent permitted by applicable law and subject to any non-excludable rights and remedies you may have under applicable law, Canva, its licensors, and its suppliers, expressly disclaim any and all warranties of any kind, whether express or implied, including, but not limited to, warranties of merchantability, fitness for a particular purpose, or non-infringement. Canva does not warrant that your use of the Service will be uninterrupted or error-free. Canva does not warrant that it will review your data for accuracy or that it will preserve or maintain your data without loss. You understand that use of the Service necessarily involves transmission of your data over networks that Canva does not own, operate, or control, and that Canva is not responsible for any of your data lost, altered, intercepted or stored across such networks. Canva will not be liable for delays, interruptions, service failures, or other problems inherent in use of the internet and electronic communications or other systems outside Canva\u2019s reasonable control.\n We offer the Service as-is and can\u2019t be responsible for things outside of our control.\n-12. Third Party Services.\n-You may elect to use the Service in conjunction with third-party services, websites, platforms or apps (including, but not limited to, those available at\n+12. Third Party Services\n+You may choose to use the Service in connection with third-party services, websites, platforms, apps or integrations , (\u201cThird Party Service(s)\u201d), as well as services, websites, platforms, apps or integrations owned by our affiliates (\u201cAffiliate Services\u201d). This includes Third Party Services that are made available to you through the Service (including those available at\n canva.com/apps\n (opens in a new tab or window)\n-), (\u201cThird Party Service(s)\u201d) as well as services, websites, platforms or apps owned by our affiliates. Your use of a Third Party Service or affiliate service is subject to the terms and conditions applicable to that Third Party Service or affiliate service (as applicable). Canva makes no representations or warranties in relation to Third Party Services and, to the extent permitted by law, expressly disclaims all liability arising from your use of Third Party Services.\n-You can use services created by third parties in connection with Canva. Those services might have their own set of terms that apply to you and because the services were created by third parties, we can\u2019t be responsible for them.\n+) and using the Service through Third Party Services (such as AI assistants).\n+You may direct or instruct us to take certain actions in connection with Third Party Services or Affiliate Services, such as sharing or publishing your Designs on a Third Party Service or responding to a request made through a Third Party Service. You authorise us to access, retrieve, use and share your information, including your Designs, with or from those services as necessary to carry out your instructions.\n+Your use of a Third Party Service or Affiliate Service is also subject to the terms and conditions applicable to that Third Party Service or Affiliate Service (as applicable). Canva makes no representations or warranties in relation to Third Party Services and, to the extent permitted by law, expressly disclaims all liability arising from your use of Third Party Services. Canva is not responsible for Third Party Services or for your information once it has been provided to them.\n+You can use services created by third parties in connection with Canva. Those services might have their own set of terms that apply to you and, because the services were created by third parties, we are not responsible for them.\n 13. Your Indemnity Obligations\n@@ -294,2 +303,3 @@\n Other policies\n+[Archive] Terms of Use\n Canva\u2019s Electronic Signature Feature Terms",
+   "added": 30,
+   "removed": 20
+  },
+  {
+   "service": "Canva",
+   "page": "privacy",
+   "url": "https://www.canva.com/policies/privacy-policy/",
+   "diff": "@@ -433,2 +433,3 @@\n Other policies\n+[Archive] Terms of Use\n Canva\u2019s Electronic Signature Feature Terms",
+   "added": 1,
+   "removed": 0
+  },
+  {
+   "service": "Cash App",
+   "page": "terms",
+   "url": "https://cash.app/legal/us/en-us/tos",
+   "diff": "@@ -646,73 +646,73 @@\n IX. Virtual Currency Services\n-This section governs your use as an individual of the Virtual Currency (as defined below) services offered through Cash App.\n-Value of virtual currency can change quickly and dramatically, and can result in sudden and substantial losses including loss of the entire value of the virtual currency. You should therefore carefully consider whether transacting or holding Virtual Currency is suitable for you in light of your financial condition.\n+The value of virtual currency can change quickly and dramatically, and can result in sudden and substantial losses including loss of the entire value of the virtual currency. You should therefore carefully consider whether transacting or holding Virtual Currency is suitable for you in light of your financial condition.\n 1. Definitions\n Defined terms will have the same meaning as those found elsewhere in the Cash App Terms, unless otherwise re-defined in this section. Capitalized terms in these Virtual Currency Terms will have the following meanings:\n-Auto-Withdrawal Address\n-\" means an External Virtual Currency Address associated with a wallet or service that Cash App has approved for participation in the Bitcoin Auto-Withdrawal program on a Supported Network, as Cash App may determine and update from time to time.\n+\"Auto-Withdrawal Address\"\n+means an External Virtual Currency Address associated with a wallet or service that Cash App has approved for participation in the Bitcoin Auto-Withdrawal program on a Supported Network, as Cash App may determine and update from time to time.\n \"Bitcoin Auto-Withdrawal\"\n means a recurring, automated instruction you configure to transfer bitcoin from your Hosted Balance to a designated Auto-Withdrawal Address on a schedule of your choosing.\n-External Virtual Currency Address\n-\u201d means any Virtual Currency address, wallet, or account that is maintained outside of the Services, and is not owned, controlled, or operated by the Company.\n-Fiat Currency\n-\u201d means U.S. dollars.\n-Hosted Balance\n-\u201d means the Virtual Currency you have purchased for or deposited in your Virtual Currency Account (defined below) which you own and the Company holds for your benefit.\n-Supported Network\n-\u201d means any blockchain network, second-layer protocol built on top of a blockchain network, or other Virtual Currency network or protocol that we may make available to you in connection with some or all of the Virtual Currency Services.\n-Virtual Currency\n-\u201d means bitcoin and other virtual currency that may be purchased, sold, saved and transferred using the Cash App.\n-Virtual Currency Services\n-\u201d means the bitcoin and other virtual currency services available in Cash App.\n+\u201cExternal Virtual Currency Address\u201d\n+means any Virtual Currency address, wallet, or account that is maintained outside of the Services, and is not owned, controlled, or operated by the Company.\n+\u201cFiat Currency\u201d\n+means U.S. dollars.\n+\u201cHosted Balance\u201d\n+means the Virtual Currency you have purchased for or deposited in your Virtual Currency Account (defined below) which you own and the Company holds for your benefit.\n+\u201cSupported Network\u201d\n+means any blockchain network, second-layer protocol built on top of a blockchain network, or other Virtual Currency network or protocol that we may make available to you in connection with some or all of the Virtual Currency Services.\n+\u201cVirtual Currency\u201d\n+means bitcoin and other virtual currency that may be purchased, sold, saved and transferred using the Cash App.\n+\u201cVirtual Currency Services\u201d\n+means the bitcoin and other virtual currency services available in Cash App.\n 2. Virtual Currency Account\n-Eligibility.\n+a. Eligibility.\n To be able to access and use the Virtual Currency Services, you must have a \u201cVirtual Currency Account.\u201d To register for a Virtual Currency Account you must: (a) have an Account, (b) be an individual person, not an entity, using the Virtual Currency Services for personal use, (c) be a resident of the United States, (d) be at least 18 years, and the age of majority in your State of residence, or older, (e) use the Virtual Currency Services in the United States, and (f) have provided the information as discussed in the next section.\n-Identity Verification.\n+b. Identity Verification.\n In order to use the Virtual Currency Services, you may be required to provide the Company with certain personal information in addition to the Account Information, including, but not limited to, your name, address, telephone number, e-mail address, date of birth, taxpayer identification number, government identification number, and information regarding your bank account (e.g., financial institution, account type, routing number, and account number), source of funds and employment information. In submitting this or any other personal information as may be required, you verify that the information is accurate and authentic, and you agree to update the Company if any information changes.\n-Availability.\n+c. Availability.\n The Company may not make all of the Virtual Currency Services available in all markets and jurisdictions, and may restrict or prohibit use of all or a portion of the Virtual Currency Services from certain states, territories, or jurisdictions (\u201cRestricted Locations\u201d). You must not attempt to use the Virtual Currency Services if you are located in any of those Restricted Locations. You must not attempt to circumvent any restrictions imposed via the Virtual Currency Services, such as by obscuring your IP address or submitting any inaccurate information regarding your location.\n-Application of the Uniform Commercial Code.\n+d. Application of the Uniform Commercial Code.\n All Virtual Currency credited to your Virtual Currency Account will be treated as \u201cfinancial assets\u201d under Division 8 of the California Uniform Commercial Code (\u201cDivision 8\u201d). We are a \u201csecurities intermediary\u201d as used in Division 8 with respect to Virtual Currency, and your Virtual Currency Account is a \u201csecurities account\u201d as used in Division 8. As stated in Division 8, \u201cthe characterization of a person, business, or transaction for purposes of this division does not determine the characterization of the person, business, or transaction for purposes of any other law, regulation, or rule,\u201d including the United States Commodity Exchange Act and any federal, state, or foreign securities law or regulation.\n-Virtual Currency Custody and Title.\n+e. Virtual Currency Custody and Title.\n All Virtual Currency held in your Virtual Currency Account are custodial assets held by us for your benefit. Title to all Virtual Currency in your Virtual Currency Account shall at all times remain with you and shall not transfer to us. We will maintain on our books at all times a record of the amount and ownership of all such Virtual Currency held in your Virtual Currency Account. All interests in Virtual Currency we hold for customers are not Company property and are not subject to claims of our creditors. Except as required by law, or except as provided herein, we will not sell, transfer, loan, hypothecate, or otherwise alienate any Virtual Currency in your Virtual Currency Account unless instructed by you.\n 3. Purchasing Virtual Currency\n-Funding.\n+a. Funding.\n In order to complete a purchase transaction via the Virtual Currency Services, you may use funds available in your Cash App Balance, or you may fund the transfer from an external funding source, subject to applicable limits. When you authorize us to pull funds from an external funding source into your Cash App account for the purpose of purchasing bitcoin, these funds may be credited to your account on a provisional basis before the transfer from the external funding source is finally settled, and we may allow you to use those provisionally credited funds to buy bitcoin immediately. Any bitcoin or Cash App Balance obtained with such funds may be subject to withdrawal or transfer restrictions for a period of at least 7 days and in some cases as much as 60 days. If a funding transfer is reversed or otherwise fails to settle, you authorize Cash App to recover the amount of that failed transfer, including any associated fees, by debiting your Cash App Balance and, if necessary, by selling bitcoin or other assets in your Cash App account in an amount sufficient to satisfy the outstanding obligation to us. Any forced bitcoin sale will occur at prevailing market prices at the time of the sale as determined by Cash App in our sole discretion, and may result in additional fees. Forced sales, liquidations, or other recovery actions may constitute taxable events, and you are responsible for any tax reporting obligations or tax liability that results. If the proceeds of any sale or recovery action are insufficient to cover the balance due to us, you remain liable for the remaining amount, and your account access or account functionality may be restricted until the balance is repaid.\n-Authorization.\n+b. Authorization.\n When you submit a Virtual Currency purchase order (a \"Buy\") via the Virtual Currency Services, you authorize us to execute a Virtual Currency purchase transaction in the amount you instruct and debit your Cash App Balance or external funding source in the total amount of the Buy transaction, including any applicable fees.\n-Buy Transaction.\n-To initiate a Buy you will choose the amount of Virtual Currency you wish to buy from the Company using Fiat Currency from your Cash App Balance and tap \u201cBuy\u201d. You must have sufficient Fiat Currency in your Cash App Balance before submitting any \u201cBuy\u201d transaction. A \u201cBuy\u201d transaction is a sale from the Company to you. Once complete, your Hosted Balance will reflect the amount of Virtual Currency that you own. All right to and title in the Virtual Currency bought will pass from the Company to you. A Buy will not necessarily result in the Company broadcasting any transaction to a Virtual Currency network.\n-Auto-Invest and Recurring Buys.\n+c. Buy Transaction.\n+To initiate a Buy, you will choose the amount of Virtual Currency you wish to buy from the Company using Fiat Currency from your Cash App Balance and tap \u201cBuy\u201d. You must have sufficient Fiat Currency in your Cash App Balance before submitting any \u201cBuy\u201d transaction. A \u201cBuy\u201d transaction is a sale from the Company to you. Once complete, your Hosted Balance will reflect the amount of Virtual Currency that you own. All right to and title in the Virtual Currency bought will pass from the Company to you. A Buy will not necessarily result in the Company broadcasting any transaction to a Virtual Currency network.\n+d. Auto-Invest and Recurring Buys.\n You may be able to set recurring Buy transactions to purchase Virtual Currency in Cash App (a \u201cRecurring Buy\u201d) at periodic intervals of your choosing. If you set up a Recurring Buy, you authorize and instruct the Company to debit Fiat Currency from your Cash App Balance or Linked Account (as applicable) in the amount you instruct for each Recurring Buy and on the periodic interval you instruct (e.g. daily, monthly, weekly). If there are insufficient funds in your Cash App Balance to fund a Recurring Buy, you authorize us to debit Fiat Currency from your Linked Account to fund the Recurring Buy. The Company will execute each Recurring Buy in the amount and interval you instruct. Recurring Buys will be placed as market orders at any time on the applicable day and will be executed at the then-effective Conversion Rate (defined below). Recurring Buys may not occur at the same time on each day of the periodic interval. You may not receive prior notification of Recurring Buys before they occur. The Company may set minimum transaction requirements for Recurring Buys. If you do not have sufficient funds available for any Recurring Buy in your Cash App Balance or Linked Account, we may make additional attempts to pull funds, wait to retry on the next scheduled Recurring Buy, or cancel the Recurring Buy altogether. You may cancel Recurring Buys at any time. Recurring Buys will continue until canceled by you or the Company. The Company may cancel or modify any Recurring Buy for any reason in its sole discretion.\n-Round-Ups.\n+e. Round-Ups.\n You may be able to set recurring purchases of bitcoin each time you use your Cash App Card through the Round Ups feature (a \u201cRound Up\u201d). If you set up and enable Round Ups, you authorize and instruct the Company to debit Fiat Currency from your Cash App Balance to purchase bitcoin on your behalf for the Round Up amount each time your Cash App Card is used. The amount of each Round Up will be determined by \u201crounding up\u201d your Cash App Card purchase to the next whole dollar amount when the Cash App Card transaction settles and purchasing bitcoin in that amount at the then-effective Conversion Rate (defined below). Your Cash App Card transaction may settle 1-3 days after you use your Cash App Card. Cash App Card transaction settlement times may vary, and the Cash App Card transaction amount may change (for example, if you add a tip). The price of Bitcoin may vary at the time a Round Up is made. The Company may set minimum transaction requirements for Round Ups. You may disable Round Ups at any time, but we may be unable to stop pending Round Ups. Cash App may cancel or modify any Round Up for any reason in its sole discretion. If you do not have sufficient funds available for any Round Up, we may make additional attempts to pull funds, wait to retry on your next Round Up, or cancel the Round Up altogether. In the event that a Round Up is made as a result of an unauthorized Cash App Card transaction, you may submit a dispute to correct the Round Up by contacting\n-Cash App Support\n-Square Bitcoin Conversions.\n+Cash App\n+Support\n+f. Square Bitcoin Conversions.\n You may be able to set up daily recurring Buy transactions to purchase Virtual Currency in Cash App using a percentage of the proceeds of sales from a linked Square Account (\u201cSquare Bitcoin Conversions\u201d). Cash App and Square are both operated by the Company. The Company may in its sole discretion set certain eligibility criteria for Square Accounts and Cash App Accounts to participate in Square Bitcoin Conversions and may change this criteria at any time without notice. If you enable Square Bitcoin Conversions, you authorize and instruct the Company to debit Fiat Currency from the linked Square account each day in an amount equal to a chosen percentage (up to any limits set by the Company in its discretion) of your daily proceeds of sales made on Square. The selected percentage of sales will be converted to bitcoin via a market Buy order each day at any time, executed at the then-effective Conversion Rate. You may not receive prior notification of Square Bitcoin Conversions before they occur each day. By enabling this feature, you acknowledge that the funds used for Square Bitcoin Conversions are owned by you personally and the bitcoin purchased using Square Bitcoin Conversions and held in your Cash App Account is for your personal use only. Once the funds are converted to bitcoin in your Cash App Account, they cannot be sent back to your Square Account. You may cancel or adjust Square Bitcoin Conversions at any time in your linked Square Account. Please see Square terms of service for terms applicable to your Square account for these transactions. Square Bitcoin Conversions will continue until canceled by you or the Company. The Company may cancel Square Bitcoin Conversions for any reason in its sole discretion.\n-No Guarantee.\n+g. No Guarantee.\n The Company does not guarantee the availability of \u201cBuy\u201d transactions, and the act of purchasing Virtual Currency from the Company does not result in a guarantee that you may purchase supported Virtual Currency from the Company at a later time.\n-Settlement.\n+h. Settlement.\n We will use commercially reasonable efforts to complete transactions within two days of the date upon which you have initiated a \u201cBuy\u201d transaction via the Virtual Currency Services.\n 4. Transferring Virtual Currency\n-Withdrawals.\n+a. Withdrawals.\n You may transfer Virtual Currency, up to the total amount of Virtual Currency from your Hosted Balance to an External Virtual Currency Address, minus the fees detailed below (a \u201cVirtual Currency Withdrawal\u201d). You are solely responsible for providing accurate instructions and directions for any Virtual Currency Withdrawal, and we are not liable to you or any third party for any delay or loss incurred from a Virtual Currency Withdrawal executed according to your instructions. You should verify the accuracy of the External Virtual Currency Address prior to initiating a Virtual Currency Withdrawal. Virtual Currency Withdrawals may not be reversed or refunded once they have been initiated. We do not have control over any Supported Network for any Virtual Currency Withdrawal and cannot guarantee that the Supported Network will confirm the transaction or execute it correctly.\n-Deposits.\n+b. Deposits.\n You may transfer Virtual Currency from an External Virtual Currency Address to your Hosted Balance, minus the fees detailed below and subject to the restrictions in these terms (a \u201cVirtual Currency Deposit\u201d). Only supported Virtual Currencies may be deposited with Cash App, and any Virtual Currency Deposit you initiate must conform to the protocols of the receiving Virtual Currency wallet. The person initiating a Virtual Currency Deposit is solely responsible for executing the transaction correctly, including payment of any applicable network fees. We are not responsible for any erroneous or delayed Virtual Currency Deposit for any reason, including erroneous instructions or address information. Virtual Currency Deposits must be recognized by the required number of network confirmations, or otherwise authorized pursuant to network confirmation requirements, for the relevant Supported Network, and may be delayed before appearing in your Hosted Balance.\n-Transfer Limitations.\n+c. Transfer Limitations.\n We may, in our sole discretion, impose limitations or restrictions on the size, type, or manner of any transfer transactions, such as a limit on the total amount of Virtual Currency that may be transferred.\n-Transfer Fees.\n+d. Transfer Fees.\n We may charge fees for Virtual Currency Deposits or Virtual Currency Withdrawals, including fees imposed by the relevant Supported Network if applicable, which will be shown to you at or prior to your confirmation of the transaction.\n-Compatibility.\n+e. Compatibility.\n Only supported Virtual Currencies may be transferred to or from your Hosted Balance. We are not responsible for delay or loss associated with any attempted transfer transaction of unsupported Virtual Currencies or of any Virtual Currency transaction that is not made on a Supported Network or that is incompatible with the destination address.\n-Transfer Settlement Risk of Loss.\n-Once a Virtual Currency Withdrawal or Virtual Currency Deposit is submitted to the Supported Network, the transaction will be unconfirmed and remain in a pending state for a period of time sufficient for the Supported Network to confirm the transaction, which can vary. A Virtual Currency Withdrawal or Virtual Currency Deposit is not complete while it is in a pending state. Pending Virtual Currency Withdrawals that are initiated from your Hosted Balance will be in a pending transaction state, and the relevant value of the pending Virtual Currency Withdrawal will not be available in your Hosted Balance. If your attempted Virtual Currency Withdrawal over a Supported Network fails, the relevant Virtual Currency amount will remain in your Hosted Balance. You bear the risk of loss of value once you have initiated a transfer transaction to or from your Hosted Balance in the event that the receipt of virtual currency is delayed and the value of virtual currency decreases during the period of delay. We are not responsible for delays or loss incurred as a result of any errors in the initiation of a transfer transaction and have no obligation to assist in the remediation of such transactions.\n-Third Parties.\n+f. Transfer Settlement Risk of Loss\n+. Once a Virtual Currency Withdrawal or Virtual Currency Deposit is submitted to the Supported Network, the transaction will be unconfirmed and remain in a pending state for a period of time sufficient for the Supported Network to confirm the transaction, which can vary. A Virtual Currency Withdrawal or Virtual Currency Deposit is not complete while it is in a pending state. Pending Virtual Currency Withdrawals that are initiated from your Hosted Balance will be in a pending transaction state, and the relevant value of the pending Virtual Currency Withdrawal will not be available in your Hosted Balance. If your attempted Virtual Currency Withdrawal over a Supported Network fails, the relevant Virtual Currency amount will remain in your Hosted Balance. You bear the risk of loss of value once you have initiated a transfer transaction to or from your Hosted Balance in the event that the receipt of virtual currency is delayed and the value of virtual currency decreases during the period of delay. We are not responsible for delays or loss incurred as a result of any errors in the initiation of a transfer transaction and have no obligation to assist in the remediation of such transactions.\n+g. Third Parties.\n We are not responsible for any goods or services that you may receive from, or any action by, a third party with respect to any transfer of Virtual Currency. We are not responsible for ensuring that a third party you transact with will complete the transaction or is authorized to do so. If you have a dispute with any third party with respect to any Virtual Currency transfer you should resolve the dispute directly with that third party.\n 5. Selling Virtual Currency\n-\"Sell\" Transaction.\n+a. \"Sell\" Transaction.\n To initiate a \u201cSell\u201d transaction, you will choose the amount of Virtual Currency you wish to sell to the Company from your Hosted Balance and tap \u201cSell\u201d. In the event the \u201cSell\u201d feature is available, the Company will then purchase such amount of Virtual Currency from you and deposit the value of Virtual Currency in your Cash App as Fiat Currency. The price you receive for any Virtual Currency sold to the Company may vary based on market factors, including the price and volume of the Virtual Currency you are attempting to sell.\n-No Guarantee.\n+b. No Guarantee.\n The Company does not guarantee the availability of \u201cSell\u201d transactions, or your ability to sell Virtual Currency held in your Hosted Balance. The act of selling Virtual Currency to the Company does not create a guarantee that you may sell Virtual Currency to the Company at a later time.\n-Automatic Bitcoin Sale to Support ACH Debits.\n-You may be able to enable a feature that instructs us to automatically sell Virtual Currency from your Hosted Balance and make the proceeds available as Fiat Currency in connection with eligible ACH debit payments from your Cash App Balance account and routing number. If you enable this feature, you authorize and instruct the Company, when we receive an eligible ACH debit request, to execute a Sell transaction in the amount of Virtual Currency that we determine is needed to make sufficient Fiat Currency available for the ACH debit, at the then-effective Conversion Rate. The ACH debit will continue to be processed from your Cash App Balance account and routing number, and will remain subject to the terms applicable to ACH debit payments from your Cash App Balance. You acknowledge that you may not receive a separate notice or be asked to confirm each Sell transaction before it occurs, and that the price of Virtual Currency may change between the time an ACH debit is requested, the time any Sell transaction is executed, and the time the ACH debit is completed. If we determine that your Hosted Balance is insufficient or otherwise unavailable, we may process the ACH debit using your available Cash App Balance instead; if sufficient Fiat Currency is not available, the ACH debit may be declined and we are not required to retry it. Any ACH debit, return, refund, dispute, or adjustment will be handled in Fiat Currency based on the dollar amount of the ACH debit, and you will not be entitled to any adjustment based on changes in the value of Virtual Currency. You may disable this feature at any time in Cash App, but we may be unable to stop any ACH debit or related Sell transaction that is already pending or in process. We may modify, suspend, or discontinue this feature, or impose limits, conditions, or restrictions on its use, at any time subject to these Cash App Terms.\n+c. Automatic Bitcoin Sale to Support ACH Debits\n+. You may be able to enable a feature that instructs us to automatically sell Virtual Currency from your Hosted Balance and make the proceeds available as Fiat Currency in connection with eligible ACH debit payments from your Cash App Balance account and routing number. If you enable this feature, you authorize and instruct the Company, when we receive an eligible ACH debit request, to execute a Sell transaction in the amount of Virtual Currency that we determine is needed to make sufficient Fiat Currency available for the ACH debit, at the then-effective Conversion Rate. The ACH debit will continue to be processed from your Cash App Balance account and routing number, and will remain subject to the terms applicable to ACH debit payments from your Cash App Balance. You acknowledge that you may not receive a separate notice or be asked to confirm each Sell transaction before it occurs, and that the price of Virtual Currency may change between the time an ACH debit is requested, the time any Sell transaction is executed, and the time the ACH debit is completed. If we determine that your Hosted Balance is insufficient or otherwise unavailable, we may process the ACH debit using your available Cash App Balance instead; if sufficient Fiat Currency is not available, the ACH debit may be declined and we are not required to retry it. Any ACH debit, return, refund, dispute, or adjustment will be handled in Fiat Currency based on the dollar amount of the ACH debit, and you will not be entitled to any adjustment based on changes in the value of Virtual Currency. You may disable this feature at any time in Cash App, but we may be unable to stop any ACH debit or related Sell transaction that is already pending or in process. We may modify, suspend, or discontinue this feature, or impose limits, conditions, or restrictions on its use, at any time subject to these Cash App Terms.\n 6. Peer to Peer Bitcoin Transfers\n@@ -740,18 +740,18 @@\n 11. Use of the Virtual Currency Services\n-Conditions and Restrictions.\n+a. Conditions and Restrictions.\n We may, at any time and in our sole discretion, refuse any transaction, including any purchase, sale, or transfer request submitted via the Virtual Currency Services, impose limits on the amount of Virtual Currency you can purchase, sell, or transfer via the Virtual Currency Services or impose any other conditions or restrictions upon your use of the Virtual Currency Services, without prior notice. We may also make the purchase, sale, or transfer of Virtual Currency in the Cash App unavailable at any time, in our sole discretion. If the Virtual Currency Services are unavailable, any purchase, sale, or transfer requests you may have submitted for such Virtual Currency will be canceled.\n-Cancellations.\n+b. Cancellations.\n You may not cancel any purchase, sale or transfer requests via the Virtual Currency Services. Once you have submitted any such request, you may not change, withdraw, or cancel your authorization for us to complete such transaction.\n-Insufficient Funds.\n+c. Insufficient Funds.\n If you have insufficient funds in your Cash App to purchase a requested amount of Virtual Currency via the Virtual Currency Services, you will not be able to complete the transaction.\n-Currency Availability.\n+d. Currency Availability.\n The Company retains the right, in its sole discretion, to determine the types of Virtual Currency that may be available through the Virtual Currency Services, and may add or remove the availability of any Virtual Currency from the Virtual Currency Services at any time for any reason. The Company will make reasonable efforts to notify you of the likely removal of a Virtual Currency. If the market for a Virtual Currency is closed on the Cash App, you will have 30 days to transfer the amounts remaining in your Virtual Currency Account associated with such Virtual Currency to an External Virtual Currency Address. Any Virtual Currency that is no longer supported within the Cash App, and is not withdrawn within 30 days, will not be discarded; however, you must contact Cash App Support to arrange withdrawal. The Company will not be liable to you for any losses, liability or expenses related to the removal of a Virtual Currency.\n-Independent Relationship.\n+e. Independent Relationship.\n You agree that: (a) we are not acting as your broker, intermediary, agent, or advisor, or in any fiduciary capacity, and (b) no communication or information provided to you by us shall be considered or construed as advice.\n 12. Suspension; Termination; Discontinuance of Virtual Currency Services and Virtual Currency Account\n-Suspension, Termination, Discontinuance of the Virtual Currency Service.\n+a. Suspension, Termination, Discontinuance of the Virtual Currency Service.\n The Company may, in our discretion, with or without prior notice to you, and at any time, limit, suspend, modify, discontinue, either temporarily or permanently, any portion of our Virtual Currency Services, if we think it is necessary to do so to protect us, our users, including you, or our employees from danger or loss, if required by laws that apply or by court order to limit or refuse the Virtual Currency Services. If we exercise our rights to limit or refuse your access to the Virtual Currency Services, we will not be responsible for any consequences of our refusal to give you access to the Virtual Currency Services, including any delay, damage or inconvenience you may suffer as a result.\n-Suspension, Termination, Discontinuance of your Virtual Currency Account.\n+b. Suspension, Termination, Discontinuance of your Virtual Currency Account.\n Without limiting other provisions in these Cash App Terms, we may suspend or terminate your Virtual Currency Account or your access to any of the Virtual Currency Services at any time in our sole discretion. If we suspend or terminate your Virtual Currency Account or your access to any of the Virtual Currency Services, we will provide you with notice of our actions. We are under no obligation to disclose the details of our decision to take such action with you. To the extent permitted by applicable law, the Company may, in its sole discretion, liquidate all assets in your Virtual Currency Account. The Company is not responsible for any losses caused by the liquidation of assets in your Virtual Currency Account pursuant to this paragraph, including any tax liabilities.\n-Suspension, Termination, Reversal of Transactions.\n+c. Suspension, Termination, Reversal of Transactions\n We may suspend, refuse, freeze, decline, delay, redirect or reverse any transaction request, including purchase, sale, or transfer requests, for any reason, even after funds or Virtual Currency has been credited to your Virtual Currency Account, including for suspected money laundering, fraud or other illegal activity, in response to a subpoena, court order, or other government order, or if we believe, in our sole discretion, that the transaction is erroneous. We do not guarantee that you will be able to reinitiate your transaction at the same price or on the same terms as the transaction that we did not process, or that was canceled or reversed. Where applicable, you are responsible for all reversals, chargebacks, claims, fees, fines, penalties and other liability incurred by us, any Cash App customer, or a third party caused by or arising out of your breach of the Cash App Terms, including these Virtual Currency Terms, and/or your use of the Virtual Currency Services. If we suspend, terminate, or reverse any transaction request, we will provide you with notice of our actions.\n@@ -769,21 +769,25 @@\n Trigger Event\n-\u201d) will the contingent Buy or Sell transaction associated with your VC Custom Order execute. By initiating a VC Custom Order, you authorize the Company to place a Buy or Sell, as applicable, in the amount specified in the VC Custom Order upon the occurrence of the Trigger Event. The Trigger Event is based exclusively on the Conversion Rate, and we will determine when the Trigger Price is reached in our sole discretion. You acknowledge and agree that the Conversion Rate is the sole metric used for purposes of determining whether the Trigger Event has occurred, and prices for Virtual Currency on other third party exchanges, markets, or otherwise are not considered or binding. Notwithstanding any prohibition on cancelations that may apply to the Virtual Currency Services in general, you may cancel your VC Custom Order at any time prior to the occurrence of the Trigger Event. We may cancel or modify any outstanding VC Custom Order at any time without notice to you, in our sole discretion. During the time that your VC Custom Order is pending and prior to its cancelation, expiration, or the occurrence of the Trigger Event, the funds or Virtual Currency used to place the VC Custom Order will not appear in your Cash App Balance or Hosted Balance, as applicable. If your VC Custom Order is canceled or expires, the funds or Virtual Currency, together with any fees, will be returned to your Cash App Balance or Hosted Balance, as applicable. We will not be liable to you for any loss incurred as a result of the cancelation of your VC Custom Order.\n+\u201d) will the contingent Buy or Sell transaction associated with your VC Custom Order execute. By initiating a VC Custom Order, you authorize the Company to place a Buy or Sell, as applicable, in the amount specified in the VC Custom Order upon the occurrence of the Trigger Event. The Trigger Event is based exclusively on the Conversion Rate, and we will determine when the Trigger Price is reached at our sole discretion. You acknowledge and agree that the Conversion Rate is the sole metric used for purposes of determining whether the Trigger Event has occurred, and prices for Virtual Currency on other third party exchanges, markets, or otherwise are not considered or binding. Notwithstanding any prohibition on cancellations that may apply to the Virtual Currency Services in general, you may cancel your VC Custom Order at any time prior to the occurrence of the Trigger Event. We may cancel or modify any outstanding VC Custom Order at any time without notice to you, in our sole discretion. During the time that your VC Custom Order is pending and prior to its cancellation, expiration, or the occurrence of the Trigger Event, the funds or Virtual Currency used to place the VC Custom Order will not appear in your Cash App Balance or Hosted Balance, as applicable. If your VC Custom Order is canceled or expires, the funds or Virtual Currency, together with any fees, will be returned to your Cash App Balance or Hosted Balance, as applicable. We will not be liable to you for any loss incurred as a result of the cancellation of your VC Custom Order.\n VC Custom Orders are an advanced order type; you should understand the risks of Virtual Currency transactions generally, and of placing advanced orders specifically, before placing a VC Custom Order. If you choose to place a VC Custom Order, you agree you do so at your own risk. Any outage or interruption to Cash App\u2019s service availability more broadly (including as a result of a service interruption caused by a third party) may impact the time that you are able to initiate or cancel your VC Custom Order. We will not be liable to you in the event that you are not able to place or cancel your VC Custom Order as a result of such outage or interruption to Cash App\u2019s service availability. Please carefully review the Virtual Currency risk disclosures before placing any VC Custom Order.\n 15. Sponsored Accounts\n-Authorization\n+a. Authorization\n . You may enable use of Virtual Currency Services for Sponsored Accounts for Teens, provided your Account is authorized for Virtual Currency Services. You may not enable use of Virtual Currency Services for Sponsored Accounts for Children.\n-Ownership and Responsibility\n+b. Ownership and Responsibility\n . You, and not the Sponsored Account, are the owner of any Virtual Currency held in a Sponsored Account, and all assets or liabilities related to Virtual Currency held by the Sponsored Account are yours and not the Sponsored Person\u2019s. You will be responsible for any losses incurred by a Sponsored Account, and Cash App will not reimburse or otherwise remedy any losses incurred or caused by a Sponsored Account. You are responsible in full for the use of the Sponsored Account, including any obligations or liabilities incurred by it. You are responsible for any tax consequences of the use of Virtual Currency Services by the Sponsored Account. Upon the sale of any Virtual Currency, the proceeds of such sale will be owned by the Sponsored Account, and not you.\n-Authorization\n+c. Authorization\n . If enabled by you to use Virtual Currency Services, the Sponsored Account will be allowed to transact in Virtual Currency in the same manner as your Account, though subject to certain limits (see below for more detail). By enabling Virtual Currency Services for a Sponsored Account, you authorize, consent to, and approve of the Sponsored Person having general discretionary control of the Virtual Currency in the Sponsored Account, including the ability to sell the Virtual Currency. The Sponsored Account will be able to access, transact in, and buy and sell Virtual Currency without prior approval from, or notice to, you. Only the Sponsored Person may be able to access or transact using the Sponsored Account; you may not be permitted to make any transactions in the Sponsored Account (aside from requesting that the Sponsored Account be closed or liquidated). The Sponsored Person\u2019s actions with respect to the Sponsored Account will have the same force and effect as if you had done them yourself, and therefore we are allowed to rely on any instruction to us by the Sponsored Person regarding the Sponsored Account. You understand and acknowledge that all actions taken, including the trades placed by the Sponsored Person are at your own risk. You are able to revoke this authorization at any time either in-app or by contacting us.\n-Supervision\n+d. Supervision\n . You are responsible for the activity of any Sponsored Account, including for any losses that may be incurred and for ensuring that activity in the Sponsored Account complies with these Cash App Terms. It is your responsibility to promptly review the Sponsored Account\u2019s activity and to contact us immediately in the event that you have any questions or concerns. It is your responsibility to take action, either in-app or by contacting us, to suspend or revoke a Sponsored Person\u2019s access to a Sponsored Account. We will not monitor or supervise the Sponsored Account\u2019s activity.\n-Graduation and Transfer of Assets\n-. As described in Section III.2.d above (Account Graduation), once the Sponsored Person has reached the age of 18, they must become the sole owner of their Sponsored Account. Upon the Sponsored Person successfully becoming the sole owner of their Sponsored Account, they will be able to transfer title, custody, and ownership of the assets of the respective Sponsored Account. You authorize and consent to us transferring the respective Sponsored Account assets at the direction of the Sponsored Person upon their successfully becoming the sole owner of their Sponsored Account.\n-As described in Section III.2.d above (Account Graduation), if the Sponsored Person is unable to become the sole owner of their Sponsored Account, Cash App may, in its sole discretion, restrict the use of their Sponsored Account and/or close the Sponsored Account, which could result in any Virtual Currency held in that Sponsored Account being liquidated.\n-Limits\n+e. Graduation and Transfer of Assets\n+. As described in\n+Section III(6)(f)\n+above (Account Graduation), once the Sponsored Person has reached the age of 18, they must become the sole owner of their Sponsored Account. Upon the Sponsored Person successfully becoming the sole owner of their Sponsored Account, they will be able to transfer title, custody, and ownership of the assets of the respective Sponsored Account. You authorize and consent to us transferring the respective Sponsored Account assets at the direction of the Sponsored Person upon their successfully becoming the sole owner of their Sponsored Account.\n+As described in\n+Section III(6)(f)\n+above (Account Graduation), if the Sponsored Person is unable to become the sole owner of their Sponsored Account, Cash App may, in its sole discretion, restrict the use of their Sponsored Account and/or close the Sponsored Account, which could result in any Virtual Currency held in that Sponsored Account being liquidated.\n+f. Limits\n . Sponsored Accounts may not have access to all Virtual Currency Services, and may be subject to specific transaction or activity limits. A Sponsored Person may not be able to transfer assets out of the Sponsored Account. Transfers of Virtual Currency into and out of Sponsored Accounts may be limited or outright prohibited. If we determine we need to close a Sponsored Account, any holdings in such Sponsored Account may be liquidated and the account closed. We reserve the right to impose any additional limits or restrictions on Sponsored Accounts at any time in our sole discretion.\n-Life Events\n+g. Life Events\n . You agree to notify us promptly of any life event or change in circumstance that impacts your or the Sponsored Person\u2019s ability to own or use a Sponsored Account. You will notify us if there is a change in your relationship to the Sponsored Person that would affect the ability of you or the Sponsored Person to perform their obligations under this Agreement. We will work with you and the Sponsored Person to transition the account to another sponsor or close the account, as necessary.\n-Taxes\n+h. Taxes\n . As you are the owner of the Sponsored Account you are responsible for any tax consequences of the Sponsored Account\u2019s activity and holdings. You should consult a tax advisor regarding the federal, state, and local tax consequences of opening a Sponsored Account with respect to your and the Sponsored Person.\n@@ -802,3 +806,9 @@\n 21. Bitcoin Auto-Withdrawal\n-Subject to the eligibility requirements in Section IX.2, the limits, fees (including any fees charged by the applicable blockchain network to process transactions on a Supported Network), and other conditions applicable to outbound Virtual Currency transfers under this Section IX, you may enroll your Virtual Currency Account in Bitcoin Auto-Withdrawal. Once you authorize a Bitcoin Auto-Withdrawal, we will automatically initiate transfers of bitcoin from your Hosted Balance to your designated Auto-Withdrawal Address pursuant to your instructions on the schedule you select, in the same manner as other outbound Virtual Currency transfers \u2014 including applicable daily and rolling transfer limits, identity verification requirements, and compliance screening. You may cancel or modify your Bitcoin Auto-Withdrawal schedule at any time through the app, but we will not be responsible for transfers already initiated at the time we receive your cancellation request; we cannot stop a transfer once it has been broadcast to the Supported Network. We may also suspend, delay, or cancel any Bitcoin Auto-Withdrawal transfer on the same basis that we may restrict other Virtual Currency transfers under this Section IX, including for fraud review, sanctions screening, or applicable law. Bitcoin Auto-Withdrawal may not be available in all states or jurisdictions, and we reserve the right to restrict or discontinue it at any time. All Virtual Currency transfers \u2014 including Bitcoin Auto-Withdrawals \u2014 are irreversible once broadcast to the Supported Network and cannot be reversed, cancelled, or recalled by us or any other party.\n+Subject to the eligibility requirements in\n+Section IX(2)\n+, the limits, fees (including any fees charged by the applicable blockchain network to process transactions on a Supported Network), and other conditions applicable to outbound Virtual Currency transfers under this\n+Section IX\n+, you may enroll your Virtual Currency Account in Bitcoin Auto-Withdrawal. Once you authorize a Bitcoin Auto-Withdrawal, we will automatically initiate transfers of bitcoin from your Hosted Balance to your designated Auto-Withdrawal Address pursuant to your instructions on the schedule you select, in the same manner as other outbound Virtual Currency transfers \u2014 including applicable daily and rolling transfer limits, identity verification requirements, and compliance screening. You may cancel or modify your Bitcoin Auto-Withdrawal schedule at any time through the app, but we will not be responsible for transfers already initiated at the time we receive your cancellation request; we cannot stop a transfer once it has been broadcast to the Supported Network. We may also suspend, delay, or cancel any Bitcoin Auto-Withdrawal transfer on the same basis that we may restrict other Virtual Currency transfers under this\n+Section IX\n+, including for fraud review, sanctions screening, or applicable law. Bitcoin Auto-Withdrawal may not be available in all states or jurisdictions, and we reserve the right to restrict or discontinue it at any time. All Virtual Currency transfers \u2014 including Bitcoin Auto-Withdrawals \u2014 are irreversible once broadcast to the Supported Network and cannot be reversed, cancelled, or recalled by us or any other party.\n You are solely responsible for ensuring that your designated Auto-Withdrawal Address is accurate before enabling or modifying your Auto-Withdrawal; we are not able to recover funds sent to an incorrect address, and any such transfer is permanent.\n@@ -808,2 +818,4 @@\n Cash App may allow you to receive certain bitcoin payments over the Lightning Network and have the value automatically converted to USD and credited to your Cash App Balance (a \u201cLightning USD Deposit\u201d). If you enable this feature, you authorize and instruct Cash App to receive the inbound bitcoin payment on your behalf, sell or otherwise convert the bitcoin into USD at the applicable Conversion Rate, deduct any applicable fees, and credit the resulting USD amount to your Cash App Balance. The amount of USD credited to your Cash App Balance may vary based on market factors, including the price of bitcoin at the time the Lightning USD Deposit is received or converted. Lightning USD Deposits may not be available for all inbound bitcoin transfers, all Supported Networks, or in all jurisdictions, and Cash App may impose limits, fees, eligibility requirements, or other conditions on this feature. Once a Lightning USD Deposit is initiated or received, you may be unable to cancel or reverse the automatic conversion.\n+Automated Buy from Savings Yield\n+Eligible customers may enable automatic purchases of bitcoin using the Customer-Retained Interest (as defined in the Cash App Savings Terms of Service) credited to their Savings Balance (\u201cSavings Interest Bitcoin Conversions\u201d). By enabling Savings Interest Bitcoin Conversions, you authorize and instruct the Company, on a recurring monthly basis after that interest is credited (typically on the first day of the month), to transfer Fiat Currency equal to 100% of that interest from your Savings Balance to your Cash App Balance and debit that amount from your Cash App Balance to place a market Buy on your behalf. Each Buy will use the then-effective Conversion Rate when the order is placed, and the bitcoin purchased will be credited to your Hosted Balance. If a Buy fails, the transferred funds will remain in your Cash App Balance, where they will not earn Savings Yield. Your authorization continues until canceled, and you may cancel it in Cash App or by contacting Cash App Support, including by calling (800) 969-1940. You may stop a scheduled transfer by notifying us orally or in writing at least three business days before its scheduled date, and we will honor your cancellation or stop-payment request as required by applicable law.\n X. Cash App Investing",
+   "added": 75,
+   "removed": 63
+  },
+  {
+   "service": "Wix",
+   "page": "pricing",
+   "url": "https://www.wix.com/plans",
+   "diff": "@@ -15,3 +15,3 @@\n Reliable web hosting\n-Intuitive drag and drop editor\n+AI or drag and drop editing\n No-code design features",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "AT&T",
+   "page": "terms",
+   "url": "https://www.att.com/legal/terms.consumerServiceAgreement.html",
+   "diff": "@@ -1,3 +1,2 @@\n AT&T Consumer Service Agreement\n-Print\n 1.0\n@@ -1374 +1373,2 @@\n Unless otherwise stated in your AT&T Build-a-Plan plan, customers are not eligible to receive credits for Wireless Service outages (including credits pursuant to Section 2.17.2). AT&T has no liability for Service failures except as provided in your rate plan.\n+Explore policy center",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -578,3 +578,3 @@\n All rights reserved.\n-Device ID: 02babf85-c6cc-490f-ac50-efb37e596586\n+Device ID: 3daadb76-4c9b-46e6-9150-983c2b77efe1\n Made with",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Booking.com",
+   "page": "terms",
+   "url": "https://www.booking.com/content/terms.html",
+   "diff": "@@ -1529,2 +1529,2 @@\n Close calendar\n-2699580,2657560\n+2657560,2699580",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Logos",
+   "page": "pricing",
+   "url": "https://www.logos.com/subscription-faq",
+   "diff": "@@ -157,6 +157,2 @@\n Start a free trial\n-Black Friday Weekend | New Deals & Up to 75% Off Through Sunday.\n-Shop now\n-or call\n-888-398-9481\n Your Subscription Questions, Answered",
+   "added": 0,
+   "removed": 4
+  },
+  {
+   "service": "ZWILLING",
+   "page": "terms",
+   "url": "https://www.zwilling.com/us/magazine/faqs-app-exit.html",
+   "diff": "@@ -1,3 +1,3 @@\n SKIP TO MAIN CONTENT\n-Black Friday Ending Soon\u2014Shop our lowest prices of the season.\n+Shop Cyber Week Offers + Free knife personalization.\n \u2714\ufe0e\ufe0eFree shipping above $79 \u2714\ufe0e\ufe0eQuality since 1731",
+   "added": 1,
+   "removed": 1
+  }
+ ]
+}
