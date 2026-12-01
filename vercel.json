@@ -320,5 +320,11 @@
       "destination": "/",
       "statusCode": 301
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/7c2e9b41a8d3/:match*",
+      "destination": "https://quietlychanged.com/_vercel/insights/:match*"
+    }
   ]
 }

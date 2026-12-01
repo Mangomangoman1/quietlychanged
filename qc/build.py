@@ -12,7 +12,7 @@ See EDITORIAL.md for how to write each field.
 """
 import json, pathlib, re, datetime, os, shutil, random
 from .util import E, LABEL, IMPACT, slug, slug_tr, art_slug, nice, short, short_y, weekday, days_until, md, plural, date, words, inline
-from .layout import page, PAGES, NOINDEX, SITE, TAG, ORG, EMAIL
+from .layout import page, PAGES, NOINDEX, SITE, TAG, ORG, EMAIL, VA_PATH
 from .components import kind, impact, mono, stamp, exhibit, mini_bl, entry, clip, due_chip, follow_btn, countdown_text
 from .redline import raw_sections
 from .structure import structure, render as render_sections
@@ -557,7 +557,10 @@ def main():
         write(D / "services" / x["sl"] / "index.html", page(f"services/{x['sl']}/index.html", x["title"], body, TODAY, desc=x["desc"], depth=2, ld=([x["ld"], x["phld"]] if x["phld"] else x["ld"]), lastmod=x["svc_mod"], crumbs=[("Home", SITE + "/"), ("What we track", SITE + "/services.html")]))
     vercel = [{"source": f"/services/{sl_}{tail}", "destination": f"/services.html#{sl_}", "statusCode": 301} for sl_ in sorted(THIN_SL) for tail in ("", "/", "/index.html")]
     vercel.append({"source": "/index.html", "destination": "/", "statusCode": 301})  # one home URL: Google was crawling /index.html as an alternate of /
-    write(R / "vercel.json", json.dumps({"redirects": vercel}, indent=2) + "\n")
+    # Same-origin prefix for Web Analytics (see VA_PATH in layout.py). Destination
+    # must be the absolute insights URL or Vercel's rewrite may not resolve.
+    va_rewrites = [{"source": f"{VA_PATH}/:match*", "destination": f"{SITE}/_vercel/insights/:match*"}]
+    write(R / "vercel.json", json.dumps({"redirects": vercel, "rewrites": va_rewrites}, indent=2) + "\n")
 
     # ---------- services index ----------
     tiles = []
