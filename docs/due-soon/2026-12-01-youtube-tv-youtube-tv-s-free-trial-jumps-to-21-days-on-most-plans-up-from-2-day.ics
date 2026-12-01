@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:YouTube TV · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-01-youtube-tv-youtube-tv-s-free-trial-jumps-to-21-days-on-most
+ -plans-up-from-2-day@quietlychanged.com
+DTSTAMP:20261201T132026Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:YouTube TV: Promo prices end
+DESCRIPTION:YouTube TV's plans page now shows a "21-day free trial" on eve
+ ry plan except Sports\, up from 2 days since Nov 26. The new-user promo p
+ rices still end Dec 2.\n\nhttps://quietlychanged.com/changes/2026-12-01-y
+ outube-tv-youtube-tv-s-free-trial-jumps-to-21-days-on-most-plans-up-from-
+ 2-day/
+URL:https://quietlychanged.com/changes/2026-12-01-youtube-tv-youtube-tv-s-
+ free-trial-jumps-to-21-days-on-most-plans-up-from-2-day/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: YouTube TV — Promo prices end
+END:VALARM
+END:VEVENT
+END:VCALENDAR

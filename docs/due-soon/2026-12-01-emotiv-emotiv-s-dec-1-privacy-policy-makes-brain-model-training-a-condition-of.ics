@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Emotiv · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-01-emotiv-emotiv-s-dec-1-privacy-policy-makes-brain-model-trai
+ ning-a-condition-of@quietlychanged.com
+DTSTAMP:20261201T132026Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Emotiv: Takes effect
+DESCRIPTION:Emotiv's new privacy policy (effective Dec 1) says Emotiv-IQ\,
+  which some of its apps require\, can't work without pooling your brain d
+ ata into its AI model\, and data already in the model can't be removed.\n
+ \nhttps://quietlychanged.com/changes/2026-12-01-emotiv-emotiv-s-dec-1-pri
+ vacy-policy-makes-brain-model-training-a-condition-of/
+URL:https://quietlychanged.com/changes/2026-12-01-emotiv-emotiv-s-dec-1-pr
+ ivacy-policy-makes-brain-model-training-a-condition-of/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Emotiv — Takes effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

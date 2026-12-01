@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cash App · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-01-cash-app-cash-app-s-nov-30-terms-send-mass-arbitration-clai
+ ms-into-batches-of-1@quietlychanged.com
+DTSTAMP:20261201T132026Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Cash App: Last updated
+DESCRIPTION:Cash App rewrote its terms (Last Updated Nov 30). If 25+ simil
+ ar claims are filed\, leftover claims after test cases are now decided 10
+ 0 at a time by one arbitrator\, not one by one.\n\nhttps://quietlychanged
+ .com/changes/2026-12-01-cash-app-cash-app-s-nov-30-terms-send-mass-arbitr
+ ation-claims-into-batches-of-1/
+URL:https://quietlychanged.com/changes/2026-12-01-cash-app-cash-app-s-nov-
+ 30-terms-send-mass-arbitration-claims-into-batches-of-1/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Cash App — Last updated
+END:VALARM
+END:VEVENT
+END:VCALENDAR

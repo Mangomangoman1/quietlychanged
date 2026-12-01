@@ -1,0 +1,1052 @@
+{
+ "date": "2026-12-01",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  ],
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ]
+ ],
+ "failed": [
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Anthropic Claude",
+   "page": "pricing",
+   "url": "https://www.anthropic.com/pricing",
+   "diff": "@@ -133,2 +133,6 @@\n Yes\n+Claude for Google Workspace (beta)\n+Yes\n+Yes\n+Yes\n Claude for Microsoft 365\n@@ -336,3 +340,3 @@\n Seat price + usage at API rates\n-US$20/seat/month, billed annually, 20 seat minimum. Usage cost scales with model and task.\n+US$20/seat/month + tax, billed annually, 20 seat minimum. Usage cost scales with model and task.\n All Team plan features, plus:\n@@ -419,2 +423,6 @@\n Yes\n+Claude for Google Workspace (beta)\n+Yes\n+Yes\n+Yes\n Claude for Microsoft 365\n@@ -928,3 +936,3 @@\n Claude Enterprise plan\n-is built for large businesses operating at scale. Pricing is $20 per seat per month plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or\n+is built for large businesses operating at scale. Pricing is $20 per seat per month + tax, plus usage billed at API rates, so cost scales with the models and tasks your team runs. Enterprise is billed annually and includes everything in Team plus advanced security and admin controls, including SCIM, audit logs, custom data retention, and role-based access. You can get started self-serve or\n contact sales",
+   "added": 10,
+   "removed": 2
+  },
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -1,9 +1,22 @@\n-Black Friday: Save on Disney+ and Hulu!\n-Starting at\n-original price\n-$12.99/mo\n-sale price\n-$4.99/mo\n-for a year*\n-CLAIM YOUR OFFER\n+Every Story. Every Genre. Bundled Your Way.\n+Popular\n+Starting at $11.99/mo.**\n+Save 52%*\n+Disney, Pixar, Marvel, Star Wars, & Nat Geo with Disney+. Hulu Originals, FX, & more with Hulu.\n+SELECT\n+Reg. monthly or 6-month price lock plans avail.\n+Starting at $21.99/mo.\n+Save 38%*\n+Terms apply\n+Disney+ and Hulu. Plus, all of HBO, the DC Universe, Warner Bros. and A24 on HBO Max.\n+SELECT\n+Starting at $35.99/mo.\n+Save 36%*\n+Disney+ and Hulu. Plus, all ESPN networks, ESPN+, and now NFL Network with ESPN Unlimited.\n+SELECT\n+Save with our student discount\n+*Savings compared to the regular monthly price of each service.\n+**Cost for 6 months: $71.94, then renews to monthly plan at $12.99/month. Cancel anytime. If cancelled during the initial 6 month term,\n+; if cancelled after initial term, effective at the end of your monthly billing period.\n+^18+. U.S. only. Offer for Disney+, Hulu, ESPN Unlimited bundle. ESPN Unlimited includes all ESPN networks and services, including ESPN+. \u00a9 2026 Disney and its related entities.\n Additional terms apply\n@@ -11,22 +24,17 @@\n View Plan Options\n-Black Friday: Save on Disney+ and Hulu!\n-Starting at\n-original price\n-$12.99/mo\n-sale price\n-$4.99/mo\n-for a year*\n-CLAIM YOUR OFFER\n-Additional terms apply\n-Stream all of these and more.\n-View Plan Options\n+Watch Super Bowl LXI and more on Disney+\n+Learn More\n+Terms apply\n+Stream Marvel Favorites Before Avengers: Doomsday\n+Only in theaters December 18th\n+Stream Marvel Favorites Before Avengers: Doomsday\n+Only in theaters December 18th\n New from Disney+ and Hulu\n-New\n-New\n-New\n-New\n-New\n Finale\n New\n-Finale\n+New\n+New\n+New\n+New\n+New\n Top 10 Series in the US today\n@@ -38,6 +46,6 @@\n Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+Reality\n Action and Adventure, Comedy, Animation, Family\n+Drama, Romance, Fantasy\n Comedy, Fantasy\n-Drama, Romance, Fantasy\n-Reality\n Drama, Coming of Age, Comedy, Horror, Fantasy\n@@ -45,11 +53,11 @@\n Top 10 Movies in the US Today\n+Animation, Musicals\n Comedy\n-Animation, Musicals\n+Comedy\n Romantic Comedy, Comedy, Romance\n-Comedy\n-Comedy, Fantasy\n+Animation\n Action and Adventure, Animation, Fantasy\n Animation\n-Animation\n-Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+Comedy, Fantasy\n+Animation, Musicals\n Comedy, Fantasy\n@@ -61,24 +69,17 @@\n Hulu + Live TV\n-Black Friday Offer\n-Black Friday Offer\n Disney+, Hulu Bundle\n Disney+, Hulu Bundle Premium\n-CLAIM YOUR OFFER\n-CLAIM YOUR OFFER\n+SELECT\n+SELECT\n Disney+, Hulu Bundle\n Disney+, Hulu Bundle Premium\n-CLAIM YOUR OFFER\n-CLAIM YOUR OFFER\n+SELECT\n+SELECT\n Monthly price\n-original price\n-$12.99/mo\n-sale price\n-$4.99/mo for a year\n-original price\n-$21.99/mo\n-sale price\n-$14.99/mo for a year\n+$11.99 / mo for 6 months\n+$19.99 / mo for 6 months\n+Reg. monthly or 6 month plan options\n Monthly savings\n-Save 61%\n-Save 31%\n+Save 52%\n+Save 53%\n Movies and series without ad breaks****\n@@ -94,3 +95,7 @@\n **Effective at the end of billing period.\n-Additional terms apply\n+^Savings for 6 months, as compared to the monthly price of each service. Cost for Disney+, Hulu Bundle for 6 months: $71.94, then renews to monthly plan at\n+$12.99/\n+month. Cost for Disney+, Hulu Bundle Premium for 6 months: $119.94, then renews to monthly plan at\n+$21.99/\n+month. Cancel anytime. If cancelled during the initial 6 month term, effective at the end of your 6 month term; if cancelled after initial term, effective at the end of your monthly billing period.\n Select Hulu content available via Disney+; additional content only available via Hulu app.\n@@ -206,3 +211,3 @@\n Live sports with ESPN\n-On-demand movies and series without ad breaks****\n+On-demand movies and series without ad breaks\n Live TV on Hulu with 100+ top channels. No cable required\n@@ -218,2 +223,17 @@\n ****Ads will be served in select live and linear content.\n+College & Grad Students get the Disney+, Hulu Bundle for just\n+Original Price\n+$12.99/mo\n+New Price\n+$6.49/mo*\n+Here's How it Works:\n+Step 1\n+: Create Disney+ account with email, password, and date of birth\n+Step 2\n+: Verify student status with Sheer ID by providing your full school name and school or personal email address\n+Step 3\n+: Complete purchase of your discounted bundle and get ready to stream!\n+CLAIM YOUR DISCOUNT\n+*Savings compared to the then-current regular monthly price of bundle plan. Student discount offer for ad-supported Disney+, Hulu Bundle plan only: $6.49/month so long as student enrollment status remains verified, then $12.99/month or then-current, regular monthly price. U.S. residents, 18+ only. Offer valid for students enrolled at a U.S. university or post-secondary degree or certificate-granting, accredited institution of education, who meet verification qualifications; ESPN subscribers and HBO Max-billed bundle subscribers are not eligible to redeem offer. Subscribers on 6-month price-lock plans may redeem and their student bundle will go into effect at the end of their current 6-month plan. Verification performed through SheerID. Cancel anytime, effective at the end of your billing period. No refunds or credits for partial months. Available only for direct-billed purchases via Disney+ and Hulu.\n+Additional terms apply\n Super Bowl LXI on Disney+\n@@ -328,9 +348,8 @@\n Choose between the following bundle plans:\n-Disney+, Hulu Bundle, which includes Disney+ (With Ads) and Hulu (With Ads), is\n-$12.99/mo\n-$4.99/mo for a year this Black Friday. Offer ends November 30**\n-Disney+, Hulu Bundle Premium,\n-which includes Disney+ (No Ads*) and Hulu (No Ads*), is\n-$21.99/mo\n-$14.99/mo for a year this Black Friday. Offer ends November 30**\n+Disney+, Hulu Bundle for $12.99/mo or\n+$11.99\n+/mo for the first 6 months**, which includes Disney+ (With Ads) and Hulu (With Ads)\n+Disney+, Hulu Bundle Premium for $21.99/mo or\n+$19.99\n+/mo for the first 6 months**, which includes Disney+ (No Ads*) and Hulu (No Ads*)\n Disney+, Hulu, ESPN Unlimited Bundle for $35.99/month which includes Disney+ (With Ads), Hulu (With Ads), and ESPN (With Ads)\n@@ -338,4 +357,8 @@\n which includes Disney+ (No Ads*), Hulu (No Ads*), and ESPN (With Ads)\n-*Ads will be served in select live and linear content\n-Additional terms apply\n+**Cost for Disney+, Hulu Bundle for 6 months: $71.94, then renews to monthly plan at\n+$12.99\n+/month. Cost for Disney+, Hulu Bundle Premium for 6 months: $119.94, then renews to monthly plan at\n+$21.99\n+/month. Cancel anytime. If cancelled during the initial 6 month term,\n+if cancelled after initial term, effective at the end of your monthly billing period.\n Additionally, you may also like the following plan offerings:\n@@ -350,3 +373,3 @@\n Disney+, Hulu, HBO Max Bundle (With Ads) for $21.99/month, savings of more than $13 per month. This plan includes Disney+, Hulu, and HBO Max all with ads.\n-Disney+, Hulu, HBO Max Bundle (No Ads*) for $34.99/month, savings of $26 per month. This plan includes Disney+, Hulu, and HBO Max all without ads. Ads will be served in select live and linear content.\n+Disney+, Hulu, HBO Max Bundle (No Ads) for $34.99/month, savings of $26 per month. This plan includes Disney+, Hulu, and HBO Max all without ads. Ads will be served in select live and linear content.\n With Disney+, you get new releases, classics, series, and Originals from Disney, Pixar, Marvel, Star Wars, and National Geographic.\n@@ -356,7 +379,8 @@\n The Kardashians\n-With HBO Max, you get access to HBO Originals, Warner Bros. films, the DC universe, and more like\n-Selena + Chef\n+With HBO Max, stream all of HBO, the DC universe, and new releases from Warner Bros. and A2 \u2014 including\n+House of the Dragon, The Pitt, Harry Potter,\n and\n-House of the Dragon\n-*Ads will be served in select live and linear content\n+Friends",
+   "added": 88,
+   "removed": 64
+  },
+  {
+   "service": "YouTube TV",
+   "page": "pricing",
+   "url": "https://tv.youtube.com/learn/explore-plans/",
+   "diff": "@@ -11,3 +11,3 @@\n 50+ channels\n-2-day free trial\n+21-day free trial\n $71.99/mo\n@@ -20,3 +20,3 @@\n 70+ channels\n-2-day free trial\n+21-day free trial\n $62.99/mo\n@@ -29,3 +29,3 @@\n 100+ channels\n-2-day free trial\n+21-day free trial\n $82.99/mo\n@@ -39,3 +39,3 @@\n 50+ channels\n-2-day free trial\n+21-day free trial\n $71.99/mo\n@@ -48,3 +48,3 @@\n 100+ channels\n-2-day free trial\n+21-day free trial\n $82.99/mo\n@@ -65,3 +65,3 @@\n 50+ channels\n-2-day free trial\n+21-day free trial\n $71.99/mo\n@@ -74,3 +74,3 @@\n 80+ channels\n-2-day free trial\n+21-day free trial\n $69.99/mo\n@@ -83,3 +83,3 @@\n 100+ channels\n-2-day free trial\n+21-day free trial\n $82.99/mo\n@@ -92,3 +92,3 @@\n 50+ channels\n-2-day free trial\n+21-day free trial\n $54.99/mo\n@@ -101,3 +101,3 @@\n 70+ channels\n-2-day free trial\n+21-day free trial\n $62.99/mo\n@@ -110,3 +110,3 @@\n 100+ channels\n-2-day free trial\n+21-day free trial\n $82.99/mo\n@@ -119,3 +119,3 @@\n 80+ channels\n-2-day free trial\n+21-day free trial\n $69.99/mo\n@@ -128,3 +128,3 @@\n 100+ channels\n-2-day free trial\n+21-day free trial\n $82.99/mo\n@@ -137,3 +137,3 @@\n 90+ channels\n-2-day free trial\n+21-day free trial\n $77.99/mo",
+   "added": 14,
+   "removed": 14
+  },
+  {
+   "service": "Dropbox",
+   "page": "pricing",
+   "url": "https://www.dropbox.com/plans",
+   "diff": "@@ -13,7 +13,4 @@\n Standard\n-$9.99\n-$7.99 / month\n-$19.20 / user / month\n-Get 3 free months. Offer ends December 1.\n-Get 3 free months. Offer ends December 1.\n+$9.99 / month\n+$15 / user / month\n Buy now\n@@ -38,7 +35,4 @@\n Standard\n-$24\n-$19.20 / user / month\n-$19.20 / user / month\n-Get 3 free months. Offer ends December 1.\n-Get 3 free months. Offer ends December 1.\n+$24 / user / month\n+$15 / user / month\n Try for free\n@@ -67,3 +61,2 @@\n View all features\n-*The displayed monthly price for each plan is its annual purchase price divided by 15 months, which includes the 3 free months offered through this promotion. After the first 15 months, your subscription renews every 12 months at the annual renewal price shown at checkout until you cancel. Offer valid for new subscriptions only.\n Basic\n@@ -93,8 +86,5 @@\n Price\n-$9.99\n-$7.99 / month\n-$15\n-$12 / user / month\n-$24\n-$19.20 / user / month\n+$9.99 / month\n+$15 / user / month\n+$24 / user / month\n Billing structure",
+   "added": 7,
+   "removed": 17
+  },
+  {
+   "service": "Canva",
+   "page": "terms",
+   "url": "https://www.canva.com/policies/terms-of-use/",
+   "diff": "@@ -223,3 +223,3 @@\n 12. Third Party Services\n-You may choose to use the Service in connection with third-party services, websites, platforms, apps or integrations , (\u201cThird Party Service(s)\u201d), as well as services, websites, platforms, apps or integrations owned by our affiliates (\u201cAffiliate Services\u201d). This includes Third Party Services that are made available to you through the Service (including those available at\n+You may choose to use the Service in connection with third-party services, websites, platforms, apps or integrations (\u201cThird Party Services\u201d), as well as services, websites, platforms, apps or integrations owned by our affiliates (\u201cAffiliate Services\u201d). This includes Third Party Services that are made available to you through the Service (including those available at\n canva.com/apps\n@@ -303,3 +303,2 @@\n Other policies\n-[Archive] Terms of Use\n Canva\u2019s Electronic Signature Feature Terms",
+   "added": 1,
+   "removed": 2
+  },
+  {
+   "service": "Canva",
+   "page": "privacy",
+   "url": "https://www.canva.com/policies/privacy-policy/",
+   "diff": "@@ -433,3 +433,2 @@\n Other policies\n-[Archive] Terms of Use\n Canva\u2019s Electronic Signature Feature Terms",
+   "added": 0,
+   "removed": 1
+  },
+  {
+   "service": "Proton",
+   "page": "pricing",
+   "url": "https://proton.me/pricing",
+   "diff": "@@ -1,2 +1,48 @@\n Our plans for your privacy\n+Free\n+Start taking charge of your online privacy for free\n+$0.00\n+/month\n+Get Free\n+1 GB storage\n+1 encrypted email address\n+VPN with 2000+ servers in 10 countries\n+recommended\n+23% off\n+Unlimited\n+Experience the best of Proton with one subscription\n+$12.99\n+$9.99\n+/month\n+Buy Unlimited\n+500 GB storage\n+15 extra email addresses for you\n+Support for 3 custom email domains\n+Unlimited hide-my-email aliases\n+Share your calendar and availability\n+Dedicated customer support\n+Ultra fast and private VPN\n+Encrypted password manager\n+Encrypted cloud storage for photos and documents\n+Advanced account protection\n+Billed at $119.88 for the first 12 months, then renews at $119.88 every 12 months.\n+25% off\n+Duo\n+Keep your loved one secure with powerful protection for two\n+$19.99\n+$14.99\n+/month\n+Buy Duo\n+2 TB storage\n+2 users\n+30 extra email addresses for you\n+Support for 3 custom email domains\n+Unlimited folders and labels\n+Unlimited hide-my-email aliases\n+Dedicated customer support\n+Ultra fast and private VPN\n+Encrypted password manager\n+Encrypted cloud storage for photos and documents\n+Advanced account protection\n+Billed at $179.88 every 12 months.\n Free\n@@ -10,3 +56,3 @@\n recommended\n-50% off\n+20% off\n Mail Plus\n@@ -14,3 +60,3 @@\n $4.99\n-$2.49\n+$3.99\n /month\n@@ -23,4 +69,4 @@\n Priority customer support\n-Billed at $29.88 for the first 12 months, then renews at $47.88 every 12 months.\n-50% off\n+Billed at $47.88 for the first 12 months, then renews at $47.88 every 12 months.\n+23% off\n Unlimited\n@@ -28,3 +74,3 @@\n $12.99\n-$6.49\n+$9.99\n /month\n@@ -40,3 +86,147 @@\n Advanced account protection\n-Billed at $77.88 for the first 12 months, then renews at $119.88 every 12 months.\n+Billed at $119.88 for the first 12 months, then renews at $119.88 every 12 months.\n+Free\n+Security and privacy for everyone\n+$0.00\n+/month\n+Get Free\n+Secure 1 device at a time\n+Medium VPN speed\n+Connect to servers in 10 countries (randomly selected)\n+recommended\n+55% off\n+VPN Plus\n+Advanced features and fastest speeds\n+$9.99\n+$4.49\n+/month\n+Buy Plus\n+Secure 10 devices at a time\n+Highest VPN speed\n+Choose from 20,000+ servers in 140+ countries\n+Stream your favorite TV shows and movies\n+Block ads, trackers, and malware\n+Priority support and live chat\n+Billed at $53.88 for the first 12 months, then renews at $83.88 every 12 months.\n+23% off\n+Unlimited\n+Experience the best of Proton with one subscription\n+$12.99\n+$9.99\n+/month\n+Buy Unlimited\n+Ultra fast and private VPN\n+500 GB cloud storage\n+15 encrypted email addresses\n+Support for 3 custom email domains\n+Unlimited hide-my-email aliases\n+Share your calendar and availability\n+Dedicated customer support\n+Encrypted password manager\n+Encrypted cloud storage for photos and documents\n+Advanced account protection\n+Billed at $119.88 for the first 12 months, then renews at $119.88 every 12 months.\n+Free\n+Start taking charge of your online privacy for free\n+$0.00\n+/month\n+Get Free\n+Unlimited logins, notes and credit cards\n+Unlimited devices\n+10 hide-my-email aliases\n+Passkeys supported\n+recommended\n+40% off\n+Pass Plus\n+Protect your passwords and defend your accounts\n+$4.99\n+$2.99\n+/month\n+Buy Plus\n+Unlimited devices and aliases\n+Integrated 2FA authenticator\n+Secure vault, link, and item sharing\n+Unlimited logins, notes and credit cards\n+Advanced alias features (powered by SimpleLogin)\n+Passkeys supported\n+Dark Web Monitoring and Proton Sentinel\n+Billed at $35.88 for the first 12 months, then renews at $35.88 every 12 months.\n+23% off\n+Unlimited\n+Experience the best of Proton with one subscription\n+$12.99\n+$9.99\n+/month\n+Buy Unlimited\n+500 GB cloud storage\n+15 extra email addresses for you\n+Support for 3 custom email domains\n+Unlimited hide-my-email aliases\n+Share your calendar and availability\n+Dedicated customer support\n+Ultra fast and private VPN\n+Encrypted password manager\n+Encrypted cloud storage for photos and documents\n+Advanced account protection\n+Billed at $119.88 for the first 12 months, then renews at $119.88 every 12 months.\n+Free\n+Start taking charge of your online privacy for free\n+5 GB\n+$0.00\n+/month\n+Get Free\n+5 GB of encrypted cloud storage for files, photos and documents\n+Online document and spreadsheet editor\n+recommended\n+20% off\n+Drive Plus\n+Enjoy more storage and advanced file management\n+200 GB\n+$4.99\n+$3.99\n+/month\n+Buy Plus\n+200 GB of encrypted cloud storage for files, photos and documents\n+Online document and spreadsheet editor\n+Recover previous file versions\n+Billed at $47.88 for the first 12 months, then renews at $47.88 every 12 months.\n+23% off\n+Unlimited\n+Experience the best of Proton with one subscription\n+500 GB\n+$12.99\n+$9.99\n+/month\n+Buy Unlimited\n+500 GB of encrypted cloud storage for files, photos and documents\n+Online document and spreadsheet editor\n+Recover previous file versions\n+Encrypted email with custom domains\n+Ultra fast and private VPN\n+Encrypted password manager\n+Advanced account protection\n+Billed at $119.88 for the first 12 months, then renews at $119.88 every 12 months.\n+Free\n+Your private AI assistant. Always secure\n+$0.00\n+/month",
+   "added": 199,
+   "removed": 9
+  },
+  {
+   "service": "Shopify",
+   "page": "pricing",
+   "url": "https://www.shopify.com/pricing",
+   "diff": "@@ -235,5 +235,6 @@\n AI features\n-Website builder\n-Millions of tokens\n-Sidekick, AI assistant for commerce\n+AI store builder\n+Sidekick, built-in commerce AI\n+Generous AI usage\n+Works with your favorite AI tools\n Accepting payments\n@@ -406,5 +407,6 @@\n AI features\n-Website builder\n-Millions of tokens\n-Sidekick, AI assistant for commerce\n+AI store builder\n+Sidekick, built-in commerce AI\n+Generous AI usage\n+Works with your favorite AI tools\n Accepting payments",
+   "added": 8,
+   "removed": 6
+  },
+  {
+   "service": "Venmo",
+   "page": "terms",
+   "url": "https://venmo.com/legal/us-user-agreement/",
+   "diff": "@@ -1,13 +1,2 @@\n Venmo Legal Agreements\n-Privacy Statement\n-User Agreement\n-Venmo Long Form Disclosure\n-Licenses\n-Consent\n-Helpful Information\n-Approved Business Account Addendum\n-Mastercard Cardholder Agreement\n-Venmo Mastercard Privacy Policy\n-Cryptocurrency Terms & Conditions\n-Open Source Attribution\n User Agreement",
+   "added": 0,
+   "removed": 11
+  },
+  {
+   "service": "Cash App",
+   "page": "terms",
+   "url": "https://cash.app/legal/us/en-us/tos",
+   "diff": "@@ -2,13 +2,10 @@\n <DATE>\n-We\u2019ve included annotations in the gray boxes below to emphasize certain portions of our notice and help guide you as you read them. Annotations aren\u2019t part of the terms and have no legal effect, but they should help you follow the text.\n-This page explains our terms for Cash App. By using the service, you agree to these terms. If you use the service on behalf of your company, your company agrees to them too.\n-These Cash App Terms of Service (the \u201cCash App Terms\u201d) are a legal agreement between you, as a current or prospective user of the Services, and Block, Inc., formerly known as \"Square, Inc.\" (hereafter, \u201cthe Company,\u201d \u201cwe,\u201d \u201cour\u201d or us\u201d), and governs your use of Cash App, a financial platform, which includes mobile applications, websites, software, cloud-based solutions,\n-payment and financial services, physical payment cards and accessories\n-and other products and services (the \u201cService\u201d), offered by the Company. If you are using the Service on behalf of a business or entity, you acknowledge and agree that you have authority to bind such business or entity and that such business or entity accepts these terms. By using the Service you agree to be bound by these Cash App Terms and any policies referenced within (\u201cPolicies\u201d), including our\n+These Cash App Terms of Service (the \u201cCash App Terms\u201d) are a legal agreement between you, as a current or prospective user of the Services, and Block, Inc., formerly known as \"Square, Inc.\" (hereafter, \u201cthe Company,\u201d \u201cwe,\u201d \u201cour\u201d or \u201cus\u201d), and governs your use of Cash App, a financial platform, which includes mobile applications, websites, software, cloud-based solutions, payment and financial services, physical payment cards and accessories and other products and services (the \u201cService\u201d), offered by the Company. If you are using the Service on behalf of a business or entity, you acknowledge and agree that you have authority to bind such business or entity and that such business or entity accepts these terms. By using the Service you agree to be bound by these Cash App Terms and any policies referenced within (\u201cPolicies\u201d), including our\n Privacy Notice\n (see Section V.5) and\n-Cash App Acceptable Use Policy\n+Cash App\n+Acceptable Use Policy\n (see Section XXIII.5).\n As used throughout these terms, the phrase \u201cBusiness Day\u201d means all days of the week except Saturdays, Sundays, and federal holidays.\n-Please note that you should review all Cash App Terms carefully, including those provisions which limit our liability (see Section XXIII.17) and those regarding individual arbitration for potential legal disputes (see Sections XXIII.19 and XXIII.20)..\n+PLEASE NOTE THAT YOU SHOULD REVIEW ALL CASH APP TERMS CAREFULLY, INCLUDING THOSE PROVISIONS WHICH LIMIT OUR LIABILITY (SEE SECTION XXIII.17) AND THOSE THAT INCLUDE A CLASS ACTION AND JURY TRIAL WAIVER AND REQUIRE, WITH LIMITED EXCEPTIONS, THAT ALL DISPUTES BETWEEN YOU AND US WILL BE RESOLVED BY BINDING AND FINAL ARBITRATION (SEE SECTIONS XXIII.19 AND XXIII.20)\n TABLE OF CONTENTS\n@@ -34,21 +31,21 @@\n XII.\n-Transaction Information and Disputes\n+Cash App Offers\n XIII.\n-Cash App Offers\n+Neighborhoods on Cash App\n XIV.\n-Neighborhoods on Cash App\n+Remittance Service\n XV.\n-Remittance Service\n+Mobile Check Capture\n XVI.\n-Mobile Check Capture\n+Cash App Pay\n XVII.\n-Cash App Pay\n+Paper Money Deposit\n XVIII.\n-Paper Money Deposit\n+Cash App Green\n XIX.\n-Cash App Green\n+Cash App Lending\n XX.\n-Cash App Lending\n+Cash App Score\n XXI.\n-Cash App Score\n+Bills & Subscriptions\n XXII.\n@@ -60,8 +57,157 @@\n XXV.\n-Bills & Subscriptions\n-XXVI.\n Contact Us\n I. Account Opening Disclosures and Fees\n-1. Stored Balance Disclosures (Prepaid Account)\n-List of All Fees for Cash App Balance (Prepaid Account)\n+Your use of the Cash App and each of the services described in these Cash App Terms, is subject to the fees, limitations on liability and other terms regarding your rights in connection with Electronic Fund Transfers, disclosed to you in\n+Section I(1) of the Cash App Terms of Service\n+, receipt of which you acknowledge and you agree to read carefully. Nothing in this agreement shall be construed to waive any right you have under the Electronic Fund Transfers Act (\u201cEFTA\u201d). Services provided under these Cash App Terms that are not covered by the EFTA are not subject to the rights and limitations described in the\n+Section I(1) of the Cash App Terms of Service\n+1. Electronic Funds Transfer Act Disclosure (All Accounts)\n+This disclosure governs your use of electronic funds transfer services subject to the federal EFTA and Regulation. You have additional rights in connection with Remittance Transfers you may order.\n+a. Your liability for Unauthorized Electronic Fund Transfers.\n+This section covers suspected unauthorized electronic fund transfers, as de\ufb01ned by Regulation E, Subpart A. Tell us AT ONCE if you believe your Cash App Card (including your card numbers), or credentials for accessing your Account (each an \u201cAccess Device\u201d), have been lost or stolen, or if you believe that an electronic fund transfer has been made without your permission.\n+If you believe there has been one or more unauthorized electronic fund transfers, as outlined in subsection a:\n+Contact us through your Account in the app. Some products support the ability to submit disputes in the app through the in-app dispute process, including Cash App Card and P2P. For other products, you can submit a dispute in the app via the chat function.\n+Call us at 1-800-969-1940. Please note this is the only phone number available for Cash App support.\n+Write us at Block, Inc., Attn: Cash Disputes, 1955 Broadway, Suite 600, MSC 211, Oakland, CA 94612.\n+Note: Cash App representatives will never ask you for your password, PIN, or full debit card number.\n+If you tell us within 2 Business Days after you learn of the loss or theft of your Access Device, you can lose no more than $50 if someone used your Access Device without your permission. If you do NOT tell us within 2 Business Days after you learn of the loss or theft of your Access Device, and we can prove we could have stopped someone from using your Access Device without your permission if you had told us in time, you could lose as much as $500. If your unauthorized transfer involved your Cash App Card or Cash App Tag, see also\n+Section VIII (Cash App Card and Cash App Tag)\n+for Cash App's zero liability protection, which may provide greater protection than described here.\n+Also, if your statement shows transfers that you did not make, including those made by card, code or other means, tell us at once. If you do not tell us within 60 days after the date we sent you the \ufb01rst statement on which the unauthorized transaction appeared, you may not get back any money you lost after the 60 days if we can prove that we could have stopped someone from taking the money if you had told us in time. If a good reason (such as a long trip or a hospital stay) has kept you from telling us, we will extend the time periods. If you have a Cash for Business Account, you may be liable for all unauthorized transactions, regardless of when you report the activity to us.\n+The following are NOT considered Unauthorized Transactions:\n+i. If you give someone access to your Account and grant authority to transact on your account (e.g. by giving a family member or coworker your login information) and they exceed the given authority, unless you have noti\ufb01ed us that transfers by that person are no longer authorized.\n+ii. If you, or someone else you are working with, are acting with fraudulent intent.\n+We rely on the information you provide us to send a payment. Payment instruction errors, such as you inputting the wrong Recipient, will not be considered an Unauthorized Transaction.\n+b. Error Resolution Notice.\n+This section covers suspected electronic funding transaction errors, as de\ufb01ned by Regulation E, Subpart A. Terms detailed in this section shall have the same meaning as used in Regulation E, including the de\ufb01nition of \u201cerror,\u201d which includes \u201cunauthorized electronic funds transfers.\u201d In case of errors or questions about your electronic transfers on your Account you can:\n+Contact us through your Account in the app. Some products support the ability to submit disputes in the app through the in-app dispute process, including Cash App Card and P2P. For other products, you can submit a dispute in the app via the chat function.\n+Call us at 1-800-969-1940. Please note this is the only phone number available for Cash App support.\n+Write us at Block, Inc., Attn: Cash Disputes, 1955 Broadway, Suite 600, MSC 211, Oakland, CA 94612.\n+Note: Cash App representatives will never ask you for your password, PIN, or full debit card number.\n+Please contact us as soon as you can if you think your statement or receipt is wrong or if you need more information about a transfer listed on the statement or receipt. We must hear from you no later than 60 days after we sent the FIRST statement on which the problem or error appeared.\n+When contacting us regarding a potential error please provide:\n+Your name and Account information (including $Cashtag, email and/or phone number);\n+Describe the error or the transfer you are unsure about, and explain as clearly as you can why you believe it is an error or why you need more information, including to the extent possible the type, date, and amount of the error.\n+If you tell us orally, we may require that you send us your complaint or question in writing within 10 Business Days.\n+We will determine whether an error occurred within 10 Business Days after we hear from you and will correct any error promptly. If we need more time, however, we may take up to 45 days to investigate your complaint or question. If we decide to do this, we will credit your Account within 10 Business Days for the amount you think is in error, so that you will have the use of the money during the time it takes us to complete our investigation. If we ask you to put your complaint or question in writing and we do not receive it within 10 Business Days, we may not credit your Account.\n+For errors involving new Accounts, point-of-sale transactions, or foreign-initiated transactions, we may take up to 90 days to investigate your complaint or question. For new Accounts, we may take up to 20 Business Days to credit your Account for the amount you think is in error.\n+We will tell you the results within three Business Days after completing our investigation. If we decide that there was no error, we will send you a written explanation. You may ask for copies of the documents that we used in our investigation.\n+c. Business days.\n+Our Business Days are all days of the week except Saturdays, Sundays, and federal holidays.\n+d. Reporting any other Problem Not Covered by Regulation E\n+For any other problems or inquiries related to transfers in your Account not covered by the Error Resolution section described above, please call us at 1-800-969-1940, write to us at Block, Inc., 1955 Broadway, Suite 600, MSC 211, Oakland, CA 94612, or contact us through the chat function in app.\n+You agree to provide notice to us within 60 Days of receiving the Statement re\ufb02ecting the problem. If you fail to do so, you agree that our review and resolution of your inquiry is solely at our discretion. For timely notices, we will investigate the alleged problem within a reasonable period of time.\n+This subsection will apply, and will supplement, not replace, other applicable agreements where this section and that agreement are not inconsistent.\n+e. Transfer types and limitations.\n+The transfer types and limitations applicable to your Account may vary by service and Account type. These are described below.\n+i. Account access\n+. You may use your Cash App Account for the following types of transfers.You may need to enroll in a speci\ufb01c service to use these features, and certain features are subject to eligibility requirements:\n+A. Generally\n+. You may use your Account to:\n+Cash withdrawals: you can use eligible ATM locations to withdraw cash from your Cash App account,\n+Deposits: you can use electronic means to add cash or electronic funds to your Cash App Balance or Savings Balance as an automatic clearing house transaction (e.g. direct deposit), electronic check deposit, or through a linked external account or debit card,\n+Funds transfers to accounts outside of Cash App: you can use electronic means to transfer funds to or from an externally linked account, including as an automatic clearing house transaction,\n+Funds transfers to accounts within Cash App: you can transmit funds electronically to other Cash App customers, and\n+Purchases at merchant point of sale locations or online: you can instruct us to transmit funds electronically to pay or transfer funds to a third party, or to pay for any loan due to Block, Inc. or any of its subsidiaries.\n+Review the entire Cash App Terms of Service for a more complete description of these services.\n+B. Cash App Card\n+. If you enroll in the Cash App Card, your virtual or physical Card may be used to make purchases with a merchant using any available amounts in your Cash App Balance.\n+C. Cash App Pay\n+. If you enroll in Cash App Pay, you may use Cash App Pay if you (1) visit a mobile e-commerce app or website, select Cash App as your payment method, and use your Account as your payment method, (2) visit an e-commerce website and make a payment by scanning the Cash App QR code generated at checkout using your Account on your phone, or (3) visit a Merchant in-store or in-person and use a point-of-sale (\u201cPOS\u201d) device - for example, the Square POS device - and make a payment by scanning the Cash App QR code generated at checkout using your Account on your phone.\n+D. Peer to Peer Service\n+. If you enroll in the Peer to Peer Service, you may send or receive funds to or from others.\n+E. Paper Money Deposit\n+. Subject to availability, you may use Paper Money Deposit to deposit cash at an electronic terminal either by generating a barcode within the Cash App mobile application for a participating retailer to scan, or by swiping your active physical Cash App Card at a participating retailer.\n+Some of these services may not be available at all terminals. Sponsored Accounts and Restricted Accounts may not have access to all Cash App features, or access to such features may be limited until you and/or the Sponsored Person take actions outlined in the Cash App Terms. Cash App may also impose limits on the type of transaction performed on your Cash App Card.\n+ii. Limitations\n+A. Limitations on frequency of transfers.\n+Generally. We may limit the amount and frequency of electronic fund transfers you can initiate to or from your Cash App in ways including, but not limited to, minimum or maximum transaction dollar amounts, and daily, weekly, or monthly transaction limits. For security reasons, these limits may change over time and at our discretion, and are kept confidential to maintain the security of the electronic fund transfer system. To learn more about limits we may apply to your transactions, you can review the Cash App Terms of Service for that product or feature.\n+B. Limitations on dollar amounts of transfers.\n+I. Sponsored Accounts.\n+See here\n+for applicable limits. These limits may be amended from time to time.\n+II. Cash App Card.\n+See here\n+for applicable limits. These limits may be amended from time to time.\n+III. Direct Deposit. You may add up to $25,000 per transaction by Direct Deposit to your Cash App Balance.\n+IV. ATM Withdrawal Limits.\n+See here\n+for ATM Withdrawal limits. These limits may be amended from time to time.\n+V. Paper Money Deposit. Retailers may impose a minimum transaction of $5 or $20, and that may vary based on whether you attempt to add cash using your Cash App Card or a barcode generated by the mobile application.\n+For security reasons, there may be additional limits on the dollar amounts of transfers you can make using the services.\n+f. Fees.\n+Please see our fee schedule which is being provided to you throughout these terms and speci\ufb01cally in\n+Section I, Subsections (2)\n+(for Restricted and Prepaid Accounts, as de\ufb01ned in Section III)\n+and (3)\n+(for Debit Flex Accounts as de\ufb01ned in Section III), for fees applicable to your Account. These fees may be amended from time to time for additional fees that may apply.\n+g. Con\ufb01dentiality.\n+We will disclose information to third parties, including our a\ufb03liates and subsidiaries, about your Account or the transfers you make:\n+Where it is necessary for completing transfers, or\n+In order to verify the existence and condition of your account for a third party, such as a credit bureau or merchant, or\n+In order to comply with government agency or court orders, or\n+If you give us your written permission.\n+For more information on our information sharing practices, please refer to the\n+Cash App Privacy Notice\n+h. Documentation of Transfers.\n+i. Terminal transfers\n+. You can get a receipt at the time you make any transfer to or from your Account using automated teller machines or at point-of-sale terminals.\n+ii. Con\ufb01rmation of Preauthorized Deposits (Credits)\n+. Cash App will provide you written notice of any successful preauthorized funds transfer, as de\ufb01ned in Regulation E, within 2 business days after the transfer occurs or, if the transfer did not occur, Cash App will provide you written notice within 2 business days that the transaction did not occur. These funds will be credited on or before the date the funds for the transfer are received. These electronic deposits will also appear on the periodic Statements for your Account. We are not required to provide any other written notice to you concerning the receipt of such payments.\n+iii. Periodic statements\n+. You will get an account statement (unless there are no transfers in a particular month. In any case you will get a statement at least quarterly).\n+i. Preauthorized Payments\n+i. Right to stop payment and procedure for doing so\n+. To cancel authorizations or to request a stop payment for preauthorized, recurring transactions, you have a few options. You can:\n+Cancel scheduled payments within Cash App,\n+Write us using the Cash App Support feature available on Cash App, or\n+Call us at (800) 969-1940 for assistance.\n+Please note, we will attempt to stop or cancel any transfer ahead of the scheduled date, but we are not responsible for any failure to honor such a request if it is received within three business days of the scheduled transfer.\n+ii. Notice of Varying Payment Amounts\n+. If your recurring electronic payments may vary in amount, the person or company you intend to pay should tell you, ten (10) days before each electronic payment, the date the payment will be made and how much it will be. The person or company that you are paying may choose to give you the option to get this notice only when the payment would di\ufb00er by more than a certain amount from the previous payment or when the amount would fall outside certain limits that you set. You should contact the person or company you are paying with any question about these notices.\n+iii. Liability for failure to stop payment of preauthorized transfer\n+. If you request us to stop a Preauthorized Electronic Funds Transfer (as that term is de\ufb01ned in the EFTA) three (3) Business Days or more before the Transfer is scheduled, and we do not do so, we will be liable for your unrecoverable losses.\n+j. Our Liability to You.\n+If we do not complete a transaction to or from your Account on time or in the correct amount in accordance with these Cash App Terms, we will be liable for your losses or damages. However, there are some exceptions. Subject to applicable law, we will not be liable, for instance:\n+If, through no fault of ours, you have insu\ufb03cient funds in your Account, Cash App Balance, or Linked Account (including your credit card) to complete the transaction;\n+If your funds are subject to legal process or other encumbrance that restricts transfers;\n+If the ATM where you are making the Transaction or using your Cash App Card does not have enough cash;\n+If the Cash App was not working properly and you knew about the breakdown when you started the transaction;\n+If a merchant refuses to accept your Cash App Card;\n+If the information supplied by you is incorrect, incomplete, ambiguous or untimely;\n+If an electronic terminal (Point of Sale or ATM) where you are making a transaction does not operate properly (except for unauthorized transactions or errors de\ufb01ned in Subsections 1(a) and 1(b) above);\n+If access to funds in your Cash App Account have been blocked after you reported your Cash App Card lost or stolen;\n+If the transaction cannot be completed because your Cash App Card is damaged;\n+If there is a hold or your funds are subject to legal or administrative process or other encumbrance restricting their use;\n+If we have reason to believe the requested transaction is unauthorized;\n+If circumstances beyond our control (such as \ufb01re, \ufb02ood, power failure, strike, labor dispute, critical service provider failure, computer breakdown, telephone line disruption, government or regulatory action, or a natural disaster) prevent or delay the completion of the transaction, despite reasonable precautions that we have taken.\n+There may be other exceptions stated in our agreement with you.\n+k. ATM Fees.\n+A fee may be imposed by the Company or an ATM operator for use of the Cash App Card at an ATM, including for a balance inquiry, and by any network used to complete the ATM transaction, as described in your Cash App Card Terms.\n+. Receipts and Account Statements\n+Transaction receipts can be found in the activity section of your Cash App and by logging into your Account at cash.app. You have the right to receive an Account statement. You may view your Account statement by logging into your Account at cash.app. You may obtain information about the amount of money you have remaining in your Account and can view your 12-month and 24-month history of Account transactions in the App or at (\n+www.cash.app/account\n+m. Errors related to the Remittance Service\n+The following section applies to remittance transfers as governed and defined by Regulation E, Subpart B. If you think there has been an error or problem with a Remittance Payment (defined below), or you have questions about the Remittance Service, you can:\n+Contact us through your Account in the app:\n+Open your profile and tap Support\n+Tap Chat and chat with Support\n+Call us at 1-800-969-1940. Please note (1) this is the only phone number customers can call for Cash App support, and (2) a Cash App representative will never ask you for your password, PIN, social security number or full debit card number.\n+Write us at Block, Inc., Attn: Cash Disputes, 1955 Broadway, Suite 600, MSC 211, Oakland, CA 94612.\n+You must contact us within 180 days of the date we disclosed that funds would be made available to the Designated Recipient. When you do, please tell us:\n+Your name and telephone number or address;\n+The error or problem with the transfer, and why you believe it is an error or problem;\n+The name of the Designated Recipient receiving the funds, and if you know it, his or her telephone number or address;\n+The dollar amount of the transfer; and",
+   "added": 600,
+   "removed": 407
+  },
+  {
+   "service": "Mailchimp",
+   "page": "pricing",
+   "url": "https://mailchimp.com/pricing/marketing/",
+   "diff": "@@ -64,2 +64,3 @@\n Then, starts at\n+$20\n /month\u2020\n@@ -95,3 +96,3 @@\n Phone & Priority Support\n-Popup Forms\n+Custom-Coded and Pre-built Email Templates\n Multivariate and A/B Testing",
+   "added": 2,
+   "removed": 1
+  },
+  {
+   "service": "Apple TV",
+   "page": "pricing",
+   "url": "https://www.apple.com/apple-tv-plus/",
+   "diff": "@@ -1,4 +1,2 @@\n-Last-chance offer:\n-Get 6 months of Apple TV for $6.99/mo.\n-Ends Nov. 30.\n+Get 3 months of Apple One free with any new iPhone, iPad, or Mac.\n Learn more\n@@ -19,6 +17,2 @@\n Subscribe and save.\n-Last Chance Offer\n-$6.99 per month\n-Get 6 months of Apple TV for just $6.99 per month and save over 50%. Offer ends November 30.\n-Get started\n Apple TV and Peacock\n@@ -32,2 +26,8 @@\n Try 3 months free\n+New Subscriber\n+1 week free\n+Get Apple TV for just\n+$14.99 per month after a free 7-day trial.\n+And share Apple TV with your family.\n+Try 1 week free\n Student Plan\n@@ -93,3 +93,3 @@\n $14.99\n-per month.\n+per month after a free 7-day trial.\n (3) Apple TV is included in",
+   "added": 8,
+   "removed": 8
+  },
+  {
+   "service": "AT&T",
+   "page": "terms",
+   "url": "https://www.att.com/legal/terms.consumerServiceAgreement.html",
+   "diff": "@@ -1,2 +1,3 @@\n AT&T Consumer Service Agreement\n+Print\n 1.0\n@@ -1373,2 +1374 @@\n Unless otherwise stated in your AT&T Build-a-Plan plan, customers are not eligible to receive credits for Wireless Service outages (including credits pursuant to Section 2.17.2). AT&T has no liability for Service failures except as provided in your rate plan.\n-Explore policy center",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -578,3 +578,3 @@\n All rights reserved.\n-Device ID: 3daadb76-4c9b-46e6-9150-983c2b77efe1\n+Device ID: 8b3b3164-b0c0-45c6-87b7-603f4b8da6c7\n Made with",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Booking.com",
+   "page": "terms",
+   "url": "https://www.booking.com/content/terms.html",
+   "diff": "@@ -1529,2 +1529,2 @@\n Close calendar\n-2657560,2699580\n+2699580,2657560",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Emotiv",
+   "page": "privacy",
+   "url": "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/",
+   "diff": "@@ -1,6 +1,5 @@\n EMOTIV Privacy Policy\n-We know your privacy is important to you and we take care to protect that privacy. Please review this Privacy Policy carefully. This Privacy Policy also applies to the Terms of Use and End User License Agreement (EULA) that covers your use of any of our products and services (collectively,\n-\u201cServices\u201d\n+We know your privacy is important to you and we take care to protect that privacy. Please review this Privacy Policy carefully. This Privacy Policy also applies to the Terms of Use and End User License Agreement (EULA) that covers your use of any of our products and services (collectively, \u201cServices\u201d).\n Who we are\n-This is the Privacy Policy of EMOTIV. EMOTIV includes EMOTIV, Inc., and its affiliates, Emotiv Research Pty Ltd (Australia), Emotiv Limited (UK), Emotiv Vietnam (Vietnam), and Emotiv Technology Vietnam (Vietnam).\n+This is the Privacy Policy of EMOTIV, Inc. (\"EMOTIV\", \"we\" or \"us\"), which is responsible for your Personal Information. EMOTIV's affiliates are Emotiv Research Pty Ltd (Australia), Emotiv Technology Viet Nam One Member Limited Liability Company (Vietnam), \u5317\u4eac\u4ebf\u9ed8\u62d3\u79d1\u6280\u6709\u9650\u516c\u53f8 (Beijing Emotiv Technology Co., Ltd., China), and EMOTIV AI Inc. (United States). Emotiv Research Pty Ltd and Emotiv Technology Viet Nam One Member Limited Liability Company process Personal Information on EMOTIV's behalf to help provide the Services.\n If you have any questions or comments about our privacy practices or wish to submit a privacy request, please contact us here:\n@@ -10,39 +9,17 @@\n EMOTIV follows three guiding principles when it comes to your privacy:\n-(i)\n-Transparency\n-. We work to communicate to you what information we collect, when we collect, and how we will process or analyze your information.\n-(ii)\n-Simplicity\n-. We try to use easy-to-understand language to help you make informed choices.\n-(iii)\n-Control\n-. We give you control over the information you provide to us, and how it is used, shared, and retained.\n+(i) Transparency. We work to communicate to you what information we collect, when we collect, and how we will process or analyze your information.\n+(ii) Simplicity. We try to use easy-to-understand language to help you make informed choices.\n+(iii) Control. We give you control over the information you provide to us, and how it is used, shared, and retained.\n Some helpful definitions\n To help you understand the terms we use in this document, here are some definitions we use:\n-(i)\n-Privacy Policy\n-. This document explains how we collect, store, share and use your Data, and what statutory options you have for controlling that Data.\n-(ii)\n-Terms of Use and EULA\n-. The legal agreements between you (as the end user or Organization), and us. We seek and record your consent to these terms when you sign up to our Services. The Terms of Use and EULA include your consent that you have read and agree to our Privacy Policy.\n-(iii)\n-Services\n-. This is the collective term for the product and services we provide to you including our hardware, our software, our cloud storage and applications, and our websites.\n-(iv)\n-Data\n-. This is information we collect from you that may include Personal Information, Sensitive Personal Information, Neural Data, and Consumer Health Data.\n-(v)\n-Personal Information\n-includes any information you provide that does or could identify, relate to, describe, or be reasonably associated with you as an individual person.\n-(vi)\n-Sensitive Personal Information & Neural Data\n-includes electrical biosignals, central or peripheral nervous system telemetry, raw EEG data, precise geolocation, biometric identifiers, genetic data, and government identifiers. Under applicable state laws (including California, Colorado, and Connecticut), Neural Data and EEG Data constitute Sensitive Personal Information.\n-(vii)\n-Consumer Health Data\n-(CHD) includes non-HIPAA health and wellness information, cognitive performance metrics, facial expression telemetry, and emotional or mental state inferences derived from natural persons.\n-(viii)\n-HIPAA Disclaimer\n-EMOTIV\u2019s direct-to-consumer and enterprise hardware and software are provided for informational, cognitive wellness, and research purposes and do not constitute medical devices. EMOTIV is not a \"covered entity\" or \"business associate\" under the Health Insurance Portability and Accountability Act (HIPAA), and information collected through the Services is not Protected Health Information (PHI) under federal law, unless explicitly agreed upon in a separate, executed Business Associate Agreement (BAA) for specific clinical research contracts.\n-ix) Demographic Data\n-means general information relevant to brain science such as your age, gender, country of residence and birth, handedness, education, number of languages spoken and musical ability. Demographic Data is Personal Information. We use it in pseudonymized or aggregated form wherever it is technically sufficient for the purpose.\n+(i) Privacy Policy. This document explains how we collect, store, share and use your Data, and what statutory options you have for controlling that Data.\n+(ii) Terms of Use and EULA. The legal agreements between you (as the end user or Organization), and us. We seek and record your consent to these terms when you sign up to our Services. When you accept the Terms of Use and EULA, you also acknowledge that you have read this Privacy Policy.\n+(iii) Services. This is the collective term for the product and services we provide to you including our hardware, our software, our cloud storage and applications, and our websites.\n+(iv) Data. This is information we collect from you that may include Personal Information, Sensitive Personal Information, Neural Data, and Consumer Health Data.\n+(v) Personal Information includes any information you provide that does or could identify, relate to, describe, or be reasonably associated with you as an individual person. Personal Information has the same meaning as \"Personal Data\" in our Terms of Use and EULA.\n+(vi) Neural Data means information generated by measuring the activity of your central or peripheral nervous system, such as the EEG signals recorded by EMOTIV devices. Sensitive Personal Information means Personal Information that applicable law treats as sensitive, such as Neural Data and Consumer Health Data. Under applicable state laws, Neural Data is Sensitive Personal Information.\n+(vii) Consumer Health Data (CHD) includes non-HIPAA health and wellness information, cognitive performance metrics, facial expression telemetry, and emotional or mental state inferences derived from natural persons.\n+(viii) HIPAA Disclaimer. EMOTIV\u2019s direct-to-consumer and enterprise hardware and software are provided for informational, cognitive wellness, and research purposes and do not constitute medical devices. EMOTIV is not a \"covered entity\" or \"business associate\" under the Health Insurance Portability and Accountability Act (HIPAA), and information collected through the Services is not Protected Health Information (PHI) under federal law, unless explicitly agreed upon in a separate, executed Business Associate Agreement (BAA) for specific clinical research contracts.\n+(ix) Demographic Data means general information relevant to brain science such as your age, gender, country of residence and birth, handedness, education, number of languages spoken and musical ability. Demographic Data is Personal Information. We use it in pseudonymized or aggregated form wherever it is technically sufficient for the purpose.\n+(x) Applicable Data Protection Laws has the same meaning as in our EULA: the privacy and data protection laws that apply to our processing of your Personal Information.\n Summary\n@@ -60,36 +37,24 @@\n (xi) Closing your account;\n-(xii) California & Multi-state privacy rights and universal opt-out signals (GPC);\n-(xiii) Changes to this Privacy Policy;\n-(xiv) Prevention of Children and Minors under 18 using the Services;\n-(xv) Enforcement and acceptance of this Privacy Policy; and\n-(xvi) EU AI Act disclosures and biometric transparency\n+(xii) US state privacy rights and universal opt-out signals (GPC);\n+(xiv) Changes to this Privacy Policy;\n+(xv) Prevention of Children and Minors under 18 using the Services;\n+(xvi) Enforcement and acceptance of this Privacy Policy; and\n+(xvii) EU AI Act disclosures and biometric transparency\n What kinds of information we collect\n EMOTIV collects Personal Information about you (i) when you provide it directly to us, (ii) when third parties such as our business partners and service providers provide us with Personal Information about you, or (iii) when Personal Information about you is automatically collected in connection with your use of the Services.\n-(i) We collect personal information we directly ask you for:\n-Contact Information\n-. This is information we collect to identify or contact you, such as your first and last name, physical address, email address, or telephone number. For example, this is the basic information that we collect when you register for the Services.\n-Financial Account Information\n-. This is information that you provide to purchase Services, including credit card number, credit card expiration date, credit card verification code, bank account number, bank account title, bank name, branch location, and routing number. You must only provide us with financial account information for accounts and credit cards that you have the lawful right to access.\n+(i) We collect Personal Information we directly ask you for:\n+Contact Information. This is information we collect to identify or contact you, such as your first and last name, physical address, email address, or telephone number. For example, this is the basic information that we collect when you register for the Services.\n+Financial Account Information. This is information that you provide to purchase Services, including credit card number, credit card expiration date, credit card verification code, bank account number, bank account title, bank name, branch location, and routing number. You must only provide us with financial account information for accounts and credit cards that you have the lawful right to access.\n (ii) We collect Personal Information that third parties give to us:\n-Partner Information\n-. This is information that our business partners, such as our content-providing partners, share with us. For example, if you use their services to purchase, preview, and/or otherwise use their content when using the Services.\n+Partner Information. This is information that our business partners, such as our content-providing partners, share with us. For example, if you use their services to purchase, preview, and/or otherwise use their content when using the Services.\n (iii) We collect Personal Information from you automatically when you use our Services:\n-User Account Information\n-. This is information that identifies you to the Services, such as your user name, email address, password, and IP address. For example, we use this information to authenticate you when you log in to the Services, and use the IP address to help maintain your web session security while using the Services.\n-User Content\n-. You may choose to input Personal Information as part of content, images, comments, information, and materials that you post to or through the Services.\n-Log Data\n+User Account Information. This is information that identifies you to the Services, such as your user name, email address, password, and IP address. For example, we use this information to authenticate you when you log in to the Services, and use the IP address to help maintain your web session security while using the Services.\n+User Content. You may choose to input Personal Information as part of content, images, comments, information, and materials that you post to or through the Services.\n EMOTIV also collects information from you that constitutes Sensitive Personal Information, Neural Data, or Consumer Health Data:\n-EEG Data and Neural Data\n-. Consists of electrical biosignals, sensor telemetry, and motion sensor outputs collected when you use EMOTIV devices. Under applicable state laws (including California, Colorado and Connecticut), EEG Data and biosignals constitute \"Neural Data\" and \"Sensitive Personal Information\". For the purposes of this Privacy Policy, we also use the term \u201cEEG Data\u201d to include information derived directly from EEG biosignals, motion and other hardware signals such as mental commands, performance metrics and facial expressions.\n-Experiment Data & Cognitive Telemetry\n-. Information collected during voluntary participation in research, experiments, studies or programs, or your use of the Services, such as performance metrics, cognitive load, focus/fatigue trendlines, your EEG Data, Demographic Data, performance data, responses to experiment questions, and any data collected from related monitoring equipment, associated data such as event timing markers, mouse, touchscreen, gestural, and keyboard events, eye movements, survey responses, choices and preferences, tactile, audio, visual, and other sensory stimuli, reaction times, self-assessment, and cognitive performance, and responses to experiment questions.\n-Consumer Health Data:\n-Non-HIPAA health, wellness, cognitive metrics, or derived health inferences. We process Consumer Health Data directly in accordance with the\n-Consumer Health Data Disclosures\n-section set forth below in this Privacy Policy.\n+EEG Data and Neural Data. EEG Data means the EEG signals recorded when you use EMOTIV devices. EEG Data is Neural Data. Motion and signal-quality data recorded by EMOTIV devices are device telemetry (see Log Data), not EEG Data. Where this Privacy Policy describes how we use, share or protect EEG Data, the same applies to metrics derived from it, such as mental commands, performance metrics and facial expressions.\n+Experiment Data & Cognitive Telemetry. Information collected during voluntary participation in research, experiments, studies or programs, or your use of the Services, such as performance metrics, cognitive load, focus/fatigue trendlines, your EEG Data, Demographic Data, performance data, responses to experiment questions, and any data collected from related monitoring equipment, associated data such as event timing markers, mouse, touchscreen, gestural, and keyboard events, eye movements, survey responses, choices and preferences, tactile, audio, visual, and other sensory stimuli, reaction times, self-assessment, and cognitive performance.\n+Consumer Health Data: Non-HIPAA health, wellness, cognitive metrics, or derived health inferences. We process Consumer Health Data directly in accordance with the Consumer Health Data Disclosures section set forth below in this Privacy Policy.\n When do we collect information about you?\n We collect Personal Information and Sensitive Personal Information when you:\n-(i) create an account with EMOTIV (a\n-\u201cUser Account\u201d\n+(i) create an account with EMOTIV (a \u201cUser Account\u201d);\n (ii) log into the Services;\n@@ -98,5 +63,4 @@\n (v) communicate with us or respond to a communication or interaction from us; and\n-(vi) decide to participate in research and other experiments, studies or programs (collectively,\n-\u201cExperiments\u201d\n-If you provide EMOTIV with information about a third party, such as an employee, friend, or research or study partner, you promise and warrant to EMOTIV that you have obtained the informed written consent of such third party to: (i) provide this third-party information to EMOTIV; and (ii) allow EMOTIV to process and share this third-party information in the same manner as your information under this Privacy Policy and applicable law.\n+(vi) decide to participate in research and other experiments, studies or programs (collectively, \u201cExperiments\u201d).\n+If you provide EMOTIV with information about a third party, such as an employee, friend, or research or study partner, you promise and warrant to EMOTIV that you have obtained the informed written consent of such third party to: (i) provide this third-party information to EMOTIV; and (ii) allow EMOTIV to process and share this third-party information in the same manner as your information under this Privacy Policy and applicable law. Where an organization or researcher collects Neural Data from other people, each of those people must give their own consent. Before Emotiv-IQ processes a participant's Neural Data, the organization or researcher must obtain the participant's consent to data sharing and model training using EMOTIV's standard participant consent wording or wording that covers the same points, confirm this to EMOTIV when it turns on Emotiv-IQ, and keep the consents for inspection by EMOTIV. A participant who uses the EMOTIV application themselves may give this consent in the application. EMOTIV relies on the organization's warranty that each participant whose data it uploads has consented.\n How do we use Personal Information we collect about you?\n@@ -110,19 +74,13 @@\n (vii) protect, investigate, and deter against fraudulent, harmful, unauthorized, or illegal activity;\n-(viii) comply with legal obligations; and\n-(ix) develop and refine proprietary algorithms and models, subject to strict data minimization, statutory opt-out rights, and de-identification standards.\n-(x) subject to your explicit opt-in consent, process pseudonymized Neural Data and telemetry to train, evaluate, refine, and commercialize EMOTIV's Large Brain Model (LBM) and derivative neuro-AI algorithms\n+(viii) comply with legal obligations;\n+(ix) develop and refine proprietary algorithms and models using Personal Information other than Neural Data, Consumer Health Data or other Sensitive Personal Information, subject to strict data minimization, statutory opt-out rights, and de-identification standards. Use of Neural Data to train models is covered by item (x) and requires your explicit consent; and\n+(x) subject to your explicit opt-in consent, process pseudonymized Neural Data and telemetry to train, evaluate, refine, and commercialize EMOTIV's Large Brain Model (LBM) and derivative neuro-AI algorithms. We use Neural Data, Consumer Health Data and other Sensitive Personal Information only for purposes (i), (iii), (iv), (v), (vii) and (viii) and, with your consent, (x); we never use them for (ii) or (vi) or for marketing.\n Delivering Personalized Emotiv-IQ Analytics, Data Pooling, & Model Development:\n-When you explicitly request Emotiv-IQ, processing your pseudonymized Neural Data and aggregating and pooling it into our Large Brain Model (LBM) is necessary to generate and deliver your personalized cognitive metrics. Pooled data is also used to develop new features and metrics of the kinds described below. The purposes for which we process your Neural Data under Emotiv-IQ are: estimating cognitive states, load and performance; inferring emotional and affective states; decoding brain-computer interface intent and mental commands; detecting biometric, motion and signal artifacts; calibrating population and cohort baselines; validating and improving the accuracy, safety and robustness of the LBM and derivative models; and developing new features and metrics of these kinds. We will provide notice before processing your Neural Data for a purpose outside these categories. Where the law of your state restricts the processing of sensitive data to what is strictly necessary to provide a product you have requested, or prohibits the sale of sensitive data, we exclude your data from LBM training; this currently applies to residents of Maryland. Data pooling across consenting users enables the LBM to continuously improve its accuracy, calibrate population baselines, and power current and future features. Data is maintained securely using industry-standard administrative, technical, and physical safeguards, including encryption in transit and at rest. You may disable Emotiv-IQ at any time in Account Settings. Doing so halts future ingestion of your Neural Data into LBM training. It does not remove contributions already incorporated into a trained model, because individual contributions cannot be isolated from model weights once training is complete. Where technically feasible we will apply retraining or machine unlearning techniques at the next full training cycle. EMOTIV does not sell raw Neural Data or Personal Information. Any model parameters, weights or API outputs derived from or licensed from the LBM are aggregated or de-identified mathematical outputs. We design, test and maintain the LBM using measures intended to prevent the extraction or re-identification of individual users from its parameters or outputs, including differential privacy techniques and periodic model inversion and membership inference testing, and we contractually prohibit any recipient from attempting re-identification.\n+When you give your consent on the Emotiv-IQ consent screen, which is the same for every user, processing your pseudonymized Neural Data and aggregating and pooling it into our Large Brain Model (LBM) is necessary to generate and deliver your personalized cognitive metrics. Brains differ between people and change over time. Emotiv-IQ learns from your data to stay accurate for you, and from all participants to work for everyone. This is how it reduces calibration time and keeps your metrics stable over time, and it is why Emotiv-IQ cannot be provided without it. Pooled data is also used to develop new features and metrics of the kinds described below. The purposes for which we process your Neural Data under Emotiv-IQ are: estimating cognitive states, load and performance; inferring emotional and affective states; decoding brain-computer interface intent and mental commands; detecting biometric, motion and signal artifacts; reinforcement learning, personalizing, training or fine-tuning models for your individual use; calibrating population and cohort baselines; validating and improving the accuracy, safety and robustness of the LBM and derivative models; and developing new features and metrics of these kinds. We will ask for your explicit consent before processing your Neural Data for a purpose outside these categories. Where the law of your state does not permit this processing, Emotiv-IQ is not available to you, and we do not receive your data for Emotiv-IQ or LBM training. Data pooling across consenting users enables the LBM to continuously improve its accuracy, calibrate population baselines, and power current and future features. The LBM trained on this data also powers services that EMOTIV offers to other users and organizations, and EMOTIV may license models trained on it to other organizations. They receive the model, never your data. Data is maintained securely using industry-standard administrative, technical, and physical safeguards, including encryption in transit and at rest. You may disable Emotiv-IQ at any time in Account Settings. Doing so halts future ingestion of your Neural Data into LBM training. It does not remove contributions already incorporated into a trained model, because individual contributions cannot be isolated from model weights once training is complete. EMOTIV does not sell Neural Data. Partners receive model outputs on their own data, or a licensed model, never your data. We contractually prohibit any recipient from attempting re-identification.\n Lawful basis for processing your Personal Information\n-We will only process your Personal Information if we have a lawful basis for doing so. Lawful bases for processing includes consent, contractual necessity, legitimate interests, or other legitimate processing grounds, as further described below. The bases described in (i) to (iv) below are our Article 6 lawful bases. Where we process special category data we additionally rely on the Article 9(2)(a) explicit consent described immediately below; contractual necessity and legitimate interests are not conditions under Article 9(2) and do not by themselves permit us to process Neural Data.\n+We will only process your Personal Information if we have a lawful basis for doing so. Lawful bases for processing includes consent, contractual necessity, legitimate interests, or other legitimate processing grounds, as further described below. The bases described in (i) to (iv) below are our Article 6 lawful bases. Where we process special category data we additionally rely on the Article 9(2)(a) explicit consent described immediately below; contractual necessity and legitimate interests are not conditions under Article 9(2) and do not by themselves permit us to process Neural Data. You may object at any time to processing based on our legitimate interests by contacting privacy@emotiv.com. We do not make decisions based solely on automated processing that produce legal or similarly significant effects on you. If you use Cloud Storage without Emotiv-IQ, we ask for your explicit consent, at purchase or before your first upload, to store your EEG recordings in the cloud for your own use. That consent does not turn on Emotiv-IQ or model training. You can withdraw it at any time in Settings; we then stop uploads and delete your cloud recordings after giving you 30 days to export them.\n Special categories of data. If you are located in the European Economic Area or the United Kingdom, EEG Data, Neural Data and derived cognitive and emotional metrics are special category data under Article 9 of the GDPR. We rely on your explicit consent under Article 9(2)(a) as the condition for processing this data, including to deliver Emotiv-IQ and to train and refine the Large Brain Model. You may withdraw that consent at any time in Account Settings, and withdrawal does not affect the lawfulness of processing carried out before withdrawal.\n-(i)\n-Consent\n-. In some cases, we process Personal Information and Sensitive Personal Information (including Neural Data) based on the consent you give to us.\n-(ii)\n-Contractual Necessity\n-. We process Personal Information because we need to process the information to perform our contracts with you, which allows us to provide you with the Services. When we process Personal Information due to contractual necessity, failure to provide such Personal Information will result in your inability to use some or all portions of the Services that require such Personal Information.\n-(iii)\n-Legitimate Interest\n-. We process some categories of Personal Information when we believe doing so furthers the legitimate interest of us or third parties. Examples of these legitimate interests include:\n+(i) Consent. In some cases, we process Personal Information and Sensitive Personal Information (including Neural Data) based on the consent you give to us.\n+(ii) Contractual Necessity. We process Personal Information because we need to process the information to perform our contracts with you, which allows us to provide you with the Services. When we process Personal Information due to contractual necessity, failure to provide such Personal Information will result in your inability to use some or all portions of the Services that require such Personal Information.\n+(iii) Legitimate Interest. We process some categories of Personal Information when we believe doing so furthers the legitimate interest of us or third parties. Examples of these legitimate interests include:\n operating and improving our business, products, and services;\n@@ -133,5 +91,3 @@\n completing corporate transactions.\n-(iv)\n-Other Processing Grounds\n-. From time to time, we may also need to process Personal Information to comply with a legal obligation, if it is necessary to protect the vital interests of you or other data subjects, or if it is necessary for a task carried out in the public interest.\n+(iv) Other Processing Grounds. From time to time, we may also need to process Personal Information to comply with a legal obligation, if it is necessary to protect the vital interests of you or other data subjects, or if it is necessary for a task carried out in the public interest.\n What steps do we take to protect your Personal Information?\n@@ -139,60 +95,31 @@\n We take the following steps to protect your Personal Information:\n-(i)\n-Password Protected User Account\n-. In order to use our Services and to access your EEG Data and Experiment Data, you must create and log in to a password-protected User Account. Your User Account contains your User Name (\u201cEmotivID\u201d), email address, license information and other relevant Personal Information relating to your personal use of the Services. Apart from financial transactions, correspondence and delivery records, none of your Personal Information is stored in any other location.\n-(ii)\n-Security\n-. Personal Information we collect about you is stored only in your User Account, managed through limited access servers located in the United States and other countries where EMOTIV has facilities. We use commercially reasonable security measures to protect against the loss, misuse, and alteration of your information under our control based on the type of Personal Information and applicable processing activity, such as pseudonymization, aggregation, data encryption in transit, and data encryption at rest using commercially reasonable, industry-standard encryption protocols.\n-(iii)\n-Pseudonymization\n-. When you create a User Account, we also create an anonymous, unique identification number (\u201cOwnerID\u201d) which is associated with your EEG Data and Experiment Data. Your User Account is the only place where both your Personal Information (associated with your EmotivID) and your EEG Data and Experiment Data (associated with your OwnerID) are linked, so that you can log into your account and access your own personal data. Unless you are logged in to your User Account, it is not possible to discover or deduce your personal identity from information stored or accessed when reading your EEG Data and Experiment Data.\n-(iv)\n-Your Responsibility\n-. By accepting the EMOTIV End User License Agreement, you agree not to add any Personal Information to your EEG Data or Experiment Data.\n-(v)\n-Data Sharing: EMOTIV Applications\n-. EMOTIV collects EEG Data when any application based on the EMOTIV platform is used by anyone who is logged in to an EMOTIV User Account. Your pseudonymized EEG Data collected during the use of any EMOTIV-enabled application is available to EMOTIV for the purpose of providing the Services. We use it for scientific and historical research purposes, and to improve the Services beyond what is necessary to provide them to you, only where you have separately opted in. Unless your Personal Information is explicitly required when using your EEG Data in order to provide you with the Services, pseudonymized data will be used and your Personal Information will not be accessed. Some EMOTIV applications allow you to opt out of data sharing. Your data sharing choices and opt-out rights shall be respected without penalty or asymmetrical choice architecture. If you opt out of data sharing, the Services we offer will be restricted only to the extent technically necessary.\n-(vi)\n-Data Sharing: Third Party Applications\n-. Some third party applications which utilize the Services may wish to collect EEG Data. Where such data is to be shared with the third party, the application must ask for your explicit consent to allow access to that pseudonymized EEG Data specifically related to the use of the application. With your explicit consent the third party will be provided with a de-identified copy of the EEG Data collected only during your use of the application. You can withdraw permission at any time by deleting the application or by contacting EMOTIV.\n-(vii)\n-Data Sharing: Experiment Data - EMOTIV Online Games\n-. Games are provided exclusively by EMOTIV on our online platform. Your Experiment Data collected when playing Games is available to EMOTIV for the purpose of providing the Services. We use it for scientific and historical research purposes only where you have separately opted in.\n-(viii)\n-Data Sharing: Experiment Data - EMOTIV and Third Party Experiments\n-. EMOTIV offers services which allow EMOTIV and third parties to design and deploy browser-based Experiments for remote and local participants. Participation is voluntary, and in many cases EMOTIV or the third party researcher may offer payment for your participation. You must be logged in to a valid User Account to participate in Experiments. Your Personal Information may be used by EMOTIV for valid reasons such as to effect payments for participation, but otherwise will not be used by EMOTIV, and will not be provided to the third party. You will be informed of the purpose of the Experiment and the intended use of your data, and you must explicitly consent to sharing your data each time you participate in an Experiment. With your explicit consent, the third party will be provided with a de-identified copy of the EEG Data collected only during the course of the Experiment.\n-(ix)\n-Access to your Personal Information\n-. Your password-protected User Account contains all of the Personal Information that we store on your behalf, other than commercial and logistic information related to purchase transactions, correspondence and deliveries. Many of the available fields can be accessed and edited through the application used to log into your account or through EMOTIV applications which may also record your usage history. You can contact EMOTIV at\n+(i) Password Protected User Account. In order to use our Services and to access your EEG Data and Experiment Data, you must create and log in to a password-protected User Account. Your User Account contains your User Name (\u201cEmotivID\u201d), email address, license information and other relevant Personal Information relating to your personal use of the Services.\n+(ii) Security. Personal Information we collect about you is stored on limited-access servers in the United States and in other countries where EMOTIV, its affiliates or its service providers operate, including Australia and Vietnam. We use commercially reasonable security measures to protect against the loss, misuse, and alteration of your information under our control based on the type of Personal Information and applicable processing activity, such as pseudonymization, aggregation, data encryption in transit, and data encryption at rest using commercially reasonable, industry-standard encryption protocols.\n+(iii) Pseudonymization. When you create a User Account, we also create an anonymous, unique identification number (\u201cOwnerID\u201d) which is associated with your EEG Data and Experiment Data. Your User Account is the only place where both your Personal Information (associated with your EmotivID) and your EEG Data and Experiment Data (associated with your OwnerID) are linked, so that you can log into your account and access your own Personal Information.\n+(iv) Your Responsibility. By accepting the EMOTIV End User License Agreement, you agree not to add any Personal Information to your EEG Data or Experiment Data.\n+(v) Data Sharing: EMOTIV Applications. By default, EEG Data you record is stored locally on your device and is not sent to EMOTIV, unless you purchase cloud storage or turn on Emotiv-IQ. In either case, EMOTIV stores your EEG Data and makes it available to you across your host devices (computers, tablets, phones) and the EMOTIV products you use, and your pseudonymized EEG Data is available to EMOTIV for the purpose of providing the Services. Emotiv-IQ requires cloud storage and model training. Some apps, such as Brainwear and Emotiv Studio, require Emotiv-IQ and ask for your consent to turn it on when you first set them up; others, such as EmotivPRO, offer additional features with it. If you don't consent, or later turn it off, those apps and features won't work and we stop receiving your data for Emotiv-IQ; apps and features that don't use Emotiv-IQ, including local storage, remain available. You keep access to the data already in your cloud storage, and can export it, until the end of your current Emotiv One billing period. You can then move to a cloud storage plan or Device Lifetime Access, or end your subscription. Beyond what is necessary to provide the Services to you, and only where you have separately opted in, we use your stored data for scientific and historical research purposes, and to improve the Services. Unless your Personal Information is explicitly required when using your EEG Data in order to provide you with the Services, pseudonymized data will be used and your Personal Information will not be accessed. Some EMOTIV applications allow you to opt out of data sharing. Your data sharing choices and opt-out rights shall be respected without penalty or asymmetrical choice architecture. If you opt out of data sharing, the Services we offer will be restricted only to the extent technically necessary.\n+(vi) Data Sharing: Third Party Applications. Some third party applications which utilize the Services may wish to collect EEG Data. Where such data is to be shared with the third party, the application must ask for your explicit consent to allow access to that pseudonymized EEG Data specifically related to the use of the application. With your explicit consent the third party will be provided with a pseudonymized copy of the EEG Data collected only during your use of the application. You can withdraw permission at any time by deleting the application or by contacting EMOTIV.\n+(vii) Data Sharing: Experiment Data - EMOTIV Online Games. Games are provided exclusively by EMOTIV on our online platform. Your Experiment Data collected when playing Games is available to EMOTIV for the purpose of providing the Services. We use it for scientific and historical research purposes only where you have separately opted in.\n+(viii) Data Sharing: Experiment Data - EMOTIV and Third Party Experiments. EMOTIV offers services which allow EMOTIV and third parties to design and deploy browser-based Experiments for remote and local participants. Participation is voluntary, and in many cases EMOTIV or the third party researcher may offer payment for your participation. You must be logged in to a valid User Account to participate in Experiments. Your Personal Information may be used by EMOTIV for valid reasons such as to effect payments for participation, but otherwise will not be used by EMOTIV, and will not be provided to the third party. You will be informed of the purpose of the Experiment and the intended use of your data, and you must explicitly consent to sharing your data each time you participate in an Experiment. With your explicit consent, the third party will be provided with a pseudonymized copy of the EEG Data collected only during the course of the Experiment.\n+(ix) Access to your Personal Information. Your password-protected User Account contains all of the Personal Information that we store on your behalf, other than commercial and logistic information related to purchase transactions, correspondence and deliveries. Many of the available fields can be accessed and edited through the application used to log into your account or through EMOTIV applications which may also record your usage history. You can contact EMOTIV at\n privacy@emotiv.com\n for a full list of the Personal Information that we hold on your behalf, and ask us to edit or delete any or all of it.\n-(x)\n-Withdrawal of Consent and Deletion of Personal Information\n-. You may contact us at",
+   "added": 124,
+   "removed": 179
+  },
+  {
+   "service": "Logos",
+   "page": "pricing",
+   "url": "https://www.logos.com/subscription-faq",
+   "diff": "@@ -157,2 +157,6 @@\n Start a free trial\n+Ends December 2: Up to 80% Cyber Monday Deals & 30% Off 2026 Libraries.\n+Shop the sale\n+or call\n+888-398-9481\n Your Subscription Questions, Answered",
+   "added": 4,
+   "removed": 0
+  },
+  {
+   "service": "ZWILLING",
+   "page": "terms",
+   "url": "https://www.zwilling.com/us/magazine/faqs-app-exit.html",
+   "diff": "@@ -4,3 +4,3 @@\n Popular Searches\n-Black Friday\n+Cyber Week\n Knife Sets",
+   "added": 1,
+   "removed": 1
+  }
+ ]
+}

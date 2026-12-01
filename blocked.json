@@ -1010,5 +1010,35 @@
    "note",
    "176 ok / 3 failed, 12 changed; 3 real changes (Canva terms, Google privacy, Cash App terms). Roblox terms and Fitbit terms/privacy fetched OK again. No swap."
   ]
+ ],
+ "flaky_2026-12-01": [
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403 again (intermittent; fetched OK Nov 30); kept"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars) continues; kept"
+  ],
+  [
+   "note",
+   "175 ok / 4 failed, 18 changed; 3 real changes (Cash App terms, Emotiv privacy, YouTube TV pricing). Fitbit fetched OK. No swap."
+  ]
  ]
 }

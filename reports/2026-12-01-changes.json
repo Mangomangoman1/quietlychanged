@@ -1,0 +1,175 @@
+[
+ {
+  "service": "Cash App",
+  "page": "terms",
+  "headline": "Cash App's Nov 30 terms send mass arbitration claims into batches of 100 and drop the plain-English notes",
+  "tldr": "Cash App rewrote its terms (Last Updated Nov 30). If 25+ similar claims are filed, leftover claims after test cases are now decided 100 at a time by one arbitrator, not one by one.",
+  "impact": 2,
+  "themes": [
+   "forced-arbitration"
+  ],
+  "effective": "2026-11-30",
+  "deadline": "Last updated",
+  "url": "https://cash.app/legal/us/en-us/tos",
+  "who": "All Cash App users, especially anyone who might join a mass arbitration against Block; people who want to opt out of arbitration",
+  "seo_title": "Cash App terms Nov 30, 2026: batch arbitration of 100 claims, opt-out changes",
+  "seo_desc": "Cash App's Terms of Service (Last Updated Nov 30, 2026) add 'Batch Arbitration' in batches of 100 for mass claims, change the opt-out wording, and remove the plain-English annotations.",
+  "redline": [
+   {
+    "before": "the remaining demands for arbitration comprising the Mass Proceeding shall be administered by the arbitration provider on an individual basis pursuant to the arbitration provider’s rules and this Section XXIII.20",
+    "after": "NAM shall (1) administer all such remaining demands in batches of 100 demands per batch",
+    "label": "Terms of Service · XXIII.20 Arbitration · Mass Procedures",
+    "note": "Claims left after the test cases and mediation are no longer heard one by one: 100 people share one arbitrator, one hearing and one award.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "While the Bellwether Arbitrations are adjudicated, all other demands for arbitration that are part of the Mass Proceeding shall be held in abeyance and stayed, no other cases may be ﬁled in arbitration",
+    "label": "Terms of Service · XXIII.20 · Mass Procedures",
+    "note": "New: while the 12 test cases run, nobody else in the group can file.",
+    "src": "quoted"
+   },
+   {
+    "before": "within thirty (30) days of agreeing to such updated terms",
+    "after": "within thirty (30) days after first becoming subject to this arbitration agreement",
+    "label": "Terms of Service · XXIII.20 · Opt Out",
+    "note": "The 30-day opt-out window for existing customers is now counted from when you first become subject to this agreement.",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "If you don't want to be bound by arbitration, mail Cash App's opt-out notice form to Block, Inc., Attn: Arbitration Agreement, 1955 Broadway, Suite 600, Oakland, 94612 within 30 days; you must send it yourself",
+   "Know that opting out now doesn't undo earlier arbitration agreements you accepted and didn't opt out of",
+   "Read the terms at cash.app/legal/us/en-us/tos: the gray plain-English summary boxes are gone, so the legal text is all that's left"
+  ],
+  "what": "Cash App's [Terms of Service](https://cash.app/legal/us/en-us/tos) now say \"Last Updated: November 30, 2026\" (fetched December 1, 2026; the previous version, which we covered on November 26 and 30, was dated November 25). Most of the page was reorganized, and the arbitration section has real changes.\n\nChange 1: Mass arbitration in batches. The old terms already had \"Bellwether\" test cases: if 25 or more similar claims are filed by the same or coordinated lawyers (a \"Mass Proceeding\"), 12 go first and the rest wait. Under the old terms, after the test cases and a mediation, \"the remaining demands for arbitration comprising the Mass Proceeding shall be administered by the arbitration provider on an individual basis\". The new \"Mass Procedures\" say that if the remaining demands aren't resolved within 30 days of the mediation, \"NAM shall (1) administer all such remaining demands in batches of 100 demands per batch\", \"(2) appoint one Arbitrator for each batch; and (3) provide for the resolution of each batch on a consolidated basis with one set of administrative fees due per batch, one procedural calendar, one hearing (if any) in a place to be determined by the Arbitrator, and one ﬁnal award\" (\"Batch Arbitration\"). While the test cases run, \"no other cases may be ﬁled in arbitration\". The new text also says \"The Company shall pay the mediation fee.\"\n\nChange 2: Fees and opt-out wording. \"In accordance with the NAM Rules, the party initiating the arbitration (either you or us) is responsible for paying the applicable filing fee\" becomes \"Your and the Company’s responsibility to pay any NAM fees and costs will be solely as set forth in the applicable NAM fee schedules\". Existing customers can still opt out within 30 days, but the window now runs \"within thirty (30) days after first becoming subject to this arbitration agreement\" instead of \"within thirty (30) days of agreeing to such updated terms\". New sentences add that \"Any Opt Out will be effective only if you send it yourself, on an individual basis\" and that opting out \"will have no effect on any arbitration agreements that you may currently have with us, including any previous versions of this arbitration agreement to which you agreed and did not timely opt out\".\n\nOther changes: the gray annotation boxes (\"Annotations aren’t part of the terms and have no legal effect, but they should help you follow the text\") are gone. The opening notice now says in capitals that the terms \"INCLUDE A CLASS ACTION AND JURY TRIAL WAIVER\". The federal Electronic Fund Transfer Act disclosure (the $50/$500 liability limits and 60-day error rules) moved into Section I, replacing the separate \"Transaction Information and Disputes\" section, and \"Cash App Credit Score\" is now \"Cash App Score\" with the same description. The fee table is unchanged (for example \"Send from Credit Card: 3.00%\").\n\nWhat stays the same: disputes still go to individual arbitration with NAM, small claims court is still allowed, and the opt-out is still by mail.",
+  "faq": [
+   [
+    "Can I still opt out of Cash App's arbitration agreement?",
+    "Yes. The November 30, 2026 terms keep a 30-day mail-in opt-out to Block, Inc., Attn: Arbitration Agreement, 1955 Broadway, Suite 600, Oakland, 94612. You must send it yourself, and it doesn't undo earlier agreements you didn't opt out of."
+   ],
+   [
+    "What is batch arbitration in Cash App's terms?",
+    "If 25 or more similar claims are filed by coordinated lawyers and they aren't settled after 12 test cases and a mediation, the rest are decided in batches of 100, each with one arbitrator, one hearing and one award."
+   ]
+  ],
+  "sources": [
+   [
+    "Cash App Terms of Service (Last Updated November 30, 2026, fetched Dec 1, 2026)",
+    "https://cash.app/legal/us/en-us/tos"
+   ]
+  ]
+ },
+ {
+  "service": "Emotiv",
+  "page": "privacy",
+  "headline": "Emotiv's Dec 1 privacy policy makes brain-model training a condition of Emotiv-IQ apps and drops its 'Limit the Use' control",
+  "tldr": "Emotiv's new privacy policy (effective Dec 1) says Emotiv-IQ, which some of its apps require, can't work without pooling your brain data into its AI model, and data already in the model can't be removed.",
+  "impact": 2,
+  "themes": [
+   "ai-and-your-data"
+  ],
+  "effective": "2026-12-01",
+  "deadline": "Takes effect",
+  "url": "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/",
+  "who": "People who use Emotiv EEG headsets and apps (Brainwear, Emotiv Studio, EmotivPRO), and research participants whose data is uploaded by an organization",
+  "seo_title": "Emotiv privacy policy Dec 1, 2026: Emotiv-IQ requires brain-model training",
+  "seo_desc": "Emotiv's privacy policy effective Dec 1, 2026 says Emotiv-IQ requires pooling your neural data into its Large Brain Model, drops the 'Limit the Use' control and adds a Beijing affiliate.",
+  "redline": [
+   {
+    "before": "Some EMOTIV applications allow you to opt out of data sharing. Your data sharing choices and opt-out rights shall be respected without penalty or asymmetrical choice architecture.",
+    "after": "Emotiv-IQ requires cloud storage and model training. Some apps, such as Brainwear and Emotiv Studio, require Emotiv-IQ and ask for your consent to turn it on when you first set them up",
+    "label": "Privacy Policy · Data Sharing: EMOTIV Applications",
+    "note": "Saying no now means those apps won't work.",
+    "src": "raw"
+   },
+   {
+    "before": "The “Limit the Use of My Sensitive Personal Information” control lets you restrict our use of Neural Data and other Sensitive Personal Information to the purposes necessary to provide the Services.",
+    "after": "",
+    "label": "Privacy Policy · US state privacy rights",
+    "note": "The control for limiting how Emotiv uses your brain data is no longer mentioned.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "This does not remove contributions already incorporated into a trained model, because individual contributions cannot be isolated from a model once training is complete.",
+    "label": "Privacy Policy · Account closure",
+    "note": "Closing your account deletes your recordings, not what the model already learned from them.",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "Before turning on Emotiv-IQ in Brainwear, Emotiv Studio or EmotivPRO, know that it pools your pseudonymized brain data into Emotiv's Large Brain Model; you can turn it off later, but data already used in training stays in the model",
+   "If you only want local recordings, leave Emotiv-IQ off: the policy says local storage and non-Emotiv-IQ apps stay available",
+   "For access, deletion or questions, email privacy@emotiv.com"
+  ],
+  "what": "Emotiv, which makes EEG headsets that read brain activity, posted a rewritten [privacy policy](https://id.emotivcloud.com/eoidc/privacy/privacy_policy/) with \"Effective Date: December 1, 2026\" (fetched December 1, 2026).\n\nChange 1: Emotiv-IQ requires model training. Emotiv-IQ is the feature that turns your EEG signals into cognitive metrics. The new policy says: \"Emotiv-IQ requires cloud storage and model training. Some apps, such as Brainwear and Emotiv Studio, require Emotiv-IQ and ask for your consent to turn it on when you first set them up; others, such as EmotivPRO, offer additional features with it. If you don't consent, or later turn it off, those apps and features won't work\". It explains that pooling your pseudonymized Neural Data into its Large Brain Model (LBM) \"is why Emotiv-IQ cannot be provided without it\", and that \"The LBM trained on this data also powers services that EMOTIV offers to other users and organizations, and EMOTIV may license models trained on it to other organizations. They receive the model, never your data.\" The old version said \"Some EMOTIV applications allow you to opt out of data sharing. Your data sharing choices and opt-out rights shall be respected without penalty or asymmetrical choice architecture.\" Those sentences are gone.\n\nChange 2: Deleting your account doesn't remove you from the model. New text: \"This does not remove contributions already incorporated into a trained model, because individual contributions cannot be isolated from a model once training is complete.\"\n\nChange 3: The 'Limit the Use' control is gone. The old US privacy rights section listed a right to \"Limit the use and disclosure of Sensitive Personal Information (including Neural Data)\" and said \"The “Limit the Use of My Sensitive Personal Information” control lets you restrict our use of Neural Data and other Sensitive Personal Information to the purposes necessary to provide the Services.\" The new section lists rights to know, delete, correct, \"opt out of the sale of Personal Information and of targeted advertising\", opt out of significant profiling, and non-discrimination, without the Limit control.\n\nOther changes: Emotiv's listed affiliates now include \"北京亿默拓科技有限公司 (Beijing Emotiv Technology Co., Ltd., China), and EMOTIV AI Inc. (United States)\". Organizations and researchers who upload other people's data must get each participant's consent and \"EMOTIV relies on the organization's warranty that each participant whose data it uploads has consented.\" The EU AI Act section (including the ban on using Emotiv to infer emotions of workers or students) was removed. On the plus side, the policy now says material changes \"take effect only once you accept them in the EMOTIV application\", that \"We do not collect, use or sell Personal Information to train large language models\", and that \"EMOTIV does not sell Neural Data.\"",
+  "faq": [
+   [
+    "Can I use Emotiv apps without the brain-model training?",
+    "Some. The December 1, 2026 policy says Brainwear and Emotiv Studio require Emotiv-IQ, which requires model training; apps and features that don't use Emotiv-IQ, including local storage, stay available."
+   ],
+   [
+    "Does deleting my Emotiv account remove my data from its AI model?",
+    "No. The policy says closing your account deletes your EEG and Experiment Data, but \"does not remove contributions already incorporated into a trained model\"."
+   ]
+  ],
+  "sources": [
+   [
+    "EMOTIV Privacy Policy (Effective Date: December 1, 2026, fetched Dec 1, 2026)",
+    "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+   ]
+  ]
+ },
+ {
+  "service": "YouTube TV",
+  "page": "pricing",
+  "headline": "YouTube TV's free trial jumps to 21 days on most plans, up from 2 days last week",
+  "tldr": "YouTube TV's plans page now shows a \"21-day free trial\" on every plan except Sports, up from 2 days since Nov 26. The new-user promo prices still end Dec 2.",
+  "impact": 2,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "effective": "2026-12-02",
+  "deadline": "Promo prices end",
+  "url": "https://tv.youtube.com/learn/explore-plans/",
+  "who": "People thinking of trying YouTube TV; current members aren't affected",
+  "seo_title": "YouTube TV free trial now 21 days (was 2 days on Nov 26)",
+  "seo_desc": "YouTube TV's explore-plans page now shows a 21-day free trial on every plan except Sports (Dec 1, 2026), up from 2 days since Nov 26. Prices unchanged; new-user offers end Dec 2.",
+  "redline": [
+   {
+    "before": "100+ channels 2-day free trial $82.99/mo",
+    "after": "100+ channels 21-day free trial $82.99/mo",
+    "label": "Explore plans · YouTube TV main plan",
+    "note": "The same jump appears on every plan card except Sports, which still shows 2 days.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you start a trial, set a reminder for day 20: the plan's price is charged when the 21 days end",
+   "Compare the trial with the new-user promo prices on the same page (main plan $59.99/mo, Sports + News $49.99/mo), which end December 2, 2026",
+   "The Sports plan still shows only a 2-day trial; check the card before signing up"
+  ],
+  "what": "YouTube TV's [explore-plans page](https://tv.youtube.com/learn/explore-plans/) now shows \"21-day free trial\" on its plan cards (fetched December 1, 2026). On November 26 we reported that every card had dropped to a \"2-day free trial\"; it stayed at 2 days through November 30. The Sports plan card is the exception: it still says \"2-day free trial\". That's the longest trial we've seen on this page: our November 20 capture showed 10 days on most plans and November 22 to 25 showed 5.\n\nWhat stays the same: prices and the limited-time offers for new users are unchanged. The main plan still lists $82.99/mo with a $59.99/mo promo (\"Save $46 total on your first 2 months\"), and Sports + News is $71.99/mo with a $49.99/mo promo (\"Save $132 total on your first 6 months\"). The fine print still says \"After promotional period, you will be charged the then current rate per month\" and \"Offer ends December 2, 2026.\" YouTube TV doesn't say on the page why the trial changed or how long the 21-day trial will last.",
+  "faq": [
+   [
+    "How long is the YouTube TV free trial?",
+    "As of December 1, 2026, YouTube TV's plans page shows a \"21-day free trial\" on every plan except Sports, which shows 2 days. It was 2 days on every plan from November 26 to 30."
+   ],
+   [
+    "Did YouTube TV prices change?",
+    "No. The main plan is still $82.99/mo, and the new-user promo prices on the same page end December 2, 2026."
+   ]
+  ],
+  "sources": [
+   [
+    "YouTube TV explore plans page (fetched Dec 1, 2026)",
+    "https://tv.youtube.com/learn/explore-plans/"
+   ],
+   [
+    "QuietlyChanged: YouTube TV's free trial cut to 2 days (Nov 26, 2026)",
+    "https://quietlychanged.com/changes/2026-11-26-youtube-tv-youtube-tv-s-free-trial-is-now-2-days-on-every-plan-down-from-5-and/"
+   ]
+  ]
+ }
+]
