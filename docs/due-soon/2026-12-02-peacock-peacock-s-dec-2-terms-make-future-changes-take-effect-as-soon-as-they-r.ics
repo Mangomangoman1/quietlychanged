@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Peacock · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-02-peacock-peacock-s-dec-2-terms-make-future-changes-take-effe
+ ct-as-soon-as-they-r@quietlychanged.com
+DTSTAMP:20261202T132708Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Peacock: Updated
+DESCRIPTION:Peacock rewrote its Terms of Service (Updated Dec 2). Future c
+ hanges now apply as soon as they're posted\, not 30 days later\, and the 
+ terms add paid Extra Members and AI chatbot rules.\n\nhttps://quietlychan
+ ged.com/changes/2026-12-02-peacock-peacock-s-dec-2-terms-make-future-chan
+ ges-take-effect-as-soon-as-they-r/
+URL:https://quietlychanged.com/changes/2026-12-02-peacock-peacock-s-dec-2-
+ terms-make-future-changes-take-effect-as-soon-as-they-r/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Peacock — Updated
+END:VALARM
+END:VEVENT
+END:VCALENDAR

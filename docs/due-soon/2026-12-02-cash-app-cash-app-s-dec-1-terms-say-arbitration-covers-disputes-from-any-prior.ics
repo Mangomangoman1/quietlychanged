@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cash App · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-02-cash-app-cash-app-s-dec-1-terms-say-arbitration-covers-disp
+ utes-from-any-prior@quietlychanged.com
+DTSTAMP:20261202T132708Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Cash App: Last updated
+DESCRIPTION:A day after its Nov 30 rewrite\, Cash App updated its terms ag
+ ain (Dec 1): arbitration now explicitly reaches conduct before this or an
+ y prior version\, except claims already filed.\n\nhttps://quietlychanged.
+ com/changes/2026-12-02-cash-app-cash-app-s-dec-1-terms-say-arbitration-co
+ vers-disputes-from-any-prior/
+URL:https://quietlychanged.com/changes/2026-12-02-cash-app-cash-app-s-dec-
+ 1-terms-say-arbitration-covers-disputes-from-any-prior/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Cash App — Last updated
+END:VALARM
+END:VEVENT
+END:VCALENDAR

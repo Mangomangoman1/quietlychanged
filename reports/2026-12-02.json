@@ -1,0 +1,1037 @@
+{
+ "date": "2026-12-02",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  ],
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ]
+ ],
+ "failed": [
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en",
+   "HTTP 429"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Spotify",
+   "page": "pricing",
+   "url": "https://www.spotify.com/us/premium/",
+   "diff": "@@ -6,2 +6,5 @@\n videos\n+Cancel anytime\n+Try 3 months of Premium Individual for $0\n+$12.99 / month after\n Try 3 months for $0",
+   "added": 3,
+   "removed": 0
+  },
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -33,6 +33,5 @@\n Finale\n+Finale\n New\n-New\n-New\n-New\n+Finale\n New\n@@ -42,4 +41,5 @@\n Action and Adventure, Fantasy\n+Drama, Coming of Age, Mystery, Comedy, Teen\n+Dance, Reality, Game Shows\n Drama, Super Heroes, Science Fiction\n-Dance, Reality, Game Shows\n Animation\n@@ -47,6 +47,5 @@\n Reality\n+Comedy, Fantasy\n Action and Adventure, Comedy, Animation, Family\n Drama, Romance, Fantasy\n-Comedy, Fantasy\n-Drama, Coming of Age, Comedy, Horror, Fantasy\n Top 10 Movies in the US today\n@@ -56,8 +55,8 @@\n Comedy\n-Romantic Comedy, Comedy, Romance\n Animation\n-Action and Adventure, Animation, Fantasy\n Animation\n Comedy, Fantasy\n+Romantic Comedy, Comedy, Romance\n Animation, Musicals\n+Anthology, Comedy, Animation\n Comedy, Fantasy",
+   "added": 7,
+   "removed": 8
+  },
+  {
+   "service": "Dropbox",
+   "page": "pricing",
+   "url": "https://www.dropbox.com/plans",
+   "diff": "@@ -5,10 +5,9 @@\n Billed yearly\n+Plus\n+Standard\n+Recommended\n For personal use\n For teams and professionals\n-New AI features\n-For teams and professionals\n-For teams and professionals\n-New AI features\n-Plus\n-Standard\n+For teams and professionals\n+For teams and professionals\n $9.99 / month\n@@ -19,18 +18,54 @@\n of storage\n-Stay connected across all devices\n-30 days\n-to restore deleted files\n-Transfer files up to\n-50 GB\n-Integrate with leading AI tools\n+Access from anywhere\n+Work with your files in AI tools\n+Sync files across unlimited devices\n+30 days to restore deleted files\n+Flexible sharing\n+Transfer files up to 50 GB\n Edit PDFs and get signatures\n View all features\n+Standard\n+Recommended\n+Standard\n+Recommended\n+For teams and professionals\n+For teams and professionals\n+For teams and professionals\n+For teams and professionals\n+$15 / user / month\n+$15 / user / month\n+Try for free\n+or buy now\n+For 1 person or more\n+Starts at\n+3 TB\n+for the team\n+AI in Dropbox\n+Organize and rename files in bulk\n+Transform existing content into new work\n+Approve AI actions and undo changes\n+Get answers grounded in your files\n+250 AI credits per person, per month\n+Access from anywhere\n+Work with your files in AI tools\n+Sync files across unlimited devices\n+180 days to restore deleted files\n+Flexible sharing\n+Password protect files\n+Transfer files up to 100 GB\n+Edit PDFs and get signatures\n+Brand your files to share\n+Teamwork and advanced security\n+Get team folders for organization\n+Manage team sharing\n+Create groups and roles\n+Admin control\n+View all features\n+Advanced\n+Standard\n+Recommended\n For companies\n For teams and professionals\n-New AI features\n-For teams and professionals\n-For teams and professionals\n-New AI features\n-Advanced\n-Standard\n+For teams and professionals\n+For teams and professionals\n $24 / user / month\n@@ -43,11 +78,18 @@\n for the team\n-Stay connected across all devices\n-1 year\n-to restore deleted files\n-Transfer files up to\n-100 GB\n-Integrate with leading AI tools\n+AI in Dropbox\n+Organize and rename files in bulk\n+Transform existing content into new work\n+Approve AI actions and undo changes\n+Get answers grounded in your files\n+250 AI credits per person, per month\n+Access from anywhere\n+Work with your files in AI tools\n+Sync files across unlimited devices\n+1 year to restore deleted files\n+Flexible sharing\n+Password protect files\n+Transfer files up to 100 GB\n Edit PDFs and get signatures\n Brand your files to share\n-Password protect files\n+Teamwork and advanced security\n Get team folders for organization\n@@ -82,2 +124,3 @@\n Plus\n+Best Value\n Standard",
+   "added": 68,
+   "removed": 25
+  },
+  {
+   "service": "Notion",
+   "page": "pricing",
+   "url": "https://www.notion.com/pricing",
+   "diff": "@@ -58,3 +58,3 @@\n Automate your meeting notes and follow-ups, no bot needed\n-AI Meeting Notes\n+Notion Notetaker\n Search across connected apps like Slack, Github & more\n@@ -183,3 +183,3 @@\n Automatically transcribes your meetings, along with a helpful summary.\n-Meeting notes\n+Notetaker\n Reusable instructions for agents, shared with your teams.\n@@ -295,3 +295,3 @@\n Admins can auto-delete AI meeting transcripts on a customizable schedule to meet your data retention policies.\n-AI Meeting Notes transcript deletion\n+Notetaker transcript deletion\n Support\n@@ -327,2 +327,8 @@\n When you reach the limit, you can still read, edit, and organize existing content blocks as usual, but you won\u2019t be able to add new content blocks.\n+How do AI credits work?\n+Every Business and Enterprise seat comes with two types of monthly credits for each seat:\n+Standard credits cover work where Notion picks the model with \u201cAuto\u201d: Notion Agent, Database Autofill, and AI features like writing and translation\n+Select credits cover work where you pick the model, and Custom Agents you own\n+Admins can buy Notion credits for the workspace and can be used for shared Custom Agents, Workers, high credit consumption models, and anything beyond the included credits.\n+Learn more\u2192\n Do you offer student discounts?",
+   "added": 9,
+   "removed": 3
+  },
+  {
+   "service": "TikTok",
+   "page": "terms",
+   "url": "https://www.tiktok.com/legal/page/us/terms-of-service/en",
+   "diff": "@@ -271 +271,3 @@\n here\n+{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}\n+{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}",
+   "added": 2,
+   "removed": 0
+  },
+  {
+   "service": "TikTok",
+   "page": "privacy",
+   "url": "https://www.tiktok.com/legal/page/us/privacy-policy/en",
+   "diff": "@@ -206 +206,3 @@\n Mailing Address: TikTok USDS Joint Venture LLC, Attn: Privacy Policy Inquiry, 5800 Bristol Parkway, Suite 300, Culver City, CA 90230\n+{\"slardarClient\":\"slardarClient\",\"bid\":\"tiktok_article_legal\",\"env\":\"production\",\"disableInit\":true,\"plugins\":{\"fmp\":{\"renderType\":\"SSR\"},\"tti\":true,\"performance\":{\"fp\":true,\"fcp\":true,\"fid\":true,\"mpfid\":true,\"lcp\":true,\"cls\":true,\"longtask\":true},\"jsError\":{\"onerror\":true,\"onunhandledrejection\":true}},\"sdkUrl\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/browser.oci.js\",\"domain\":\"https://mon16-normal-useast5.tiktokv.us\",\"pluginPathPrefix\":\"https://lf16-cdn-tos.tiktokcdn-us.com/obj/static-tx/slardar/fe/sdk-web/plugins\",\"pid\":\"legal\"}\n+{\"state\":{},\"config\":{\"url\":\"https://www.tiktok.com/api/legal-pages\"}}",
+   "added": 2,
+   "removed": 0
+  },
+  {
+   "service": "Peacock",
+   "page": "terms",
+   "url": "https://www.peacocktv.com/terms",
+   "diff": "@@ -1,6 +1,13 @@\n Peacock Terms of Service\n-Welcome to Peacock! Here, you'll find answers to your burning legal questions about our service. We know you can't wait to get started, so without further ado, take it away, legal peacocks!\n+Welcome to Peacock!\n+Here, you'll find answers to\n+your burning legal questions about\n+our service. We know you\n+can't wait to get started, so without further ado,\n+take it away, legal peacocks!\n The \u201c\n Peacock Service\n-\u201d means the personalized streaming service provided to you by Peacock TV LLC and its affiliated companies (including successors and assigns, \u201c\n+means the personalized streaming\n+service provided to you by Peacock TV LLC and its affiliated companies (including successors and\n+assigns, \u201c\n Peacock\n@@ -8,5 +15,21 @@\n our\n-\u201d), including (i) all Peacock websites, applications, software, user interfaces, features, functionalities, recommendations and reviews, and (ii) all material, including images, videos, text, and audio associated with our service (\u201c\n+including (i) all Peacock websites, applications,\n+software, user interfaces, features, functionalities, recommendations, and reviews, and (ii)\n+all material, including\n+images, videos, text, and audio\n+associated with our service\n Content\n-These Terms of Service set out the agreement between you and Peacock regarding how you can use the Peacock Service and what responsibilities you and Peacock have to each other. These Terms of Service contain important information regarding your legal rights.\n+These Terms of Service (\u201c\n+Terms\n+\u201d) set out the agreement\n+between you and Peacock regarding how you can use the Peacock Service and what responsibilities you and\n+Peacock have to each other.\n+They contain important\n+information regarding your legal\n+rights. References to \u201cyou\u201d and\n+\u201cyour\u201d in them include the person who created the Peacock account (\u201c\n+Account\n+Holder\n+\u201d) and any other person\n+who uses the Peacock Service through it.\n For detailed information on how to cancel your subscription, see\n@@ -16,85 +39,321 @@\n below.\n-BY USING THE PEACOCK SERVICE, YOU ACCEPT AND AGREE TO BE BOUND AND ABIDE BY THESE TERMS OF SERVICE AND OUR\n+BY USING THE PEACOCK SERVICE, YOU ACCEPT AND AGREE TO BE BOUND AND ABIDE BY THESE TERMS AND OUR\n PRIVACY POLICY,\n which describes our privacy practices in detail and is incorporated herein by reference. Please read them carefully.\n-1. Eligibility, Acceptance of Terms, and Registration\n+1. Eligibility, Acceptance of Terms, Registration, and Personalization\n 1.1.\n-Eligibility.\n-The Peacock Service is for individuals who are 18 years of age or older and reside in the United States (including its territories and possessions). Companies, commercial establishments and other organizations are not eligible to register for a Peacock account or use the Peacock Service. You may not access or use the Peacock Service if you are outside of the United States (including its territories and possessions) or are barred from receiving the Peacock Service under these Terms of Service or applicable law. By accessing or using the Peacock Service, you represent and warrant that (i) you are not located in a country that is subject to a U.S. government embargo, and (ii) your access to and use of the Peacock Service will comply with the United States export control and economic sanctions requirements.\n+Eligibility\n+. You must be\n+18 years of age or older and reside within\n+the United States (including\n+its territories and possessions) to\n+create a Peacock account and subscribe to the\n+Peacock Service or to become an Extra Member (defined in Section 1.3.3\n+below). If you are younger than 18 years old, you may use\n+the Peacock Service only\n+under the supervision of a parent or legal guardian. Companies, commercial establishments, and other organizations are not eligible to register for a Peacock account or use the Peacock\n+Service. You may not access or use the Peacock Service if you are outside of the United States (including its territories\n+and possessions) or are barred from receiving\n+the Peacock Service under these Terms\n+or applicable law. By accessing or using the Peacock Service, you represent and\n+warrant that (i) you are not located in a country that is subject to a U.S.\n+government embargo, and (ii) your access to and use of the Peacock Service will\n+comply with the United States export control and economic sanctions\n+requirements.\n 1.2.\n-Acceptance of the Terms of Service.\n-You may access the Peacock Service in accordance with these Terms of Service. You represent that you have read, understand, and agree to be bound by these Terms of Service in connection with your access to and/or use of the Peacock Service. If you do not agree to these Terms of Service, you may not access or use the Peacock Service. Each time you use the Peacock Service, you will be deemed to have agreed to these Terms of Service.\n+Acceptance\n+of the Terms of Service\n+. You represent\n+and warrant that you have read, understand, and agree to be bound by these Terms\n+in connection with your access to and use of the Peacock Service. If you do not\n+agree to them, you may not access or use the Peacock Service. Each time you use\n+the Peacock Service, you will be deemed to have agreed to these Terms.\n+1.2.1.\n+Supplemental Terms\n+. Supplemental\n+terms and conditions may apply to your subscription or your use of certain\n+aspects or features of the Peacock Service (\u201c\n+Supplemental Terms\n+\u201d), which\n+we will provide to you or post on Peacock\u2019s website. For example, any new\n+Service Tiers (defined in Section 2.1 below), Free Trials or Promotions\n+(defined in Section 2.4 below), games, contests, or sweepstakes offered in\n+connection with the Peacock Service may be subject to Supplemental Terms. For\n+clarity, the\n+Help Center\n+is deemed a set of Supplemental Terms. Any\n+Supplemental Terms are in addition to and form part of these Terms, and to the\n+extent there is a conflict between the Supplemental Terms and these Terms, the\n+Supplemental Terms will prevail with respect to such conflict (except that\n+these Terms will control in the event of a conflict with the\n+Help Center\n+). If you do not agree to the applicable\n+Supplemental Terms, you may not use the features of the Peacock Service to\n+which they apply.\n+1.2.2.\n+Modifications to the Terms of Service\n+YOUR\n+ACCESS TO OR USE OF THE PEACOCK\n+SERVICE IS GOVERNED BY THE THEN-CURRENT TERMS\n+. We reserve\n+the right to modify these Terms and will communicate material changes to them\n+by sending an email to the address associated with your Peacock account or by\n+posting the modified Terms on Peacock\u2019s website. The modified Terms will become\n+effective and govern your use of the Peacock Service when they are posted to\n+Peacock\u2019s website. Your continued access or use of the Peacock Service after we\n+post changes to these Terms will be deemed acceptance of them, as modified. We\n+encourage you to check Peacock\u2019s website regularly for any such changes.\n 1.3.\n+Account Registration\n+. You\n+may be asked to provide registration information to access the Peacock Service.\n+You are responsible for providing correct, current, and complete information and\n+for maintaining the accuracy of such information. You agree that we may take\n+steps to verify the information you provide. Any usernames, passwords, passcodes\n+or other authentication credentials you use to access the Peacock Service (\u201c\n+Login Credentials\n+\u201d) are for your personal use only, and you may not share your Login\n+Credentials or Peacock account with third parties other than as expressly permitted\n+by these Terms. You are solely responsible for maintaining the security of your\n+Login Credentials and agree to immediately notify us of any unauthorized use of\n+your Login Credentials and/or other security breaches related to your Peacock\n+account.\n+1.3.1.\n+Authorized\n+Users.\n+If you are the Account Holder, you will have the option\n+to create authorized user profiles on your Peacock account for kids, teens, and\n+other adults who live with you (\u201c\n+Authorized\n+Users\n+\u201d). We reserve the right to change the number of Authorized\n+Users allowed to use your Peacock account from time to time. By allowing\n+Authorized Users to access your Peacock account, (i) you are agreeing to these Terms\n+on their behalf and represent and warrant that you have the power and authority\n+to do so, (ii) you are responsible for their activity occurring through your\n+Peacock account, and (iii) you are bound by any changes that they may make to\n+the account, including charges to the payment method on file and changes to\n+Service Tiers or settings. Viewing activity, Parental Controls (defined in\n+Section 4.3.2 below), and changes to account settings may be accessible to the\n+Account Holder and to each of the other Authorized Users. If you are the\n+Account Holder, it is your responsibility to inform each Authorized User of\n+these features and these Terms.\n+1.3.2.\n+Account Sharing Outside Your Household\n+. The Peacock Service is for your personal, non-commercial\n+use only. You agree not to use the Peacock Service for public or commercial\n+performances of any kind. Unless otherwise permitted by your Service Tier, you may\n+not share your subscription outside of your Household. \u201c\n+Household\n+\u201d means the\n+collection of devices associated with the Account Holder\u2019s primary personal\n+residence that are used by the Account Holder and Authorized Users who live\n+there. Additional usage rules may apply to certain Service Tiers. For more\n+details on our account sharing policy, please visit our\n+Help Center.\n+We may, in our sole discretion, analyze the\n+use of your account to determine compliance with these provisions, and if we determine\n+that you have violated these Terms we may limit, suspend or terminate access to\n+the Peacock Service or take any other steps permitted by these Terms, including\n+those set forth in Section 5.3 below.\n+1.3.3.\n+Extra Member Accounts.\n+If you are the Account Holder, some Service Tiers\n+let you add someone outside your Household who can access the Peacock Service under\n+your subscription, subject to these Terms (\u201c\n+Extra Member\n+\u201d). An Extra Member\n+will be deemed to be an Authorized User for purposes of these Terms.\n+Eligibility for an Extra Member account is determined by us in our sole discretion.\n+The subscription fees related to the Extra Member Add-On (as defined in Section\n+2.1 below) will be charged on a recurring basis to the Account Holder\u2019s payment\n+method as described in more detail in Section 2.2 below. An Extra Member can remove\n+themselves from your account at any time and they will lose access to the Peacock\n+Service immediately. However, you will continue to be charged each month unless\n+you remove the Extra Member Add-On from your subscription as described in more\n+detail in Section 2.6.1 below. As the Account Holder, you can change your Extra\n+Member beneficiary at any time and invite someone new to become the Extra Member,\n+in which case your then-current Extra Member loses access to the Peacock\n+Service immediately. For details on Extra Members, please visit our\n+Help Center\n+1.4.\n+Personalization and Advertising\n+Features\n+. The personalized\n+recommendations offered as part of the Peacock Service and targeted advertising\n+included in certain Service Tiers enable us to provide you with Content\n+(including recommending relevant Content) and features that may otherwise be\n+unavailable to you or difficult to find and are integral to the Peacock\n+Service. The Peacock Service also analyzes your data to improve the services\n+offered, and such continuous improvement is an integral part of the Peacock\n+Service. By using the Peacock Service, you are requesting and directing us to\n+provide you with a personalized (and, if applicable, ad-supported) Peacock\n+Service that processes data as described in our Privacy Policy, subject to any",
+   "added": 1149,
+   "removed": 193
+  },
+  {
+   "service": "Shopify",
+   "page": "pricing",
+   "url": "https://www.shopify.com/pricing",
+   "diff": "@@ -14,4 +14,4 @@\n Card rates from 2.9% + 30\u00a2 USD\n-Built-in AI assistant\n-Millions of tokens\n+Built-in commerce AI\n+Generous AI usage\n Plenty for store design, marketing, reports, automations, and more.\n@@ -533,3 +533,3 @@\n 2.52% earnings rate\n-3.54% earnings rate\n+3.55% earnings rate\n Flexible growth funding through Shopify Capital\u00b2\n@@ -608,3 +608,3 @@\n Reward Terms\n-. Stores on Shopify Plus are rewarded with 3.54%, and all other plans receive 2.52%.\n+. Stores on Shopify Plus are rewarded with 3.55%, and all other plans receive 2.52%.\n \"Cashback\" refers to rewards earned as a percentage discount on eligible purchases. Earn 3% cashback as a statement credit on up to US$250,000 of annual eligible purchases in your monthly top spend category\u2014either marketing, fulfillment, or wholesale, and 1% cashback thereafter. Earn 1% cashback on the other two spend categories. Restrictions apply. See",
+   "added": 4,
+   "removed": 4
+  },
+  {
+   "service": "Cash App",
+   "page": "terms",
+   "url": "https://cash.app/legal/us/en-us/tos",
+   "diff": "@@ -51,3 +51,3 @@\n XXII.\n-Generative AI Terms of Use\n+AI Terms of Use\n XXIII.\n@@ -103,3 +103,3 @@\n i. Account access\n-. You may use your Cash App Account for the following types of transfers.You may need to enroll in a speci\ufb01c service to use these features, and certain features are subject to eligibility requirements:\n+. You may use your Cash App Account for the following types of transfers. You may need to enroll in a speci\ufb01c service to use these features, and certain features are subject to eligibility requirements:\n A. Generally\n@@ -286,3 +286,3 @@\n If you have a complaint about a prepaid account, call the consumer financial protection bureau at 1-855-411-2372 or cfpb.gov/complaint.\n-Details about your Cash App Card\n+Details about your Cash App Account\n Monthly Fee\n@@ -839,3 +839,3 @@\n 5. Sponsored Accounts\n-Use of a Cash App Tag in connection with a Sponsored Account is subject to Section III.6 (Sponsored Accounts) and Section VIII.a.5 (Sponsored Accounts) of these Cash App Terms.\n+Use of a Cash App Tag in connection with a Sponsored Account is subject to Section III.6 (Sponsored Accounts) and Section VIII.a.4 (Sponsored Accounts) of these Cash App Terms.\n 6. \u201cLock Tag\u201d Feature\n@@ -1186,3 +1186,3 @@\n Cash App may make funds available before the Electronic Check can be collected from the paying bank. If the paying bank returns the check as unpaid, then we may reverse the amount credited to your balance. If the check is used for duplicate payments and the payee bank recovers any overpayment, we may deduct that amount from your balance. If the reversal or deduction causes your balance to go negative, you must repay it immediately. We may recover funds as described in the Additional Cash App Terms of Service - Recovery of Funds\n-d. Third Party Rights\n+. Third Party Rights\n Mitek Systems, Inc. enables the image capture services for the Mobile Check Capture functionality.\n@@ -1402,3 +1402,3 @@\n 21 (Governing Law),\n-XXIII.21\n+XXIII.22\n (Assignment), and\n@@ -1443,3 +1443,5 @@\n Section XXIII.20\n-, \u201cDisputes\u201d are defined as any claim, controversy, or dispute between you and the Company, its processors, suppliers or licensors (or their respective affiliates, agents, directors or employees), whether arising before or during the effective period of these Terms, and including any claim, controversy, or dispute based on any conduct of you or the Company that occurred before the effective date of these Terms, including any claims relating in any way to these Terms or the Services, or any other aspect of our relationship.\n+, \u201cDisputes\u201d are defined as any claim, controversy, or dispute between you and the Company, its processors, suppliers or licensors (or their respective affiliates, agents, directors or employees), whether arising before or during the effective period of these Terms, and including any claim, controversy, or dispute based on any conduct of you or the Company that occurred before the effective date of these Terms,\n+so long as the dispute was not filed in arbitration or, in limited circumstances, in court, prior to the Effective Date of these Terms,\n+including any claims relating in any way to these Terms or the Services, or any other aspect of our relationship.\n 20. Binding Arbitration\n@@ -1450,2 +1452,3 @@\n is found unenforceable, including the Mass Procedures described below, the unenforceable term will be severed, and the remaining terms will be enforced (but in no case will there be a class action, class arbitration, or representative action arbitration).\n+You acknowledge and agree that this arbitration agreement applies to all Disputes, including Disputes arising from conduct that occurred prior to the effective date of this or any prior version of these Cash App Terms.\n Pre-Filing Requirement to Attempt to Resolve Disputes.\n@@ -1476,3 +1479,4 @@\n Opt Out.\n-You have the right to opt out of this arbitration agreement by sending a written notice of your decision to opt out (the \u201cOpt Out\u201d) within thirty (30) days after you first create a Cash App Account, or for existing customers who agree to this as a terms update, within thirty (30) days after first becoming subject to this arbitration agreement. The Opt Out must be mailed to Block, Inc., Attn: Arbitration Agreement, 1955 Broadway, Suite 600, Oakland, 94612 (please note that any correspondence not related to opting out sent to this address will not receive a reply). For your convenience, we are providing an\n+You have the right to opt out of this arbitration agreement by sending a written notice of your decision to opt out (the \u201cOpt Out\u201d) within thirty (30) days after you first create a Cash App Account, or for existing customers who agree to an amended version of the arbitration agreement as a terms update, within thirty (30) days after first becoming subject to this arbitration agreement\n+. The Opt Out must be mailed to Block, Inc., Attn: Arbitration Agreement, 1955 Broadway, Suite 600, Oakland, 94612 (please note that any correspondence not related to opting out sent to this address will not receive a reply). For your convenience, we are providing an\n opt out notice form\n@@ -1483,3 +1487,5 @@\n General\n-. You and the Company agree that any and all Disputes, except those that are resolved informally or brought in a small claims court, will be individually arbitrated by a neutral arbitrator who has the power to award the same individual damages and individual relief that a court can. YOU AND THE COMPANY MAY BRING CLAIMS AGAINST THE OTHER ONLY ON AN INDIVIDUAL BASIS; CLASS ARBITRATIONS, CLASS ACTIONS, AND REPRESENTATIVE ACTIONS ARE NOT PERMITTED. YOU WAIVE ANY RIGHT TO HAVE YOUR CASE DECIDED BY A JURY AND YOU WAIVE ANY RIGHT TO PARTICIPATE IN A CLASS ACTION AGAINST THE COMPANY. Nothing in this agreement prevents you or the Company from settling Disputes on a class, representative, or consolidated basis. If any term of this arbitration agreement in Section XXIII.20 is found unenforceable, including the Mass Procedures described below, the unenforceable term will be severed, and the remaining terms will be enforced (but in no case will there be a class action, consolidated action, mass action or representative action arbitration).\n+. You and the Company agree that any and all Disputes, except those that are resolved informally or brought in a small claims court, will be individually arbitrated by a neutral arbitrator who has the power to award the same individual damages and individual relief that a court can. YOU AND THE COMPANY MAY BRING CLAIMS AGAINST THE OTHER ONLY ON AN INDIVIDUAL BASIS; CLASS ARBITRATIONS, CLASS ACTIONS, AND REPRESENTATIVE ACTIONS ARE NOT PERMITTED. YOU WAIVE ANY RIGHT TO HAVE YOUR CASE DECIDED BY A JURY AND YOU WAIVE ANY RIGHT TO PARTICIPATE IN A CLASS ACTION AGAINST THE COMPANY. Nothing in this agreement prevents you or the Company from settling Disputes on a class, representative, or consolidated basis. If any term of this arbitration agreement in Section XXIII.20 is found unenforceable, including the Mass Procedures described below, the unenforceable term will be severed, and the remaining terms will be enforced (\n+but in no case will there be a class action, class arbitration, or representative action arbitration\n+You acknowledge and agree that this arbitration agreement applies to all Disputes, including Disputes arising from conduct that occurred prior to the effective date of this or any prior version of these Cash App Terms.\n Pre-Filing Requirement to Attempt to Resolve Disputes.\n@@ -1497,4 +1503,4 @@\n The Federal Arbitration Act, 9 U.S.C. \u00a7\u00a7 1-16, including its procedural provisions, fully applies. So long as it is consistent with the NAM Rules, the arbitration shall occur through the submission of documents to one Arbitrator. To the extent the Arbitrator determines that a hearing is required, the arbitration shall be conducted remotely by telephone or video conference. To the extent that the Arbitrator determines that an in-person hearing is required, the arbitration hearing will take place as close to your hometown as practicable. You and the Company will have the right to file early or summary dispositive motions. The Arbitrator\u2019s award will be binding on the parties and may be entered as a judgment in any court of competent jurisdiction. The Company values your privacy, particularly with respect to your financial transactions and data. Each of the parties shall maintain the confidential nature of the arbitration and shall not (without the prior written consent of the other party) disclose to any third party the fact, existence, content, award, or other result of the arbitration, except as may be necessary to enforce, enter, or challenge such award in a court of competent jurisdiction or as otherwise required by applicable law. While an Arbitrator may award declaratory or injunctive relief, the Arbitrator may do so only with respect to the individual party seeking relief and only to the extent necessary to provide relief warranted by the individual party\u2019s claim. The Arbitrator\u2019s decision and judgment thereon will not have a precedential or collateral estoppel effect with respect to disputes involving other parties.\n-Bellwether Arbitration Procedures.\n-To increase the efficiency of administration and resolution or arbitrations, you and the Company agree that in the event that there are twenty-five (25) or more individual arbitration demands of a substantially similar nature filed against the Company by or with the assistance of the same or coordinated counsel or entities (\u201cMass Proceeding\u201d), the parties shall select twelve (12) individual arbitration demands (six (6) per side) for which arbitration will initially proceed (\u201cBellwether Arbitrations\u201d). The NAM Supplemental Rules for Mass Arbitration Filings shall apply to Mass Proceedings. While the Bellwether Arbitrations are adjudicated, all other demands for arbitration that are part of the Mass Proceeding shall be held in abeyance and stayed, no other cases may be filed in arbitration, and NAM shall not accept or demand payment of any administration or arbitrator fees in connection with such stayed demands (other than any initial filing fees, and/or Procedural Arbitrator fees, if applicable, already paid or incurred). Any applicable statute of limitations shall be tolled as to non-Bellwether Arbitrations demands when such non-Bellwether Arbitrations are held in abeyance. The tolling period will begin when the claimant first provided the Notice of its intent to initiate an informal resolution conference as described above. Throughout this first stage, the Arbitrators for the Bellwether Arbitrations are encouraged to resolve the cases within 120 days of appointment or as swiftly as possible thereafter, consistent with fairness to the parties.\n+Mass Procedures\n+To increase the efficiency of administration and resolution of arbitrations, you and the Company agree that in the event that there are twenty-five (25) or more individual arbitration demands of a substantially similar nature filed against the Company by or with the assistance of the same or coordinated counsel or entities (\u201cMass Proceeding\u201d), the parties shall select twelve (12) individual arbitration demands (six (6) per side) for which arbitration will initially proceed (\u201cBellwether Arbitrations\u201d). The NAM Supplemental Rules for Mass Arbitration Filings shall apply to Mass Proceedings. While the Bellwether Arbitrations are adjudicated, all other demands for arbitration that are part of the Mass Proceeding shall be held in abeyance and stayed, no other cases may be filed in arbitration, and NAM shall not accept or demand payment of any administration or arbitrator fees in connection with such stayed demands (other than any initial filing fees, and/or Procedural Arbitrator fees, if applicable, already paid or incurred). Any applicable statute of limitations shall be tolled as to non-Bellwether Arbitrations demands when such non-Bellwether Arbitrations are held in abeyance. The tolling period will begin when the claimant first provided the Notice of its intent to initiate an informal resolution conference as described above. Throughout this first stage, the Arbitrators for the Bellwether Arbitrations are encouraged to resolve the cases within 120 days of appointment or as swiftly as possible thereafter, consistent with fairness to the parties.\n Following resolution of the Bellwether Arbitrations, all parties agree to engage in a single global mediation of all remaining demands comprising the Mass Proceeding (the \u201cBellwether Mediation\u201d). The Company shall pay the mediation fee. If the parties are unable to resolve the remaining demands comprising the Mass Proceeding within thirty (30) calendar days following the Bellwether Mediation, NAM shall (1) administer all such remaining demands in batches of 100 demands per batch (or, if between twenty-five (25) and ninety-nine (99) individual demands remain, a single batch of all those demands, and, to the extent there are fewer than 100 demands remaining after the batching described above, a final batch consisting of the remaining demands); (2) appoint one Arbitrator for each batch; and (3) provide for the resolution of each batch on a consolidated basis with one set of administrative fees due per batch, one procedural calendar, one hearing (if any) in a place to be determined by the Arbitrator, and one final award, which will provide for any and all relief to which the Arbitrator determines each individual party is entitled (\u201cBatch Arbitration\u201d). NAM shall administer all batches concurrently, to the extent possible.\n@@ -1507,3 +1513,4 @@\n Opt Out\n-. You have the right to opt out of this arbitration agreement by sending a written notice of your decision to opt out (the \u201cOpt Out\u201d) within thirty (30) days after you first create a Cash App Account, or for existing customers who agree to this as a terms update, within thirty (30) days after first becoming subject to this arbitration agreement. The Opt Out must be mailed to Block, Inc., Attn: Arbitration Agreement, 1955 Broadway, Suite 600, Oakland, 94612 (please note that any correspondence not related to opting out sent to this address will not receive a reply). For your convenience, we are providing an\n+You have the right to opt out of this arbitration agreement by sending a written notice of your decision to opt out (the \u201cOpt Out\u201d) within thirty (30) days after you first create a Cash App Account, or for existing customers who agree to an amended version of the arbitration agreement as a terms update, within thirty (30) days after first becoming subject to this arbitration agreement\n+. The Opt Out must be mailed to Block, Inc., Attn: Arbitration Agreement, 1955 Broadway, Suite 600, Oakland, 94612 (please note that any correspondence not related to opting out sent to this address will not receive a reply). For your convenience, we are providing an\n opt out notice form",
+   "added": 19,
+   "removed": 12
+  },
+  {
+   "service": "Audible",
+   "page": "pricing",
+   "url": "https://www.audible.com/ep/memberbenefits",
+   "diff": "@@ -30,24 +30,2 @@\n Switch plans or cancel anytime.\n-Compare plans\n-Monthly\n-Annual\n-Try for $0.00\n-Auto-renews at $8.99/mo after 30 days. Cancel anytime. Unused monthly audiobook selections don't roll over.\n-Standard\n-Listen while subscribed\n-$8.99/mo after 30 days\n-Try for $0.00\n-Auto-renews at $14.95/mo after 30 days. Cancel anytime.\n-Premium\n-Keep your audiobooks\n-$14.95/mo after 30 days\n-Sign up for Premium Annual\n-Auto-renews at $149.50/yr. Cancel anytime.\n-12 audiobooks\n-$149.50 a year\n-Sign up for Premium Annual\n-Auto-renews at $229.50/yr. Cancel anytime.\n-24 audiobooks\n-$229.50 a year\n-Compare plans\n CASUAL LISTENER\n@@ -74,2 +52,22 @@\n Premium members get access to member-only discounts on extra audiobook purchases and sales.\n+Monthly\n+Annual\n+Try for $0.00\n+Auto-renews at $8.99/mo after 30 days. Cancel anytime. Unused monthly audiobook selections don't roll over.\n+Standard\n+Listen while subscribed\n+$8.99/mo after 30 days\n+Try for $0.00\n+Auto-renews at $14.95/mo after 30 days. Cancel anytime.\n+Premium\n+Keep your audiobooks\n+$14.95/mo after 30 days\n+Sign up for Premium Annual\n+Auto-renews at $149.50/yr. Cancel anytime.\n+12 audiobooks\n+$149.50 a year\n+Sign up for Premium Annual\n+Auto-renews at $229.50/yr. Cancel anytime.\n+24 audiobooks\n+$229.50 a year\n LIMITED TIME OFFER | $99 for a year of Premium",
+   "added": 20,
+   "removed": 22
+  },
+  {
+   "service": "Figma",
+   "page": "pricing",
+   "url": "https://www.figma.com/pricing/",
+   "diff": "@@ -179,2 +179,3 @@\n Designate admin-recommended libraries at the workspace or organization level.\n+Quickly find and fix inconsistencies with your design system with one click.\n Enable libraries by default for all files in the workspace.",
+   "added": 1,
+   "removed": 0
+  },
+  {
+   "service": "Mailchimp",
+   "page": "pricing",
+   "url": "https://mailchimp.com/pricing/marketing/",
+   "diff": "@@ -64,3 +64,2 @@\n Then, starts at\n-$20\n /month\u2020\n@@ -96,3 +95,3 @@\n Phone & Priority Support\n-Custom-Coded and Pre-built Email Templates\n+Popup Forms\n Multivariate and A/B Testing",
+   "added": 1,
+   "removed": 2
+  },
+  {
+   "service": "Paramount+",
+   "page": "pricing",
+   "url": "https://www.paramountplus.com/",
+   "diff": "@@ -4,3 +4,3 @@\n Save\n-on monthly plans!\u1429\n+with an annual plan!\u1429\n Plans\n@@ -25,3 +25,3 @@\n Stream CBS live, with more sports and events\n-\u1429Eligible customers only.\n+\u1429With an annual plan charged at its regular annual price compared to paying 12 months of the regular monthly plan price.\n Plans include promotions about Paramount+, trailers & sponsorship (or similar). Live TV has ads.\n@@ -41,6 +41,6 @@\n THE HOME OF UFC\n-From prelims to the main card, stream every numbered event and Fight Night live and on demand with your subscription. No more Pay-Per-View!\n+Catch every numbered event and Fight Night live and on demand with your subscription. No more Pay-Per-View!\n GET STARTED\n ALL OF SHOWTIME\u00ae\n-Access SHOWTIME\u00ae originals and movies when you sign up for the Premium plan.\n+Access SHOWTIME\u00ae originals when you sign up for the Premium plan.\n GET STARTED\n@@ -57,3 +57,3 @@\n SUBSCRIBE NOW.\n-Limited-time offer! Get any monthly plan for $2.99/month for your first 2 months. New & former subscribers only.\n+Plans start at $8.99/month\n GET STARTED",
+   "added": 5,
+   "removed": 5
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -546,3 +546,3 @@\n privacy\n-COMPANY\n+Company\n About Us\n@@ -551,3 +551,3 @@\n The T Blog\n-SUPPORT\n+Support\n Contact Support\n@@ -559,6 +559,10 @@\n Sitemap\n-PARTNERS\n-Advertise with Us\n-Partner with Us\n-GET THE APPS\n+Partners\n+Advertise With Us\n+Partner With Us\n+Press\n+Press Releases\n+Tubi in the News\n+Eagles vs. Cowboys\n+Get the Apps\n iOS\n@@ -567,10 +571,13 @@\n Amazon Fire\n-PRESS\n-Press Releases\n-Tubi in the News\n-Eagles vs. Cowboys\n-LEGAL\n-Privacy Policy (Updated)\n+Legal\n+Privacy Policy\n Terms of Use\n Your Privacy Choices\n+The T\n+Featured on The T\n+Tubi Mixtapes Lets You Make a Watchlist Worth Sharing\n+November Is Booked and Busy With These 10 New Movies on Tubi\n+Space Jam Turns 30, Harry Potter Turns 25, and Our Childhood Watchlists Are Calling\n+Holiday Eats Serves Up 10 Cooking Shows Worth a Seat at Your Table\n+Halloween Is Over, but Terror on Tubi Is Just Getting Started\n Copyright \u00a9 2026 Tubi, Inc.\n@@ -578,4 +585,2 @@\n All rights reserved.\n-Device ID: 8b3b3164-b0c0-45c6-87b7-603f4b8da6c7\n-Made with\n-in San Francisco\n+Device ID: ffb14454-ddcd-41fa-b53f-013515aa8f6b",
+   "added": 20,
+   "removed": 15
+  },
+  {
+   "service": "Booking.com",
+   "page": "terms",
+   "url": "https://www.booking.com/content/terms.html",
+   "diff": "@@ -1529,2 +1529,2 @@\n Close calendar\n-2699580,2657560\n+2657560,2699580",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "ZWILLING",
+   "page": "terms",
+   "url": "https://www.zwilling.com/us/magazine/faqs-app-exit.html",
+   "diff": "@@ -97,3 +97,2 @@\n Sign in with Google\n-Login with Facebook\n Login with Apple\n@@ -107,3 +106,2 @@\n Sign in with Google\n-Login with Facebook\n Login with Apple",
+   "added": 0,
+   "removed": 2
+  }
+ ]
+}
