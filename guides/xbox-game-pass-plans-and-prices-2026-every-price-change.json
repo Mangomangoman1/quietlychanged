@@ -1,9 +1,9 @@
 {
- "title": "Xbox Game Pass plans and prices (November 2026): Ultimate, Premium, Essential and PC Game Pass compared",
- "desc": "Xbox Game Pass costs $22.99 a month for Ultimate, $14.99 for Premium, $9.99 for Essential and $13.99 for PC Game Pass (US, Nov 2026). What each plan includes, the new cloud gaming hour limits, and every price change since 2017.",
- "dek": "Short answer: when we checked Microsoft's US store on November 9, 2026, Game Pass Ultimate was $22.99 a month, Premium $14.99, Essential $9.99 and PC Game Pass $13.99. Ultimate peaked at $29.99 in October 2025 before Microsoft cut it in April 2026, and from November every console plan includes only a set number of cloud gaming hours a month.",
+ "title": "Xbox Game Pass plans and prices (December 2026): Ultimate, Premium, Essential and PC Game Pass compared",
+ "desc": "Xbox Game Pass costs $22.99 a month for Ultimate, $14.99 for Premium, $9.99 for Essential and $13.99 for PC Game Pass (US, rechecked Dec 2, 2026). Yearly cost, the $1 offers, cloud gaming hour limits, and every price change since 2017.",
+ "dek": "Short answer: when we rechecked Microsoft's US store on December 2, 2026, Game Pass Ultimate was $22.99 a month ($275.88 a year paid monthly), Premium $14.99, Essential $9.99 and PC Game Pass $13.99, unchanged since the April 2026 cut. Ultimate peaked at $29.99 in October 2025, and since November every console plan includes only a set number of cloud gaming hours a month.",
  "published": "2026-11-09",
- "modified": "2026-11-09",
+ "modified": "2026-12-02",
  "services": [
   "Xbox Game Pass"
  ],
@@ -13,7 +13,7 @@
    "h": "How much does Xbox Game Pass cost in 2026?"
   },
   {
-   "p": "Microsoft sells four Game Pass plans in the US, all billed monthly. These are the regular prices on Microsoft's US store listings when we checked them on November 9, 2026, before tax:"
+   "p": "Microsoft sells four Game Pass plans in the US, all billed monthly. These are the regular prices in Microsoft's US store catalog when we rechecked them on December 2, 2026, before tax. They are the same as on November 9 and have not changed since April 21, 2026:"
   },
   {
    "ul": [
@@ -24,7 +24,7 @@
    ]
   },
   {
-   "p": "On November 9 each of the four store listings also showed an introductory offer of $1.00 for 14 days, then the regular price. Microsoft's own plans page ([xbox.com/xbox-game-pass](https://www.xbox.com/en-US/xbox-game-pass)), which we save every day, showed $1 for the first month on Essential and $1 for the first 14 days on Premium. These offers depend on your account: the page says to \"sign in for your available offers\" and that offers \"may be for new subscribers only.\" After any offer, the subscription \"automatically continues at the then-current regular price (subject to change), unless canceled, plus applicable taxes.\""
+   "p": "Introductory offers on December 2: Microsoft's own plans page ([xbox.com/xbox-game-pass](https://www.xbox.com/en-US/xbox-game-pass)), which we save every day, showed \"Get your first month for $1\" on Essential and \"Get your first 14 days for $1\" on Premium, and Microsoft's store catalog also listed a $1 introductory price (labelled a 14-day trial that \"Recurs Monthly\") on Ultimate and PC Game Pass. Microsoft gives no end date. These offers depend on your account: the page says to \"Sign in for your available offers\" and that \"some offers are for new subscribers only.\" Since November 12 the page has also warned: \"Some experiences not available during the promotional period, including Fortnite Crew benefits.\" After any offer, the subscription \"automatically continues at the then-current regular price unless canceled.\""
   },
   {
    "h": "What each Game Pass plan includes"
@@ -92,10 +92,65 @@
    "p": "Microsoft's cloud gaming FAQ also says included hours don't stack: if you have more than one eligible Game Pass subscription (for example one through a partner offer plus Ultimate), the subscription with the higher number of hours applies."
   },
   {
+   "h": "How much is Game Pass for a year?"
+  },
+  {
+   "p": "Microsoft's plans page only shows monthly prices, but its US store catalog also lists prepaid versions of three plans. Prices checked December 2, 2026, before tax; \"12 x monthly\" is our math:"
+  },
+  {
+   "table": {
+    "headers": [
+     "Plan",
+     "12 x monthly",
+     "3 months",
+     "6 months",
+     "12 months prepaid",
+     "24 months prepaid"
+    ],
+    "rows": [
+     [
+      "**Ultimate**",
+      "$275.88",
+      "$68.99",
+      "$137.99",
+      "$275.99",
+      "$549.99"
+     ],
+     [
+      "**Premium**",
+      "$179.88",
+      "not listed",
+      "not listed",
+      "not listed",
+      "not listed"
+     ],
+     [
+      "**Essential**",
+      "$119.88",
+      "$24.99",
+      "$39.99",
+      "$79.99",
+      "$159.98"
+     ],
+     [
+      "**PC Game Pass**",
+      "$167.88",
+      "$41.99",
+      "$83.99",
+      "$167.99",
+      "not listed"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "Our reading: only Essential is cheaper when prepaid. Twelve months of Essential for $79.99 saves $39.89 over paying $9.99 a month. For Ultimate and PC Game Pass, the prepaid prices work out to the monthly price or a few cents more ($275.99 vs $275.88, $167.99 vs $167.88), so prepaying only locks in time; it doesn't save money. There is no prepaid Premium listing."
+  },
+  {
    "h": "Which Game Pass plan is the best value?"
   },
   {
-   "p": "Using the November 2026 monthly prices:"
+   "p": "Using the December 2026 monthly prices:"
   },
   {
    "ul": [
@@ -106,7 +161,7 @@
    ]
   },
   {
-   "p": "Prepaying doesn't necessarily save money. In our price history, Microsoft's US store listings on October 22, 2026 showed Ultimate at $68.99 for 3 months, $137.99 for 6 months and $275.99 for 12 months, slightly more than paying $22.99 monthly. The 12-month Essential listing was $79.99, much less than 12 monthly payments of $9.99 ($119.88). Check the listing before you buy, since prepaid prices can change. For comparison, a 12-month PlayStation Plus Essential plan is also $79.99 (Extra $134.99, Premium $159.99); see our [PlayStation Plus price guide](../../guides/playstation-plus-plans-and-prices-2026-every-price-increase/)."
+   "p": "Prepaid prices have not moved since our earlier check: Microsoft's US store listings showed the same $68.99 / $137.99 / $275.99 Ultimate prices on October 22, 2026. Check the listing before you buy, since prepaid prices can change. For comparison, a 12-month PlayStation Plus Essential plan is also $79.99 (Extra $134.99, Premium $159.99); see our [PlayStation Plus price guide](../../guides/playstation-plus-plans-and-prices-2026-every-price-increase/)."
   },
   {
    "h": "Xbox Game Pass price history: every US change since 2017"
@@ -178,24 +233,28 @@
  ],
  "sources": [
   [
-   "Xbox Game Pass plans page (our daily snapshots, October 13 to November 9, 2026)",
+   "Xbox Game Pass plans page (our daily snapshots, October 13 to December 2, 2026)",
    "https://www.xbox.com/en-US/xbox-game-pass"
   ],
   [
-   "Microsoft Store: Xbox Game Pass Ultimate (checked Nov 9, 2026)",
+   "Microsoft Store: Xbox Game Pass Ultimate (checked Nov 9 and Dec 2, 2026)",
    "https://www.xbox.com/en-US/games/store/xbox-game-pass-ultimate/CFQ7TTC0KHS0"
   ],
   [
-   "Microsoft Store: Xbox Game Pass Premium (checked Nov 9, 2026)",
+   "Microsoft Store: Xbox Game Pass Premium (checked Nov 9 and Dec 2, 2026)",
    "https://www.xbox.com/en-US/games/store/xbox-game-pass-premium/CFQ7TTC0P85B"
   ],
   [
-   "Microsoft Store: Xbox Game Pass Essential (checked Nov 9, 2026)",
+   "Microsoft Store: Xbox Game Pass Essential (checked Nov 9 and Dec 2, 2026)",
    "https://www.xbox.com/en-US/games/store/xbox-game-pass-essential/CFQ7TTC0K5DJ"
   ],
   [
-   "Microsoft Store: PC Game Pass (checked Nov 9, 2026)",
+   "Microsoft Store: PC Game Pass (checked Nov 9 and Dec 2, 2026)",
    "https://www.xbox.com/en-US/games/store/pc-game-pass/CFQ7TTC0KGQ8"
+  ],
+  [
+   "Microsoft Store catalog, US: Game Pass Ultimate, Premium, Essential and PC Game Pass prices and prepaid listings (checked Dec 2, 2026)",
+   "https://displaycatalog.mp.microsoft.com/v7.0/products?bigIds=CFQ7TTC0KHS0,CFQ7TTC0P85B,CFQ7TTC0K5DJ,CFQ7TTC0KGQ8&market=US&languages=en-US"
   ],
   [
    "Xbox Cloud Gaming page and FAQ",
@@ -240,6 +299,36 @@
   [
    "Game Rant: account-specific Ultimate offers (Sep 7, 2026)",
    "https://gamerant.com/xbox-game-pass-dynamic-pricing-subscription/"
+  ]
+ ],
+ "faq": [
+  [
+   "How much is Xbox Game Pass Ultimate a month?",
+   "$22.99 a month in the US before tax, when we rechecked Microsoft's store on December 2, 2026. That price has applied since April 21, 2026, when Microsoft cut it from $29.99."
+  ],
+  [
+   "How much is Game Pass Ultimate for a year?",
+   "$275.88 if you pay $22.99 a month for 12 months. Microsoft's US store catalog also lists 12 months of Ultimate for $275.99 and 24 months for $549.99 (Dec 2, 2026), so prepaying doesn't save money on Ultimate."
+  ],
+  [
+   "How much is PC Game Pass?",
+   "$13.99 a month in the US (Dec 2, 2026), or $167.99 for 12 months prepaid. It was cut from $16.49 on April 21, 2026. PC Game Pass doesn't include cloud gaming."
+  ],
+  [
+   "How much is Game Pass Premium and Essential?",
+   "Premium is $14.99 a month and Essential $9.99 a month in the US (Dec 2, 2026). Essential is also listed at $79.99 for 12 months, $39.89 less than 12 monthly payments. We found no prepaid Premium listing."
+  ],
+  [
+   "Is the $1 Game Pass offer still available?",
+   "On December 2, 2026 Microsoft's plans page showed $1 for the first month of Essential and $1 for the first 14 days of Premium, and its store catalog listed $1 introductory prices on Ultimate and PC Game Pass. Microsoft gives no end date, eligibility depends on your account (some offers are for new subscribers only), and the subscription then renews at the regular monthly price unless you cancel."
+  ],
+  [
+   "Did Xbox Game Pass go up in price?",
+   "Not recently. The last US change was a cut on April 21, 2026 (Ultimate $29.99 to $22.99, PC Game Pass $16.49 to $13.99). Before that, Ultimate rose from $19.99 to $29.99 on October 1, 2025. Our checks of Microsoft's store from October through December 2, 2026 show the same prices."
+  ],
+  [
+   "How many cloud gaming hours does Game Pass include?",
+   "Since November 2026: 15 hours a month on Ultimate, 10 on Premium and 5 on Essential. PC Game Pass doesn't include cloud gaming. You can buy extra playtime in the Xbox Store."
   ]
  ]
 }

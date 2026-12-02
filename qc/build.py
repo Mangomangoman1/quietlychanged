@@ -82,7 +82,7 @@ def main():
 
     # ---------- evergreen guides (guides/<slug>.json): loaded first so articles and service pages can link them ----------
     # Keys: title, desc, dek, published, modified (YYYY-MM-DD), services [names], changes [article slugs],
-    #       body [{"h": ..} | {"p": ..} | {"ol": [..]} | {"ul": [..]} | {"table": {"headers": [..], "rows": [[..], ..]}} | {"quote": .., "cite": name, "url": ..}], sources [[name, url]].
+    #       body [{"h": ..} | {"p": ..} | {"ol": [..]} | {"ul": [..]} | {"table": {"headers": [..], "rows": [[..], ..]}} | {"quote": .., "cite": name, "url": ..}], sources [[name, url]], optional faq [[q, a], ..] (Quick answers + FAQPage JSON-LD).
     # Text allows [label](url) and **bold**. Build fails if a listed change or service doesn't exist.
     ART = {c["_art"]: (d, c) for d, c in ALL}
     GUIDES = {}
@@ -609,6 +609,7 @@ def main():
         body = (f'<header class="wrap page-head"><p class="label">Guide</p><h1>{E(g["title"])}</h1><p class="lede">{E(g["dek"])}</p>'
                 f'<p class="meta">Published <time datetime="{g["published"]}">{nice(g["published"])}</time>' + (f' · Updated <time datetime="{mod}">{nice(mod)}</time>' if mod != g["published"] else "") + '</p></header>'
                 f'<div class="wrap prose">{"".join(guide_block(b) for b in g["body"])}'
+                + (('<h2 id="quick-answers">Quick answers</h2>' + "".join(f"<h3>{E(q)}</h3><p>{E(an)}</p>" for q, an in g["faq"])) if g.get("faq") else "") +
                 f'<h2>Sources</h2><ul>{srcs}</ul><p class="prov">Written from the sources above and our own dated snapshots. Things change: always check the official page before you act. This guide is not legal advice. '
                 f'Spotted an error? <a href="../../contact.html">Contact &amp; corrections</a> · <a href="../../about.html">About</a></p></div>'
                 + (f'<section class="wrap section"><div class="sec-title"><h2>Our coverage</h2></div><ul class="entries">{cov}</ul></section>' if cov else "")
@@ -616,6 +617,7 @@ def main():
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"][:110], "description": g["desc"], "datePublished": g["published"] + "T06:00:00-06:00", "dateModified": mod + "T06:00:00-06:00",
               "url": url, "mainEntityOfPage": url, "image": [SITE + "/og.png"], "author": {"@type": "Organization", "name": "QuietlyChanged", "url": SITE + "/"}, "publisher": ORG,
               "about": [{"@type": "Organization", "name": n} for n in g.get("services", [])], "citation": [u for _, u in g["sources"]]}
+        if g.get("faq"): ld = [ld, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": an}} for q, an in g["faq"]]}]  # optional [[q, a], ..] per guide
         write(D / "guides" / gs_ / "index.html", page(f"guides/{gs_}/index.html", g["title"], body, TODAY, desc=g["desc"], depth=2, ld=ld, otype="article", lastmod=mod, crumbs=[("Home", SITE + "/"), ("Guides", SITE + "/guides/")]))
     gli = "".join(f'<li><article class="entry"><div class="metarow"><span class="label">Guide</span><time datetime="{g.get("modified", g["published"])}">{E(short_y(g.get("modified", g["published"])))}</time></div><h3><a href="{gs_}/">{E(g["title"])}</a></h3><p>{E(g["dek"])}</p></article></li>' for gs_, g in GUIDES.items())
     write(D / "guides" / "index.html", page("guides/index.html", "Guides: what to do about changes in the fine print", (
