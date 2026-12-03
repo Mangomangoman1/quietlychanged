@@ -1623,5 +1623,101 @@
     "https://arstechnica.com/tech-policy/2024/01/verizon-wont-stop-charging-3-30-telco-recovery-fee-may-raise-it-again/"
    ]
   ]
+ },
+ "YouTube TV": {
+  "verified": "2026-12-03",
+  "title": "YouTube TV price history (2017–2026): from $35 to $89.99, every increase with dates",
+  "desc": "Every YouTube TV US price increase: the main plan launched at $35 in 2017 and went to $89.99 on Dec 3, 2026, its seventh price and sixth increase. Dated, sourced, with the cheaper genre plans that didn't change, plus daily tracking of YouTube TV's pricing page.",
+  "basis": "US list price of the main YouTube TV plan (formerly the Base Plan) for new members, monthly, before tax, in nominal dollars, from YouTube's own announcements and pages and the coverage linked below; last verified {verified}. New-user offers are left out. Existing members usually moved to each new price about a month later.",
+  "intro": "YouTube TV launched at $35 a month in April 2017. Its main plan has gone up six times since: to $40 (2018), $49.99 (2019), $64.99 (2020), $72.99 (2023), $82.99 (January 2025) and $89.99 (December 3, 2026). The cheaper genre plans that launched in February 2026, from $54.99 for Entertainment to $77.99, did not change in the December 2026 increase.",
+  "flagship": "Main plan",
+  "latest": {
+   "date": "2026-12-03",
+   "what": "YouTube TV's main plan went from $82.99 to $89.99 a month. YouTube said the genre plans' prices are unchanged and began notifying subscribers that day",
+   "source": "https://variety.com/2026/tv/news/youtube-tv-price-increase-2026-1236963485/",
+   "source_name": "Variety"
+  },
+  "plans": {
+   "Main plan": [
+    [
+     "2017-04-05",
+     35,
+     "Launch in five metro areas"
+    ],
+    [
+     "2018-03-13",
+     40,
+     "New members; existing members kept $35"
+    ],
+    [
+     "2019-04-10",
+     49.99,
+     "Existing members on or after May 13, 2019"
+    ],
+    [
+     "2020-06-30",
+     64.99,
+     "Existing members on or after July 30, 2020"
+    ],
+    [
+     "2023-03-16",
+     72.99,
+     "Existing members from April 18, 2023"
+    ],
+    [
+     "2025-01-13",
+     82.99,
+     "Announced December 12, 2024"
+    ],
+    [
+     "2026-12-03",
+     89.99,
+     "Genre plans unchanged; notices to subscribers from December 3"
+    ]
+   ]
+  },
+  "notes": [
+   "Genre plans (February 2026 onward), unchanged on December 3, 2026: Sports $64.99, Sports + News $71.99, Sports + Entertainment $71.99, News + Entertainment + Family $69.99, News + Entertainment $62.99, Entertainment $54.99, Sports + News + Family and Sports + Entertainment + Family $77.99; Spanish Plan $24.99.",
+   "Add-ons such as 4K Plus ($9.99, cut from $19.99 in March 2023) and NFL Sunday Ticket are priced separately."
+  ],
+  "sources": [
+   [
+    "Variety, Dec 3, 2026: YouTube TV is raising its base price by $7 per month",
+    "https://variety.com/2026/tv/news/youtube-tv-price-increase-2026-1236963485/"
+   ],
+   [
+    "YouTube TV: Compare plans and prices (checked Dec 3, 2026)",
+    "https://tv.youtube.com/learn/explore-plans/"
+   ],
+   [
+    "9to5Google, Dec 12, 2024: $82.99 from January 13, 2025",
+    "https://9to5google.com/2024/12/12/youtube-tv-82-99/"
+   ],
+   [
+    "TechCrunch, Mar 16, 2023: YouTube TV hikes price to $72.99",
+    "https://techcrunch.com/2023/03/16/youtube-tv-hikes-price-to-72-99-per-month-due-to-rising-content-costs/"
+   ],
+   [
+    "YouTube blog, Jun 30, 2020: new price $64.99",
+    "https://blog.youtube/news-and-events/youtube-tv-update/"
+   ],
+   [
+    "YouTube blog, Apr 10, 2019: new price $49.99",
+    "https://blog.youtube/news-and-events/updates-to-youtube-tv-more-content-new-price/"
+   ],
+   [
+    "YouTube blog, Feb 14, 2018: $40 from March 13",
+    "https://blog.youtube/news-and-events/youtube-tvs-got-game-on-valentines-day/"
+   ],
+   [
+    "YouTube blog, Apr 5, 2017: YouTube TV is now live ($35)",
+    "https://blog.youtube/news-and-events/youtube-tv-is-now-live/"
+   ],
+   [
+    "Our guide: YouTube TV price increase and every plan",
+    "https://quietlychanged.com/guides/youtube-tv-plans-and-prices-2026-every-price-increase/"
+   ]
+  ],
+  "faq_last": "On December 3, 2026, when the main plan went from $82.99 to $89.99 a month. YouTube said the genre plans (Sports $64.99, Sports + News $71.99, Entertainment $54.99 and others) are unchanged. The previous increase was to $82.99 from January 13, 2025."
  }
 }

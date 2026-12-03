@@ -1,9 +1,9 @@
 {
  "title": "PlayStation Plus price (December 2026): Essential, Extra and Premium, 1-, 3- and 12-month plans and every price increase",
- "desc": "PS Plus costs $10.99 a month for Essential, $16.99 for Extra and $19.99 for Premium in the US (rechecked Dec 2, 2026), or $79.99, $134.99 and $159.99 a year. The 12-month math, upgrade proration, what you lose if you lapse, UK/EU/Canada/Australia prices and every increase since 2022.",
- "dek": "Short answer: when we rechecked PlayStation's US PS Plus page on December 2, 2026, PlayStation Plus Essential was $10.99 a month, $27.99 for 3 months or $79.99 for 12 months; Extra was $16.99, $43.99 or $134.99; and Premium was $19.99, $54.99 or $159.99, the same as on November 16. The 1- and 3-month prices went up on May 20, 2026; the 12-month prices last went up on September 6, 2023.",
+ "desc": "PS Plus costs $10.99 a month for Essential, $16.99 for Extra and $19.99 for Premium in the US (rechecked Dec 3, 2026), or $79.99, $134.99 and $159.99 a year. The 12-month math, upgrade proration, what you lose if you lapse, UK/EU/Canada/Australia prices and every increase since 2022.",
+ "dek": "Short answer: when we rechecked PlayStation's US PS Plus page on December 3, 2026, PlayStation Plus Essential was $10.99 a month, $27.99 for 3 months or $79.99 for 12 months; Extra was $16.99, $43.99 or $134.99; and Premium was $19.99, $54.99 or $159.99, the same as on November 16. The 1- and 3-month prices went up on May 20, 2026; the 12-month prices last went up on September 6, 2023. The Black Friday discount on 12-month plans is gone: on December 3 the page listed the 12-month plans at their full prices again.",
  "published": "2026-11-16",
- "modified": "2026-12-02",
+ "modified": "2026-12-03",
  "services": [
   "PlayStation Plus"
  ],
@@ -13,7 +13,7 @@
    "h": "How much is PlayStation Plus in 2026?"
   },
   {
-   "p": "These are the regular US prices on [PlayStation's PS Plus page](https://www.playstation.com/en-us/ps-plus/) when we checked on November 16 and rechecked on December 2, 2026, before tax:"
+   "p": "These are the regular US prices on [PlayStation's PS Plus page](https://www.playstation.com/en-us/ps-plus/) when we checked on November 16 and rechecked on December 2 and 3, 2026, before tax:"
   },
   {
    "table": {
@@ -52,10 +52,10 @@
    "p": "Existing subscribers kept their old price. Polygon: \"Those currently subscribed will only see their price affected if “the existing subscription changes or lapses.”\" So upgrading, downgrading or letting a membership run out can move you to the new price."
   },
   {
-   "h": "Black Friday 2026: the 12-month discount was marked to end November 30"
+   "h": "Black Friday 2026: the 12-month discount ended (gone by December 3)"
   },
   {
-   "p": "From November 16 the same page showed a Black Friday offer on 12-month plans, marked \"Offer ends 11/30/2026\": Essential $63.99 (\"Save 20%\"), Extra $101.24 (\"Save 25%\") and Premium $107.19 (\"Save 33%\"). The fine print says \"Qualifying users only\" and the page asks you to \"Sign in to see offer\", so not every account gets it. When we rechecked on December 2, the US page still carried those discounted prices and the banner \"Join PlayStation Plus Premium before November 30 and get a special Black Friday discount.\" (the UK page likewise still showed its discount, marked \"Offer ends 30/11/2026\"). Sony's dates say the offer is over, so sign in and check the price at checkout before you count on it."
+   "p": "From November 16 the same page showed a Black Friday offer on 12-month plans, marked \"Offer ends 11/30/2026\": Essential $63.99 (\"Save 20%\"), Extra $101.24 (\"Save 25%\") and Premium $107.19 (\"Save 33%\"). The fine print says \"Qualifying users only\" and the page asks you to \"Sign in to see offer\", so not every account gets it. When we rechecked on December 2, the US page still carried those discounted prices and the banner \"Join PlayStation Plus Premium before November 30 and get a special Black Friday discount.\" (the UK page likewise still showed its discount, marked \"Offer ends 30/11/2026\"). **Update, December 3:** the discount is gone. PlayStation's US page now lists the 12-month plans at $79.99, $134.99 and $159.99 with no \"Offer ends\" label, and the UK and Canadian pages are back to their regular 12-month prices too. If you bought a discounted year, it renews at the full price."
   },
   {
    "p": "After the discounted year it renews at the full price: the page says \"20% off 12 months. Then $79.99 every 12 months.\" (and $134.99 for Extra, $159.99 for Premium). Our math: at $107.19, a year of Premium costs $27.80 less than a year of Extra at its regular $134.99. If you already have a membership, PlayStation's page says you can buy a new one that \"will start when your existing plan ends\", so you can stack a discounted year on top of the time you have left."
@@ -171,7 +171,7 @@
    "h": "PlayStation Plus prices outside the US"
   },
   {
-   "p": "Regular prices on PlayStation's own PS Plus pages for each country, checked November 16, 2026 (1 / 3 / 12 months). We rechecked the US, UK and Canadian pages on December 2 and the regular prices were unchanged:"
+   "p": "Regular prices on PlayStation's own PS Plus pages for each country, checked November 16, 2026 (1 / 3 / 12 months). We rechecked the US, UK and Canadian pages on December 2 and 3 and the regular prices were unchanged:"
   },
   {
    "table": {
@@ -256,7 +256,7 @@
    "ol": [
     "**Check your plan, price and renewal date.** On the web, sign in to Account Management and select Subscription; on PS5, go to Settings > Users and Accounts > Account > Payment and Subscriptions > Subscriptions (PlayStation Support).",
     "**If you have an old price, think before changing tiers.** Sony says existing subscribers keep their price unless \"the existing subscription changes or lapses.\" An upgrade or a lapse can move you to the current price.",
-    "**Prepay if you play 8+ months a year (9+ for Premium).** If you qualify for the Black Friday offer before November 30, the 12-month plans are $63.99, $101.24 and $107.19; a new membership starts when your current one ends.",
+    "**Prepay if you play 8+ months a year (9+ for Premium).** The 12-month plans are $79.99, $134.99 and $159.99 (the Black Friday prices of $63.99, $101.24 and $107.19 ended); a new membership starts when your current one ends.",
     "**Turn off auto-renew if you only want one period.** PlayStation Support: on the web, select Cancel Subscription next to PlayStation Plus; on PS5, Settings > Users and Accounts > Account > Payment and Subscriptions > Subscriptions > PlayStation Plus > Cancel Subscription; on PS4, PlayStation Plus > Manage Membership > Subscription. You keep the benefits \"until the end of any previously purchased subscription payment period.\" You can \"select Reactivate Subscription before the next payment date\" to undo it.",
     "**Know the 14-day refund window.** PlayStation's refund page says a subscription refund must be requested \"within 14 days from signing up\" and must be for \"your first payment, not a recurring fee.\" If you've already played online or downloaded monthly games, \"we may reduce your refund based on your use of the subscription.\" A free trial counts toward the 14 days.",
     "**Before you lapse, finish or buy what matters.** Monthly games and catalog games stop working when your membership ends; discounted purchases and redeemed packs are yours to keep."
@@ -378,7 +378,7 @@
   ],
   [
    "Is the PS Plus Black Friday deal still on?",
-   "Sony marked it \"Offer ends 11/30/2026\". On December 2 the US page still showed the discounted 12-month prices ($63.99 Essential, $101.24 Extra, $107.19 Premium) for qualifying signed-in users, so check the price at checkout; after the discounted year it renews at the full 12-month price."
+   "No. Sony marked it \"Offer ends 11/30/2026\", and on December 3, 2026 PlayStation's US page listed the 12-month plans at their regular prices again: $79.99 Essential, $134.99 Extra and $159.99 Premium. If you bought a discounted year, it renews at the full 12-month price."
   ],
   [
    "Will PS Plus prices go up again?",
