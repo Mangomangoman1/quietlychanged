@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bank of America · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-03-bank-of-america-bank-of-america-raises-its-overdraft-fee-to
+ -15-from-10-on-feb-1@quietlychanged.com
+DTSTAMP:20261203T194636Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Bank of America: Fees go up
+DESCRIPTION:From Feb 19\, 2027\, Bank of America charges $15 per overdraft
+  item (now $10)\, $15 a month for Advantage Plus (now $12) and $3 at othe
+ r banks' ATMs (now $2.50).\n\nhttps://quietlychanged.com/changes/2026-12-
+ 03-bank-of-america-bank-of-america-raises-its-overdraft-fee-to-15-from-10
+ -on-feb-1/
+URL:https://quietlychanged.com/changes/2026-12-03-bank-of-america-bank-of-
+ america-raises-its-overdraft-fee-to-15-from-10-on-feb-1/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Bank of America — Fees go up
+END:VALARM
+END:VEVENT
+END:VCALENDAR

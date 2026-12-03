@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Citi · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-03-citi-citi-regular-checking-s-15-monthly-fee-waiver-will-nee
+ d-1-000-in-direct-de@quietlychanged.com
+DTSTAMP:20261203T194636Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Citi: Takes effect
+DESCRIPTION:From Jan 1\, 2027\, Citi Regular Checking skips its $15 monthl
+ y fee only if $1\,000 a month arrives by direct deposit or ACH (now $250)
+ \, or you hold about $30\,000 with Citi.\n\nhttps://quietlychanged.com/ch
+ anges/2026-12-03-citi-citi-regular-checking-s-15-monthly-fee-waiver-will-
+ need-1-000-in-direct-de/
+URL:https://quietlychanged.com/changes/2026-12-03-citi-citi-regular-checki
+ ng-s-15-monthly-fee-waiver-will-need-1-000-in-direct-de/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Citi — Takes effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

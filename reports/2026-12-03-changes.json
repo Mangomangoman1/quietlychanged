@@ -100,5 +100,184 @@
     "https://www.dropbox.com/plans"
    ]
   ]
+ },
+ {
+  "service": "Citi",
+  "page": "pricing",
+  "headline": "Citi Regular Checking's $15 monthly fee waiver will need $1,000 in direct deposits from Jan 1, 2027, up from $250",
+  "tldr": "From Jan 1, 2027, Citi Regular Checking skips its $15 monthly fee only if $1,000 a month arrives by direct deposit or ACH (now $250), or you hold about $30,000 with Citi.",
+  "impact": 3,
+  "effective": "2027-01-01",
+  "deadline": "Takes effect",
+  "themes": [
+   "price-creep"
+  ],
+  "url": "https://www.citi.com/banking/checking-account",
+  "who": "Citibank Regular Checking customers who aren't in a Relationship Tier (Citi Priority starts at a $30,000 combined average monthly balance), especially anyone whose paycheck or benefits mostly go to another bank",
+  "seo_title": "Citi Regular Checking fee waiver rises to $1,000 direct deposit on Jan 1, 2027 (from $250)",
+  "seo_desc": "Citibank amendment: from Jan 1, 2027, the $15 Regular Checking monthly fee is waived only with $1,000 in direct deposits or other qualifying ACH transactions, up from $250. What counts, what doesn't, and your options.",
+  "redline": [
+   {
+    "before": "",
+    "after": "Effective January 1, 2027, the $15 Regular Checking Monthly Service Fee (MSF) will not be charged each month you have $1,000 (increased from $250) in Direct Deposits or other qualifying transactions (DD).",
+    "label": "Consumer Deposit Account Agreement · Amendment published Oct 1, 2026",
+    "note": "Four times the deposits for the same $15 fee waiver.",
+    "src": "quoted"
+   },
+   {
+    "before": "receive at least $250 in Direct Deposits or other qualifying transactions",
+    "after": "have $1,000 or more in Direct Deposits or other qualifying transactions",
+    "label": "Citi Regular Checking page · Pricing & Fee Waivers",
+    "note": "The only other way to skip the fee is a Relationship Tier, which starts at a $30,000 combined balance.",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "Before January: check what lands in your Regular Checking by ACH each month. Paychecks, benefits, ACH transfers from other banks and Zelle, Venmo or PayPal payments processed as ACH count; mobile check deposits, branch or ATM deposits, wires and transfers between Citibank accounts don't",
+   "If you can't route $1,000 a month to Citi, ask to convert to Access Checking: $5 a month, still waived at $250 or if any owner is 23 or younger, but no paper checks, no interest and no overdraft line of credit",
+   "If you close checking instead, keep $500 average in Citi Savings or its $4.50 monthly fee can apply, since owning a checking account is one of its waivers"
+  ],
+  "what": "Citibank's [Consumer Deposit Account Agreement](https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf) carries an amendment with \"PUBLISHING DATE: OCTOBER 1, 2026\" and \"EFFECTIVE DATE: JANUARY 1, 2027\": \"Effective January 1, 2027, the $15 Regular Checking Monthly Service Fee (MSF) will not be charged each month you have $1,000 (increased from $250) in Direct Deposits or other qualifying transactions (DD). The increase to $1,000 DD does not affect Relationship Tier fee waivers.\" Citi's [Regular Checking page](https://www.citi.com/banking/checking-account) now reads: \"Important Information: Starting January 1, 2027, customers must either be in a Relationship Tier or have $1,000 or more in Direct Deposits or other qualifying transactions* to not incur a Monthly Service Fee.\" We fetched both on December 3, 2026.\n\n## What changes\n\nThe fee stays $15 a month, or $180 a year if you never qualify. What changes is the bar to skip it: $1,000 a month in qualifying deposits instead of $250. Regular Checking has no balance-based waiver; the only other route is a Relationship Tier, and the agreement's balance chart starts Citi Priority at $30,000 (Citigold at $200,000).\n\nTiming: Citi's own example says \"if you are not in a Relationship Tier, you will not be charged the Regular Checking MSF in February when you have $1,000 DD in January 2027.\" So January's deposits decide the fee charged in February. The money \"must be posted to your Available Now balance during every calendar month\", and \"Your On Deposit balance is not used\".\n\n## What counts toward the $1,000\n\nCiti's definition: \"Direct Deposit means an Automated Clearing House (ACH) credit posted to your account via payroll, pension, or government payments. Other qualifying transactions include money received when processed through the ACH Network, including other ACH transfers and payments received from another financial institution and payments from Zelle® and other payment apps like Venmo or PayPal when processed as ACH transfers.\" Excluded: \"Transfers from other banks or payment apps not via the ACH Network, mobile check deposit, funds deposited at a branch or ATM, transferring money from one Citibank account to another, or money received via a wire transfer\".\n\n## What stays the same\n\nAccess Checking keeps its $5 fee and $250 waiver, plus the waiver for \"Any owner is age 23 or younger\" (added July 18, 2026). Citi's [Access Checking page](https://www.citi.com/banking/access-checking) compares the two: \"$250+\" for Access, \"$250+ ($1,000+ effective 1/1/2027)\" for Regular. The agreement lists Regular Checking to Access Checking as a customer-initiated conversion. The trade-offs, per the agreement: Access Checking accounts \"do not offer check writing and checks cannot be ordered\", \"do not earn interest\", and can't link Safety Check or a Checking Plus line of credit for overdraft protection. The non-Citi ATM fee stays $2.50 and \"cannot be waived\".\n\nHow it compares (checked Dec 3): Chase Total Checking and Wells Fargo Everyday Checking also charge $15 a month but waive it with $500 or more in qualifying electronic deposits, or a $1,500 balance. Bank of America's Advantage Plus waives its fee (rising from $12 to $15 on February 19, 2027) with one direct deposit of $250 or more or a $1,500 minimum daily balance. From January, Citi asks for twice Chase's and Wells Fargo's deposit amount and has no balance option below $30,000.\n\nCoverage (checked Dec 3): Doctor of Credit noted the change in its Citi checking bonus post, and Bank Fee Compass wrote it up. We found no mainstream news coverage.",
+  "faq": [
+   [
+    "How do I avoid the Citi Regular Checking monthly fee in 2027?",
+    "From January 1, 2027, have $1,000 or more in direct deposits or other qualifying ACH transactions post in a calendar month, or be in a Relationship Tier (Citi Priority starts at a $30,000 combined average monthly balance). Through December 2026 the deposit threshold is $250."
+   ],
+   [
+    "When does Citi's $1,000 direct deposit rule start?",
+    "January 1, 2027. Citi's example: if you're not in a Relationship Tier, you won't be charged the fee in February when you have $1,000 in qualifying deposits in January 2027."
+   ],
+   [
+    "Does Zelle count as a direct deposit at Citi?",
+    "Citi counts payments from Zelle and apps like Venmo or PayPal \"when processed as ACH transfers\". Payments not sent through the ACH network, mobile check deposits, branch or ATM deposits, wires and transfers between Citibank accounts don't count."
+   ],
+   [
+    "Is Citi Access Checking still waived at $250?",
+    "Yes. Access Checking's $5 fee is still waived with $250 in qualifying deposits, if any owner is 23 or younger, or in a Relationship Tier. It has no paper checks and earns no interest."
+   ],
+   [
+    "How much is the Citi Regular Checking fee?",
+    "$15 a month, or $180 a year if you never meet a waiver. The amount isn't changing; the deposit needed to avoid it is."
+   ]
+  ],
+  "sources": [
+   [
+    "Citibank Consumer Deposit Account Agreement with amendments (PDF; Jan 1, 2027 amendment published Oct 1, 2026)",
+    "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+   ],
+   [
+    "Citi Regular Checking",
+    "https://www.citi.com/banking/checking-account"
+   ],
+   [
+    "Citi Access Checking",
+    "https://www.citi.com/banking/access-checking"
+   ],
+   [
+    "Citi: Direct Deposits and other qualifying transactions",
+    "https://www.citi.com/banking/enhanced-direct-deposit"
+   ],
+   [
+    "Chase Total Checking (fee waivers)",
+    "https://www.chase.com/personal/checking/total-checking"
+   ],
+   [
+    "Wells Fargo Everyday Checking (fee waivers)",
+    "https://www.wellsfargo.com/checking/everyday/"
+   ]
+  ]
+ },
+ {
+  "service": "Bank of America",
+  "page": "pricing",
+  "headline": "Bank of America raises its overdraft fee to $15 from $10 on Feb 19, 2027, plus Advantage Plus and ATM fees",
+  "tldr": "From Feb 19, 2027, Bank of America charges $15 per overdraft item (now $10), $15 a month for Advantage Plus (now $12) and $3 at other banks' ATMs (now $2.50).",
+  "impact": 3,
+  "effective": "2027-02-19",
+  "deadline": "Fees go up",
+  "themes": [
+   "price-creep"
+  ],
+  "url": "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/",
+  "who": "Bank of America personal checking customers: anyone who overdraws an Advantage Plus or Advantage Relationship Banking account, Advantage Plus customers who don't meet a monthly fee waiver, and anyone who uses non-Bank of America ATMs in the U.S.",
+  "seo_title": "Bank of America overdraft fee goes to $15 on Feb 19, 2027 (from $10), plus $15 Advantage Plus fee",
+  "seo_desc": "Bank of America's Personal Schedule of Fees: the Overdraft Item Fee rises from $10 to $15 on Feb 19, 2027, Advantage Plus from $12 to $15 a month, and non-BofA ATM use from $2.50 to $3. How to avoid each fee.",
+  "redline": [
+   {
+    "before": "$10.00 each item",
+    "after": "Effective February 19, 2027, the fee amount will be $15.00 for each item.",
+    "label": "Personal Schedule of Fees · Overdraft Item Fee",
+    "note": "A 50% increase, four years after Bank of America cut the fee from $35 to $10.",
+    "src": "quoted"
+   },
+   {
+    "before": "Monthly maintenance fee for Advantage Plus Banking account - $12.00",
+    "after": "Effective February 19, 2027, the monthly maintenance fee for Advantage Plus Banking account(s) will be $15.00.",
+    "label": "Personal Schedule of Fees · Advantage Plus Banking",
+    "note": "The waivers ($250 direct deposit, $1,500 daily balance, BofA Rewards Preferred Plus or higher) are printed unchanged.",
+    "src": "quoted"
+   },
+   {
+    "before": "$2.50 each",
+    "after": "Effective February 19, 2027, the fee amount will be $3.00 each.",
+    "label": "Personal Schedule of Fees · Non-Bank of America ATM, U.S.",
+    "note": "On top of whatever the ATM's owner charges.",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "If you'd rather have a payment declined than pay $15: switch your overdraft setting to Decline All. The Advantage Plus Clarity Statement says \"With this setting you can avoid Overdraft Item Fees\" (the payee may still charge you)",
+   "Check that your Advantage Plus account meets one waiver every statement cycle: one direct deposit of $250 or more, a $1,500 minimum daily balance, or BofA Rewards Preferred Plus or higher",
+   "Link a savings account with Balance Connect for overdraft protection, or move to Advantage SafeBalance ($4.95 a month, no Overdraft Item Fees, no paper checks) if you overdraw often"
+  ],
+  "what": "Bank of America's [Personal Schedule of Fees](https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/), \"Effective November 13, 2026\", adds a February 19, 2027 line to three fees. The [Advantage Plus Banking Clarity Statement](https://www.bankofamerica.com/content/documents/deposits/service/pdf/docrepo/BofA_CoreChecking_en_ADA.pdf) (\"Information is current as of 11/2026\") repeats all three. We fetched both on December 3, 2026.\n\nChange 1: overdraft fee $10 to $15. The Overdraft Item Fee is \"$10.00 each item\" today; \"Effective February 19, 2027, the fee amount will be $15.00 for each item.\" Bank of America says it won't charge \"more than 2 overdraft items per day\", so the worst day goes from $20 to $30. The fee applies to items such as \"a check or other transaction made using your checking account number\", \"a recurring debit card transaction\", \"an ACH submission, and an Online or automatic bill payment\". It isn't charged \"On everyday non-recurring debit card transactions or ATM transactions\", on items of $1 or less or that overdraw by $1 or less, on accounts with the Decline All setting, or on resubmitted ACH items labeled \"RETRY PYMT\" or \"REDEPCHECK\". BofA Rewards Premier members get a waiver of all Overdraft Item Fees.\n\nChange 2: Advantage Plus $12 to $15 a month. \"Effective February 19, 2027, the monthly maintenance fee for Advantage Plus Banking account(s) will be $15.00.\" That's $180 a year instead of $144 for anyone who misses the waivers, which the schedule prints without a new date: \"at least one qualifying direct deposit of $250 or more\", \"a minimum daily balance of $1,500 or more\", or an owner in BofA Rewards at Preferred Plus, Preferred Honors or Premier.\n\nChange 3: other banks' ATMs $2.50 to $3.00. Withdrawals and transfers at a non-Bank of America ATM in the U.S. are \"$2.50 each\" now and $3.00 from February 19, 2027, and \"you may also be charged a fee by the ATM operator or any network used.\" The $5.00 fee abroad is unchanged.\n\n## The 2022 promise\n\nOn [January 11, 2022](https://newsroom.bankofamerica.com/content/newsroom/press-releases/2022/01/bank-of-america-announces-sweeping-changes-to-overdraft-services), Bank of America announced it would \"reduce overdraft fees from $35 to $10 beginning in May\" 2022 and eliminate non-sufficient funds fees. Its retail president said then: \"We remain committed to taking actions that will further bring down overdraft fees in the future\". The February 2027 fee is still well under $35, but it's the first increase since that cut.\n\nWhat stays the same: Advantage SafeBalance Banking ($4.95 a month) and Advantage Savings \"do not have Overdraft Item Fees\" and are set to Decline All. The monthly fees for SafeBalance, Advantage Relationship Banking ($25) and Advantage Savings ($8) have no new date in the schedule. The schedule doesn't say how the February 19 date applies to a statement cycle that has already started.\n\nHow it compares (checked Dec 3): Chase Total Checking and Wells Fargo Everyday Checking also charge $15 a month, waived with $500 or more in qualifying electronic deposits or a $1,500 balance (Chase: at the beginning of each day; Wells Fargo: minimum daily balance). Bank of America's $250 direct-deposit waiver stays lower than both. Citi is raising its own Regular Checking direct-deposit waiver from $250 to $1,000 on January 1, 2027.\n\nCoverage (checked Dec 3): Banking Power (November 26) and the Detroit Free Press (December 3) reported the three increases. We found no Bank of America press release about them.",
+  "faq": [
+   [
+    "When does Bank of America's overdraft fee go up?",
+    "On February 19, 2027. Bank of America's Personal Schedule of Fees says the Overdraft Item Fee is $10.00 each item now and \"Effective February 19, 2027, the fee amount will be $15.00 for each item.\""
+   ],
+   [
+    "How many overdraft fees can Bank of America charge in a day?",
+    "Two. The schedule says it won't charge the fee \"for more than 2 overdraft items per day\", so the most is $30 a day from February 19, 2027 (now $20)."
+   ],
+   [
+    "How do I avoid Bank of America overdraft fees?",
+    "Choose the Decline All overdraft setting (items are declined or returned instead, with no Overdraft Item Fee, though the payee may charge you), link a backup account with Balance Connect, or use Advantage SafeBalance, which has no Overdraft Item Fees. BofA Rewards Premier members get all Overdraft Item Fees waived."
+   ],
+   [
+    "Is the Advantage Plus monthly fee going up?",
+    "Yes, from $12 to $15 a month on February 19, 2027. You still avoid it with one qualifying direct deposit of $250 or more per statement cycle, a $1,500 minimum daily balance, or BofA Rewards Preferred Plus or higher."
+   ],
+   [
+    "Did Bank of America used to charge $35 for overdrafts?",
+    "Yes. It announced on January 11, 2022 that it would cut overdraft fees from $35 to $10 starting in May 2022. The 2027 change raises the fee to $15."
+   ]
+  ],
+  "sources": [
+   [
+    "Bank of America Personal Schedule of Fees, effective Nov 13, 2026 (PDF, fetched Dec 3, 2026)",
+    "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
+   ],
+   [
+    "Bank of America Advantage Plus Banking Clarity Statement, current as of 11/2026 (PDF)",
+    "https://www.bankofamerica.com/content/documents/deposits/service/pdf/docrepo/BofA_CoreChecking_en_ADA.pdf"
+   ],
+   [
+    "Bank of America newsroom, Jan 11, 2022: overdraft fees from $35 to $10",
+    "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2022/01/bank-of-america-announces-sweeping-changes-to-overdraft-services"
+   ],
+   [
+    "Chase Total Checking (fee waivers)",
+    "https://www.chase.com/personal/checking/total-checking"
+   ],
+   [
+    "Wells Fargo Everyday Checking (fee waivers)",
+    "https://www.wellsfargo.com/checking/everyday/"
+   ],
+   [
+    "Banking Power, Nov 26, 2026",
+    "https://www.bankingpower.com/news/bank-of-america-fee-increase-feb-2027/"
+   ]
+  ]
  }
 ]

@@ -233,7 +233,8 @@
   "privacy": "https://www.mozilla.org/en-US/privacy/firefox/"
  },
  "Bank of America": {
-  "terms": "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  "terms": "https://www.bankofamerica.com/online-banking/service-agreement.go",
+  "pricing": "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
  },
  "Wells Fargo": {
   "terms": "https://www.wellsfargo.com/online-banking/online-access-agreement/"
@@ -373,5 +374,9 @@
  "Runna": {
   "pricing": "https://www.runna.com/en-gb/pricing",
   "terms": "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+ },
+ "Citi": {
+  "pricing": "https://www.citi.com/banking/checking-account",
+  "terms": "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
  }
 }
