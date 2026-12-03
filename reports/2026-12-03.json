@@ -1,0 +1,1011 @@
+{
+ "date": "2026-12-03",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  ],
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ]
+ ],
+ "failed": [
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -32,6 +32,9 @@\n New from Disney+ and Hulu\n+New\n+New\n+New\n Finale\n+New\n Finale\n New\n-Finale\n New\n@@ -40,12 +43,12 @@\n Top 10 Series in the US Today\n+Dance, Reality, Game Shows\n Action and Adventure, Fantasy\n+Drama, Legal, Comedy, Soap Operas\n Drama, Coming of Age, Mystery, Comedy, Teen\n-Dance, Reality, Game Shows\n+Drama\n Drama, Super Heroes, Science Fiction\n Animation\n+Action and Adventure, Comedy, Animation, Science Fiction, Musicals\n Super Heroes, Action and Adventure, Science Fiction, Fantasy\n-Reality\n-Comedy, Fantasy\n-Action and Adventure, Comedy, Animation, Family\n-Drama, Romance, Fantasy\n+Animation\n Top 10 Movies in the US today\n@@ -58,6 +61,6 @@\n Comedy, Fantasy\n-Romantic Comedy, Comedy, Romance\n Animation, Musicals\n+Comedy, Fantasy\n Anthology, Comedy, Animation\n-Comedy, Fantasy\n+Comedy\n Choose your plan",
+   "added": 11,
+   "removed": 8
+  },
+  {
+   "service": "Dropbox",
+   "page": "pricing",
+   "url": "https://www.dropbox.com/plans",
+   "diff": "@@ -12,4 +12,7 @@\n For teams and professionals\n-$9.99 / month\n-$15 / user / month\n+$9.99\n+$7.99 / month\n+$19.20 / user / month\n+Get 3 free months. Offer ends December 8.\n+Get 3 free months. Offer ends December 8.\n Buy now\n@@ -34,4 +37,7 @@\n For teams and professionals\n-$15 / user / month\n-$15 / user / month\n+$15\n+$12 / user / month\n+$19.20 / user / month\n+Get 3 free months. Offer ends December 8.\n+Get 3 free months. Offer ends December 8.\n Try for free\n@@ -70,4 +76,7 @@\n For teams and professionals\n-$24 / user / month\n-$15 / user / month\n+$24\n+$19.20 / user / month\n+$19.20 / user / month\n+Get 3 free months. Offer ends December 8.\n+Get 3 free months. Offer ends December 8.\n Try for free\n@@ -103,2 +112,3 @@\n View all features\n+*The displayed monthly price for each plan is its annual purchase price divided by 15 months, which includes the 3 free months offered through this promotion. After the first 15 months, your subscription renews every 12 months at the annual renewal price shown at checkout until you cancel. Offer valid for new subscriptions only.\n Basic\n@@ -129,5 +139,8 @@\n Price\n-$9.99 / month\n-$15 / user / month\n-$24 / user / month\n+$9.99\n+$7.99 / month\n+$15\n+$12 / user / month\n+$24\n+$19.20 / user / month\n Billing structure",
+   "added": 22,
+   "removed": 9
+  },
+  {
+   "service": "Notion",
+   "page": "pricing",
+   "url": "https://www.notion.com/pricing",
+   "diff": "@@ -75,3 +75,3 @@\n Beta\n-Per seat. Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.\n+Per seat. Used for work where Notion picks the model, like Notion Agent on Auto.\n 1,500\n@@ -170,3 +170,3 @@\n Notion AI\n-Used for work where Notion picks the model, like Notion Agent on Auto, AI Meeting Notes, and Database Autofill.\n+Used for work where Notion picks the model, like Notion Agent on Auto.\n Standard Credits",
+   "added": 2,
+   "removed": 2
+  },
+  {
+   "service": "Venmo",
+   "page": "terms",
+   "url": "https://venmo.com/legal/us-user-agreement/",
+   "diff": "@@ -1,2 +1,13 @@\n Venmo Legal Agreements\n+Privacy Statement\n+User Agreement\n+Venmo Long Form Disclosure\n+Licenses\n+Consent\n+Helpful Information\n+Approved Business Account Addendum\n+Mastercard Cardholder Agreement\n+Venmo Mastercard Privacy Policy\n+Cryptocurrency Terms & Conditions\n+Open Source Attribution\n User Agreement",
+   "added": 11,
+   "removed": 0
+  },
+  {
+   "service": "Cash App",
+   "page": "terms",
+   "url": "https://cash.app/legal/us/en-us/tos",
+   "diff": "@@ -395,15 +395,24 @@\n i. Description.\n-The Cash App Families program (\u201cFamilies\u201d) allows customers to create and authorize usage of Accounts for minors (each such minor, a \"Sponsored Person\", and each such Account, a \u201cSponsored Account\u201d), subject to the eligibility requirements and limitations set forth below. \u201cTeen\u201d and \u201cChild\u201d (defined below) are collectively referred to as \u201cSponsored Persons\u201d. Each individual minor may only have one Sponsored Account at any one time.\n-You will be required to attest to your relationship with any minor that you authorize to use a Sponsored Account. Cash App may also require additional verification and qualifications, and may decline, or revoke at any time, authorization in its sole discretion. You must be at least 15 years older than a Sponsored Person to authorize their usage of a Sponsored Account.\n+The Cash App Families program (\u201cFamilies\u201d) allows customers to create and authorize usage of Accounts for minors (each such minor, a \"Sponsored Person\", and each such Account, a \u201cSponsored Account\u201d), subject to the eligibility requirements and limitations set forth below. You will be referred to as the \u201cSponsor\u201d of any Sponsored Account that you authorize. \u201cTeen\u201d and \u201cChild\u201d (defined below) are collectively referred to as \u201cSponsored Persons\u201d. Each individual minor may only have one Sponsored Account at any one time.\n+You will be required to attest to your relationship with any minor that you authorize to use a Sponsored Account. Cash App may also require additional verification and qualifications, and may decline, or revoke at any time, authorization in its sole discretion. You must be at least 15 years older than a Sponsored Person and upgrade your Account to a Prepaid or Debit Flex Account to authorize their usage of a Sponsored Account.\n ii. Sponsored Accounts for Teens.\n-You may, in our sole discretion, authorize the usage of Sponsored Accounts for minors who are thirteen (13) years of age or older (each such individual, a \u201cTeen\u201d). By authorizing a Teen\u2019s usage of a Sponsored Account, you represent and warrant that you are either (1) the Teen's biological or adoptive parent, or (2) the teen\u2019s guardian (as defined below).\n-For purposes of authorizing a Sponsored Account for a Teen, a \u201cguardian\u201d is defined as a legal guardian, and as permitted by applicable law, (i) a foster parent, (ii) a stepparent who resides in the same household as the Teen, or (iii) a grandparent who resides in the same household as the Teen.\n+You may, in our sole discretion, authorize the usage of Sponsored Accounts for minors who are thirteen (13) years of age or older (each such individual, a \u201cTeen\u201d). By authorizing a Teen\u2019s usage of a Sponsored Account, you represent and warrant that you are either (1) the Teen's biological or adoptive parent, or (2) the teen\u2019s Guardian (as defined below).\n+A \u201cGuardian\u201d is defined as a legal guardian, and as permitted by applicable law, (i) a foster parent, (ii) a stepparent who resides in the same household as the Teen, or (iii) a grandparent who resides in the same household as the Teen.\n iii. Sponsored Accounts for Children.\n You may, in our sole discretion, create a Sponsored Account for children who are six (6) to twelve (12) years of age (each such individual, a \u201cChild\u201d). A Sponsored Account for a Child may also be referred to as a \u201cmanaged account.\u201d By authorizing a Sponsored Account for a Child, you represent and warrant that you are either (1) the Child\u2019s biological parent, or (2) the Child\u2019s legal guardian. This feature is not currently available to residents of New York.\n+iv. Second Parent or Guardian Access\n+. If you are a Sponsor you may, in our sole discretion, invite another Cash App customer to access a Sponsored Account as a Second Parent or Guardian. As a Sponsor, you can remove a\n+Second Parent or Guardian from a Sponsored Account at any time.\n+To accept an invitation to be Second Parent or Guardian for a Sponsored Account, you must verify your identity as described above in Section III.3 (Validating and Authenticating Your Identity) and be at least 15 years older than the Sponsored Person. By accepting an invitation to be a Second Parent or Guardian, you represent and warrant that you are either (1) the Sponsored Person\u2019s biological or adoptive parent, or (2) the Sponsored Person\u2019s Guardian (as defined above). If you accept an invitation to become a Second Parent or Guardian, we may share your personal information with the bank that issues the Sponsored Account\u2019s Cash App Card and in accordance with our Privacy Notice.\n+A Second Parent or Guardian will have the ability to view the Sponsored Person\u2019s Account, including the Sponsored Person\u2019s profile and personal information, transaction history, activity notifications, and balances. A Second Parent or Guardian may have more limited access to Sponsored Account features and controls than a Sponsor.\n b. Ownership and Responsibility\n+i. Sponsors\n Cash App Savings Terms of Service\n-ii. By authorizing a Sponsored Account, you represent that you have permission to allow us to use and share information about the Sponsored Person as described in the Privacy Notice and as allowed by applicable law. This includes information we may get from you, any Sponsored Person, and information about their transactions and use of a Sponsored Account.\n-iii. By authorizing a Sponsored Account for a Teen, you authorize, consent to, and approve of the Teen having control of the Sponsored Account. The Teen will be able to access, use, and withdraw any funds held in the Sponsored Account, subject to any feature access requirements or limitations described in\n+2. By authorizing a Sponsored Account, you represent that you have permission to allow us to use and share information about the Sponsored Person as described in the Privacy Notice and as allowed by applicable law. This includes information we may get from you, any Sponsored Person, and information about their transactions and use of a Sponsored Account.\n+3. By authorizing a Sponsored Account for a Teen, you authorize, consent to, and approve of the Teen having control of the Sponsored Account. The Teen will be able to access, use, and withdraw any funds held in the Sponsored Account, subject to any feature access requirements or limitations described in\n Section III.6.d\n (Feature Access) below, without prior transaction approval from, or notice to, you. Only the Teen may be able to access or transact using the Sponsored Account in the Cash App mobile and web applications (\"in-app\"); you may not be permitted to make any transactions from a Teen's Sponsored Account. The Teen\u2019s actions with respect to the Sponsored Account will have the same force and effect as if you had done them yourself, and therefore we are allowed to rely on any instruction to us by the Teen regarding the Sponsored Account. You allow us to discuss details of the Sponsored Account with a Teen.\n+ii. Second Parent or Guardian.\n+A Second Parent or Guardian is not a legal owner of the Sponsored Account, and has no liability for the use of a Sponsored Account or responsibility for funds transferred to or held in the Cash App Balance and/or the Savings Balance. A Second Parent or Guardian cannot contact Cash App Support on behalf of a Sponsored Account.\n+If you are a Sponsor and you invite a Second Parent or Guardian to a Sponsored Account, you acknowledge and understand that the Second Parent or Guardian has the ability to re-enable a locked Cash App Card or Cash App Tag, and agree to full responsibility and liability for any authorized transactions that occur after such unlock.\n c. Withdrawing or Terminating Your Authorization\n@@ -414,3 +423,4 @@\n iv. If your authorization for a Sponsored Account for a Child is withdrawn or terminated for any reason, the Sponsored Account will be closed, and any funds in the Child\u2019s Cash App Account will be transferred to your Account.\n-v. If the Sponsored Account is terminated, suspended or closed for any reason, we may take the steps outlined in\n+v. If a Sponsor\u2019s authorization for a Sponsored Account is withdrawn or terminated for any reason, the Second Parent or Guardian will automatically lose access to the Sponsored Account.\n+vi. If the Sponsored Account is terminated, suspended or closed for any reason, we may take the steps outlined in\n Sections XXIII.9\n@@ -436,5 +446,5 @@\n g. Allowances\n-You may set up recurring P2P payments to your Sponsored Account(s) on a weekly, bi-weekly, or monthly basis. These payments will count towards your and the Sponsored Account\u2019s transaction limits.\n+Sponsors and Second Parents or Guardians may each set up recurring P2P payments to Sponsored Account(s) on a weekly, bi-weekly, or monthly basis. These payments will count towards your and the Sponsored Account\u2019s transaction limits.\n h. Taxes\n-As you are the owner of the Sponsored Account, you are responsible for any applicable tax consequences of the Sponsored Accounts. If the Sponsored Person completes Account Graduation pursuant to\n+A Sponsor, as the owner of the Sponsored Account, is responsible for any applicable tax consequences of the Sponsored Accounts. If the Sponsored Person completes Account Graduation pursuant to\n Section III(6)(f)",
+   "added": 19,
+   "removed": 9
+  },
+  {
+   "service": "Mailchimp",
+   "page": "pricing",
+   "url": "https://mailchimp.com/pricing/marketing/",
+   "diff": "@@ -95,3 +95,3 @@\n Phone & Priority Support\n-Popup Forms\n+Custom-Coded and Pre-built Email Templates\n Multivariate and A/B Testing",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "AT&T",
+   "page": "terms",
+   "url": "https://www.att.com/legal/terms.consumerServiceAgreement.html",
+   "diff": "@@ -1,3 +1,2 @@\n AT&T Consumer Service Agreement\n-Print\n 1.0\n@@ -1374 +1373,2 @@\n Unless otherwise stated in your AT&T Build-a-Plan plan, customers are not eligible to receive credits for Wireless Service outages (including credits pursuant to Section 2.17.2). AT&T has no liability for Service failures except as provided in your rate plan.\n+Explore policy center",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -585,2 +585,2 @@\n All rights reserved.\n-Device ID: ffb14454-ddcd-41fa-b53f-013515aa8f6b\n+Device ID: 1a6e6409-0d3b-46e3-9dd8-3a3eeb546705",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "JetBlue",
+   "page": "pricing",
+   "url": "https://www.jetblue.com/legal/fees",
+   "diff": "@@ -30,4 +30,2 @@\n Within the U.S., Latin America, Caribbean and Canada:\n-More than 24 hours before departure\n-Within 24 hours of departure\n Off-Peak\n@@ -99,2 +97,69 @@\n $75 (incl $10 savings)\n+Off-Peak\n+Peak*\n+Main Base/Main/Main Flex\n+EvenMore\u00ae Base/EvenMore/EvenMore Flex\u2076\n+1st Bag:\n+$60\n+2nd Bag:\n+$75\n+1st Bag:\n+$70\n+2nd Bag:\n+$85\n+BlueFirst Base/Mint Base\n+1st Bag:\n+Included (up to 70lbs./32Kgs.)\n+2nd Bag:\n+$75\n+1st Bag:\n+Included (up to 70lbs./32Kgs.)\n+2nd Bag:\n+$85\n+BlueFirst/BlueFirst Flex\n+Mint/Mint Flex\n+1st Bag:\n+Included (up to 70lbs./32Kgs.)\n+2nd Bag:\n+Included (up to 70lbs/32kgs.)\n+1st Bag:\n+Included (up to 70lbs./32Kgs.)\n+2nd Bag:\n+Included (up to 70lbs/32kgs.)\n+Mosaic 1\u00b9\n+1st Bag:\n+Included\n+2nd Bag:\n+$75\n+1st Bag:\n+Included\n+2nd Bag:\n+$85\n+Mosaic 2-4\n+1st Bag:\n+Included\n+2nd Bag:\n+Included\n+1st Bag:\n+Included\n+2nd Bag:\n+Included\n+JetBlue Plus Cardmember\u00b2\n+1st Bag:\n+Included\u00b3\n+2nd Bag:\n+$75\n+1st Bag:\n+Included\u00b3\n+2nd Bag:\n+$85\n+JetBlue Premier Cardmember\u2074\n+Bag:\n+Included\u2075\n+Bag:\n+$75\n+Bag:\n+Included\u2075\n+Bag:\n+$85\n The fee for 3rd (or more) checked bag is $200.\n@@ -102,4 +167,2 @@\n Transatlantic flights:\n-More than 24 hours before departure\n-Within 24 hours of departure\n Off-Peak\n@@ -179,2 +242,77 @@\n $125/\u00a3105/\u20ac115\n+Off-Peak\n+Peak*\n+Main Base/EvenMore Base\n+1st Bag:\n+$90/\u00a380/\u20ac85\n+2nd Bag:\n+$120/\u00a3100/\u20ac110\n+1st Bag:\n+$100/\u00a390/\u20ac95\n+2nd Bag:\n+$130/\u00a3110/\u20ac120\n+Main/Main Flex\n+EvenMore/EvenMore Flex\n+1st Bag:\n+Included\n+2nd Bag:\n+$120/\u00a3100/\u20ac110\n+1st Bag:\n+Included\n+2nd Bag:\n+$130/\u00a3110/\u20ac120\n+Mint Base\n+1st Bag:\n+Included (up to 70lbs./32Kgs.)\n+2nd Bag:\n+$120/\u00a3100/\u20ac110\n+1st Bag:\n+Included (up to 70lbs./32Kgs.)\n+2nd Bag:\n+$130/\u00a3110/\u20ac120\n+Mint/Mint Flex\n+1st Bag:\n+Included (up to 70lbs./32Kgs.)\n+2nd Bag:\n+Included (up to 70lbs/32kgs.)\n+1st Bag:\n+Included (up to 70lbs./32Kgs.)\n+2nd Bag:\n+Included (up to 70lbs/32kgs.)\n+Mosaic 1\u00b9\n+1st Bag:\n+Included\n+2nd Bag:\n+$120/\u00a3100/\u20ac110\n+1st Bag:\n+Included\n+2nd Bag:\n+$130/\u00a3110/\u20ac120\n+Mosaic 2-4\n+1st Bag:\n+Included\n+2nd Bag:\n+Included\n+1st Bag:\n+Included\n+2nd Bag:\n+Included\n+JetBlue Plus Cardmember\u00b2\n+1st Bag:\n+Included\u00b3\n+2nd Bag:\n+$120/\u00a3100/\u20ac110\n+1st Bag:\n+Included\u00b3\n+2nd Bag:\n+$130/\u00a3110/\u20ac120\n+JetBlue Premier Cardmember\u2074\n+Bag:\n+Included\u2075\n+2nd Bag:\n+$120/\u00a3100/\u20ac110\n+Bag:\n+Included\u2075\n+nd Bag:\n+$130/\u00a3110/\u20ac120\n The fee for a 3rd (or more) checked bag on transatlantic routes is $200/\u00a3150/\u20ac185 for off-peak and $210/\u00a3160/\u20ac195 for peak.\n@@ -211,4 +349,2 @@\n Travel Date\n-November 2026\n-11/5-11/11, 11/19-11/30\n December 2026",
+   "added": 142,
+   "removed": 6
+  },
+  {
+   "service": "Muse",
+   "page": "privacy",
+   "url": "https://choosemuse.com/pages/privacy",
+   "diff": "@@ -1,19 +1,6 @@\n+Terms, policies and statements\n+Everything that applies when you buy and use Muse, in one place. Choose a document to read it.\n+All documents\n+Purchases and products\n End User License Agreement\n-Terms of Sale \u2013 Hardware\n-Terms of Service\n-Website Terms of Use\n-Limited Warranty For The Muse Headband\n-Privacy Policy\n-Hardware Warnings\n-Thirty Day Return Policy\n-FCC Compliance Statement\n-ISED non-interference disclaimers\n-FCC SAR Compliance Statement\n-ISED SAR Compliance Statements\n-Referral Programs\n-Accessibility Statement\n-SDK Terms and Conditions Agreements\n-Membership Agreement\n-Interactive Support and Recommendation Services\n-Muse Contest & Sweepstakes Rules\n End User License Agreement\n@@ -112,2 +99,3 @@\n THIS EULA WAS LAST UPDATED ON <DATE>\n+Terms of Sale \u2013 Hardware\n Terms of Sale \u2013 Hardware\n@@ -250,2 +238,101 @@\n These Terms constitute the entire agreement between the parties and supersedes all previous agreements relating to the subject matter hereof. These Terms may not be altered, amended, or modified except by a written instrument signed by the duly authorized representatives of both parties.\n+Limited Warranty for the Muse Headband\n+Limited Warranty For The Muse Headband\n+Dead on Arrival Products.\n+If you are the original purchaser of a Muse headband from Interaxon or an authorised Interaxon retailer and the Muse headband is Dead on Arrival (namely, when you first attempted to use the product after opening the box, it demonstrated hardware failure, preventing even basic operability), the Muse headband may be returned by you to us within thirty (30) days of your original purchase.\n+If we verify that you were the original purchaser of the product and the product was Dead on Arrival, we will offer you the following options at our expense:\n+(a) ship you a replacement product; or\n+(b) service the product, in which case you will not have the right of replacement.\n+To be eligible to return any Dead on Arrival product to us, you must follow the warranty claim process set out below.\n+Manufacturer Defects.\n+Your Muse headband is warranted by Interaxon Inc. and/or its affiliates (\u201c\n+Interaxon\n+\u201d) to be free of defects in materials or workmanship, under normal use, for a period of one (1) year from the date of your original purchase of the new Muse headband\n+except to the extent a longer period is required by applicable law (the \u201c\n+Warranty Period\n+\u201d). This limited warranty excludes damage resulting from: (i) improper care or handling (including, without limitation, user abuse or proximity to moisture or heat), (ii) accidents, (iii) modification, (iv) unauthorized repairs, (v) use of the Muse headband with accessories, products, services or software applications not expressly approved or provided by Interaxon, (vi) use of the Muse headband in a manner contrary to, or not in accordance with, the documentation, guidelines or instructions provided by Interaxon or (vi) other causes which are not defects in materials or workmanship of the Muse headband.\n+This warranty does not cover: (a) used or refurbished products; (b) products provided as a \u201csample\u201d, \u201cAS IS\u201d or \u201ccomplimentary\u201d; (c) any third party products Interaxon sells; or (d) any accessories for the Muse headband.\n+The warranty only extends to new Muse headbands purchased by you from Interaxon or an authorised Interaxon retailer.\n+If there is a covered defect with the Muse headband, Interaxon will, at its discretion, repair (with new or refurbished parts) or replace (with new or refurbished product) your Muse headband free of charge, or will issue you with a refund. The Warranty Period for the repaired or replaced Muse headband will expire upon the expiration of the original Warranty Period (except to the extent Interaxon is expressly required by law to provide you a longer Warranty Period for the repaired or replaced Muse headband).\n+This warranty is a hardware only warranty that is limited to the Muse headband and does not cover any software made available, shipped, pre-loaded, or distributed by Interaxon or any third party, even if the software is packaged or sold with the product, or available for the product at a later time.\n+Software license agreements apply to your use of software associated with the Muse headband. The software license for Interaxon proprietary software to be used with the Muse headband is described in the applicable Interaxon end user license agreement.\n+To be eligible to return any defective\n+Muse headband\n+to us, you must follow the warranty claim process set out below.\n+Warranty Claim Process.\n+To be eligible to return any\n+Muse headband\n+to us, you must have a Dead on Arrival product or a\n+Muse headband\n+with a manufacturer\u2019s defect and you must:\n+(1) prior to shipping the Muse headband to us, contact us through\n+http://choosemuse.com/pages/contact\n+and obtain a Return Material Authorisation (RMA) number, shipping address and other instructions.\n+The RMA number must be included with your Muse headband return\n+(2) provide us valid proof of your original purchase\n+(3) package the Muse headband in the original, unmarked packaging together with all accessories, manuals, and documentation (unless otherwise requested by Interaxon)\n+(4) include a description of the reason for the Muse headband return.\n+If we determine that there was no valid reason for returning the\n+Muse headband\n+to us (i.e. it was not Dead on Arrival or did not have a manufacturer\u2019s defect), we may, at our discretion, refuse to accept the\n+Muse headband\n+or return the\n+Muse headband\n+to you and charge you a USD$200 handling fee.\n+Limitation of Liability.\n+The\n+Muse headband\n+is provided \u201cAS IS AND WITH ALL FAULTS\u201d, and Interaxon hereby disclaims all other warranties, conditions and the provision of or failure to provide support or other services, information, software, and related content through the\n+Muse headband\n+or otherwise arising out of the use of the\n+Muse headband\n+. This limited warranty is in place of all other express and implied warranties, conditions, representations, or guarantees of any kind (including, without limitation, implied warranties of merchantability, satisfactory quality and/or fitness for a particular purpose) which are all hereby excluded and shall have no effect. In no event shall Interaxon or anyone acting on behalf of or with Interaxon (including, without limitation, in relation to the manufacture, supply, distribution, sale, repair or return of the product) be liable for any direct, indirect, incidental, special or consequential loss or damages whatsoever (including, without limitation, damages for loss of profits, loss of use of the products or functionality, business interruption, loss or corruption of information (including data), or other pecuniary loss)\n+arising out of the use or inability to use the\n+Muse headband\n+even if Interaxon or anyone acting on behalf of Interaxon has been advised of the possibility of such damages.\n+This limitation is intended to apply and does apply without regard to whether such damages are claimed, asserted or brought in an action or claim in tort, contract, on the warranty, or under any other legal theory. The liability of Interaxon (and any one acting on behalf of or with Interaxon) to you for loss or damage arising under this warranty shall not exceed in aggregate the net purchase price you paid for the product or the cost of replacing the\n+Muse headband\n+, whichever is greater.\n+The foregoing shall not in any way restrict any liability in relation to death or bodily injury or statutory liability for intentional and gross negligent acts or omissions.\n+No other person or company is authorized to change this warranty.\n+Some states and countries do not allow limitation on how long an implied warranty lasts, or exclusion of all or certain types of damages, so the above limitations may not apply to you. This warranty gives you specific legal rights, and you may also have other additional statutory rights, which vary from state to state or within a particular country. The foregoing is without prejudice to other legal rights that may arise under applicable mandatory legislation. This warranty extends only to new\n+Muse headband\n+purchased by you from Interaxon or an authorized Interaxon retailer.\n+Your Rights Under Australian Consumer Laws.\n+If you are a consumer you may have statutory rights under the Australian Consumer Law that are in addition to those set out in this limited warranty (\u201c\n+Consumer Rights\n+\u201c). This limited warranty sets out certain situations when Interaxon will, or will not, provide a remedy for a Muse headband. This limited warranty does not limit or exclude any of your Consumer Rights relating to the Muse headband.\n+Under your Consumer Rights, you are entitled to: (a) a replacement or refund for Muse headband with a major failure, and compensation for any other reasonably foreseeable loss or damage; and (b) have the Muse headband repaired or replaced if the Muse headband fails to be of acceptable quality and the failure does not amount to a major failure; and (c) such remedies are in addition to your rights under this limited warranty.\n+If you are a consumer under the Australian Consumer Law, you may return a defective Muse headband to: (a) the authorized Interaxon retailer from whom you purchased the Muse headband; or (b) Interaxon directly by contacting Interaxon pursuant to the warranty claims process set out above, or by phoning +1 416 598 8989.\n+Governing Law\n+. Unless stated otherwise below, this limited warranty will be governed by, and construed in accordance with, the laws of the Province of Ontario, Canada and in the event of a dispute, you agree to submit to the exclusive jurisdiction of the courts of Ontario in Toronto, Ontario.\n+i. If you are domiciled in a country located in Europe, Middle-East or Africa, this limited warranty will be governed and construed in accordance with the laws of England and in the event of a dispute, you agree to submit to the exclusive jurisdiction of the courts of London, England.\n+ii. If you are domiciled in a country located in Asia-Pacific, this limited warranty will be governed and construed in accordance with the laws of Singapore and in the event of a dispute, you agree to submit to the exclusive jurisdiction of the courts of Singapore.\n+iii. If you are domiciled in the United States of America, this limited warranty will be governed and construed in accordance with the laws of New York, USA and in the event of a dispute, you agree to submit to the exclusive jurisdiction of the courts of New York city, New York, USA.\n+The United Nations Convention on Contracts of the International Sale of Goods is expressly excluded.\n+Privacy and Consent.\n+Information received by Interaxon will be used, processed, transmitted, and disclosed in accordance with Interaxon Privacy Policy (available at\n+http://www.choosemuse.com/legal\n+) in order to perform the warranty services described in this limited warranty.\n+This may include obtaining your information and the product from service providers, retailers, resellers and distributors involved in the chain of custody of the product upon which warranty services are performed, and transferring your information and the product to Interaxon service providers. You agree that Interaxon and its affiliates, agents and providers may collect and use information gathered in any manner as part of services related to the product.\n+Language.\n+If this Warranty is translated in a language other than English, to the extent of any conflict between the English version and the translated version, the English version will prevail.\n+Miscellaneous\n+If there is any conflict between this limited warranty and any other warranty provided to you including, without limitation, in the packaging of the product, the provisions of this warranty shall be applied by Interaxon to the extent of such conflict.\n+If any term, provision or sub-section of this warranty is held to be void, illegal or unenforceable, the validity or enforceability of the remainder of such term, provision or subsection and this warranty will not be affected.\n+Thirty Day Return Policy\n+Thirty Day Return Policy\n+(a) Subject to you complying with Interaxon\u2019s return procedures, if purchased directly from Interaxon , any new undamaged Muse device may be returned to Interaxon provided you have used it for no more than twenty (20) days from delivery and Interaxon receives it within thirty (30) days from delivery. To return the Muse device, you must contact Interaxon via\n+choosemuse.com/pages/contact\n+to obtain a Return Material Authorization (RMA) number, shipping address, and instructions. You must: (i) ensure that the Muse device is not damaged, (ii) comply with the requirements of this Policy, (iii) provide proof of purchase, (iv) package the Muse headband in the original, unmarked packaging including, accessories, manuals, and documentation, (v) include the RMA number on and in the packaging, and (iv) prepay all shipping charges. Shipping fees, handling fees, and customs duties are at your expense and will not be refunded to you. Interaxon reserves the right to refuse or return headbands not sent in compliance with this Policy and charge you processing, shipping and handling charges. For Smith Eyewear please refer to\n+www.smithoptics.com\n+for warranty and support.\n+(b) Except for the return rights set out set out in this Section a., all sales are final and you have no right to return products unless there is a defect in the Muse headband that is covered under Interaxon\u2019s Limited Warranty and the Muse headband is returned to Interaxon in compliance with Interaxon RMA procedures.\n+Hardware Warnings\n+Hardware Warnings\n+(a) Do not dispose of Muse2 into fire or hot oven, or mechanically crush or cut the Muse2 or the battery contained whithin as this may result in an explosion.\n+(b) Do not expose the Muse2 to an extremely high temperature environment as this may result in an explosion or the leaking of flammable liquid or gas.\n+(c) Do not expose the Muse2 to extremely low air pressure as that may result in an explosion or the leakage of flammable liquid or gas.\n+Using Muse\n+Terms of Service\n Terms of Service\n@@ -453,2 +540,3 @@\n Website Terms of Use\n+Website Terms of Use\n These terms and conditions of use (\u201cTerms of Use\u201d) comprise a legal agreement between Interaxon Inc. (\u201cCompany\u201d) and you, the person accessing and using this website (\u201cyou\u201d).\n@@ -547,85 +635,3 @@\n <DATE>\n-Limited Warranty For The Muse Headband\n-Dead on Arrival Products.\n-If you are the original purchaser of a Muse headband from Interaxon or an authorised Interaxon retailer and the Muse headband is Dead on Arrival (namely, when you first attempted to use the product after opening the box, it demonstrated hardware failure, preventing even basic operability), the Muse headband may be returned by you to us within thirty (30) days of your original purchase.\n-If we verify that you were the original purchaser of the product and the product was Dead on Arrival, we will offer you the following options at our expense:\n-(a) ship you a replacement product; or\n-(b) service the product, in which case you will not have the right of replacement.\n-To be eligible to return any Dead on Arrival product to us, you must follow the warranty claim process set out below.\n-Manufacturer Defects.\n-Your Muse headband is warranted by Interaxon Inc. and/or its affiliates (\u201c\n-Interaxon\n-\u201d) to be free of defects in materials or workmanship, under normal use, for a period of one (1) year from the date of your original purchase of the new Muse headband\n-except to the extent a longer period is required by applicable law (the \u201c\n-Warranty Period\n-\u201d). This limited warranty excludes damage resulting from: (i) improper care or handling (including, without limitation, user abuse or proximity to moisture or heat), (ii) accidents, (iii) modification, (iv) unauthorized repairs, (v) use of the Muse headband with accessories, products, services or software applications not expressly approved or provided by Interaxon, (vi) use of the Muse headband in a manner contrary to, or not in accordance with, the documentation, guidelines or instructions provided by Interaxon or (vi) other causes which are not defects in materials or workmanship of the Muse headband.\n-This warranty does not cover: (a) used or refurbished products; (b) products provided as a \u201csample\u201d, \u201cAS IS\u201d or \u201ccomplimentary\u201d; (c) any third party products Interaxon sells; or (d) any accessories for the Muse headband.\n-The warranty only extends to new Muse headbands purchased by you from Interaxon or an authorised Interaxon retailer.\n-If there is a covered defect with the Muse headband, Interaxon will, at its discretion, repair (with new or refurbished parts) or replace (with new or refurbished product) your Muse headband free of charge, or will issue you with a refund. The Warranty Period for the repaired or replaced Muse headband will expire upon the expiration of the original Warranty Period (except to the extent Interaxon is expressly required by law to provide you a longer Warranty Period for the repaired or replaced Muse headband).\n-This warranty is a hardware only warranty that is limited to the Muse headband and does not cover any software made available, shipped, pre-loaded, or distributed by Interaxon or any third party, even if the software is packaged or sold with the product, or available for the product at a later time.\n-Software license agreements apply to your use of software associated with the Muse headband. The software license for Interaxon proprietary software to be used with the Muse headband is described in the applicable Interaxon end user license agreement.\n-To be eligible to return any defective\n-Muse headband\n-to us, you must follow the warranty claim process set out below.\n-Warranty Claim Process.\n-To be eligible to return any\n-Muse headband\n-to us, you must have a Dead on Arrival product or a\n-Muse headband\n-with a manufacturer\u2019s defect and you must:\n-(1) prior to shipping the Muse headband to us, contact us through\n-http://choosemuse.com/pages/contact\n-and obtain a Return Material Authorisation (RMA) number, shipping address and other instructions.\n-The RMA number must be included with your Muse headband return\n-(2) provide us valid proof of your original purchase\n-(3) package the Muse headband in the original, unmarked packaging together with all accessories, manuals, and documentation (unless otherwise requested by Interaxon)\n-(4) include a description of the reason for the Muse headband return.\n-If we determine that there was no valid reason for returning the\n-Muse headband\n-to us (i.e. it was not Dead on Arrival or did not have a manufacturer\u2019s defect), we may, at our discretion, refuse to accept the\n-Muse headband\n-or return the\n-Muse headband\n-to you and charge you a USD$200 handling fee.\n-Limitation of Liability.\n-The\n-Muse headband\n-is provided \u201cAS IS AND WITH ALL FAULTS\u201d, and Interaxon hereby disclaims all other warranties, conditions and the provision of or failure to provide support or other services, information, software, and related content through the\n-Muse headband\n-or otherwise arising out of the use of the\n-Muse headband\n-. This limited warranty is in place of all other express and implied warranties, conditions, representations, or guarantees of any kind (including, without limitation, implied warranties of merchantability, satisfactory quality and/or fitness for a particular purpose) which are all hereby excluded and shall have no effect. In no event shall Interaxon or anyone acting on behalf of or with Interaxon (including, without limitation, in relation to the manufacture, supply, distribution, sale, repair or return of the product) be liable for any direct, indirect, incidental, special or consequential loss or damages whatsoever (including, without limitation, damages for loss of profits, loss of use of the products or functionality, business interruption, loss or corruption of information (including data), or other pecuniary loss)\n-arising out of the use or inability to use the\n-Muse headband\n-even if Interaxon or anyone acting on behalf of Interaxon has been advised of the possibility of such damages.\n-This limitation is intended to apply and does apply without regard to whether such damages are claimed, asserted or brought in an action or claim in tort, contract, on the warranty, or under any other legal theory. The liability of Interaxon (and any one acting on behalf of or with Interaxon) to you for loss or damage arising under this warranty shall not exceed in aggregate the net purchase price you paid for the product or the cost of replacing the\n-Muse headband\n-, whichever is greater.\n-The foregoing shall not in any way restrict any liability in relation to death or bodily injury or statutory liability for intentional and gross negligent acts or omissions.\n-No other person or company is authorized to change this warranty.\n-Some states and countries do not allow limitation on how long an implied warranty lasts, or exclusion of all or certain types of damages, so the above limitations may not apply to you. This warranty gives you specific legal rights, and you may also have other additional statutory rights, which vary from state to state or within a particular country. The foregoing is without prejudice to other legal rights that may arise under applicable mandatory legislation. This warranty extends only to new\n-Muse headband\n-purchased by you from Interaxon or an authorized Interaxon retailer.\n-Your Rights Under Australian Consumer Laws.\n-If you are a consumer you may have statutory rights under the Australian Consumer Law that are in addition to those set out in this limited warranty (\u201c\n-Consumer Rights",
+   "added": 357,
+   "removed": 348
+  },
+  {
+   "service": "Logos",
+   "page": "pricing",
+   "url": "https://www.logos.com/subscription-faq",
+   "diff": "@@ -157,6 +157,2 @@\n Start a free trial\n-Ends December 2: Up to 80% Cyber Monday Deals & 30% Off 2026 Libraries.\n-Shop the sale\n-or call\n-888-398-9481\n Your Subscription Questions, Answered",
+   "added": 0,
+   "removed": 4
+  },
+  {
+   "service": "Hunter",
+   "page": "terms",
+   "url": "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking",
+   "diff": "@@ -58,2 +58,4 @@\n More Newsroom Stories\n+Your Home Has a Wishlist, Too: Thoughtful Finds for the Home You Love\n+<DATE>\n Hunter Fan Company Selected as a Good Housekeeping 2027 Home Reno Awards Winner\n@@ -61,4 +63,2 @@\n A Little Holiday Magic, Made Easier with HunterSMART\u2122\n-<DATE>\n-An Original in Every Detail: Inside Hunter's 140th Anniversary Collector's Edition\n <DATE>",
+   "added": 2,
+   "removed": 2
+  },
+  {
+   "service": "ZWILLING",
+   "page": "terms",
+   "url": "https://www.zwilling.com/us/magazine/faqs-app-exit.html",
+   "diff": "@@ -1,3 +1,3 @@\n SKIP TO MAIN CONTENT\n-Shop Cyber Week Offers + Free knife personalization.\n+Cyber Week Ending Soon + Free knife personalization.\n \u2714\ufe0e\ufe0eFree shipping above $79 \u2714\ufe0e\ufe0eQuality since 1731",
+   "added": 1,
+   "removed": 1
+  }
+ ]
+}

@@ -1076,5 +1076,29 @@
    "note",
    "174 ok / 5 failed, 16 changed; 2 real changes (Peacock terms, Cash App terms). No swap."
   ]
+ ],
+ "flaky_2026-12-03": [
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars) continues; kept"
+  ],
+  [
+   "note",
+   "176 ok / 3 failed, 13 changed; 2 real changes (Cash App terms, Dropbox pricing). Roblox terms and Fitbit terms fetched OK again. No swap."
+  ]
  ]
 }

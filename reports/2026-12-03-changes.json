@@ -1,0 +1,104 @@
+[
+ {
+  "service": "Cash App",
+  "page": "terms",
+  "headline": "Cash App Families adds a Second Parent or Guardian who can see a teen's transactions and unlock their card",
+  "tldr": "Cash App Families parents can now invite a second parent or guardian who sees the kid's balance and transactions and can unlock their card; the sponsor stays liable.",
+  "impact": 2,
+  "themes": [
+   "not-our-problem"
+  ],
+  "url": "https://cash.app/legal/us/en-us/tos",
+  "who": "Parents and guardians who sponsor Cash App accounts for kids 6 to 17 (Cash App Families), anyone invited as a second parent or guardian, and the teens and children on those accounts",
+  "seo_title": "Cash App Families: new Second Parent or Guardian access, sponsor liable after unlock",
+  "seo_desc": "Cash App's terms add Second Parent or Guardian access to Families accounts: they can view a teen's transactions and balances and re-enable a locked card, and the sponsor is liable for transactions after.",
+  "redline": [
+   {
+    "before": "",
+    "after": "A Second Parent or Guardian will have the ability to view the Sponsored Person’s Account, including the Sponsored Person’s profile and personal information, transaction history, activity notifications, and balances.",
+    "label": "Terms of Service · III.6 Cash App Families · Second Parent or Guardian Access",
+    "note": "A second adult can now see everything on a kid's account, not just the parent who set it up.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "you acknowledge and understand that the Second Parent or Guardian has the ability to re-enable a locked Cash App Card or Cash App Tag, and agree to full responsibility and liability for any authorized transactions that occur after such unlock.",
+    "label": "Terms of Service · III.6 Cash App Families · Ownership and Responsibility",
+    "note": "If the second adult unlocks a card you locked, the bill is still yours.",
+    "src": "raw"
+   },
+   {
+    "before": "You must be at least 15 years older than a Sponsored Person to authorize their usage of a Sponsored Account.",
+    "after": "You must be at least 15 years older than a Sponsored Person and upgrade your Account to a Prepaid or Debit Flex Account to authorize their usage of a Sponsored Account.",
+    "label": "Terms of Service · III.6 Cash App Families · Description",
+    "note": "Sponsoring a kid's account now requires an upgraded, identity-verified account.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "Before you invite a second parent or guardian, know that they can re-enable a Cash App Card or Cash App Tag you locked, and you agree to be liable for authorized transactions after that unlock",
+   "If you no longer want someone to have access, remove them: the terms say a Sponsor \"can remove a Second Parent or Guardian from a Sponsored Account at any time\"",
+   "If you're invited, expect to verify your identity and to have your personal information shared with the bank that issues the kid's Cash App Card"
+  ],
+  "what": "Cash App's [Terms of Service](https://cash.app/legal/us/en-us/tos) changed again between our December 2 and December 3, 2026 fetches, this time in the Cash App Families section (III.6), which covers accounts parents set up for teens (13 to 17) and children (6 to 12). The page still says \"Last Updated: December 1, 2026\"; the arbitration changes we covered yesterday are unchanged.\n\nChange 1: Second Parent or Guardian access. A parent who sets up the account is now called the \"Sponsor\", and \"If you are a Sponsor you may, in our sole discretion, invite another Cash App customer to access a Sponsored Account as a Second Parent or Guardian.\" The invited adult must verify their identity, be at least 15 years older than the kid, and be the kid's biological or adoptive parent or Guardian. They \"will have the ability to view the Sponsored Person’s Account, including the Sponsored Person’s profile and personal information, transaction history, activity notifications, and balances\", and \"may have more limited access to Sponsored Account features and controls than a Sponsor.\" Accepting means \"we may share your personal information with the bank that issues the Sponsored Account’s Cash App Card\".\n\nChange 2: who's on the hook. A Second Parent or Guardian \"is not a legal owner of the Sponsored Account, and has no liability for the use of a Sponsored Account\" and \"cannot contact Cash App Support on behalf of a Sponsored Account.\" But the Sponsor accepts that the Second Parent or Guardian \"has the ability to re-enable a locked Cash App Card or Cash App Tag\", and agrees \"to full responsibility and liability for any authorized transactions that occur after such unlock.\" If the Sponsor's authorization ends, \"the Second Parent or Guardian will automatically lose access\". Taxes stay with the Sponsor as owner.\n\nChange 3: sponsors need an upgraded account. You must now be at least 15 years older than the kid \"and upgrade your Account to a Prepaid or Debit Flex Account\" to sponsor one. Cash App's terms describe both as Unrestricted Accounts, which require identity verification.\n\nOther changes: \"Sponsors and Second Parents or Guardians may each set up recurring P2P payments\" (allowances) to the kid's account, and the Guardian definition now applies to both roles.",
+  "faq": [
+   [
+    "What is a Second Parent or Guardian on Cash App?",
+    "A second adult a Cash App Families sponsor invites to a kid's account. Per Cash App's terms they can view the kid's profile, personal information, transaction history, activity notifications and balances, and can re-enable a locked Cash App Card or Cash App Tag."
+   ],
+   [
+    "Who is responsible if the second parent unlocks the card?",
+    "The Sponsor. Cash App's terms say the Sponsor agrees \"to full responsibility and liability for any authorized transactions that occur after such unlock\"; the Second Parent or Guardian \"has no liability for the use of a Sponsored Account\"."
+   ]
+  ],
+  "sources": [
+   [
+    "Cash App Terms of Service (fetched Dec 3, 2026)",
+    "https://cash.app/legal/us/en-us/tos"
+   ]
+  ]
+ },
+ {
+  "service": "Dropbox",
+  "page": "pricing",
+  "headline": "Dropbox brings back 3 free months on yearly plans, now until Dec 8",
+  "tldr": "Dropbox's 3-free-months deal on new yearly plans is back after ending Dec 1, now through Dec 8: Plus shows $7.99 a month instead of $9.99.",
+  "impact": 1,
+  "effective": "2026-12-08",
+  "deadline": "Offer ends",
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://www.dropbox.com/plans",
+  "who": "People and teams thinking about a new yearly Dropbox Plus, Standard or Advanced subscription; existing subscriptions don't qualify",
+  "seo_title": "Dropbox 3 free months offer extended to Dec 8, 2026 (Plus $7.99/mo)",
+  "seo_desc": "Dropbox's 3 free months on new yearly plans is back until Dec 8, 2026: Plus $7.99/mo (was $9.99), Standard $12/user, Advanced $19.20/user, then yearly renewal at the annual price.",
+  "redline": [
+   {
+    "before": "$9.99 / month",
+    "after": "$7.99 / month Get 3 free months. Offer ends December 8.",
+    "label": "Plans · Plus, billed yearly",
+    "note": "The Black Friday deal that ended December 1 returns with a new end date.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "After the first 15 months, your subscription renews every 12 months at the annual renewal price shown at checkout until you cancel. Offer valid for new subscriptions only.",
+    "label": "Plans · Offer fine print",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you were going to buy a yearly Dropbox plan anyway, do it on dropbox.com/plans before the offer ends December 8",
+   "Set a reminder for about 15 months after you buy: it \"renews every 12 months at the annual renewal price shown at checkout until you cancel\"",
+   "Already subscribed? The offer is \"valid for new subscriptions only\""
+  ],
+  "what": "Dropbox's [plans page](https://www.dropbox.com/plans) shows \"Get 3 free months. Offer ends December 8.\" again (fetched December 3, 2026). It's the same deal we covered on November 25, which said \"Offer ends December 1.\"; on December 2 the page was back to regular prices.\n\n## The prices\n\nPlus shows \"$9.99\" and \"$7.99 / month\", Standard $15 and \"$12 / user / month\", and Advanced $24 and \"$19.20 / user / month\". As before, \"The displayed monthly price for each plan is its annual purchase price divided by 15 months, which includes the 3 free months offered through this promotion.\"\n\n## The fine print\n\n\"After the first 15 months, your subscription renews every 12 months at the annual renewal price shown at checkout until you cancel. Offer valid for new subscriptions only.\"\n\nWhat stays the same: plan features, storage and the regular prices ($9.99, $15 and $24) are unchanged.",
+  "sources": [
+   [
+    "Dropbox plans page (fetched Dec 3, 2026)",
+    "https://www.dropbox.com/plans"
+   ]
+  ]
+ }
+]

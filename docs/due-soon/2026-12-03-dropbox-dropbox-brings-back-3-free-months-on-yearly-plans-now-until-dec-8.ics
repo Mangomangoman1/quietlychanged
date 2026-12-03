@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Dropbox · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-03-dropbox-dropbox-brings-back-3-free-months-on-yearly-plans-n
+ ow-until-dec-8@quietlychanged.com
+DTSTAMP:20261203T131646Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Dropbox: Offer ends
+DESCRIPTION:Dropbox's 3-free-months deal on new yearly plans is back after
+  ending Dec 1\, now through Dec 8: Plus shows $7.99 a month instead of $9
+ .99.\n\nhttps://quietlychanged.com/changes/2026-12-03-dropbox-dropbox-bri
+ ngs-back-3-free-months-on-yearly-plans-now-until-dec-8/
+URL:https://quietlychanged.com/changes/2026-12-03-dropbox-dropbox-brings-b
+ ack-3-free-months-on-yearly-plans-now-until-dec-8/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Dropbox — Offer ends
+END:VALARM
+END:VEVENT
+END:VCALENDAR
