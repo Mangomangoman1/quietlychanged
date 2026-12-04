@@ -5,7 +5,7 @@ is a subheading. Otherwise we split sentences and promote the lead-ins our write
 already use ("Change 1: …", "What you can do:", "How it compares (checked …):") to headings.
 Coverage notes are pulled out so the page can show them in a quieter box."""
 import re
-from .util import E
+from .util import E, inline
 
 _ABBR = {"U.S", "U.K", "Doc", "No", "Nos", "S.p.A", "e.g", "i.e", "vs", "Inc", "Co", "Corp", "Ltd", "Mr", "Ms", "Dr", "St",
          "Jan", "Feb", "Mar", "Apr", "Jun", "Jul", "Aug", "Sep", "Sept", "Oct", "Nov", "Dec", "a.m", "p.m", "approx", "est", "etc"}
@@ -86,5 +86,5 @@ def render(sections, h="h3"):
     for head, meta, paras in sections:
         if head:
             out.append(f'<{h}>{E(head)}' + (f'<span class="part-meta">{E(meta)}</span>' if meta else "") + f'</{h}>')
-        out += [f"<p>{E(p)}</p>" for p in paras]
+        out += [f"<p>{inline(p)}</p>" for p in paras]
     return "\n".join(out)

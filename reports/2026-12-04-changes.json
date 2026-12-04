@@ -176,5 +176,98 @@
     "https://www.audible.com/ep/memberbenefits"
    ]
   ]
+ },
+ {
+  "service": "USPS",
+  "page": "pricing",
+  "headline": "USPS turns its \"time-limited\" 8% package increase into a permanent 11% fuel surcharge on Jan 17, 2027, on top of 5.9% higher prices",
+  "tldr": "From Jan 17, 2027, USPS adds an 11% fuel surcharge to every Priority Mail and Ground Advantage package, on top of prices up 5.9%. A Medium Flat Rate Box goes to about $26.97.",
+  "impact": 3,
+  "effective": "2027-01-17",
+  "deadline": "Surcharge starts",
+  "themes": [
+   "price-creep"
+  ],
+  "url": "https://pe.usps.com/FuelSurcharge",
+  "who": "Anyone who ships a package with USPS Priority Mail, Priority Mail Express, USPS Ground Advantage or Parcel Select, at the Post Office counter or through online labels, including USPS return labels. Stamps and letters aren't affected.",
+  "seo_title": "USPS 11% fuel surcharge starts Jan 17, 2027: what flat rate boxes and Ground Advantage will cost",
+  "seo_desc": "USPS makes April's 'time-limited' 8% package increase a permanent fuel surcharge, raises it to 11% and adds 5.9% higher prices on Jan 17, 2027. Medium Flat Rate Box: $22.95 a year ago, about $26.97 after. The surcharge is built to change weekly.",
+  "redline": [
+   {
+    "before": "We have steadfastly avoided surcharges",
+    "after": "The Postal Service is implementing a Fuel Surcharge.",
+    "label": "USPS newsroom, Mar 25, 2026 → Federal Register final rule, Nov 19, 2026",
+    "note": "Eight months apart.",
+    "src": "quoted"
+   },
+   {
+    "before": "would remain in place until midnight Central Time on Jan. 17, 2027",
+    "after": "convert the 8 percent transportation-related price change implemented in April of this year to a permanent 8 percent fuel surcharge, plus an additional 3 percent given the recent further elevation of fuel prices for a total of 11 percent",
+    "label": "USPS newsroom · April's 8% increase",
+    "note": "The end date for the 8% becomes the start date of an 11% charge.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "In the future, the Fuel Surcharge is intended to be dynamic and self-adjusting based on relevant fuel prices.",
+    "label": "Federal Register · Fuel Surcharge",
+    "note": "It starts at a flat 11%, but USPS has built a weekly table tied to diesel and jet fuel prices.",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "Ship gifts and returns you've already planned before January 17, 2027: the holiday prices end then, but the new price plus surcharge is higher (a Medium Flat Rate Box is $25.80 now, about $26.97 after)",
+   "From January, check the weekly surcharge on Postal Explorer (pe.usps.com/FuelSurcharge) before buying labels in bulk; USPS posts it by Thursday for use from the second Sunday after",
+   "Compare Flat Rate with Ground Advantage for small, heavy items: both get the same 11% surcharge, so the cheaper base price still wins (see our price table)"
+  ],
+  "what": "On November 12, 2026, the Postal Service [filed new shipping prices](https://about.usps.com/newsroom/national-releases/2026/1112-usps-recommends-shipping-price-adjustments-for-2027.htm) with the Postal Regulatory Commission (Docket No. CP2027-1) that take effect on January 17, 2027, and published the final rule in the [Federal Register](https://www.federalregister.gov/documents/2026/11/19/2026-23595/domestic-competitive-products-pricing-and-mailing-standards-changes) on November 19. We read both, the March and August announcements of this year's two temporary increases, USPS's [Fuel Surcharge page](https://pe.usps.com/FuelSurcharge) and the official price files on [Postal Explorer](https://pe.usps.com/PriceChange/Index) for January 2025, July 2025, January 2026, April 2026, October 2026 and January 2027.\n\nChange 1: the \"time-limited\" 8% becomes permanent. In March, USPS announced an 8% increase on Priority Mail Express, Priority Mail, USPS Ground Advantage and Parcel Select from April 26 that \"would remain in place until midnight Central Time on Jan. 17, 2027.\" The same [March 25 release](https://about.usps.com/newsroom/national-releases/2026/0325-usps-announces-transportation-related-time-limited-price-change.htm) said: \"We have steadfastly avoided surcharges and this charge is less than one-third of what our competitors charge for fuel alone\". Instead of ending, the November release says USPS will \"convert the 8 percent transportation-related price change implemented in April of this year to a permanent 8 percent fuel surcharge, plus an additional 3 percent given the recent further elevation of fuel prices for a total of 11 percent.\"\n\nChange 2: 5.9% higher base prices, with the surcharge on top. Retail and commercial Priority Mail, Priority Mail Express and Ground Advantage prices go up 5.9%, and the surcharge \"must be calculated as a percentage of the base postage price of each product.\" It applies to \"all retail and commercial priced Priority Mail Express, Priority Mail, and USPS Ground Advantage pieces, including USPS Returns, and Parcel Select pieces (except for USPS Connect Local).\" International prices rise 7.9% on average; the surcharge \"will not impact international products at this time.\"\n\n## Why the new prices look lower than today's\n\nUSPS's January price list shows a Medium Flat Rate Box at $24.30, less than the $24.80 it cost from April to October and the $25.80 holiday price on sale now. That's because the list leaves out the surcharge. The Federal Register calls $24.30 an increase (\"the Medium Flat Rate Boxes will increase to $24.30\"), measured against the $22.95 price from January 2026. Add 11% and it's about $26.97 (our math; USPS hasn't published rounded totals). Each price in our table ends up 17.5% to 19.5% above its January 2026 level (base prices rise 5.9% on average, then the 11% is added). Two years ago, in January 2025, the same box was $19.15. Our [USPS shipping prices guide](/guides/usps-shipping-prices-2027-flat-rate-box-ground-advantage-fuel-surcharge/) lists flat rate boxes and common Ground Advantage weights.\n\n## Built to change every week\n\nThe surcharge starts at a flat 11%, but the Federal Register says: \"In the future, the Fuel Surcharge is intended to be dynamic and self-adjusting based on relevant fuel prices.\" Ground Advantage and Parcel Select will follow the national average diesel price and Priority Mail and Priority Mail Express the U.S. Gulf Coast jet fuel price, both published by the U.S. Energy Information Administration. The weekly rate \"will be posted below no later than Thursday for use on the second Sunday (10-days) following the posting\", similar to the weekly fuel surcharges UPS and FedEx publish. For now every row of the table, from $0.01 to over $5.01 a gallon, says 11.00%, \"with the intent that such percentages will likely be adjusted and varied in future proceedings.\" The November release says the surcharge \"will be reevaluated in July 2027 based on fuel prices in the first half of 2027.\"\n\nWhat stays the same: stamps. The January 2027 price file keeps the Forever (1-ounce letter) price at $0.82 and large envelopes (flats) at $1.69, and the surcharge doesn't apply to First-Class Mail or Media Mail. Competitive PO Box prices \"will not be changing in January.\" The holiday prices that started October 4 end at 12 a.m. CT on January 17, 2027, the same moment the surcharge begins.\n\nOther changes: Adult Signature Required +8.2%, USPS Tracking Plus +8.0%, Package Intercept +8.0%, Pickup on Demand +7.9%, Premium Forwarding Service +6.8% on average (and an opt-in automatic renewal), all from the Federal Register notice.\n\nCoverage (checked Dec 4): CBS MoneyWatch (Nov 12), Supply Chain Dive and seller sites such as Value Added Resource reported the 11% surcharge and the 5.9% increase. We didn't find coverage of the retail prices with the surcharge included, or of USPS's March \"steadfastly avoided surcharges\" line next to the new rule.",
+  "faq": [
+   [
+    "When does the USPS fuel surcharge start?",
+    "January 17, 2027, at the same time as the new 2027 shipping prices. The holiday prices that started October 4, 2026 end at 12 a.m. CT that day."
+   ],
+   [
+    "How much is the USPS fuel surcharge?",
+    "11% of the base postage price for Priority Mail Express, Priority Mail, USPS Ground Advantage and Parcel Select, retail and commercial, including USPS return labels. USPS Connect Local and international mail are excluded for now."
+   ],
+   [
+    "Will the USPS fuel surcharge change?",
+    "USPS says it is \"intended to be dynamic and self-adjusting based on relevant fuel prices\" and has set up a weekly table tied to diesel and jet fuel prices on pe.usps.com/FuelSurcharge. It starts at 11% at every fuel price, and the November 12 release says it will be reevaluated in July 2027."
+   ],
+   [
+    "How much will a Medium Flat Rate Box cost in 2027?",
+    "USPS's January 17, 2027 price is $24.30 before the surcharge; with 11% it comes to about $26.97. It was $22.95 in January 2026, $24.80 from April 26, 2026 and is $25.80 during the 2026 holiday period."
+   ],
+   [
+    "Are stamps going up in January 2027?",
+    "No. The January 2027 price file keeps a 1-ounce Forever stamp letter at $0.82, and the surcharge doesn't apply to First-Class Mail."
+   ]
+  ],
+  "sources": [
+   [
+    "USPS newsroom, Nov 12, 2026: U.S. Postal Service Recommends Shipping Price Adjustments for 2027",
+    "https://about.usps.com/newsroom/national-releases/2026/1112-usps-recommends-shipping-price-adjustments-for-2027.htm"
+   ],
+   [
+    "Federal Register, Nov 19, 2026: Domestic Competitive Products Pricing and Mailing Standards Changes (2026-23595)",
+    "https://www.federalregister.gov/documents/2026/11/19/2026-23595/domestic-competitive-products-pricing-and-mailing-standards-changes"
+   ],
+   [
+    "USPS Postal Explorer: USPS Fuel Surcharge, Begins January 17, 2027",
+    "https://pe.usps.com/FuelSurcharge"
+   ],
+   [
+    "USPS Postal Explorer: Price Change (Notice 123 price files)",
+    "https://pe.usps.com/PriceChange/Index"
+   ],
+   [
+    "USPS newsroom, Mar 25, 2026: Transportation-Related, Time-Limited Price Change",
+    "https://about.usps.com/newsroom/national-releases/2026/0325-usps-announces-transportation-related-time-limited-price-change.htm"
+   ],
+   [
+    "USPS newsroom, Aug 25, 2026: Temporary Price Change for 2026 Holiday Shipping Season",
+    "https://about.usps.com/newsroom/national-releases/2026/0825-usps-announces-temporary-price-change-for-2026-holiday-shipping-season.htm"
+   ]
+  ]
  }
 ]

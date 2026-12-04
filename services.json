@@ -378,5 +378,8 @@
  "Citi": {
   "pricing": "https://www.citi.com/banking/checking-account",
   "terms": "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+ },
+ "USPS": {
+  "pricing": "https://pe.usps.com/FuelSurcharge"
  }
 }

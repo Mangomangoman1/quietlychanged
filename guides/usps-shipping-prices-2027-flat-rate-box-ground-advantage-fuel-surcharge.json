@@ -1,0 +1,227 @@
+{
+ "title": "USPS shipping prices 2027: flat rate boxes, Ground Advantage and the new 11% fuel surcharge (from Jan 17)",
+ "desc": "What USPS packages cost from January 17, 2027: base prices up 5.9% plus an 11% fuel surcharge. Medium Flat Rate Box about $26.97 (was $22.95 in Jan 2026), Small about $14.87, Large about $37.02. Stamps stay $0.82. Two years of official prices.",
+ "dek": "Short answer: from January 17, 2027, USPS raises Priority Mail, Priority Mail Express and Ground Advantage prices 5.9% on average and adds an 11% fuel surcharge on top. The price list shows a Medium Flat Rate Box at $24.30, but with the surcharge you'll pay about $26.97, up from $22.95 in January 2026 and $19.15 in January 2025. The surcharge replaces April's 8% increase, which USPS had said would end on January 17, and it's designed to change with fuel prices. Stamps don't change: a Forever stamp stays $0.82.",
+ "published": "2026-12-04",
+ "modified": "2026-12-04",
+ "services": [
+  "USPS"
+ ],
+ "changes": [
+  "2026-12-04-usps-usps-turns-its-time-limited-8-package-increase-into-a-permanent-11-fuel-su"
+ ],
+ "body": [
+  {
+   "h": "How much will USPS shipping cost in 2027?"
+  },
+  {
+   "p": "Retail prices (Post Office counter) from USPS's official Notice 123 price files on [Postal Explorer](https://pe.usps.com/PriceChange/Index), for each date prices changed. The first price column is our math: the January 17, 2027 list price plus the 11% fuel surcharge, which USPS says \"must be calculated as a percentage of the base postage price of each product.\" USPS hasn't published rounded totals, so check the price at checkout. \"Now\" is the holiday price in effect from October 4, 2026 to January 17, 2027. Zone prices depend on the distance between the ZIP codes; USPS's calculator at postcalc.usps.com shows yours."
+  },
+  {
+   "table": {
+    "headers": [
+     "Package (retail)",
+     "Jan 17, 2027 + 11%",
+     "Jan 17 list",
+     "Now (holiday)",
+     "Apr 26, 2026",
+     "Jan 18, 2026",
+     "Jan 19, 2025"
+    ],
+    "rows": [
+     [
+      "**Priority Mail Flat Rate Envelope**",
+      "**about $14.04**",
+      "$12.65",
+      "$13.90",
+      "$12.90",
+      "$11.95",
+      "$10.10"
+     ],
+     [
+      "**Priority Mail Padded Flat Rate Envelope**",
+      "**about $15.21**",
+      "$13.70",
+      "$15.00",
+      "$14.00",
+      "$12.95",
+      "$10.85"
+     ],
+     [
+      "**Priority Mail Small Flat Rate Box**",
+      "**about $14.87**",
+      "$13.40",
+      "$14.65",
+      "$13.65",
+      "$12.65",
+      "$10.65"
+     ],
+     [
+      "**Priority Mail Medium Flat Rate Box**",
+      "**about $26.97**",
+      "$24.30",
+      "$25.80",
+      "$24.80",
+      "$22.95",
+      "$19.15"
+     ],
+     [
+      "**Priority Mail Large Flat Rate Box**",
+      "**about $37.02**",
+      "$33.35",
+      "$36.10",
+      "$34.00",
+      "$31.50",
+      "$26.30"
+     ],
+     [
+      "**Priority Mail, 1 lb, Zone 4**",
+      "**about $13.15**",
+      "$11.85",
+      "$12.40",
+      "$11.90",
+      "$11.00",
+      "$9.90"
+     ],
+     [
+      "**Ground Advantage, 8 oz, Zone 4**",
+      "**about $9.05**",
+      "$8.15",
+      "$8.80",
+      "$8.30",
+      "$7.70",
+      "$6.20"
+     ],
+     [
+      "**Ground Advantage, 1 lb, Zone 4**",
+      "**about $11.54**",
+      "$10.40",
+      "$11.10",
+      "$10.60",
+      "$9.80",
+      "$8.85"
+     ],
+     [
+      "**Ground Advantage, 5 lb, Zone 5**",
+      "**about $19.04**",
+      "$17.15",
+      "$18.85",
+      "$17.45",
+      "$16.15",
+      "$15.25"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "Every price in the table lands 17.5% to 19.5% above January 2026, and 25% to 46% above January 2025. The January list prices look lower than what you pay today only because the surcharge isn't in them: the Federal Register describes them as increases (\"the Medium Flat Rate Boxes will increase to $24.30\") because they're measured against the January 2026 prices, before the April 8% and the holiday increase."
+  },
+  {
+   "h": "What is the USPS fuel surcharge?"
+  },
+  {
+   "p": "[USPS's Fuel Surcharge page](https://pe.usps.com/FuelSurcharge) says it \"is assessed on all retail and commercial priced Priority Mail Express, Priority Mail, and USPS Ground Advantage pieces, including USPS Returns, and Parcel Select pieces (except for USPS Connect Local).\" That means it applies at the counter, on labels you print online, and on prepaid USPS return labels. International mail is excluded \"at this time\". It starts at 11.00% for the week of January 17 to 23, 2027."
+  },
+  {
+   "quote": "In the future, the Fuel Surcharge is intended to be dynamic and self-adjusting based on relevant fuel prices.",
+   "cite": "Federal Register, November 19, 2026",
+   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23595/domestic-competitive-products-pricing-and-mailing-standards-changes"
+  },
+  {
+   "p": "Ground Advantage and Parcel Select are tied to the national average on-highway diesel price and Priority Mail and Priority Mail Express to U.S. Gulf Coast jet fuel prices, both from the U.S. Energy Information Administration. USPS will post the rate \"no later than Thursday for use on the second Sunday (10-days) following the posting\". For now every row of its table says 11%, \"with the intent that such percentages will likely be adjusted and varied in future proceedings\", and [USPS's November 12 release](https://about.usps.com/newsroom/national-releases/2026/1112-usps-recommends-shipping-price-adjustments-for-2027.htm) says the surcharge \"will be reevaluated in July 2027 based on fuel prices in the first half of 2027.\""
+  },
+  {
+   "h": "Wasn't the 8% increase supposed to be temporary?"
+  },
+  {
+   "p": "Yes. On [March 25, 2026](https://about.usps.com/newsroom/national-releases/2026/0325-usps-announces-transportation-related-time-limited-price-change.htm), USPS announced an 8% increase on the same four products from April 26 that \"would remain in place until midnight Central Time on Jan. 17, 2027,\" and said: \"We have steadfastly avoided surcharges and this charge is less than one-third of what our competitors charge for fuel alone\". The same release called it \"a necessary bridge to a permanent mechanism to reflect market conditions in prices\". In November, USPS said it will \"convert the 8 percent transportation-related price change implemented in April of this year to a permanent 8 percent fuel surcharge, plus an additional 3 percent\". Our article has the details: [USPS turns its time-limited 8% increase into a permanent 11% fuel surcharge](/changes/2026-12-04-usps-usps-turns-its-time-limited-8-package-increase-into-a-permanent-11-fuel-su/)."
+  },
+  {
+   "h": "Are stamps going up in January 2027?"
+  },
+  {
+   "p": "No. The January 2027 price file keeps a 1-ounce First-Class Mail letter (Forever stamp) at $0.82 and a 1-ounce large envelope at $1.69, the same as July 2026, and the fuel surcharge doesn't apply to First-Class Mail. USPS's release also says competitive PO Box prices \"will not be changing in January.\""
+  },
+  {
+   "h": "Other USPS price changes on January 17, 2027"
+  },
+  {
+   "ul": [
+    "International: Priority Mail Express International, Priority Mail International, First-Class Package International Service and International Priority Airmail up 7.9% on average (no fuel surcharge for now).",
+    "Priority Mail Express retail Flat Rate Envelope $34.90, Legal $35.20, Padded $35.85 (before the surcharge).",
+    "Adult Signature Required +8.2%, Adult Signature Restricted Delivery +8.0%, USPS Tracking Plus +8.0%, Package Intercept +8.0%, Pickup on Demand +7.9%.",
+    "Premium Forwarding Service +6.8% on average, with the online enrollment fee now paid annually in full and an opt-in automatic renewal."
+   ]
+  },
+  {
+   "h": "How to pay less"
+  },
+  {
+   "ol": [
+    "Ship before January 17 if you can: today's holiday prices are lower than the January price plus surcharge for every item in the table (Medium Flat Rate Box $25.80 vs about $26.97).",
+    "Compare Flat Rate with Ground Advantage by weight and zone: both get the same 11%, so whichever base price is lower stays cheaper. In our table, a 1-lb Zone 4 package is about $11.54 by Ground Advantage and about $13.15 by Priority Mail; a Small Flat Rate Box is about $14.87 at any distance.",
+    "USPS's commercial prices, offered through online postage services, are lower than retail in the January file (Medium Flat Rate Box $20.77 commercial vs $24.30 retail, both before the surcharge), but the 11% applies to them too. If you ship a lot, check [pe.usps.com/FuelSurcharge](https://pe.usps.com/FuelSurcharge) from January, since the rate is posted about 10 days before it applies."
+   ]
+  }
+ ],
+ "faq": [
+  [
+   "How much is a Medium Flat Rate Box in 2027?",
+   "From January 17, 2027, USPS's retail price is $24.30 plus the 11% fuel surcharge, about $26.97 in total. It was $22.95 in January 2026, $24.80 from April 26, 2026, and is $25.80 during the 2026 holiday period (Oct 4, 2026 to Jan 17, 2027)."
+  ],
+  [
+   "When do USPS prices go up in 2027?",
+   "January 17, 2027, for Priority Mail, Priority Mail Express, USPS Ground Advantage, Parcel Select and international shipping. The 11% fuel surcharge starts the same day."
+  ],
+  [
+   "What is the USPS fuel surcharge for 2027?",
+   "11% of the base postage for Priority Mail Express, Priority Mail, USPS Ground Advantage (including returns) and Parcel Select, retail and commercial. USPS says it is intended to become \"dynamic and self-adjusting based on relevant fuel prices\" and will post it weekly on Postal Explorer."
+  ],
+  [
+   "Is the Forever stamp going up in January 2027?",
+   "No. The January 2027 price file keeps the 1-ounce letter price at $0.82, and the fuel surcharge doesn't apply to First-Class Mail."
+  ],
+  [
+   "Does the fuel surcharge apply to flat rate boxes?",
+   "Yes. It applies to all retail and commercial Priority Mail pieces, which includes Priority Mail Flat Rate envelopes and boxes."
+  ],
+  [
+   "How much have USPS flat rate boxes gone up?",
+   "Using USPS's own price files, the retail Medium Flat Rate Box was $19.15 on January 19, 2025 and will be about $26.97 with the surcharge from January 17, 2027, up about 41%. The Small Flat Rate Box goes from $10.65 to about $14.87 and the Large from $26.30 to about $37.02."
+  ]
+ ],
+ "sources": [
+  [
+   "USPS newsroom, Nov 12, 2026: U.S. Postal Service Recommends Shipping Price Adjustments for 2027",
+   "https://about.usps.com/newsroom/national-releases/2026/1112-usps-recommends-shipping-price-adjustments-for-2027.htm"
+  ],
+  [
+   "Federal Register, Nov 19, 2026: Domestic Competitive Products Pricing and Mailing Standards Changes",
+   "https://www.federalregister.gov/documents/2026/11/19/2026-23595/domestic-competitive-products-pricing-and-mailing-standards-changes"
+  ],
+  [
+   "USPS Postal Explorer: USPS Fuel Surcharge",
+   "https://pe.usps.com/FuelSurcharge"
+  ],
+  [
+   "USPS Postal Explorer: Price Change (January 2027, Time-Limited October 2026 and July 2026 Notice 123 price files)",
+   "https://pe.usps.com/PriceChange/Index"
+  ],
+  [
+   "USPS Postal Explorer: Price and SKU File Archive (Jan 2025, Jan 2026, Apr 2026 price files)",
+   "https://pe.usps.com/Archive/PriceFile"
+  ],
+  [
+   "USPS newsroom, Mar 25, 2026: Transportation-Related, Time-Limited Price Change",
+   "https://about.usps.com/newsroom/national-releases/2026/0325-usps-announces-transportation-related-time-limited-price-change.htm"
+  ],
+  [
+   "USPS newsroom, Aug 25, 2026: Temporary Price Change for 2026 Holiday Shipping Season",
+   "https://about.usps.com/newsroom/national-releases/2026/0825-usps-announces-temporary-price-change-for-2026-holiday-shipping-season.htm"
+  ],
+  [
+   "CBS News, Nov 12, 2026: USPS says it will make its postage fuel surcharge permanent in 2027",
+   "https://www.cbsnews.com/news/usps-permanent-postage-fuel-surcharge-2027/"
+  ]
+ ]
+}
