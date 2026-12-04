@@ -1,0 +1,180 @@
+[
+ {
+  "service": "YouTube TV",
+  "page": "pricing",
+  "headline": "YouTube TV raises its main plan to $89.99 a month from $82.99; current members pay it from Jan. 6",
+  "tldr": "YouTube TV's main plan is now $89.99 a month, up $7 (8.4%). New members pay it now; current members keep $82.99 until their first bill on or after Jan. 6, 2027.",
+  "impact": 3,
+  "themes": [
+   "price-creep"
+  ],
+  "effective": "2027-01-06",
+  "deadline": "Existing bills rise from",
+  "url": "https://tv.youtube.com/learn/explore-plans/",
+  "who": "Everyone on YouTube TV's main 100+ channel plan, and anyone signing up for it; the cheaper genre plans (Sports, Sports + News, Entertainment and others) didn't change price",
+  "seo_title": "YouTube TV price increase: $89.99 from $82.99, current members from Jan 6, 2027",
+  "seo_desc": "YouTube TV's main plan rose to $89.99/mo from $82.99 on Dec 3, 2026 for new members; current members pay it from their first bill on or after Jan 6, 2027. Genre plans unchanged.",
+  "redline": [
+   {
+    "before": "YouTube TV is $82.99/mo for 1 membership with up to 6 household accounts.",
+    "after": "YouTube TV is $89.99/mo for 1 membership with up to 6 household accounts.",
+    "label": "Explore plans · FAQ: How much does YouTube TV cost?",
+    "note": "$7 more a month, or $84 more a year on the main plan.",
+    "src": "raw"
+   },
+   {
+    "before": "$82.99/mo $59.99/mo* Save $46 total on your first 2 months",
+    "after": "$89.99/mo $74.99/mo* Save $60 total on your first 4 months",
+    "label": "Explore plans · YouTube TV main plan card",
+    "note": "The new-user discount is now priced off the higher $89.99.",
+    "src": "raw"
+   },
+   {
+    "before": "$49.99/mo* Save $132 total on your first 6 months",
+    "after": "$54.99/mo* Save $102 total on your first 6 months",
+    "label": "Explore plans · Sports + News card",
+    "note": "The genre plan's regular $71.99 didn't change, but its intro offer got $5 a month less generous.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "Check your billing date in YouTube TV's settings: YouTube's help center says existing members' \"price stays $82.99/mo until your first billing date on or after January 6, 2027\"",
+   "If you mostly watch sports and locals, compare the unchanged genre plans before January 6: Sports + News is $71.99/mo and Sports is $64.99/mo",
+   "To leave instead, cancel or pause before your first bill on or after January 6, 2027"
+  ],
+  "what": "YouTube TV's [explore-plans page](https://tv.youtube.com/learn/explore-plans/) changed between our December 3 and December 4, 2026 fetches. Its FAQ now says \"YouTube TV is $89.99/mo for 1 membership with up to 6 household accounts\" (it said $82.99/mo), and the footnote lists \"Main Plan ($89.99/mo)\" alongside the other plans, whose prices didn't change: Sports $64.99, Sports + News $71.99, Sports + Entertainment $71.99, Sports + News + Family $77.99, Sports + Entertainment + Family $77.99, Entertainment $54.99, News + Entertainment $62.99 and News + Entertainment + Family $69.99.\n\nWhen you pay it: YouTube TV's [plans help page](https://support.google.com/youtubetv/answer/16865391?hl=en) now carries a notice: \"We’re updating the price of the YouTube TV main plan to $89.99/mo — New members: Starts December 3, 2026. Existing members: Your price stays $82.99/mo until your first billing date on or after January 6, 2027.\" Our math: +$7 a month is +8.4%, or $84 more a year ($1,079.88 instead of $995.88).\n\nNew-user offers changed too. The main plan card now shows \"$74.99/mo*\" and \"Save $60 total on your first 4 months\", replacing \"$59.99/mo*\" and \"Save $46 total on your first 2 months\". The Sports + News card's offer went from \"$49.99/mo*\" (\"Save $132 total on your first 6 months\") to \"$54.99/mo*\" (\"Save $102 total on your first 6 months\"). The headline line now reads \"starting at $54.99/mo*\" instead of $49.99. The plan cards still show a \"21-day free trial\".\n\nWhy: a YouTube spokesperson told Variety, Deadline and The Verge: \"We’re updating the price of our most comprehensive YouTube TV plan to support the rising costs of content while allowing us to continue investing in our platform’s reliability and features.\" It's the first main-plan increase since $72.99 to $82.99 in January 2025; our [YouTube TV price guide](https://quietlychanged.com/guides/youtube-tv-plans-and-prices-2026-every-price-increase/) has every increase since the $35 launch in 2017.\n\nCoverage (checked Dec 4, 2026): Variety, Deadline, The Verge and The Hollywood Reporter reported the increase on December 3.",
+  "faq": [
+   [
+    "How much is YouTube TV now?",
+    "The main YouTube TV plan is $89.99 a month as of December 3, 2026, up from $82.99. Genre plans such as Sports ($64.99) and Sports + News ($71.99) didn't change."
+   ],
+   [
+    "When does the YouTube TV price increase hit existing subscribers?",
+    "YouTube TV's help center says existing members' \"price stays $82.99/mo until your first billing date on or after January 6, 2027.\""
+   ]
+  ],
+  "sources": [
+   [
+    "YouTube TV explore plans page (fetched Dec 4, 2026)",
+    "https://tv.youtube.com/learn/explore-plans/"
+   ],
+   [
+    "YouTube TV Help: Learn about YouTube TV Plans, price update notice (checked Dec 4, 2026)",
+    "https://support.google.com/youtubetv/answer/16865391?hl=en"
+   ],
+   [
+    "Variety, Dec 3, 2026: YouTube TV is raising its base price by $7 per month",
+    "https://variety.com/2026/tv/news/youtube-tv-price-increase-2026-1236963485/"
+   ],
+   [
+    "The Verge, Dec 3, 2026: YouTube TV's base plan now costs $89.99 per month",
+    "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase"
+   ],
+   [
+    "QuietlyChanged: YouTube TV plans and prices, every price increase",
+    "https://quietlychanged.com/guides/youtube-tv-plans-and-prices-2026-every-price-increase/"
+   ]
+  ]
+ },
+ {
+  "service": "Paramount+",
+  "page": "pricing",
+  "headline": "Paramount+ plans now include promotions for Skydance's other products and services, even ad-free Premium",
+  "tldr": "Paramount+'s plan fine print now says every plan, including ad-free Premium, includes promotions for products and services from Skydance and its affiliates, not just Paramount+.",
+  "impact": 2,
+  "themes": [
+   "ads-and-tracking"
+  ],
+  "url": "https://www.paramountplus.com/",
+  "who": "Paramount+ subscribers on both plans, especially Premium ($13.99/mo), which is sold as \"Ad free\" except live TV",
+  "seo_title": "Paramount+ ad-free plan now includes Skydance promotions (Dec 2026)",
+  "seo_desc": "Paramount+'s plan disclosure changed Dec 4, 2026: plans now include promotions for products and services from Skydance and its affiliates, replacing promotions about Paramount+ and trailers.",
+  "redline": [
+   {
+    "before": "Plans include promotions about Paramount+, trailers & sponsorship (or similar). Live TV has ads.",
+    "after": "Plans include promotions for Paramount+ and for products/services from Skydance and its affiliates, as well as sponsorship (or similar). Live TV has ads.",
+    "label": "Plan picker · fine print under both plans",
+    "note": "In-app promos can now advertise the wider Paramount Skydance family of products, not just Paramount+.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you pay for Premium to avoid ads, know the plan fine print now allows promotions for Skydance and its affiliates' products and services",
+   "Compare what you see in the app with Essential ($8.99/mo, ad supported) before renewing if the difference matters to you"
+  ],
+  "what": "The plan picker on [Paramount+'s home page](https://www.paramountplus.com/) changed between our December 3 and December 4, 2026 fetches. The disclosure under both plans used to say \"Plans include promotions about Paramount+, trailers & sponsorship (or similar). Live TV has ads.\" It now says \"Plans include promotions for Paramount+ and for products/services from Skydance and its affiliates, as well as sponsorship (or similar). Live TV has ads.\"\n\nWhat it means: the promotions every plan carries, including Premium, which the same page labels \"Ad free\" and \"Except Live TV\", are no longer limited to Paramount+ itself and trailers. They can now promote products and services from Skydance, which merged with Paramount in 2025, and its affiliates. The page doesn't list those affiliates or say where the promotions appear.\n\nWhat stays the same: prices. Premium is still $13.99/mo and Essential (\"Ad Supported\") $8.99/mo, and live TV still has ads on both.",
+  "sources": [
+   [
+    "Paramount+ home page, plan picker (fetched Dec 4, 2026)",
+    "https://www.paramountplus.com/"
+   ]
+  ]
+ },
+ {
+  "service": "Slack",
+  "page": "pricing",
+  "headline": "Slack's Business+ plan now includes Slack CRM at no extra cost",
+  "tldr": "Slack's pricing page now lists Slack CRM, a Salesforce-built CRM with Slackbot as an AI agent, as included with Business+ ($15/user/month yearly) at no extra cost.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://slack.com/pricing",
+  "who": "Teams on or considering Slack's Business+ plan, especially small businesses without a CRM",
+  "redline": [
+   {
+    "before": "",
+    "after": "Slack CRM is a simple way for small businesses to get started with a CRM. It’s included in Business+ at no extra cost.",
+    "label": "Pricing · FAQ",
+    "src": "raw"
+   },
+   {
+    "before": "CRM capabilities",
+    "after": "Slack CRM",
+    "label": "Pricing · Compare plans",
+    "note": "The CRM rows (Sales Tracker, Slackbot skills, deal channels, meeting insights) are marked \"Upon Request\".",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you're on Business+, ask your Slack admin about turning on Slack CRM; the compare table marks its features \"Upon Request\""
+  ],
+  "what": "Slack's [pricing page](https://slack.com/pricing) changed between our December 3 and December 4, 2026 fetches. The Business+ card ($15 USD per user / month, when paying annually) now says \"Includes Slack CRM\", and a new box describes it as \"A conversational CRM in Slack, with Slackbot as an AI agent to keep deals up to date\", \"Free with Business+. Built on Salesforce.\" The FAQ adds: \"Slack CRM is a simple way for small businesses to get started with a CRM. It’s included in Business+ at no extra cost.\"\n\nThe compare table's \"CRM capabilities\" section is renamed \"Slack CRM\" and now lists Sales Tracker, Pre-built Slackbot Skills, Deal channels and Meeting insights, each \"Upon Request\". Connecting Salesforce records to channels is now described as being \"For existing Salesforce customers\". Prices didn't change.",
+  "sources": [
+   [
+    "Slack pricing page (fetched Dec 4, 2026)",
+    "https://slack.com/pricing"
+   ]
+  ]
+ },
+ {
+  "service": "Audible",
+  "page": "pricing",
+  "headline": "Audible's intro offer stretches to 4 months at $0.99 a month, up from 3",
+  "tldr": "Audible's member benefits page now offers new members $0.99/mo for 4 months plus a $20 Audible bonus, one month more than before; after that it's $8.99/mo.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://www.audible.com/ep/memberbenefits",
+  "who": "People thinking of joining Audible; current members aren't affected",
+  "redline": [
+   {
+    "before": "This Season's Biggest Deal | $0.99/mo for 3 months + $20 Audible bonus",
+    "after": "Now even better: $0.99/mo for 4 months + $20 Audible bonus",
+    "label": "Member benefits · Offer banner",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you take the offer, set a reminder before month 4 ends: the banner says \"$8.99/mo thereafter—terms apply\""
+  ],
+  "what": "The offer banner on Audible's [member benefits page](https://www.audible.com/ep/memberbenefits) changed between our December 3 and December 4, 2026 fetches, from \"This Season's Biggest Deal | $0.99/mo for 3 months + $20 Audible bonus\" to \"Now even better: $0.99/mo for 4 months + $20 Audible bonus\", still followed by \"$8.99/mo thereafter—terms apply.\" The page doesn't show an end date. Standard ($8.99/mo) and Premium ($14.95/mo) prices, and the annual Premium plans ($149.50/year and $229.50/year), didn't change; the plan comparison block was shortened.",
+  "sources": [
+   [
+    "Audible member benefits page (fetched Dec 4, 2026)",
+    "https://www.audible.com/ep/memberbenefits"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:YouTube TV · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-04-youtube-tv-youtube-tv-raises-its-main-plan-to-89-99-a-month
+ -from-82-99-current@quietlychanged.com
+DTSTAMP:20261204T131834Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:YouTube TV: Existing bills rise from
+DESCRIPTION:YouTube TV's main plan is now $89.99 a month\, up $7 (8.4%). N
+ ew members pay it now\; current members keep $82.99 until their first bil
+ l on or after Jan. 6\, 2027.\n\nhttps://quietlychanged.com/changes/2026-1
+ 2-04-youtube-tv-youtube-tv-raises-its-main-plan-to-89-99-a-month-from-82-
+ 99-current/
+URL:https://quietlychanged.com/changes/2026-12-04-youtube-tv-youtube-tv-ra
+ ises-its-main-plan-to-89-99-a-month-from-82-99-current/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: YouTube TV — Existing bills rise from
+END:VALARM
+END:VEVENT
+END:VCALENDAR
