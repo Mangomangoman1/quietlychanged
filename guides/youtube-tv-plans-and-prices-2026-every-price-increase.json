@@ -3,7 +3,7 @@
  "desc": "YouTube TV's main plan went from $82.99 to $89.99 a month on Dec 3, 2026; the genre plans didn't change (Sports $64.99, Sports + News $71.99, Entertainment $54.99). New-user offers to Feb 28, 2027, how to pay less, add-ons, Sunday Ticket and every increase since $35 in 2017.",
  "dek": "Short answer: YouTube TV raised its main plan (formerly the Base Plan) from $82.99 to $89.99 a month on December 3, 2026. Its plans page showed $82.99 when our tracker checked at 6:10 a.m. MT and $89.99 when we rechecked at 10:26 a.m. MT. The cheaper genre plans did not change: Sports $64.99, Sports + News $71.99, News + Entertainment + Family $69.99, Entertainment $54.99. Variety reports the increase is for all subscribers and that YouTube started notifying them on December 3. New users can get the main plan for $74.99 a month for 4 months, or Sports + News for $54.99 for 6 months, until February 28, 2027. This is the seventh increase since YouTube TV launched at $35 in 2017; the last one was in January 2025.",
  "published": "2026-11-20",
- "modified": "2026-12-03",
+ "modified": "2026-12-04",
  "services": [
   "YouTube",
   "YouTube TV"
@@ -108,7 +108,7 @@
   {
    "ul": [
     "**New subscribers:** pay $89.99 now. YouTube TV's plans page and offer terms already list it (\"currently $89.99 USD per month, but subject to change\").",
-    "**Existing subscribers:** YouTube hadn't published the date the new price reaches current bills when we checked on December 3; the notice it is sending should say. Last time, 9to5Google reported the $82.99 increase on December 12, 2024, and it took effect from January 13, 2025.",
+    "**Existing subscribers:** YouTube TV's [plans help page](https://support.google.com/youtubetv/answer/16865391?hl=en) now says (checked December 4): \"Existing members: Your price stays $82.99/mo until your first billing date on or after January 6, 2027.\" So if you're billed on the 3rd, you'd still pay $82.99 on January 3 and $89.99 from February 3. Last time, the $82.99 increase reported on December 12, 2024 took effect from January 13, 2025.",
     "**Our math:** +$7 a month is +8.4%, or $84 more a year ($1,079.88 instead of $995.88 on the main plan). The main plan now costs $18 a month more than Sports + News, $25 more than Sports and $35 more than Entertainment.",
     "**Genre plans:** unchanged. If you watch mostly sports and local channels, Sports + News at $71.99 keeps ESPN, FS1, local CBS, FOX, NBC and ABC and the news channels for $216 a year less than the main plan."
    ]
@@ -312,6 +312,10 @@
    "https://tv.youtube.com/learn/explore-plans/"
   ],
   [
+   "YouTube TV Help: Learn about YouTube TV Plans, price update notice with the Jan 6, 2027 date (checked Dec 4, 2026)",
+   "https://support.google.com/youtubetv/answer/16865391?hl=en"
+  ],
+  [
    "YouTube TV: welcome page, offers, add-on prices (checked Dec 3, 2026)",
    "https://tv.youtube.com/welcome/"
   ],
@@ -427,7 +431,7 @@
   ],
   [
    "When does the YouTube TV price increase start for existing subscribers?",
-   "YouTube hadn't published a date for current members when we checked on December 3, 2026; the notice YouTube is sending should give it. New subscribers already pay $89.99. In the last increase, announced December 12, 2024, the new price took effect from January 13, 2025 (9to5Google)."
+   "YouTube TV's help center says (checked December 4, 2026): \"Existing members: Your price stays $82.99/mo until your first billing date on or after January 6, 2027.\" New members pay $89.99 from December 3, 2026."
   ],
   [
    "How can I avoid the YouTube TV price increase?",
