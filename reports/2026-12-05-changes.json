@@ -1,0 +1,78 @@
+[
+ {
+  "service": "Xbox Game Pass",
+  "page": "pricing",
+  "headline": "Xbox's Game Pass Ultimate blurb now promises a library of 400+ games, down from 500+",
+  "tldr": "Xbox's Game Pass page now describes Ultimate's library as \"400+ games\" instead of \"500+\". The plan comparison table above it still says 500+.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://www.xbox.com/en-US/xbox-game-pass",
+  "who": "Game Pass Ultimate subscribers and anyone comparing Game Pass tiers",
+  "redline": [
+   {
+    "before": "includes new games on day one, a library of 500+ games on XBOX console, PC, and supported devices",
+    "after": "includes new games on day one, a library of 400+ games on XBOX console, PC, and supported devices",
+    "label": "Game Pass · Ultimate description",
+    "note": "The game count in the plan description drops by 100; the price and the other listed perks are the same.",
+    "src": "raw"
+   },
+   {
+    "before": "Benefits for games like League of Legends and Call of Duty: Warzone",
+    "after": "Benefits for free-to-play games",
+    "label": "Game Pass · Plan comparison, every tier",
+    "note": "The in-game benefits row no longer names specific games.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If the size of the library matters to you, check the current Ultimate catalog on xbox.com before renewing or upgrading"
+  ],
+  "what": "Xbox's [Game Pass page](https://www.xbox.com/en-US/xbox-game-pass) changed between our December 4 and December 5, 2026 fetches. The paragraph describing XBOX Game Pass Ultimate now says it \"includes new games on day one, a library of 400+ games on XBOX console, PC, and supported devices\". Until December 4 it said \"500+ games\". The rest of the sentence (in-game benefits, Fortnite Crew, EA Play, Ubisoft+ Classics, up to 4x Rewards points) is the same.\n\nThe plan comparison table on the same page still lists \"500+ games\" for Ultimate, so the page now gives two different numbers. We don't know yet whether the catalog actually got smaller or the copy is being updated in stages. We'll keep checking.\n\nOther changes: on every tier, the comparison row \"Benefits for games like League of Legends and Call of Duty: Warzone\" now reads \"Benefits for free-to-play games\".\n\nWhat stays the same: none of the prices on the page changed.",
+  "sources": [
+   [
+    "Xbox Game Pass page (fetched Dec 5, 2026)",
+    "https://www.xbox.com/en-US/xbox-game-pass"
+   ]
+  ]
+ },
+ {
+  "service": "Slack",
+  "page": "pricing",
+  "headline": "Slack drops 'included with Business+ at no extra cost' Slack CRM wording a day after adding it",
+  "tldr": "One day after adding it, Slack took down the pricing-page copy saying Slack CRM is included free with Business+. CRM features are still listed as \"Upon Request\".",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://slack.com/pricing",
+  "who": "Teams on or considering Slack's Business+ plan that were counting on the included Slack CRM",
+  "redline": [
+   {
+    "before": "Slack CRM is a simple way for small businesses to get started with a CRM. It’s included in Business+ at no extra cost.",
+    "after": "",
+    "label": "Pricing · FAQ",
+    "note": "The FAQ answer added on December 4 is gone.",
+    "src": "raw"
+   },
+   {
+    "before": "Slack CRM",
+    "after": "CRM capabilities",
+    "label": "Pricing · Compare plans",
+    "note": "The section goes back to its old name. Slack CRM is now listed as a feature inside it, still marked \"Upon Request\".",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you're on Business+ and want Slack CRM, ask Slack or your admin in writing whether it's still included at no extra cost"
+  ],
+  "what": "Slack's [pricing page](https://slack.com/pricing) changed again between our December 4 and December 5, 2026 fetches. On December 4 the page [began saying](/changes/2026-12-04-slack-slack-s-business-plus-plan-now-includes-slack-crm-at-no-extra-cost/) Slack CRM was included with Business+. Now the Business+ card no longer says \"Includes Slack CRM\". The \"Add Slack CRM\" box (\"Free with Business+. Built on Salesforce.\"), the Slack CRM add-on panel (\"Included with Business+ at no extra cost.\") and the FAQ answer (\"It’s included in Business+ at no extra cost.\") are all gone.\n\nThe compare table's section is called \"CRM capabilities\" again. It now lists \"Track leads & deals\", \"Manage support emails\" and \"Prepare for meetings\", each described with \"Slack CRM:\" and marked \"Upon Request\", plus \"Bring Salesforce data into Slack channels\" (\"Requires a Salesforce account.\"). Sales Tracker, deal channels and meeting insights are no longer listed by name.\n\nWhat stays the same: Business+ is still \"$15 USD per user / month, when paying annually\". The page doesn't say Slack CRM was discontinued or now costs extra. It just no longer says it's free with Business+.",
+  "sources": [
+   [
+    "Slack pricing page (fetched Dec 5, 2026)",
+    "https://slack.com/pricing"
+   ]
+  ]
+ }
+]

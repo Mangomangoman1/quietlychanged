@@ -1,0 +1,1041 @@
+{
+ "date": "2026-12-05",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  ],
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Bank of America",
+   "pricing",
+   "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ],
+  [
+   "Citi",
+   "pricing",
+   "https://www.citi.com/banking/checking-account"
+  ],
+  [
+   "Citi",
+   "terms",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  ],
+  [
+   "USPS",
+   "pricing",
+   "https://pe.usps.com/FuelSurcharge"
+  ]
+ ],
+ "failed": [
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans",
+   "HTTP 504"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en",
+   "HTTP 429"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Spotify",
+   "page": "pricing",
+   "url": "https://www.spotify.com/us/premium/",
+   "diff": "@@ -6,5 +6,3 @@\n videos\n-Cancel anytime\n-Try 3 months of Premium Individual for $0\n-$12.99 / month after\n+Try 3 months of Premium Individual for $0, then $12.99/month. Cancel anytime.\n Try 3 months for $0",
+   "added": 1,
+   "removed": 3
+  },
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -35,7 +35,9 @@\n New\n-New\n Finale\n New\n-Trailer\n-New\n+New\n+New\n+New\n+New\n+Finale\n Top 10 Series in the US today\n@@ -44,10 +46,10 @@\n Reality\n+Drama, Super Heroes, Science Fiction\n+Animation\n+Super Heroes, Action and Adventure, Science Fiction, Fantasy\n Dance, Reality, Game Shows\n-Animation\n-Drama, Super Heroes, Science Fiction\n+Drama, Coming of Age, Comedy, Horror, Fantasy\n Drama, Legal, Comedy, Soap Operas\n+Comedy, Fantasy\n Drama, Coming of Age, Mystery, Comedy, Teen\n-Super Heroes, Action and Adventure, Science Fiction, Fantasy\n-Super Heroes, Action and Adventure, Animation\n-Action and Adventure, Comedy, Animation, Science Fiction, Musicals\n Top 10 Movies in the US today\n@@ -55,11 +57,11 @@\n Comedy\n+Comedy, Animation\n Comedy\n+Comedy, Fantasy\n Animation, Musicals\n Comedy, Fantasy\n-Comedy, Fantasy\n-Animation\n+Action and Adventure, Animation, Fantasy\n Anthology, Comedy, Animation\n-Action and Adventure, Animation, Fantasy\n Comedy\n-Animation\n+Animation, Musicals, Fantasy\n Choose your plan",
+   "added": 14,
+   "removed": 12
+  },
+  {
+   "service": "Dropbox",
+   "page": "pricing",
+   "url": "https://www.dropbox.com/plans",
+   "diff": "@@ -5,10 +5,9 @@\n Billed yearly\n+Plus\n+Standard\n+Recommended\n For personal use\n For teams and professionals\n-New AI features\n-For teams and professionals\n-For teams and professionals\n-New AI features\n-Plus\n-Standard\n+For teams and professionals\n+For teams and professionals\n $9.99\n@@ -22,18 +21,57 @@\n of storage\n-Stay connected across all devices\n-30 days\n-to restore deleted files\n-Transfer files up to\n-50 GB\n-Integrate with leading AI tools\n+Access from anywhere\n+Work with your files in AI tools\n+Sync files across unlimited devices\n+30 days to restore deleted files\n+Flexible sharing\n+Transfer files up to 50 GB\n Edit PDFs and get signatures\n View all features\n+Standard\n+Recommended\n+Standard\n+Recommended\n+For teams and professionals\n+For teams and professionals\n+For teams and professionals\n+For teams and professionals\n+$15\n+$12 / user / month\n+$19.20 / user / month\n+Get 3 free months. Offer ends December 8.\n+Get 3 free months. Offer ends December 8.\n+Try for free\n+or buy now\n+For 1 person or more\n+Starts at\n+3 TB\n+for the team\n+AI in Dropbox\n+Organize and rename files in bulk\n+Transform existing content into new work\n+Approve AI actions and undo changes\n+Get answers grounded in your files\n+250 AI credits per person, per month\n+Access from anywhere\n+Work with your files in AI tools\n+Sync files across unlimited devices\n+180 days to restore deleted files\n+Flexible sharing\n+Password protect files\n+Transfer files up to 100 GB\n+Edit PDFs and get signatures\n+Brand your files to share\n+Teamwork and advanced security\n+Get team folders for organization\n+Manage team sharing\n+Create groups and roles\n+Admin control\n+View all features\n+Advanced\n+Standard\n+Recommended\n For companies\n For teams and professionals\n-New AI features\n-For teams and professionals\n-For teams and professionals\n-New AI features\n-Advanced\n-Standard\n+For teams and professionals\n+For teams and professionals\n $24\n@@ -49,11 +87,18 @@\n for the team\n-Stay connected across all devices\n-1 year\n-to restore deleted files\n-Transfer files up to\n-100 GB\n-Integrate with leading AI tools\n+AI in Dropbox\n+Organize and rename files in bulk\n+Transform existing content into new work\n+Approve AI actions and undo changes\n+Get answers grounded in your files\n+250 AI credits per person, per month\n+Access from anywhere\n+Work with your files in AI tools\n+Sync files across unlimited devices\n+1 year to restore deleted files\n+Flexible sharing\n+Password protect files\n+Transfer files up to 100 GB\n Edit PDFs and get signatures\n Brand your files to share\n-Password protect files\n+Teamwork and advanced security\n Get team folders for organization\n@@ -89,2 +134,3 @@\n Plus\n+Best Value\n Standard",
+   "added": 71,
+   "removed": 25
+  },
+  {
+   "service": "Slack",
+   "page": "pricing",
+   "url": "https://slack.com/pricing",
+   "diff": "@@ -28,3 +28,2 @@\n Native data loss prevention\n-Slack CRM\n Recommended for you\n@@ -59,3 +58,2 @@\n Native data loss prevention\n-Slack CRM\n Recommended for you\n@@ -70,3 +68,2 @@\n $15 USD per user / month, when paying annually\n-Includes Slack CRM\n Unlimited message history\n@@ -99,7 +96,2 @@\n Native data loss prevention\n-Add Slack CRM\n-Free\n-A conversational CRM in Slack, with Slackbot as an AI agent to keep deals up to date. Track pipeline, collaborate in deal channels and stay on top of next steps.\n-Free\n-with Business+. Built on Salesforce.\n Recommended for you\n@@ -141,3 +133,2 @@\n Data loss prevention in Slack Connect scans messages and files sent by members of your organization to reduce the risk of sharing confidential, malicious, or personally identifiable content with external orgs.\n-Slack CRM\n Terms apply\n@@ -224,19 +215,15 @@\n Search across connected apps, databases, and systems with enterprise search.\n-Slack CRM\n+CRM capabilities\n New\n-Sales Tracker\n-Use the Sales Tracker in the Slack sidebar to see every lead, deal and contact in one view. Personalize your sales stages to fit how your team sells.\n+Bring Salesforce data into Slack channels\n+Connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.\n+Track leads & deals\n+Slack CRM: Track deals, log calls, and manage contacts in Slack. Ask Slackbot to surface account details and draft follow-ups.\n Upon Request\n-Pre-built Slackbot Skills\n-Use Slackbot skills like Meeting Prep, Lead or Account Research for more personalized customer interactions. Slackbot\u2019s Pipeline Updates reviews your CRM data, connected email or calendar, and Slack to flag stale records and suggest next steps.\n+Manage support emails\n+Slack CRM: Turn support emails into cases and manage them in Slack channels. Slackbot summarizes issues and helps draft replies.\n Upon Request\n-Deal channels\n-Give each deal its own channel, linked to its CRM record, so everyone stays in one conversation.\n+Prepare for meetings\n+Slack CRM: Ask Slackbot to research accounts, draft emails, and keep customer records up to date.\n Upon Request\n-Meeting insights\n-Connect your calendar and Slackbot uses meeting context to capture insights and action items from your customer call notes.\n-Upon Request\n-Access Salesforce in Slack\n-Bring Salesforce data into Slack channels\n-For existing Salesforce customers, connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.\n Automation tools\n@@ -402,19 +389,14 @@\n Search across connected apps, databases, and systems with enterprise search.\n-Slack CRM\n-New\n-Sales Tracker\n-Use the Sales Tracker in the Slack sidebar to see every lead, deal and contact in one view. Personalize your sales stages to fit how your team sells.\n+CRM capabilities\n+Bring Salesforce data into Slack channels\n+Connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.\n+Track leads & deals\n+Slack CRM: Track deals, log calls, and manage contacts in Slack. Ask Slackbot to surface account details and draft follow-ups.\n Upon Request\n-Pre-built Slackbot Skills\n-Use Slackbot skills like Meeting Prep, Lead or Account Research for more personalized customer interactions. Slackbot\u2019s Pipeline Updates reviews your CRM data, connected email or calendar, and Slack to flag stale records and suggest next steps.\n+Manage support emails\n+Slack CRM: Turn support emails into cases and manage them in Slack channels. Slackbot summarizes issues and helps draft replies.\n Upon Request\n-Deal channels\n-Give each deal its own channel, linked to its CRM record, so everyone stays in one conversation.\n+Prepare for meetings\n+Slack CRM: Ask Slackbot to research accounts, draft emails, and keep customer records up to date.\n Upon Request\n-Meeting insights\n-Connect your calendar and Slackbot uses meeting context to capture insights and action items from your customer call notes.\n-Upon Request\n-Access Salesforce in Slack\n-Bring Salesforce data into Slack channels\n-For existing Salesforce customers, connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.\n Automation\n@@ -517,11 +499,2 @@\n Add-on\n-Slack CRM\n-Conversational AI CRM in Slack\n-CRM for lean teams, built into Slack with Slackbot as your AI CRM agent.\n-Manage leads, contacts, and deals in Slack\n-Use Slackbot skills to research accounts, prep for meetings, and stay on top of every next step\n-Give every deal its own channel\n-Built on Salesforce, the world\u2019s #1 AI CRM\n-Included with Business+ at no extra cost.\n-Learn more\n Leading the way in enterprise security\n@@ -554,3 +527,2 @@\n Soon, Slack users across every plan will be able to try Slackbot. Demand has been extraordinary, and we are opening access so every team can experience an agent built directly into their flow of work. Slack Free and Pro users will have the chance to explore Slackbot\u2019s capabilities firsthand through a limited trial experience. Ongoing Slackbot access will continue to be available to Business+ and Enterprise+ customers, and coming soon, Salesforce CRM customers who connect their accounts to Slack will also receive ongoing access to Slackbot!\n-Slack CRM is a simple way for small businesses to get started with a CRM. It\u2019s included in Business+ at no extra cost. Not ready to buy? Try Business+ free for 30 days. Slack CRM is built on Salesforce, the world\u2019s #1 AI CRM.\n We do! Slack wants to support people doing good in the world, which is why we offer special discount pricing for qualified",
+   "added": 18,
+   "removed": 46
+  },
+  {
+   "service": "1Password",
+   "page": "privacy",
+   "url": "https://1password.com/legal/privacy",
+   "diff": "@@ -27,3 +27,3 @@\n section to ask questions about how we handle your Personal Information or make requests about your Personal Information.\n-PRIVACY NOTICE\n+Privacy Notice\n Introduction\n@@ -57,3 +57,3 @@\n for further information.\n-INFORMATION WE COLLECT ABOUT YOU\n+Information We Collect About You\n We collect information from you when you provide it to us or when you use our Services, and from trusted third-parties as further described below.\n@@ -93,3 +93,3 @@\n We work with channel partners, technology partners, system integrators, and hyperscalers who provide consulting, implementation, training, and other services around our products. Some of these partners also help us to market and promote our Services, generate leads for us, and resell our Services. We may receive information from these partners, such as billing information, billing and technical contact information, company name, what Services you have purchased or may be interested in, evaluation information you have provided, what events you have attended, your region or country, and other service data.\n-HOW WE USE INFORMATION\n+How We Use Information\n We use the information we collect for the following purposes:\n@@ -116,3 +116,3 @@\n section.\n-HOW WE SHARE INFORMATION\n+How We Share Information\n We share your Personal Information as described below and in this Privacy Notice, and as permitted by applicable law.\n@@ -136,8 +136,8 @@\n We may share your Personal Information in connection with any anticipated or actual corporate transaction, such as a divestiture, merger, consolidation, assignments, or asset sale, or in the unlikely event of bankruptcy. In the case of any acquisition, we will inform the buyer it must use your information only for the purposes disclosed in this Privacy Notice.\n-KEEPING YOUR INFORMATION SAFE\n+Keeping Your Information Safe\n We understand and accept our responsibility to protect your information. We use strict access control mechanisms such as network isolation and encryption to ensure that your information is only available to authorized personnel.\n Learn more about how 1Password protects your Secure Data\n-RETENTION AND DELETION\n+Retention and Deletion\n We will retain your personal information for as long as necessary to fulfill the purposes set forth in this Privacy Notice, unless a longer retention period is required or permitted by law, or you instruct us to delete your information. We will deidentify, aggregate, or otherwise remove or mask your personal information if we intend to use it for analytical purposes or trend analysis over longer periods of time. Please note that copies of information that you have updated, modified, or deleted may continue to reside in our systems for a period of time, and we may maintain copies of this information as part of our business records.\n-INTERNATIONAL DATA TRANSFERS\n+International Data Transfers\n Secure Data is hosted where an Individual or Business customer chooses (currently either in the EU, US, or Canada), except to the extent a user utilizes the Item Sharing function in which case the data will be stored in the EU as long as the item is shared.\n@@ -151,3 +151,3 @@\n Carrying out periodic risk assessments and implementing various technological and organization measures to ensure compliance with relevant laws on data transfer.\n-YOUR RIGHTS AND CHOICES\n+Your Rights and Choices\n Depending on your jurisdiction, you may have certain rights and choices with respect to your information, we\u2019ve explained your rights and how to exercise them below:\n@@ -185,8 +185,8 @@\n If you use 1Password services with an account provided by your employer or an organization that you are affiliated with, please contact your organization. We provide admin tools and support our enterprise customers in responding to data subject requests.\n-CONSENT FOR UNDERAGE ENROLLMENT\n+Consent for Underage Enrollment\n Our Services are not intended for minors. Those under the age of 16 may not use the services without the consent or authorization of their parent or legal custodian. Family account organizers are responsible for that authorization when they add someone under the age of 16 to an account.\n-UPDATES TO OUR PRIVACY NOTICE\n+Updates to Our Privacy Notice\n At our discretion, we may make changes to this Notice and note the date of the last revision. You should check here frequently if you need to know of updates to our Privacy Notice. We maintain the right to send you an email or in app notification informing you of substantive changes. Previous versions will be made available.\n View archived privacy policies for the 1Password password manager.\n-CONTACT US\n+Contact Us\n If you have any questions about this Notice or our practices, you can contact us or our Data Protection Officer at\n@@ -202,5 +202,5 @@\n Office of the Privacy Commissioner of Canada\n-SUPERVISORY AUTHORITY\n+Supervisory Authority\n If you have concerns or complaints about this Notice or practices with regard to that you do not feel you can resolve through contacting us, you should bring those concerns to your local regulatory authority.\n-NOTICE TO END USERS\n+Notice to End Users\n This notice is designed to provide you with important information about your business managed account. 1Password is a processor of personal data that we process on behalf of our business customers. If you use 1Password services with an account provided by your employer or an organization that you are affiliated with, that organization is the controller of your information and the administrator of your account. We refer to personal data processed in connection with our Services offered to businesses as \u201cCustomer Data.\u201d We only process Customer Data to fulfill our contractual obligations, or as otherwise instructed by our business customers. If you have questions about the processing of your information or would like to exercise your data protection rights, please contact your account administrator. Please note, the 1Password Privacy Notice does not apply to business products or services.",
+   "added": 13,
+   "removed": 13
+  },
+  {
+   "service": "Shopify",
+   "page": "pricing",
+   "url": "https://www.shopify.com/pricing",
+   "diff": "@@ -3,2 +3,3 @@\n Pay yearly\n+Pay monthly\n Compare all features\n@@ -7,4 +8,8 @@\n /mo\n+$39\n+/mo\n Basic\n $29\n+/mo\n+$39\n /mo\n@@ -24,4 +29,8 @@\n /mo\n+$105\n+/mo\n Grow\n $79\n+/mo\n+$105\n /mo\n@@ -39,4 +48,8 @@\n /mo\n+$399\n+/mo\n Advanced\n $299\n+/mo\n+$399\n /mo\n@@ -56,3 +69,9 @@\n /mo\n+from\n+$2,300\n+/mo\n Plus\n+from\n+$2,300\n+/mo\n from\n@@ -196,6 +215,2 @@\n Compare all features\n-Basic\n-Grow\n-Advanced\n-Plus\n Start for free",
+   "added": 19,
+   "removed": 4
+  },
+  {
+   "service": "Venmo",
+   "page": "terms",
+   "url": "https://venmo.com/legal/us-user-agreement/",
+   "diff": "@@ -1,13 +1,2 @@\n Venmo Legal Agreements\n-Privacy Statement\n-User Agreement\n-Venmo Long Form Disclosure\n-Licenses\n-Consent\n-Helpful Information\n-Approved Business Account Addendum\n-Mastercard Cardholder Agreement\n-Venmo Mastercard Privacy Policy\n-Cryptocurrency Terms & Conditions\n-Open Source Attribution\n User Agreement",
+   "added": 0,
+   "removed": 11
+  },
+  {
+   "service": "Xbox Game Pass",
+   "page": "pricing",
+   "url": "https://www.xbox.com/en-US/xbox-game-pass",
+   "diff": "@@ -183,3 +183,3 @@\n Cloud playtime (5 hours/month)\n-Benefits for games like League of Legends and Call of Duty: Warzone\n+Benefits for free-to-play games\n Online console multiplayer\n@@ -197,3 +197,3 @@\n Cloud playtime (10 hours/month)\n-Benefits for games like League of Legends and Call of Duty: Warzone\n+Benefits for free-to-play games\n Online console multiplayer\n@@ -212,3 +212,3 @@\n Cloud playtime (15 hours/month)\n-Benefits for games like League of Legends and Call of Duty: Warzone\n+Benefits for free-to-play games\n Online console multiplayer\n@@ -226,3 +226,3 @@\n EA Play\n-Benefits for games like League of Legends and Call of Duty: Warzone\n+Benefits for free-to-play games\n Earn 2x Rewards points\n@@ -237,3 +237,3 @@\n XBOX Game Pass Ultimate\n-includes new games on day one, a library of 500+ games on XBOX console, PC, and supported devices, and the ability to stream games anywhere at our best quality. You\u2019ll also get in-game benefits, Fortnite Crew, EA Play, and Ubisoft+ Classics, and earn rewards with up to 4x more points when playing games and buying games + add-ons at the Store.\n+includes new games on day one, a library of 400+ games on XBOX console, PC, and supported devices, and the ability to stream games anywhere at our best quality. You\u2019ll also get in-game benefits, Fortnite Crew, EA Play, and Ubisoft+ Classics, and earn rewards with up to 4x more points when playing games and buying games + add-ons at the Store.\n XBOX Game Pass Premium",
+   "added": 5,
+   "removed": 5
+  },
+  {
+   "service": "Robinhood",
+   "page": "pricing",
+   "url": "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf",
+   "diff": "@@ -86,3 +86,3 @@\n the standard rate\n-20261111-6107781-19446293\n+20261202-6166790-19630925\n Regulatory Trading Fees\n@@ -136,3 +136,3 @@\n The following interest rates apply to the full settled margin\n-balance depending on how much you borrowx:\n+balancex depending on how much you borrowxi:\n Settled Margin Balance\n@@ -174,3 +174,3 @@\n Stock Borrow Fee\n-Variesxi\n+Variesxii\n Though Robinhood Financial\n@@ -193,3 +193,3 @@\n margin.\n-20261111-6107781-19446293\n+20261202-6166790-19630925\n Robinhood Gold\n@@ -245,2 +245,3 @@\n Mastercard\u00ae International Incorporated.\n+x Review the Margin Disclosure Statement for more details about how your margin interest rate is determined across multiple accounts.\n Margin rates shown are as of <DATE>. Robinhood Financial charges a margin interest rate that varies depending on your settled margin\n@@ -249,2 +250,3 @@\n change at any time without notice and at Robinhood Financial\u2019s discretion.\n+xii\n The fee for each position is calculated as the largest short position held open each day, multiplied by the end of day market price multiplied by the\n@@ -252,2 +254,2 @@\n settles.\n-20261111-6107781-19446293\n+20261202-6166790-19630925",
+   "added": 7,
+   "removed": 5
+  },
+  {
+   "service": "Paramount+",
+   "page": "pricing",
+   "url": "https://www.paramountplus.com/",
+   "diff": "@@ -35,3 +35,3 @@\n LIVE SPORTS\n-Stream the NFL on CBS, UFC, UEFA Champions League, and Zuffa Boxing. Upgrade to the Premium plan to watch even more sports on your local CBS station.\n+Stream the NFL on CBS, UFC, UEFA Champions League, and Zuffa Boxing. Don't miss Bills vs. Patriots live December 6 at 4:25PM ET.\n GET STARTED",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -585,2 +585,2 @@\n All rights reserved.\n-Device ID: 39b68b6b-2c61-469b-84a8-7d5c59a09908\n+Device ID: cfa778fe-e15c-41eb-a187-6c26eaebb3b1",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Booking.com",
+   "page": "terms",
+   "url": "https://www.booking.com/content/terms.html",
+   "diff": "@@ -1529,2 +1529,2 @@\n Close calendar\n-2699580,2657560\n+2657560,2699580",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Hunter",
+   "page": "terms",
+   "url": "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking",
+   "diff": "@@ -58,2 +58,4 @@\n More Newsroom Stories\n+Pendant vs. Chandelier: What's the Difference and Which Do You Need?\n+<DATE>\n Your Home Has a Wishlist, Too: Thoughtful Finds for the Home You Love\n@@ -61,4 +63,2 @@\n Hunter Fan Company Selected as a Good Housekeeping 2027 Home Reno Awards Winner\n-<DATE>\n-A Little Holiday Magic, Made Easier with HunterSMART\u2122\n <DATE>",
+   "added": 2,
+   "removed": 2
+  },
+  {
+   "service": "ZWILLING",
+   "page": "terms",
+   "url": "https://www.zwilling.com/us/magazine/faqs-app-exit.html",
+   "diff": "@@ -1,6 +1,6 @@\n SKIP TO MAIN CONTENT\n-Cyber Week Ending Soon + Free knife personalization.\n+Shop End-of-Year Sale + Free knife personalization.\n \u2714\ufe0e\ufe0eFree shipping above $79 \u2714\ufe0e\ufe0eQuality since 1731\n Popular Searches\n-Cyber Week\n+End of Year Sale\n Knife Sets",
+   "added": 2,
+   "removed": 2
+  }
+ ]
+}
