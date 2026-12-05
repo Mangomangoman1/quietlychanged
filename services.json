@@ -381,5 +381,9 @@
  },
  "USPS": {
   "pricing": "https://pe.usps.com/FuelSurcharge"
+ },
+ "SiriusXM": {
+  "pricing": "https://www.siriusxm.com/plans/more",
+  "terms": "https://www.siriusxm.com/customeragreement"
  }
 }

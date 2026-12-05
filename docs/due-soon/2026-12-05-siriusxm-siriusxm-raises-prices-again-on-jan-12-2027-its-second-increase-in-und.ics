@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:SiriusXM · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-05-siriusxm-siriusxm-raises-prices-again-on-jan-12-2027-its-se
+ cond-increase-in-und@quietlychanged.com
+DTSTAMP:20261205T195313Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:SiriusXM: New prices start
+DESCRIPTION:SiriusXM's FAQ lists no new prices\, but its fine print does: 
+ All Access goes from $25.99 to $26.99 on Jan 12\, 2027\, and its royalty-
+ fee chart puts Platinum at about $33.99.\n\nhttps://quietlychanged.com/ch
+ anges/2026-12-05-siriusxm-siriusxm-raises-prices-again-on-jan-12-2027-its
+ -second-increase-in-und/
+URL:https://quietlychanged.com/changes/2026-12-05-siriusxm-siriusxm-raises
+ -prices-again-on-jan-12-2027-its-second-increase-in-und/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: SiriusXM — New prices start
+END:VALARM
+END:VEVENT
+END:VCALENDAR
