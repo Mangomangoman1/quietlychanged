@@ -11,7 +11,7 @@ Other inputs: services.json, price_history.json, service_seo.json, themes.json.
 See EDITORIAL.md for how to write each field.
 """
 import json, pathlib, re, datetime, os, shutil, random
-from .util import E, LABEL, IMPACT, slug, slug_tr, art_slug, nice, short, short_y, weekday, days_until, md, plural, date, words, inline
+from .util import E, LABEL, IMPACT, slug, slug_tr, art_slug, nice, short, short_y, weekday, days_until, md, plural, date, words, inline, plain, clip_plain
 from .layout import page, PAGES, NOINDEX, SITE, TAG, ORG, EMAIL, VA_PATH
 from .components import kind, impact, mono, stamp, exhibit, mini_bl, entry, clip, due_chip, follow_btn, countdown_text
 from .redline import raw_sections
@@ -273,7 +273,7 @@ def main():
     for d, c in ALL:
         a = c["_art"]
         t = c.get("seo_title") or f'{c["service"]}: {c.get("headline") or "page updated"}'
-        ds = c.get("seo_desc") or (c["what"][:155])
+        ds = plain(c.get("seo_desc")) or clip_plain(c["what"], 155)
         k = c.get("page", "terms"); sl = slug(c["service"]); has_svc = sl in TRACKED
         ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": t[:110], "datePublished": d + "T06:00:00-06:00", "dateModified": c.get("modified", d) + "T06:00:00-06:00", "url": f"{SITE}/changes/{a}/", "image": [OGIMG.get(a, SITE + "/og.png")], "author": {"@type": "Organization", "name": "QuietlyChanged", "url": SITE + "/"}, "publisher": ORG, "description": ds, "about": {"@type": "Organization", "name": c["service"]}}
         if c.get("faq"): ld = [ld, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": an}} for q, an in c["faq"]]}]

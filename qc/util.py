@@ -15,6 +15,22 @@ def short_y(d): return date(d).strftime("%b %-d, %Y")
 def weekday(d): return date(d).strftime("%A, %B %-d, %Y")
 def days_until(d, today): return (date(d) - date(today)).days
 
+def plain(t):
+    """Light markdown -> plain text for meta descriptions / JSON-LD: [label](url) -> label,
+    drop **bold** / *em* / __ / ` markers and # heading / - list prefixes, collapse whitespace."""
+    t = t or ""
+    t = re.sub(r"!?\[([^\]]*)\]\(([^)\s]*)\)", r"\1", t)
+    t = re.sub(r"(?m)^\s{0,3}#{1,6}\s+", "", t)
+    t = re.sub(r"(?m)^\s*[-*]\s+", "", t)
+    t = re.sub(r"\*\*|`", "", t)
+    t = re.sub(r"(?<!\w)__(\S(?:.*?\S)?)__(?!\w)", r"\1", t)
+    t = re.sub(r"(?<![\w*])\*(?=\S)([^*\n]+?)(?<=\S)\*(?![\w*])", r"\1", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+def clip_plain(t, n=155):
+    t = plain(t)
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
 def monogram(name):
     m = re.search(r"[A-Za-z0-9]", name)
     return (m.group(0) if m else "?").upper()

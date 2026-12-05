@@ -1,6 +1,6 @@
 """The page shell: <head> (SEO tags unchanged from the original build), header, footer."""
 import json
-from .util import E, nice
+from .util import E, nice, plain
 
 SITE = "https://quietlychanged.com"
 TAG = "Daily, plain-English reports on what popular services quietly change in their prices, terms, and privacy policies."
@@ -39,6 +39,7 @@ def _foot_guides(p):
     return '<nav class="wide foot-guides" aria-label="Guides"><h2>Guides</h2><ul>' + "".join(f'<li><a href="{p}guides/{s}/">{E(l)}</a></li>' for s, l in FOOT_GUIDES) + f'<li><a href="{p}guides/">All guides →</a></li></ul></nav>'
 
 def page(fn, title, body=None, today=None, desc=TAG, depth=0, ld=None, otype="website", lastmod=None, crumbs=None, image=None, front=False, noindex=False):
+    desc = plain(desc)  # meta/og descriptions never carry raw markdown
     p = "../" * depth; home = p or "./"; url = f"{SITE}/{fn}".replace("/index.html", "/")
     if noindex: NOINDEX.append(url)
     else: PAGES.append((url, lastmod))
