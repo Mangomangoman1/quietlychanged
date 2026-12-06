@@ -1,0 +1,33 @@
+[
+ {
+  "service": "Xbox Game Pass",
+  "page": "pricing",
+  "headline": "Xbox's Game Pass page drops the OG Pass from Fortnite Crew's perks and now promises more V-Bucks and faster leveling",
+  "tldr": "The Fortnite Crew perk on Xbox's Game Pass page no longer lists the OG Pass. It now promises \"more V-Bucks and faster leveling\" plus the other passes.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://www.xbox.com/en-US/xbox-game-pass",
+  "who": "Game Pass Ultimate subscribers who play Fortnite, and anyone weighing Ultimate for its Fortnite Crew perk",
+  "redline": [
+   {
+    "before": "Get access to the current Battle Pass, OG Pass, LEGO Pass, Music Pass, and Rocket Pass Premium. In addition, get V-Bucks each month.",
+    "after": "Fortnite Crew gets you more V-Bucks and faster leveling as well as the Battle Pass, LEGO Pass, Music Pass, and Rocket Pass Premium.",
+    "label": "Game Pass · Fortnite Crew perk",
+    "note": "The OG Pass is gone from the list; \"V-Bucks each month\" becomes \"more V-Bucks and faster leveling\".",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you use Ultimate mainly for Fortnite Crew, check what Crew includes now on xbox.com or in Fortnite before renewing"
+  ],
+  "what": "Xbox's [Game Pass page](https://www.xbox.com/en-US/xbox-game-pass) changed between our December 5 and December 6, 2026 fetches. The Fortnite Crew perk used to read: \"Get access to the current Battle Pass, OG Pass, LEGO Pass, Music Pass, and Rocket Pass Premium. In addition, get V-Bucks each month.\" It now reads: \"Fortnite Crew gets you more V-Bucks and faster leveling as well as the Battle Pass, LEGO Pass, Music Pass, and Rocket Pass Premium.\"\n\nSo the OG Pass is no longer listed, and the page now promises \"more V-Bucks and faster leveling\" instead of just \"V-Bucks each month\". The page doesn't say how many V-Bucks.\n\nWhat stays the same: the Battle Pass, LEGO Pass, Music Pass and Rocket Pass Premium are still listed, and no prices on the page changed.",
+  "sources": [
+   [
+    "Xbox Game Pass page (fetched Dec 6, 2026)",
+    "https://www.xbox.com/en-US/xbox-game-pass"
+   ]
+  ]
+ }
+]

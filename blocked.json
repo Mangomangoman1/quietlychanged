@@ -1136,5 +1136,41 @@
    "note",
    "177 ok / 5 failed, 12 changed; 4 real changes (YouTube TV pricing, Paramount+ pricing disclosure, Slack pricing, Audible offer). All failures are recurring/intermittent; no swap."
   ]
+ ],
+ "flaky_2026-12-06": [
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403 again (intermittent); kept"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars) continues; kept"
+  ],
+  [
+   "Citi",
+   "terms",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf",
+   "fetched OK but served older edition CMDPAGE0_260924 (Dec 4-5 had 261110 with amendments); likely CDN cache, treated as noise; kept"
+  ],
+  [
+   "note",
+   "181 ok / 4 failed, 9 changed; 1 real change (Xbox Game Pass Fortnite Crew perk). Evernote and Fitbit fetched OK. No swap."
+  ]
  ]
 }
