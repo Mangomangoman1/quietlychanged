@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gemini · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-06-gemini-google-s-jan-5-2027-gemini-rules-ban-misrepresenting
+ -where-ai-content-ca@quietlychanged.com
+DTSTAMP:20261206T195601Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Gemini: Takes effect
+DESCRIPTION:From Jan 5\, 2027\, Gemini's rules ban misrepresenting where A
+ I content came from (no 'to deceive' test) and copying Google's models\, 
+ and Google may block or edit prompts.\n\nhttps://quietlychanged.com/chang
+ es/2026-12-06-gemini-google-s-jan-5-2027-gemini-rules-ban-misrepresenting
+ -where-ai-content-ca/
+URL:https://quietlychanged.com/changes/2026-12-06-gemini-google-s-jan-5-20
+ 27-gemini-rules-ban-misrepresenting-where-ai-content-ca/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Gemini — Takes effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

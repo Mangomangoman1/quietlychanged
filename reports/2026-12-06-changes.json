@@ -29,5 +29,110 @@
     "https://www.xbox.com/en-US/xbox-game-pass"
    ]
   ]
+ },
+ {
+  "service": "Gemini",
+  "page": "terms",
+  "headline": "Google's Jan 5, 2027 Gemini rules ban misrepresenting where AI content came from, with no intent to deceive needed, and ban copying its models",
+  "tldr": "From Jan 5, 2027, Gemini's rules ban misrepresenting where AI content came from (no 'to deceive' test) and copying Google's models, and Google may block or edit prompts.",
+  "impact": 2,
+  "effective": "2027-01-05",
+  "deadline": "Takes effect",
+  "themes": [
+   "ai-and-your-data"
+  ],
+  "url": "https://policies.google.com/terms/generative-ai/use-policy/update?hl=en-US",
+  "who": "Anyone who uses Gemini (the app or gemini.google.com) or another Google generative AI product that refers to the Generative AI Prohibited Use Policy, especially people who post or share AI images, text or video made with it.",
+  "seo_title": "Google Gemini Prohibited Use Policy update Jan 5, 2027: AI provenance rule, model-copying ban, and the 'future chats' edit",
+  "seo_desc": "Google's Generative AI Prohibited Use Policy changes on Jan 5, 2027: 'Misrepresenting the provenance of generated content' loses 'in order to deceive', copying models (weights) is banned, and Google may block or modify prompts. Plus a Dec 2 Gemini training-setting edit.",
+  "redline": [
+   {
+    "before": "Misrepresenting the provenance of generated content by claiming it was created solely by a human, in order to deceive.",
+    "after": "Misrepresenting the provenance of generated content.",
+    "label": "Generative AI Prohibited Use Policy · Misinformation (Jan 5, 2027)",
+    "note": "No more intent test, and not just 'made by a human' claims: the only line in the section without 'in order to deceive'.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "Reverse engineering, extracting, or replicating any component of the services, including the underlying data or models (for example, weights).",
+    "label": "Generative AI Prohibited Use Policy · Security (Jan 5, 2027)",
+    "note": "Google's Terms of Service ban this only 'to extract trade secrets' and 'except as allowed by applicable law'; this line has neither limit.",
+    "src": "quoted"
+   },
+   {
+    "before": "Google uses the content of your future chats to train generative AI models.",
+    "after": "Google uses the content of your chats to train generative AI models.",
+    "label": "Gemini Apps Privacy Hub · Chat content setting (Dec 2, 2026)",
+    "note": "The 'on' side drops 'future'; the 'off' side still only promises about future chats.",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "If you share AI images, text or video made with Gemini, don't misstate where they came from: from January 5, 2027 Google's rule against it no longer requires intent to deceive",
+   "To keep your chats out of training, switch off the chat-content setting in your Gemini History settings (you can keep History on)",
+   "Use a Temporary Chat for anything sensitive; Google says temporary chats \"are not used to train Google's AI models\""
+  ],
+  "what": "Google has posted a [preview](https://policies.google.com/terms/generative-ai/use-policy/update?hl=en-US) of a rewritten Generative AI Prohibited Use Policy: \"This page offers a preview of the updated Generative AI Prohibited Use Policy that takes effect on January 5, 2027. Until then, the existing Generative AI Prohibited Use Policy continues to apply.\" The [current policy](https://policies.google.com/terms/generative-ai/use-policy?hl=en-US) says \"Last Modified: December 17, 2024\", so this is its first rewrite in two years. It isn't a side document: Gemini's [Privacy Hub](https://support.google.com/gemini/answer/13594961?hl=en) says \"The Google Terms of Service and the Generative AI Prohibited Use Policy apply to Gemini Apps.\" [Open Terms Archive](https://github.com/OpenTermsArchive/genai-versions) first recorded the notice on December 2, 2026.\n\nChange 1: the AI-provenance rule loses its intent test. Today the policy bans \"Misrepresenting the provenance of generated content by claiming it was created solely by a human, in order to deceive.\" From January 5 the line reads, in full: \"Misrepresenting the provenance of generated content.\" That makes it the only item in the misinformation section without \"in order to deceive\": impersonating someone \"without explicit disclosure, in order to deceive\" and misleading claims of expertise \"in order to deceive\" keep the test. And it no longer covers only claims that something was \"created solely by a human\", so any misstatement of where AI content came from counts. The policy doesn't define \"provenance\", and it doesn't say you have to label AI content. Google's [Terms of Service](https://policies.google.com/terms?hl=en-US) (effective July 30, 2026) already ban \"misleading others into thinking that generative AI content was created by a human\". Microsoft moved the same way in August: its [Copilot terms](https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse) (effective August 18, 2026) say \"Don't hide, remove, or alter content credentials or other marks or signals that show Copilot created your Content. Don't try to mislead others about whether you used Copilot to create your Content.\"\n\nChange 2: a ban on copying Google's models. The security section adds \"Reverse engineering, extracting, or replicating any component of the services, including the underlying data or models (for example, weights).\" Its lead-in changes from \"This includes generating or distributing content that facilitates:\" to \"This includes:\", so the items are now banned as things you do, not only as content you generate. Google's Terms of Service already ban \"reverse engineering our services or underlying technology, such as our machine learning models, to extract trade secrets or other proprietary information, except as allowed by applicable law\". The new line has neither the trade-secrets purpose nor the \"except as allowed by applicable law\" carve-out. It lands as The Information reported (Dec 3) that Chinese AI developers are trying to distill Google's Gemini 4 models and that Google DeepMind is blocking suspicious accounts, as summarized by [The Decoder](https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/) on Dec 5.\n\nChange 3: Google says it may change what you type and what Gemini answers. A new closing sentence: \"We may block or modify inputs and outputs that violate this policy and we may limit, suspend, or stop your access to our products and services if you are found to be in violation of this policy.\" The current policy has no enforcement sentence. The exceptions for \"educational, documentary, scientific, or artistic considerations\" stay.\n\nOther changes: the policy now names \"the EU AI Act\" as an example of a law you must not violate; \"non-consensual intimate imagery\" becomes \"non-consensual intimate content\"; \"Frauds, scams, or other deceptive actions\" becomes \"Facilitating frauds, scams, or other deceptive actions\"; and the intro now covers \"Generative AI models, products, and services\".\n\n## Also on December 2: one word gone from Gemini's training setting\n\nGemini's Privacy Hub now says \"Last updated: December 2, 2026\". On November 16 Google split Gemini's settings so you can keep your history and opt out of training ([Google blog](https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/): new settings \"let you keep your Gemini chat history, while opting out of generative AI model training\"). On November 24, the Hub said that if the chat-content setting is on, \"Google uses the content of your future chats to train generative AI models.\" ([Wayback Machine copy, Nov 25](https://web.archive.org/web/20261125180823/https://support.google.com/gemini/answer/13594961)). It now says: \"Google uses the content of your chats to train generative AI models.\" The off side still only talks about the future: \"Your future chats won't be used to train generative AI models, unless you provide feedback.\" Google's separate audio setting spells out that turning it on covers recordings \"already stored in Gemini History and added in the future\"; the chat setting now says neither, so the Hub no longer tells you whether chats already in your history are used when the setting is on. The Hub still says \"Reviewed chats and related data are retained for up to 3 years, even if you delete them or turn this setting off later.\"\n\nThe same update adds \"your saved data from Search services and YouTube\" to the Connected Apps content Gemini uses, and drops the line \"Deleting history does not delete your texts with Gemini from your messaging app or carrier.\"\n\nWhat you can do: if you share AI images, text or video made with Gemini, don't misstate where they came from; from January 5 Google's rule against that no longer requires intent to deceive. If you don't want your chats used for training, switch off the chat-content setting in your Gemini History settings, and use a Temporary Chat for anything sensitive (Google says temporary chats \"are not used to train Google's AI models\").\n\nCoverage (checked Dec 6, 2026): we found no news coverage of the January 5, 2027 policy update or the December 2 wording change; Google's November 16 settings split was covered (Android Authority, Nov 17), and the distillation reports (The Information, The Decoder) don't mention the policy.",
+  "faq": [
+   [
+    "When does Google's new Generative AI Prohibited Use Policy take effect?",
+    "January 5, 2027. Google's preview page says \"Until then, the existing Generative AI Prohibited Use Policy continues to apply.\" The current version is dated December 17, 2024."
+   ],
+   [
+    "Does the Generative AI Prohibited Use Policy apply to Gemini?",
+    "Yes. Gemini's Privacy Hub says \"The Google Terms of Service and the Generative AI Prohibited Use Policy apply to Gemini Apps.\""
+   ],
+   [
+    "Do I have to label images or text I made with Gemini?",
+    "The policy doesn't say you must label AI content. From January 5, 2027 it bans \"Misrepresenting the provenance of generated content\", without the old \"in order to deceive\" condition, so misstating where AI content came from is a violation. Google doesn't define \"provenance\"."
+   ],
+   [
+    "Can Google change my Gemini prompts or answers?",
+    "The new policy says Google \"may block or modify inputs and outputs that violate this policy\" and may \"limit, suspend, or stop your access\" if you're found in violation."
+   ],
+   [
+    "Does Gemini's training setting cover chats I had before I turned it on?",
+    "Google's Privacy Hub doesn't say. Until its December 2 update it said Google uses \"the content of your future chats\" when the setting is on; now it says \"the content of your chats\". Google's audio setting, by contrast, says it covers recordings \"already stored in Gemini History and added in the future\"."
+   ]
+  ],
+  "sources": [
+   [
+    "Google Generative AI Prohibited Use Policy, preview of Jan 5, 2027 update (fetched Dec 6, 2026)",
+    "https://policies.google.com/terms/generative-ai/use-policy/update?hl=en-US"
+   ],
+   [
+    "Google Generative AI Prohibited Use Policy, current (Last Modified Dec 17, 2024; fetched Dec 6, 2026)",
+    "https://policies.google.com/terms/generative-ai/use-policy?hl=en-US"
+   ],
+   [
+    "Gemini Apps Privacy Hub (Last updated Dec 2, 2026; fetched Dec 6, 2026)",
+    "https://support.google.com/gemini/answer/13594961?hl=en"
+   ],
+   [
+    "Gemini Apps Privacy Hub, Wayback Machine copy of Nov 25, 2026 (Last updated Nov 24, 2026)",
+    "https://web.archive.org/web/20261125180823/https://support.google.com/gemini/answer/13594961"
+   ],
+   [
+    "Google Terms of Service (effective July 30, 2026)",
+    "https://policies.google.com/terms?hl=en-US"
+   ],
+   [
+    "Microsoft Copilot terms of use (effective Aug 18, 2026)",
+    "https://www.microsoft.com/en-us/microsoft-copilot/for-individuals/termsofuse"
+   ],
+   [
+    "Google blog: Gemini app updates, new chat history and training controls (Nov 16, 2026)",
+    "https://blog.google/innovation-and-ai/products/gemini-app/updated-controls/"
+   ],
+   [
+    "The Decoder: Chinese AI developers target Google's Gemini 4 for distillation (Dec 5, 2026)",
+    "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/"
+   ],
+   [
+    "Open Terms Archive, Generative AI collection",
+    "https://github.com/OpenTermsArchive/genai-versions"
+   ]
+  ]
  }
 ]

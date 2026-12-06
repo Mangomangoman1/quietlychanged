@@ -385,5 +385,9 @@
  "SiriusXM": {
   "pricing": "https://www.siriusxm.com/plans/more",
   "terms": "https://www.siriusxm.com/customeragreement"
+ },
+ "Gemini": {
+  "terms": "https://policies.google.com/terms/generative-ai/use-policy?hl=en-US&gl=US",
+  "privacy": "https://support.google.com/gemini/answer/13594961?hl=en"
  }
 }
