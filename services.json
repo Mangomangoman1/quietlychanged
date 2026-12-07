@@ -389,5 +389,8 @@
  "Gemini": {
   "terms": "https://policies.google.com/terms/generative-ai/use-policy?hl=en-US&gl=US",
   "privacy": "https://support.google.com/gemini/answer/13594961?hl=en"
+ },
+ "Google Chrome": {
+  "privacy": "https://support.google.com/chrome/answer/18797212?hl=en"
  }
 }

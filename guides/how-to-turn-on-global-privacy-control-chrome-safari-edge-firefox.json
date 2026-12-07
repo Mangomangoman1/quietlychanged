@@ -1,0 +1,182 @@
+{
+ "title": "How to turn on Global Privacy Control in Chrome, Safari, Edge and Firefox (and why Chrome's is California-only)",
+ "short": "Global Privacy Control guide",
+ "desc": "Where the 'don't sell or share my data' (Global Privacy Control) switch is in Chrome, Edge, Firefox and Safari, who gets it (Chrome: California only), what California's Jan 1, 2027 browser law requires, and CalPrivacy's new rules.",
+ "dek": "Short answer: Chrome 157 and later has the switch under Settings > Privacy and security > Third-party cookies & site data > Site requests, but Google only shows it in California. Edge has it across the US, Firefox for everyone, and Safari only in the iOS 27.3 beta. California's law requiring a switch in every browser starts January 1, 2027.",
+ "published": "2026-12-07",
+ "modified": "2026-12-07",
+ "services": [
+  "Google Chrome"
+ ],
+ "changes": [
+  "2026-12-07-google-chrome-chrome-quietly-added-a-don-t-sell-or-share-my-data-switch-but-onl"
+ ],
+ "body": [
+  {
+   "h": "Which browsers have a Global Privacy Control switch (December 2026)"
+  },
+  {
+   "table": {
+    "headers": [
+     "Browser",
+     "Built-in switch?",
+     "Where it is",
+     "Who gets it"
+    ],
+    "rows": [
+     [
+      "**Google Chrome** (157 and later)",
+      "Yes, called \"Send an opt-out request to sites regarding use of your data\"",
+      "Settings > Privacy and security > Third-party cookies & site data > Site requests",
+      "California only (\"Eligible region(s): California\"), still rolling out"
+     ],
+     [
+      "**Microsoft Edge**",
+      "Yes, \"Global Privacy Control\"",
+      "Settings > Privacy, search, and services > Privacy > Global Privacy Control",
+      "\"currently available in the US\""
+     ],
+     [
+      "**Firefox** (120 and later)",
+      "Yes, \"Tell websites not to sell or share my data\"",
+      "Settings > Privacy & Security",
+      "Everyone"
+     ],
+     [
+      "**Safari**",
+      "Not in a released version yet",
+      "iOS 27.3 beta: Settings > Apps > Safari > Advanced > \"Use Global Privacy Control\" (9to5Mac)",
+      "Beta testers"
+     ],
+     [
+      "**Brave**, **DuckDuckGo**",
+      "On by default (Lifehacker, Oct 15)",
+      "No action needed",
+      "Everyone"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "Sources: Google's [Chrome help page](https://support.google.com/chrome/answer/18797212?hl=en), [Microsoft Support](https://support.microsoft.com/en-us/edge/global-privacy-control-in-microsoft-edge), [Mozilla Support](https://support.mozilla.org/en-US/kb/global-privacy-control), [9to5Mac, Nov 11](https://9to5mac.com/2026/11/11/ios-27-3-adds-new-setting-to-bypass-website-cookie-popups-eventually/) and [Lifehacker, Oct 15](https://lifehacker.com/tech/how-to-enable-global-privacy-control-in-every-browser-and-why-you-should), all checked December 7, 2026. Menu names can change; if a step doesn't match, check the browser's own help page."
+  },
+  {
+   "h": "What Global Privacy Control does"
+  },
+  {
+   "p": "Global Privacy Control (GPC) is a signal your browser attaches to every site you visit. Chrome's developers describe it this way: \"When enabled, this feature attaches the header `Sec-GPC: 1` to navigations and fetches\" ([Intent to Ship](https://groups.google.com/a/chromium.org/g/blink-dev/c/iy__2SRI764)). In California, covered businesses must treat it as a request to opt out of the sale or sharing of your personal information. Mozilla says it \"operates as a \"Do Not Sell\" mechanism in some US states such as California, Colorado and Connecticut.\" It isn't an ad blocker, and sites decide how to respond; Google's own help page says: \"The sites you visit, including Google, determine how to respond to opt-out requests.\""
+  },
+  {
+   "h": "How to turn it on in Chrome"
+  },
+  {
+   "ol": [
+    "Open Chrome and go to **Settings** (the three-dot menu, top right).",
+    "Select **Privacy and security**, then **Third-party cookies & site data**.",
+    "Under **Site requests**, turn on **Send an opt-out request to sites regarding use of your data**.",
+    "If the option isn't there: Google says the setting appears only \"when you reside in an eligible region\" (California) and is still rolling out. A VPN that masks your IP address, using Chrome mostly somewhere other than where you live, a recent move, or a new Chrome install or profile can hide it. Chrome decides per profile."
+   ]
+  },
+  {
+   "p": "How Chrome decides you're in California: its [open-source code](https://source.chromium.org/chromium/chromium/src/+/main:components/universal_optout/features.cc) sets the target location to \"us-ca\" and, per [the eligibility code](https://source.chromium.org/chromium/chromium/src/+/main:components/universal_optout/universal_optout_service.cc), shows the setting if at least half of the days it recorded in the last 30 put you in California (with a 90-day fallback), or if your Google Account's region says so. More in [our article on Chrome's California-only switch](/changes/2026-12-07-google-chrome-chrome-quietly-added-a-don-t-sell-or-share-my-data-switch-but-onl/)."
+  },
+  {
+   "h": "How to turn it on in Edge, Firefox and Safari"
+  },
+  {
+   "ul": [
+    "**Edge:** Settings and more (...) > Settings > Privacy, search, and services > Privacy > Global Privacy Control. Microsoft: \"The GPC Setting is currently available in the US.\"",
+    "**Firefox:** Settings > Privacy & Security, then check **Tell websites not to sell or share my data**.",
+    "**Safari:** wait for iOS 27.3. In the beta, 9to5Mac found **Use Global Privacy Control** under Settings > Apps > Safari > Advanced, which Apple describes as: \"Safari can ask websites to not sell or share your data. This may cause some websites to not function properly or work at all.\""
+   ]
+  },
+  {
+   "h": "What California's January 1, 2027 browser law requires"
+  },
+  {
+   "p": "The Opt Me Out Act ([Civil Code 1798.136](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.136.), AB 566) becomes operative January 1, 2027. A business \"shall not develop or maintain a browser that does not include functionality configurable by a consumer that enables the browser to send an opt-out preference signal\", and \"The functionality required by paragraph (1) shall be easy for a reasonable person to locate and configure.\" The browser maker must also \"make clear to a consumer in its public disclosures how the opt-out preference signal works and the intended effect of the opt-out preference signal.\" The law doesn't require the switch to be on by default."
+  },
+  {
+   "h": "New California rules for websites (comments due January 20, 2027)"
+  },
+  {
+   "p": "On December 4, 2026, CalPrivacy began formal rulemaking ([announcement](https://privacy.ca.gov/2026/12/calprivacy-releases-notice-of-proposed-regulatory-action-for-opt-out-preference-signals-oops/)). The proposal \"would expressly recognize Global Privacy Control (GPC) as an opt-out preference signal (OOPS)\" and \"require businesses to honor opt-out signals before deploying tracking technologies used for the sale or sharing of personal information.\" Its [statement of reasons](https://cppa.ca.gov/regulations/pdf/initial_statement_of_reasons_oops.pdf) adds that browser features that disclose personal information would have to forward your opt-out. \"All written comments must be received by January 20, 2027, at 5 p.m. Pacific Time to be considered.\""
+  }
+ ],
+ "faq": [
+  [
+   "How do I turn on Global Privacy Control in Chrome?",
+   "In California: Settings > Privacy and security > Third-party cookies & site data, then under \"Site requests\" turn on \"Send an opt-out request to sites regarding use of your data\". Google lists California as the only eligible region."
+  ],
+  [
+   "Why can't I find the opt-out setting in Chrome?",
+   "It only appears in California, and Google says it's still rolling out. A VPN, using Chrome mostly away from home, a recent move or a new Chrome profile can also hide it."
+  ],
+  [
+   "Does Microsoft Edge have Global Privacy Control?",
+   "Yes. Settings > Privacy, search, and services > Privacy > Global Privacy Control. Microsoft says it's available in the US."
+  ],
+  [
+   "Does Safari support Global Privacy Control?",
+   "Not in a released version as of December 7, 2026. The iOS 27.3 beta adds \"Use Global Privacy Control\" under Settings > Apps > Safari > Advanced, according to 9to5Mac."
+  ],
+  [
+   "Is Global Privacy Control on by default in Firefox?",
+   "Firefox has a \"Tell websites not to sell or share my data\" checkbox in Settings > Privacy & Security; you check it to turn it on. Brave and DuckDuckGo send the signal by default."
+  ],
+  [
+   "Do websites have to honor Global Privacy Control?",
+   "In California, covered businesses must treat it as a request to opt out of the sale or sharing of your data, and other states such as Colorado and Connecticut recognize it too. Some sites still ignore it."
+  ],
+  [
+   "What changes on January 1, 2027?",
+   "California's Opt Me Out Act requires every browser to include an opt-out preference signal setting that is \"easy for a reasonable person to locate and configure\"."
+  ]
+ ],
+ "sources": [
+  [
+   "Google Chrome Help: Send an opt-out request regarding use of your data",
+   "https://support.google.com/chrome/answer/18797212?hl=en"
+  ],
+  [
+   "blink-dev: Intent to Ship: Global Privacy Control",
+   "https://groups.google.com/a/chromium.org/g/blink-dev/c/iy__2SRI764"
+  ],
+  [
+   "Chromium source: universal_optout features.cc",
+   "https://source.chromium.org/chromium/chromium/src/+/main:components/universal_optout/features.cc"
+  ],
+  [
+   "Chromium source: universal_optout_service.cc",
+   "https://source.chromium.org/chromium/chromium/src/+/main:components/universal_optout/universal_optout_service.cc"
+  ],
+  [
+   "Microsoft Support: Global Privacy Control in Microsoft Edge",
+   "https://support.microsoft.com/en-us/edge/global-privacy-control-in-microsoft-edge"
+  ],
+  [
+   "Mozilla Support: Global Privacy Control",
+   "https://support.mozilla.org/en-US/kb/global-privacy-control"
+  ],
+  [
+   "9to5Mac: iOS 27.3 Safari Global Privacy Control setting (Nov 11, 2026)",
+   "https://9to5mac.com/2026/11/11/ios-27-3-adds-new-setting-to-bypass-website-cookie-popups-eventually/"
+  ],
+  [
+   "Lifehacker: How to Enable Global Privacy Control in Every Browser (Oct 15, 2026)",
+   "https://lifehacker.com/tech/how-to-enable-global-privacy-control-in-every-browser-and-why-you-should"
+  ],
+  [
+   "California Civil Code 1798.136",
+   "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1798.136."
+  ],
+  [
+   "CalPrivacy: Notice of Proposed Regulatory Action, OOPS (Dec 4, 2026)",
+   "https://privacy.ca.gov/2026/12/calprivacy-releases-notice-of-proposed-regulatory-action-for-opt-out-preference-signals-oops/"
+  ],
+  [
+   "CalPrivacy: Initial Statement of Reasons, OOPS",
+   "https://cppa.ca.gov/regulations/pdf/initial_statement_of_reasons_oops.pdf"
+  ]
+ ]
+}

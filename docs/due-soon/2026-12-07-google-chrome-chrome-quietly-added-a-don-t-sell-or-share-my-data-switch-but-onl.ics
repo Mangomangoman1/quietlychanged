@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Google Chrome · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-07-google-chrome-chrome-quietly-added-a-don-t-sell-or-share-my
+ -data-switch-but-onl@quietlychanged.com
+DTSTAMP:20261207T195834Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Google Chrome: Law takes effect
+DESCRIPTION:Chrome 157 added a Global Privacy Control switch in November\,
+  but only in California\, buried under cookie settings\, weeks before a J
+ an 1 law requires one.\n\nhttps://quietlychanged.com/changes/2026-12-07-g
+ oogle-chrome-chrome-quietly-added-a-don-t-sell-or-share-my-data-switch-bu
+ t-onl/
+URL:https://quietlychanged.com/changes/2026-12-07-google-chrome-chrome-qui
+ etly-added-a-don-t-sell-or-share-my-data-switch-but-onl/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Google Chrome — Law takes effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR
