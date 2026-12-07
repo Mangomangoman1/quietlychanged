@@ -1172,5 +1172,35 @@
    "note",
    "181 ok / 4 failed, 9 changed; 1 real change (Xbox Game Pass Fortnite Crew perk). Evernote and Fitbit fetched OK. No swap."
   ]
+ ],
+ "flaky_2026-12-07": [
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403 again (intermittent); kept"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars) continues; kept"
+  ],
+  [
+   "note",
+   "183 ok / 4 failed, 11 changed; no real changes (Temu Dec 7 terms now in effect, covered Nov 13). No swap."
+  ]
  ]
 }
