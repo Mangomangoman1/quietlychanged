@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Figma · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-08-figma-figma-s-dec-7-terms-let-it-go-to-court-for-an-injunct
+ ion-if-you-or-an-ai@quietlychanged.com
+DTSTAMP:20261208T131321Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Figma: Took effect
+DESCRIPTION:Figma's terms (effective Dec 7) add an "Equitable Relief" clau
+ se: breaking its use rules\, including through an agent you enable\, lets
+  Figma seek a court order outside arbitration.\n\nhttps://quietlychanged.
+ com/changes/2026-12-08-figma-figma-s-dec-7-terms-let-it-go-to-court-for-a
+ n-injunction-if-you-or-an-ai/
+URL:https://quietlychanged.com/changes/2026-12-08-figma-figma-s-dec-7-term
+ s-let-it-go-to-court-for-an-injunction-if-you-or-an-ai/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Figma — Took effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

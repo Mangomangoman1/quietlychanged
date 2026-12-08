@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:BeReal · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-08-bereal-bereal-adds-selfie-face-matching-through-amazon-reko
+ gnition-to-recover-a@quietlychanged.com
+DTSTAMP:20261208T131321Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:BeReal: Took effect
+DESCRIPTION:To recover a BeReal account you can now take a selfie that BeR
+ eal and Amazon Rekognition match against your photos\; BeReal keeps it up
+  to a year. Ad interests now come from all your content\, not just photo 
+ visuals.\n\nhttps://quietlychanged.com/changes/2026-12-08-bereal-bereal-a
+ dds-selfie-face-matching-through-amazon-rekognition-to-recover-a/
+URL:https://quietlychanged.com/changes/2026-12-08-bereal-bereal-adds-selfi
+ e-face-matching-through-amazon-rekognition-to-recover-a/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: BeReal — Took effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

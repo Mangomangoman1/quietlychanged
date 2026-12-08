@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Zoom · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-08-zoom-zoom-s-we-don-t-train-ai-on-your-content-promise-now-e
+ nds-with-unless-auth@quietlychanged.com
+DTSTAMP:20261208T131321Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Zoom: Took effect
+DESCRIPTION:Zoom's Dec 7 terms add an opt-in setting that lets businesses 
+ have their Zoom Contact Center and Virtual Agent data train Zoom's AI. Th
+ at can include your calls and chats with those businesses' support lines.
+  Meetings and Chat are still excluded.\n\nhttps://quietlychanged.com/chan
+ ges/2026-12-08-zoom-zoom-s-we-don-t-train-ai-on-your-content-promise-now-
+ ends-with-unless-auth/
+URL:https://quietlychanged.com/changes/2026-12-08-zoom-zoom-s-we-don-t-tra
+ in-ai-on-your-content-promise-now-ends-with-unless-auth/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Zoom — Took effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

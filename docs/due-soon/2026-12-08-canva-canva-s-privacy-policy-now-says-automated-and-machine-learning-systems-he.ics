@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Canva · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-08-canva-canva-s-privacy-policy-now-says-automated-and-machine
+ -learning-systems-he@quietlychanged.com
+DTSTAMP:20261208T131321Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Canva: Took effect
+DESCRIPTION:Canva's Dec 7 privacy policy says rules-based and machine-lear
+ ning programs help it make decisions on sign-ups\, payments\, refunds\, c
+ ancellations and suspending or terminating accounts\, using your content 
+ and payment info.\n\nhttps://quietlychanged.com/changes/2026-12-08-canva-
+ canva-s-privacy-policy-now-says-automated-and-machine-learning-systems-he
+ /
+URL:https://quietlychanged.com/changes/2026-12-08-canva-canva-s-privacy-po
+ licy-now-says-automated-and-machine-learning-systems-he/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Canva — Took effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

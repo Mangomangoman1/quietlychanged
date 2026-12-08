@@ -1,0 +1,215 @@
+[
+ {
+  "service": "Zoom",
+  "page": "terms",
+  "headline": "Zoom's \"we don't train AI on your content\" promise now ends with \"unless authorized through your account settings\", starting with contact center and virtual agent data",
+  "tldr": "Zoom's Dec 7 terms add an opt-in setting that lets businesses have their Zoom Contact Center and Virtual Agent data train Zoom's AI. That can include your calls and chats with those businesses' support lines. Meetings and Chat are still excluded.",
+  "impact": 2,
+  "themes": [
+   "ai-and-your-data"
+  ],
+  "url": "https://www.zoom.com/en/trust/terms/",
+  "who": "Businesses that use Zoom Contact Center or Zoom Virtual Agent, and anyone who calls or chats with a company's support line that runs on them. Zoom Meetings, Team Chat, Zoom for Government and Zoom for Defense users are excluded",
+  "effective": "2026-12-07",
+  "deadline": "Took effect",
+  "redline": [
+   {
+    "before": "Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom or third-party artificial intelligence models.",
+    "after": "Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom or third-party artificial intelligence models, unless authorized through your account settings.",
+    "label": "Terms of Service · Section 10, Customer Content",
+    "note": "Zoom's flat no-training promise now has an exception, controlled by an account setting.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "If a customer consents, data from ZVA and ZCC (but not from Zoom Workplace products such as Meetings or Chat) can be used to improve Zoom AI models. To enable training, customers need to first enroll during sign-up or renewal.",
+    "label": "Terms of Service Update Notes (December 2026)",
+    "note": "The \"customer\" who consents is the business that buys Zoom, not the person on the other end of the call or chat.",
+    "src": "raw"
+   },
+   {
+    "before": "Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom’s or its third-party artificial intelligence models.",
+    "after": "",
+    "label": "Privacy Statement · Customer Content",
+    "note": "One of the two copies of the no-training sentence is gone from the Privacy Statement; the other now carries the same \"unless authorized\" ending.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If your business uses Zoom Contact Center or Zoom Virtual Agent, decide whether to enroll in AI training at sign-up or renewal, and check the training setting in the Zoom admin portal afterwards (Zoom says it can be turned off or back on at any time)",
+   "If you call or chat with a company's support line, ask the company whether its contact-center provider can use the conversation to train AI models",
+   "Read Zoom's update notes at the bottom of zoom.com/en/trust/terms/ and the Privacy Statement"
+  ],
+  "what": "Zoom updated its [Terms of Service](https://www.zoom.com/en/trust/terms/) (\"Effective Date: December 7, 2026\") and its [Privacy Statement](https://www.zoom.com/en/trust/privacy/privacy-statement/) (\"Last updated: December 7, 2026\"). We saw both changes in our December 8 fetch.\n\nChange 1: an exception to the no-training promise. Section 10 of the terms used to say: \"Zoom does not use any of your audio, video, chat, screen sharing, attachments or other communications-like Customer Content (such as poll results, whiteboard and reactions) to train Zoom or third-party artificial intelligence models.\" It now says the same thing followed by \"unless authorized through your account settings.\" The Privacy Statement got the same ending on one copy of that sentence and lost a second copy of it entirely.\n\nChange 2: what the setting covers. Zoom's December 2026 update notes say the change \"Introduces a forthcoming setting that governs optional model training related to Zoom Virtual Agent (ZVA) and Zoom Contact Center (ZCC). If a customer consents, data from ZVA and ZCC (but not from Zoom Workplace products such as Meetings or Chat) can be used to improve Zoom AI models.\" Businesses have to \"first enroll during sign-up or renewal\", then get \"a training setting in their administrative portal, which they can turn off or back on at any time.\" Zoom says the data \"will only be used to improve Zoom AI models, not third-party models\", that \"Personal data will be redacted before training\", and that the improvements, \"including to speech recognition, may benefit ZVA, ZCC, and other Zoom services.\"\n\nWhy it matters: Zoom Contact Center and Zoom Virtual Agent run other companies' customer service lines and support chatbots. The consent is given by the business that buys Zoom, so a person calling or chatting with that business isn't the one who opts in.\n\nWhat stays the same: Zoom's notes say \"Zoom is not training on Zoom Workplace (including Meetings) data or data from Zoom for Government (ZfG), or Zoom for Defense (ZfD) platforms,\" and for those products Zoom still doesn't use audio, video, chat, screen sharing, attachments or other communications-like content to train its or third-party AI models.\n\nOther changes: the Privacy Statement update notes also list a simpler description of Zoom Mail \"without changing data handling\", fewer named examples of third-party integrations, that information from third parties \"may include business contact data\", a shorter description of automatic content scanning, and activity logs and AI credits as examples of product usage data.",
+  "faq": [
+   [
+    "Does Zoom now train AI on my Zoom meetings?",
+    "No. Zoom's December 7, 2026 update notes say it is not training on Zoom Workplace data, including Meetings, or on Zoom for Government or Zoom for Defense data."
+   ],
+   [
+    "What data can Zoom train on now?",
+    "Data from Zoom Virtual Agent and Zoom Contact Center, but only if the business customer enrolls during sign-up or renewal. Zoom says personal data will be redacted first and the data only improves Zoom's own models."
+   ],
+   [
+    "Can it be turned off?",
+    "Zoom says enrolled customers get a training setting in their admin portal that they can turn off or back on at any time, and that collection stops when it's off."
+   ]
+  ],
+  "sources": [
+   [
+    "Zoom Terms of Service, effective Dec 7, 2026",
+    "https://www.zoom.com/en/trust/terms/"
+   ],
+   [
+    "Zoom Privacy Statement, last updated Dec 7, 2026",
+    "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+   ]
+  ],
+  "seo_title": "Zoom terms Dec 7, 2026: AI training allowed on Contact Center and Virtual Agent data if a business opts in",
+  "seo_desc": "Zoom's December 7, 2026 terms add \"unless authorized through your account settings\" to its promise not to train AI on customer content. The opt-in covers Zoom Contact Center and Virtual Agent data; Meetings and Chat are excluded."
+ },
+ {
+  "service": "BeReal",
+  "page": "privacy",
+  "headline": "BeReal adds selfie face matching through Amazon Rekognition to recover accounts, keeps the face data up to a year, and widens what it mines for ad interests",
+  "tldr": "To recover a BeReal account you can now take a selfie that BeReal and Amazon Rekognition match against your photos; BeReal keeps it up to a year. Ad interests now come from all your content, not just photo visuals.",
+  "impact": 2,
+  "themes": [
+   "ai-and-your-data",
+   "ads-and-tracking"
+  ],
+  "url": "https://bereal.com/privacy",
+  "who": "BeReal users, especially anyone who gets locked out and recovers an account, and anyone who sees personalized ads in the app",
+  "effective": "2026-12-08",
+  "deadline": "Took effect",
+  "redline": [
+   {
+    "before": "",
+    "after": "When you ask to recover your account and, with your consent, you take a selfie, we compare it with the photos associated with your account to verify that the account is yours. We do this using two facial-recognition tools: a model that we operate ourselves, and Amazon Rekognition, a service provided by Amazon Web Services on our behalf.",
+    "label": "Privacy Policy · Account Recovery Data",
+    "note": "New biometric data collection, shared with Amazon Web Services.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "BeReal systems: retained for up to one year, then deleted, so that we can handle any disputes that arise.",
+    "label": "Privacy Policy · How long we keep information",
+    "note": "Amazon deletes the selfie right away; BeReal keeps it for up to a year.",
+    "src": "raw"
+   },
+   {
+    "before": "Your likely interests derived from the visual elements of your photos, used exclusively as internal targeting criteria.",
+    "after": "Your likely interests derived from your Content Data, used exclusively as targeting criteria.",
+    "label": "Privacy Policy · Inferred Information",
+    "note": "\"Visual elements of your photos\" becomes all your Content Data, and \"internal\" is dropped.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you're asked for a selfie during account recovery, you can decline; the policy says face matching happens only with your consent, and you can ask a person to review a failed match",
+   "To stop BeReal analyzing your content for ad targeting, change the ad and machine-learning choices in the app's settings (the policy says consent can be withdrawn there)",
+   "If you recovered your account with a selfie and want the face data gone sooner, email BeReal's Data Protection Team at dpo@bere.al"
+  ],
+  "what": "BeReal's [Privacy Policy](https://bereal.com/privacy) now says \"Last updated: December 8, 2026\". We saw the changes in our December 8 fetch.\n\nChange 1: face matching to recover accounts. A new \"Account Recovery Data\" section says: \"When you ask to recover your account and, with your consent, you take a selfie, we compare it with the photos associated with your account to verify that the account is yours. We do this using two facial-recognition tools: a model that we operate ourselves, and Amazon Rekognition, a service provided by Amazon Web Services on our behalf. If you disagree with the result, a member of our team will review your request.\" The US state section adds \"Biometric information\" as a category: \"Facial geometry derived from a selfie you take when you recover your account, with your consent.\"\n\nChange 2: how long the face data is kept. \"Amazon Rekognition: deleted immediately once verification is complete.\" \"BeReal systems: retained for up to one year, then deleted, so that we can handle any disputes that arise.\"\n\nChange 3: ad interests from more of your content. The policy used to say BeReal inferred \"Your likely interests derived from the visual elements of your photos, used exclusively as internal targeting criteria.\" It now says \"Your likely interests derived from your Content Data, used exclusively as targeting criteria.\" The same swap (\"your pictures\" to \"your Content Data\", \"internal ad targeting\" to \"ad targeting\") appears in the legal-basis table, the consent section and the US state section.\n\nOther changes: a new line says \"If we know you are under 18, we do not show you ads based on profiling where applicable law prohibits it, including in the European Union.\" A new right lets you contest an automated face-verification decision, and many small grammar fixes.",
+  "sources": [
+   [
+    "BeReal Privacy Policy, last updated Dec 8, 2026",
+    "https://bereal.com/privacy"
+   ]
+  ],
+  "seo_title": "BeReal privacy policy Dec 8, 2026: selfie face recognition with Amazon Rekognition, face data kept a year",
+  "seo_desc": "BeReal's December 8, 2026 privacy policy adds selfie facial recognition (its own model and Amazon Rekognition) to recover accounts, keeps the data up to a year, and infers ad interests from all your content."
+ },
+ {
+  "service": "Canva",
+  "page": "privacy",
+  "headline": "Canva's privacy policy now says automated and machine-learning systems help decide refunds, cancellations and account suspensions",
+  "tldr": "Canva's Dec 7 privacy policy says rules-based and machine-learning programs help it make decisions on sign-ups, payments, refunds, cancellations and suspending or terminating accounts, using your content and payment info.",
+  "impact": 2,
+  "themes": [
+   "ai-and-your-data"
+  ],
+  "url": "https://www.canva.com/policies/privacy-policy/",
+  "who": "Everyone with a Canva account, especially anyone asking for a refund or whose account gets restricted",
+  "effective": "2026-12-07",
+  "deadline": "Took effect",
+  "redline": [
+   {
+    "before": "",
+    "after": "we and our service providers may use computer programs, including rules-based and machine learning systems, to assist with decision making. This includes decisions relating to the Service (such as decisions about sign-up and payments), for customer happiness (such as refunds and cancellations), for safety, security, fraud and abuse measures (such as restricting, suspending or terminating accounts and removing or restricting content)",
+    "label": "Privacy Policy · How we use your information",
+    "note": "New disclosure: software helps decide refunds and account suspensions.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "These programs may use your personal information, including account information, payment information, content within your account and information from verification, fraud and screening providers.",
+    "label": "Privacy Policy · How we use your information",
+    "src": "raw"
+   },
+   {
+    "before": "to provide and customize the Service, including generating and storing that data as Memories, and to train our algorithms",
+    "after": "to improve the service and train our algorithms",
+    "label": "Privacy Policy · Service improvement",
+    "note": "The \"Memories\" wording is gone; the AI-training purpose stays, still controlled in privacy settings.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If Canva refuses a refund or suspends your account, ask its support team for a human review and keep a record of the reply",
+   "Check whether your content is used to train Canva's AI in the privacy controls page under your account's privacy settings"
+  ],
+  "what": "Canva's [Privacy Policy](https://www.canva.com/policies/privacy-policy/) now says it \"was last updated on December 07, 2026\". We saw the change in our December 8 fetch.\n\nChange 1: automated decisions. A new paragraph says: \"In carrying out some of the purposes described above, we and our service providers may use computer programs, including rules-based and machine learning systems, to assist with decision making. This includes decisions relating to the Service (such as decisions about sign-up and payments), for customer happiness (such as refunds and cancellations), for safety, security, fraud and abuse measures (such as restricting, suspending or terminating accounts and removing or restricting content) and where required by law (such as acting on compliance and screening checks). These programs may use your personal information, including account information, payment information, content within your account and information from verification, fraud and screening providers.\"\n\nThe policy says these systems \"assist with\" decisions; it doesn't say whether a person reviews each one.\n\nChange 2: the service-improvement purpose was shortened. \"to provide and customize the Service, including generating and storing that data as Memories, and to train our algorithms\" became \"to improve the service and train our algorithms\". The line that you can manage AI training \"in the privacy controls page under your privacy settings\" is unchanged.",
+  "sources": [
+   [
+    "Canva Privacy Policy, last updated Dec 7, 2026",
+    "https://www.canva.com/policies/privacy-policy/"
+   ]
+  ],
+  "seo_title": "Canva privacy policy Dec 7, 2026: machine learning helps decide refunds, cancellations and account suspensions",
+  "seo_desc": "Canva's December 7, 2026 privacy policy says rules-based and machine-learning systems help decide sign-ups, payments, refunds, cancellations and account suspensions, using account, payment and content data."
+ },
+ {
+  "service": "Figma",
+  "page": "terms",
+  "headline": "Figma's Dec 7 terms let it go to court for an injunction if you or an AI agent you authorize break its use rules, and you agree not to argue money would be enough",
+  "tldr": "Figma's terms (effective Dec 7) add an \"Equitable Relief\" clause: breaking its use rules, including through an agent you enable, lets Figma seek a court order outside arbitration.",
+  "impact": 1,
+  "themes": [
+   "forced-arbitration"
+  ],
+  "url": "https://www.figma.com/legal/tos/",
+  "who": "Figma Starter and Professional customers, especially teams that connect AI agents or automation to Figma",
+  "effective": "2026-12-07",
+  "deadline": "Took effect",
+  "redline": [
+   {
+    "before": "",
+    "after": "Any breach or threatened breach of Section 2.2 (Use Restrictions) or Section 2.3 (Acceptable Use Policy) by Customer or Customer’s Authorized Users, including by authorizing, enabling, assisting, or inducing any third party or agent to, directly or indirectly, engage in prohibited actions, would cause Figma irreparable harm that monetary damages would not adequately remedy.",
+    "label": "Terms of Service · 9.17 Equitable Relief",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "To the extent permitted by applicable law, Customer will not oppose such relief on the ground that Figma has an adequate remedy at law.",
+    "label": "Terms of Service · 9.17 Equitable Relief",
+    "note": "You give up one of the usual arguments against an injunction.",
+    "src": "raw"
+   },
+   {
+    "before": "to enjoin the infringement or other misuse of intellectual property rights.",
+    "after": "to enjoin the infringement or other misuse of intellectual property rights or to seek equitable relief under Section 9.17.",
+    "label": "Terms of Service · Dispute Resolution",
+    "note": "A new carve-out from arbitration that Figma, not the customer, is likely to use.",
+    "src": "raw"
+   }
+  ],
+  "what": "Figma's [Terms of Service](https://www.figma.com/legal/tos/) now show \"Effective Date December 7, 2026\". We saw the changes in our December 8 fetch.\n\nChange 1: a new Section 9.17, \"Equitable Relief\". It says: \"Any breach or threatened breach of Section 2.2 (Use Restrictions) or Section 2.3 (Acceptable Use Policy) by Customer or Customer’s Authorized Users, including by authorizing, enabling, assisting, or inducing any third party or agent to, directly or indirectly, engage in prohibited actions, would cause Figma irreparable harm that monetary damages would not adequately remedy. Accordingly, in addition to any other rights or remedies, Figma may seek adequate equitable relief to prevent or restrain any such breach or threatened breach. To the extent permitted by applicable law, Customer will not oppose such relief on the ground that Figma has an adequate remedy at law.\"\n\nChange 2: arbitration carve-out. Disputes still go to binding arbitration, but the exception that let either side go to court over intellectual property now also covers seeking \"equitable relief under Section 9.17.\"\n\nOther changes: the \"Figma Platform\" now expressly includes \"any related mobile and desktop applications, early access features, integrations and resources developed by Figma\", and \"Customer Content\" got its own definition (\"all data, content, and materials that are uploaded or otherwise provided to the Figma Platform by Customer or its Authorized Users, or developed by Customer or its Authorized Users using the Figma Platform\").",
+  "sources": [
+   [
+    "Figma Terms of Service, effective Dec 7, 2026",
+    "https://www.figma.com/legal/tos/"
+   ]
+  ]
+ }
+]
