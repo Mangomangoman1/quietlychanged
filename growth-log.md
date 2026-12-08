@@ -1587,3 +1587,10 @@ Samuel approved at 5:09 PM MT Nov 15 ("Send the 5 Hinge pitches now as drafted")
 - SEO compare: **351 -> 354 pages, 0 missing**. Deploy **dpl_2zGEQhTmqvJ6e5JZavqLDjcuLDDu** READY, aliased; live 200 (Googlebot UA) for article, guide, /services/google-chrome/, home, thread, report, /guides/, /due-soon/, /privacy-policy-changes/, sitemap. IndexNow **200** (9 URLs).
 - X draft (needs Samuel's OK, not posted): social/2026-12-07/deepdive/ (post.txt, self-reply.txt, images.txt; 01 logo, 02 highlighted help-page quote card, 03 browser comparison).
 - Next: re-check Chrome's eligible-region list (now tracked); Safari GPC once iOS 27.3 ships; CalPrivacy OOPS comments due Jan 20; Jan 1 browser-law compliance check (does Chrome make it easier to find / default anywhere?).
+
+## 2026-12-08: daily report (4 changes)
+- Tracker: 179 ok / 9 failed (DoorDash terms+privacy and Shopify pricing SSLError, PayPal x2 and Roblox 403, Shein bot wall, Fitbit 429), 19 raw diffs.
+- Changes: Zoom terms+privacy Dec 7 (no-AI-training promise now "unless authorized through your account settings"; opt-in for Zoom Contact Center/Virtual Agent data; impact 2), BeReal privacy Dec 8 (selfie face matching via own model + Amazon Rekognition for account recovery, kept up to a year; ad interests from all Content Data; impact 2), Canva privacy Dec 7 (ML-assisted decisions on refunds, cancellations, suspensions; impact 2), Figma terms Dec 7 (9.17 Equitable Relief, arbitration carve-out; impact 1).
+- Noise: Dropbox promo ended, cPanel 50%-off sale ended (back to Nov 22 prices), Squarespace 20% off labels, Notion footnote, Calendly FAQ, Mailchimp flip, Disney+, Venmo, Temu, Tubi, Hunter, ZWILLING, Citi.
+- SEO 354 -> 359, 0 missing. Commit 53bbd97b; Vercel gitSource dpl_DJBHZXsbRdX8i1HvwyegmYB5Aa1T READY, live 200. IndexNow 200 (87 URLs, sent at build just before deploy).
+- X original drafted: social/2026-12-08/o1-zoom-ai-training.txt + 01-zoom-ai-training-exception.png, handed to parent to post.
