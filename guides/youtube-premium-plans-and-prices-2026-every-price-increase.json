@@ -1,9 +1,9 @@
 {
- "title": "YouTube Premium price (November 2026): Individual, Family, Student, Lite, the annual plan and every price increase",
- "desc": "YouTube Premium costs $15.99 a month in the US (Nov 2026), $159.99 for a prepaid year, $26.99 for Family, $8.99 for Student and $8.99 for Premium Lite. Why students should skip Lite, the annual plan's no-renewal catch, the Apple App Store markup and every price increase since 2015.",
- "dek": "Short answer: when we checked youtube.com/premium on November 14, 2026, YouTube Premium was $15.99 a month for one person, $159.99 for a prepaid 12-month plan, $26.99 a month for Family (you plus up to 5 people in your household) and $8.99 a month for students. Premium Lite, which keeps ads on music and Shorts, was also $8.99. Those prices started on April 10, 2026.",
+ "title": "YouTube Premium price (December 2026): $15.99 Individual, $26.99 Family, $8.99 Student and Lite, the $159.99 annual plan and every increase",
+ "desc": "YouTube Premium costs $15.99 a month in the US (rechecked Dec 8, 2026), $159.99 for a prepaid year, $26.99 for Family, $8.99 for Student and $8.99 for Premium Lite. Yearly cost of every plan, Student vs Lite, the annual plan's no-renewal catch, the iPhone markup and every increase since 2015.",
+ "dek": "Short answer: when we rechecked youtube.com/premium on December 8, 2026, YouTube Premium was $15.99 a month for one person, $159.99 for a prepaid 12-month plan, $26.99 a month for Family (you plus up to 5 people in your household) and $8.99 a month for students, the same as on November 14. Premium Lite, which keeps ads on music and Shorts, was also $8.99. Those prices started on April 10, 2026, and YouTube hasn't announced another US increase.",
  "published": "2026-11-14",
- "modified": "2026-11-14",
+ "modified": "2026-12-08",
  "services": [
   "YouTube"
  ],
@@ -13,7 +13,7 @@
    "h": "How much is YouTube Premium in 2026?"
   },
   {
-   "p": "These are the US prices on YouTube's own Premium, Premium Lite and Music Premium pages when we checked on November 14, 2026, for paying on the web, before tax:"
+   "p": "These are the US prices on YouTube's own Premium, Premium Lite and Music Premium pages when we checked on November 14 and rechecked on December 8, 2026, for paying on the web, before tax:"
   },
   {
    "ul": [
@@ -27,6 +27,75 @@
   },
   {
    "p": "All of these took effect for new sign-ups on April 10, 2026, when The Verge reported that \"Premium’s Individual plan now costs $15.99 per month, up from $13.99, while the five-person Family plan is $26.99, previously $22.99.\" Existing subscribers were moved later. The email YouTube sent them, quoted by The Verge and Ars Technica, said: \"You will see the change reflected on your June 7, 2026 billing date.\""
+  },
+  {
+   "h": "How much is YouTube Premium for a year?"
+  },
+  {
+   "p": "Our math, at the US web prices on December 8, 2026, before tax. Only the Individual Premium plan and Music Premium have a prepaid annual option; YouTube's help page says \"Annual plans are only available for individual users.\""
+  },
+  {
+   "table": {
+    "headers": [
+     "Plan",
+     "Per month",
+     "12 months paying monthly",
+     "Prepaid 12 months"
+    ],
+    "rows": [
+     [
+      "**Premium Individual**",
+      "$15.99",
+      "$191.88",
+      "$159.99 (saves $31.89)"
+     ],
+     [
+      "**Premium Family** (up to 6 accounts)",
+      "$26.99",
+      "$323.88",
+      "No annual plan"
+     ],
+     [
+      "**Premium Student**",
+      "$8.99",
+      "$107.88",
+      "No annual plan"
+     ],
+     [
+      "**Premium Lite**",
+      "$8.99",
+      "$107.88",
+      "No annual plan"
+     ],
+     [
+      "**Music Premium Individual**",
+      "$11.99",
+      "$143.88",
+      "$119.99 (saves $23.89)"
+     ],
+     [
+      "**Music Premium Family**",
+      "$18.99",
+      "$227.88",
+      "No annual plan"
+     ],
+     [
+      "**Music Premium Student**",
+      "$5.99",
+      "$71.88",
+      "No annual plan"
+     ],
+     [
+      "Premium Individual billed by Apple (iPhone/iPad app)",
+      "$20.99",
+      "$251.88",
+      "Not offered"
+     ]
+    ]
+   }
+  },
+  {
+   "p": "The Apple-billed price is the one Android Authority reported in April 2026; YouTube's own page shows only the web prices. Paying through the iPhone app costs $60 a year more than paying on the web for the same plan."
   },
   {
    "h": "What YouTube Premium includes"
@@ -108,7 +177,7 @@
    "h": "YouTube Premium vs Spotify and Netflix"
   },
   {
-   "p": "At our November 2026 price checks, YouTube Premium Individual ($15.99) costs $3 more than Spotify Premium Individual ($12.99) but also removes ads from all of YouTube; YouTube Music Premium alone ($11.99) is $1 less than Spotify. For families, YouTube Premium Family ($26.99) costs $5 more than Spotify Premium Family ($21.99). Netflix Standard without ads is $19.99. See our [Spotify price guide](../spotify-premium-plans-and-prices-2026-every-price-increase/), [Netflix price guide](../netflix-plans-and-prices-2026-every-price-increase/) and the [streaming price history](../../subscription-price-history/) page. YouTube TV, the live TV service, is a separate subscription ($82.99 a month for the main plan); see our [YouTube TV price guide](../youtube-tv-plans-and-prices-2026-every-price-increase/)."
+   "p": "At our latest price checks (YouTube on December 8, Spotify on December 4, 2026), YouTube Premium Individual ($15.99) costs $3 more than Spotify Premium Individual ($12.99) but also removes ads from all of YouTube; YouTube Music Premium alone ($11.99) is $1 less than Spotify. For families, YouTube Premium Family ($26.99) costs $5 more than Spotify Premium Family ($21.99). Netflix Standard without ads is $19.99. See our [Spotify price guide](../spotify-premium-plans-and-prices-2026-every-price-increase/), [Netflix price guide](../netflix-plans-and-prices-2026-every-price-increase/) and the [streaming price history](../../subscription-price-history/) page. YouTube TV, the live TV service, is a separate subscription ($89.99 a month for the main plan since December 3, 2026); see our [YouTube TV price guide](../youtube-tv-plans-and-prices-2026-every-price-increase/)."
   },
   {
    "h": "YouTube Premium price history: every US change since 2015"
@@ -178,28 +247,28 @@
    "h": "How we keep this page current"
   },
   {
-   "p": "QuietlyChanged saves YouTube's terms every day and keeps a sourced YouTube Premium price history. We checked the prices in this guide on youtube.com/premium, youtube.com/premiumlite, youtube.com/premium/family, youtube.com/premium/student and youtube.com/musicpremium on November 14, 2026, and we update the guide when YouTube's prices change. The [YouTube service page](../../services/youtube/) has the same price history with a chart and a dated timeline."
+   "p": "QuietlyChanged saves YouTube's terms every day and keeps a sourced YouTube Premium price history. We checked the prices in this guide on youtube.com/premium, youtube.com/premiumlite, youtube.com/premium/family, youtube.com/premium/student and youtube.com/musicpremium on November 14, 2026 and rechecked them all on December 8, 2026, and we update the guide when YouTube's prices change. The [YouTube service page](../../services/youtube/) has the same price history with a chart and a dated timeline."
   }
  ],
  "sources": [
   [
-   "YouTube Premium plans page: Individual $15.99, annual $159.99, Family $26.99, Student $8.99 (checked Nov 14, 2026)",
+   "YouTube Premium plans page: Individual $15.99, annual $159.99, Family $26.99, Student $8.99 (checked Nov 14 and Dec 8, 2026)",
    "https://www.youtube.com/premium"
   ],
   [
-   "YouTube Premium Lite page: $8.99 (checked Nov 14, 2026)",
+   "YouTube Premium Lite page: $8.99 (checked Nov 14 and Dec 8, 2026)",
    "https://www.youtube.com/premiumlite"
   ],
   [
-   "YouTube Premium Family page (checked Nov 14, 2026)",
+   "YouTube Premium Family page (checked Nov 14 and Dec 8, 2026)",
    "https://www.youtube.com/premium/family"
   ],
   [
-   "YouTube Premium Student page (checked Nov 14, 2026)",
+   "YouTube Premium Student page (checked Nov 14 and Dec 8, 2026)",
    "https://www.youtube.com/premium/student"
   ],
   [
-   "YouTube Music Premium page: $11.99, annual $119.99, Family $18.99, Student $5.99 (checked Nov 14, 2026)",
+   "YouTube Music Premium page: $11.99, annual $119.99, Family $18.99, Student $5.99 (checked Nov 14 and Dec 8, 2026)",
    "https://www.youtube.com/musicpremium"
   ],
   [
@@ -275,8 +344,38 @@
    "https://www.theverge.com/2022/10/20/23415258/youtube-premium-family-plan-price-increase-more-expensive-cost"
   ],
   [
-   "Spotify Premium plans page (our daily snapshot, Nov 14, 2026)",
+   "Spotify Premium plans page (our daily snapshot, Dec 4, 2026)",
    "https://www.spotify.com/us/premium/"
+  ]
+ ],
+ "faq": [
+  [
+   "How much is YouTube Premium a month?",
+   "In the US, $15.99 a month for Individual, $26.99 for Family, $8.99 for Student and $8.99 for Premium Lite, paying on the web before tax (youtube.com/premium, rechecked December 8, 2026)."
+  ],
+  [
+   "How much is YouTube Premium for a year?",
+   "$159.99 for a prepaid 12-month Individual plan, which doesn't renew automatically. Paying $15.99 monthly for a year costs $191.88 (our math), so prepaying saves $31.89. Family has no annual plan: $26.99 a month is $323.88 a year."
+  ],
+  [
+   "Is YouTube Premium Family worth it?",
+   "Family costs $26.99 a month for the family manager plus up to 5 people in the same household. Two Individual plans would cost $31.98, so Family is cheaper from the second person; with all six accounts it works out to $4.50 each (our math)."
+  ],
+  [
+   "What is the difference between YouTube Premium and Premium Lite?",
+   "Lite costs $8.99, $7 less than Premium, and removes ads from most videos, but YouTube says ads may still appear on music, Shorts and when you search or browse, and Lite doesn't include YouTube Music Premium. Students get full Premium for the same $8.99."
+  ],
+  [
+   "Why is YouTube Premium more expensive on iPhone?",
+   "If you subscribe inside the YouTube app on an iPhone or iPad, Apple bills you, and Android Authority reported the Individual plan costs $20.99 a month that way, $5 more than the $15.99 web price. Subscribe at youtube.com/premium in a browser instead."
+  ],
+  [
+   "When did YouTube Premium last go up?",
+   "On April 10, 2026 for new sign-ups: Individual from $13.99 to $15.99, Family from $22.99 to $26.99, Student from $7.99 to $8.99 and Lite from $7.99 to $8.99. Existing members moved to the new prices on later billing dates."
+  ],
+  [
+   "Will YouTube Premium go up again?",
+   "YouTube hasn't announced another US increase as of December 8, 2026. It says it will notify you by email at least 30 days before a price increase, and you can prepay up to 24 months to lock in today's price."
   ]
  ]
 }
