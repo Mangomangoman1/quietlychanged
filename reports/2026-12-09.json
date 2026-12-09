@@ -1,0 +1,1080 @@
+{
+ "date": "2026-12-09",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  ],
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Bank of America",
+   "pricing",
+   "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ],
+  [
+   "Citi",
+   "pricing",
+   "https://www.citi.com/banking/checking-account"
+  ],
+  [
+   "Citi",
+   "terms",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  ],
+  [
+   "USPS",
+   "pricing",
+   "https://pe.usps.com/FuelSurcharge"
+  ],
+  [
+   "SiriusXM",
+   "pricing",
+   "https://www.siriusxm.com/plans/more"
+  ],
+  [
+   "SiriusXM",
+   "terms",
+   "https://www.siriusxm.com/customeragreement"
+  ],
+  [
+   "Gemini",
+   "terms",
+   "https://policies.google.com/terms/generative-ai/use-policy?hl=en-US&gl=US"
+  ],
+  [
+   "Gemini",
+   "privacy",
+   "https://support.google.com/gemini/answer/13594961?hl=en"
+  ],
+  [
+   "Google Chrome",
+   "privacy",
+   "https://support.google.com/chrome/answer/18797212?hl=en"
+  ]
+ ],
+ "failed": [
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -18,4 +18,3 @@\n *Savings compared to the regular monthly price of each service.\n-**Cost for 6 months: $71.94, then renews to monthly plan at $12.99/month. Cancel anytime. If cancelled during the initial 6 month term,\n-; if cancelled after initial term, effective at the end of your monthly billing period.\n+**Cost for 6 months: $71.94, then renews to monthly plan at $12.99/month. Cancel anytime. If cancelled during the initial 6 month term, effective at the end of your 6 month term; if cancelled after initial term, effective at the end of your monthly billing period.\n ^18+. U.S. only. Offer for Disney+, Hulu, ESPN Unlimited bundle. ESPN Unlimited includes all ESPN networks and services, including ESPN+. \u00a9 2026 Disney and its related entities.\n@@ -37,5 +36,5 @@\n New\n-Trailer\n-New\n-Finale\n+New\n+New\n+New\n New\n@@ -43,2 +42,3 @@\n Top 10 Series in the US Today\n+Drama, Mystery, Comedy, Crime\n Action and Adventure, Fantasy\n@@ -48,6 +48,5 @@\n Animation\n-Drama, Mystery, Comedy, Crime\n Reality\n+Sitcom, Adult Animation, Comedy, Animation\n Comedy, Fantasy\n-Sitcom, Adult Animation, Comedy, Animation\n Drama, Coming of Age, Comedy, Horror, Fantasy\n@@ -60,7 +59,7 @@\n Action and Adventure, Comedy, Animation\n+Comedy, Fantasy\n Animation, Musicals\n Comedy, Fantasy\n-Comedy, Fantasy\n+Comedy, Crime\n Super Heroes, Action and Adventure, Science Fiction, Fantasy\n-Animation, Musicals, Fantasy\n Choose your plan",
+   "added": 8,
+   "removed": 9
+  },
+  {
+   "service": "Dropbox",
+   "page": "pricing",
+   "url": "https://www.dropbox.com/plans",
+   "diff": "@@ -5,10 +5,9 @@\n Billed yearly\n+Plus\n+Standard\n+Recommended\n For personal use\n For teams and professionals\n-New AI features\n-For teams and professionals\n-For teams and professionals\n-New AI features\n-Plus\n-Standard\n+For teams and professionals\n+For teams and professionals\n $9.99 / month\n@@ -19,18 +18,54 @@\n of storage\n-Stay connected across all devices\n-30 days\n-to restore deleted files\n-Transfer files up to\n-50 GB\n-Integrate with leading AI tools\n+Access from anywhere\n+Work with your files in AI tools\n+Sync files across unlimited devices\n+30 days to restore deleted files\n+Flexible sharing\n+Transfer files up to 50 GB\n Edit PDFs and get signatures\n View all features\n+Standard\n+Recommended\n+Standard\n+Recommended\n+For teams and professionals\n+For teams and professionals\n+For teams and professionals\n+For teams and professionals\n+$15 / user / month\n+$15 / user / month\n+Try for free\n+or buy now\n+For 1 person or more\n+Starts at\n+3 TB\n+for the team\n+AI in Dropbox\n+Organize and rename files in bulk\n+Transform existing content into new work\n+Approve AI actions and undo changes\n+Get answers grounded in your files\n+250 AI credits per person, per month\n+Access from anywhere\n+Work with your files in AI tools\n+Sync files across unlimited devices\n+180 days to restore deleted files\n+Flexible sharing\n+Password protect files\n+Transfer files up to 100 GB\n+Edit PDFs and get signatures\n+Brand your files to share\n+Teamwork and advanced security\n+Get team folders for organization\n+Manage team sharing\n+Create groups and roles\n+Admin control\n+View all features\n+Advanced\n+Standard\n+Recommended\n For companies\n For teams and professionals\n-New AI features\n-For teams and professionals\n-For teams and professionals\n-New AI features\n-Advanced\n-Standard\n+For teams and professionals\n+For teams and professionals\n $24 / user / month\n@@ -43,11 +78,18 @@\n for the team\n-Stay connected across all devices\n-1 year\n-to restore deleted files\n-Transfer files up to\n-100 GB\n-Integrate with leading AI tools\n+AI in Dropbox\n+Organize and rename files in bulk\n+Transform existing content into new work\n+Approve AI actions and undo changes\n+Get answers grounded in your files\n+250 AI credits per person, per month\n+Access from anywhere\n+Work with your files in AI tools\n+Sync files across unlimited devices\n+1 year to restore deleted files\n+Flexible sharing\n+Password protect files\n+Transfer files up to 100 GB\n Edit PDFs and get signatures\n Brand your files to share\n-Password protect files\n+Teamwork and advanced security\n Get team folders for organization\n@@ -82,2 +124,3 @@\n Plus\n+Best Value\n Standard",
+   "added": 68,
+   "removed": 25
+  },
+  {
+   "service": "GitHub",
+   "page": "terms",
+   "url": "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service",
+   "diff": "@@ -1,2 +1,8 @@\n GitHub Terms of Service\n+View as Markdown\n+(opens in new tab)\n+Open page in another tab\n+Ask Copilot\n+(opens in new tab)\n+Open directly in Copilot Chat\n In this article",
+   "added": 6,
+   "removed": 0
+  },
+  {
+   "service": "GitHub",
+   "page": "privacy",
+   "url": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+   "diff": "@@ -1,2 +1,8 @@\n GitHub General Privacy Statement\n+View as Markdown\n+(opens in new tab)\n+Open page in another tab\n+Ask Copilot\n+(opens in new tab)\n+Open directly in Copilot Chat\n In this article",
+   "added": 6,
+   "removed": 0
+  },
+  {
+   "service": "Squarespace",
+   "page": "pricing",
+   "url": "https://www.squarespace.com/pricing",
+   "diff": "@@ -10,3 +10,3 @@\n Basic\n-20% off\n+30% off\n Publish your personal or business website with the essentials.\n@@ -31,3 +31,3 @@\n Core\n-20% off\n+30% off\n Start selling with a foundation for service businesses.\n@@ -56,3 +56,3 @@\n Plus\n-20% off\n+30% off\n Power an expanding inventory and grow your revenue.\n@@ -82,3 +82,3 @@\n Advanced\n-20% off\n+30% off\n Scale with the lowest fees to optimize operations.",
+   "added": 4,
+   "removed": 4
+  },
+  {
+   "service": "Venmo",
+   "page": "privacy",
+   "url": "https://venmo.com/legal/us-privacy-policy/",
+   "diff": "@@ -1,13 +1,2 @@\n Venmo Legal Agreements\n-Privacy Statement\n-User Agreement\n-Venmo Long Form Disclosure\n-Licenses\n-Consent\n-Helpful Information\n-Approved Business Account Addendum\n-Mastercard Cardholder Agreement\n-Venmo Mastercard Privacy Policy\n-Cryptocurrency Terms & Conditions\n-Open Source Attribution\n DATE EFFECTIVE: <DATE>",
+   "added": 0,
+   "removed": 11
+  },
+  {
+   "service": "Mailchimp",
+   "page": "pricing",
+   "url": "https://mailchimp.com/pricing/marketing/",
+   "diff": "@@ -64,2 +64,3 @@\n Then, starts at\n+$20\n /month\u2020\n@@ -95,3 +96,3 @@\n Phone & Priority Support\n-Popup Forms\n+Custom-Coded and Pre-built Email Templates\n Multivariate and A/B Testing",
+   "added": 2,
+   "removed": 1
+  },
+  {
+   "service": "Roblox",
+   "page": "terms",
+   "url": "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "diff": "@@ -187,2 +187,3 @@\n Services\n+. Roblox can in its sole discretion terminate an account, or its alternates, for a violation of the Roblox Terms.\n 2.4 Account security\n@@ -523,2 +524,3 @@\n before using Communication Features.\n+While Roblox\u2019s goal is to provide industry-leading moderation and text filtration on the Services to enforce its Terms of Use and Community Standards, no such system is perfect, and Roblox cannot ensure that Users will not encounter content that violates Roblox\u2019s Terms of Use or Community Standards.\n 4.2 Actions we may take\n@@ -2917,3 +2919,3 @@\n Roblox Vietnam\n-\u201d). Roblox Vietnam is published and operated in Vietnam by Minh Phuong Thinh Communication Company Limited (the \u201c\n+\u201d). Roblox Vietnam is published and operated in Vietnam by VNGGames Co., Ltd (the \u201c\n Vietnam Publisher",
+   "added": 3,
+   "removed": 1
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -585,2 +585,2 @@\n All rights reserved.\n-Device ID: 8c7faf7b-98a6-45b6-8019-6e2d69aefbcc\n+Device ID: b9b80c8e-7c57-4458-acde-2bf46acd30b4",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Booking.com",
+   "page": "terms",
+   "url": "https://www.booking.com/content/terms.html",
+   "diff": "@@ -1529,2 +1529,2 @@\n Close calendar\n-2699580,2657560\n+2657560",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "cPanel",
+   "page": "pricing",
+   "url": "https://www.cpanel.net/pricing/",
+   "diff": "@@ -3,2 +3,5 @@\n from individual projects to large hosting environments.\n+Monthly\n+Annually\n+8.4% OFF\n Solo\n@@ -6,6 +9,5 @@\n 1 Account\n-Save 8.4%\n-with annual billing\n-$ 29.99/mo\n-\u00e2\u0080\u0093 billed monthly\n+8.4% OFF\n+$29.99/mo\n+regular monthly price\n $27.46\n@@ -16,3 +18,3 @@\n - cPanel Solo, billed annually\n-Available on Cloud/VPS Only\u00e2\u0080\u00a8\n+Available on Cloud/VPS Only\n Admin\n@@ -20,6 +22,5 @@\n Up to 5 Accounts\n-Save 8.4%\n-with annual billing\n-$ 35.99/mo\n-\u00e2\u0080\u0093 billed monthly\n+8.4% OFF\n+$35.99/mo\n+regular monthly price\n $32.96\n@@ -30,3 +31,3 @@\n - cPanel Admin, billed annually\n-Available on Cloud/VPS Only\u00e2\u0080\u00a8\n+Available on Cloud/VPS Only\n Pro\n@@ -34,6 +35,5 @@\n Up to 30 Accounts\n-Save 8.4%\n-with annual billing\n-$ 53.99/mo\n-\u00e2\u0080\u0093 billed monthly\n+8.4% OFF\n+$53.99/mo\n+regular monthly price\n $49.46\n@@ -44,4 +44,5 @@\n - cPanel Pro, billed annually\n-Available on Cloud/VPS Only\u00e2\u0080\u00a8\n+Available on Cloud/VPS Only\n Premier\n+Monthly billing only\n For data centers and enterprise hosting operations",
+   "added": 16,
+   "removed": 15
+  },
+  {
+   "service": "Logos",
+   "page": "pricing",
+   "url": "https://www.logos.com/subscription-faq",
+   "diff": "@@ -161,4 +161,276 @@\n Common questions about your subscription\n+Logos is now available in three\n+subscription tiers\n+designed to fit the main ways people use Logos: small group prep (Premium), sermon prep (Pro), and academic and original language study (Max). We hope to give users exactly what they need\u2014no more, no less. We want users to feel like their Logos subscription exactly fits their needs.\n+Along with these subscriptions, we have\n+libraries\n+to enhance every new feature and pair perfectly with our subscriptions. These new libraries are available to anyone, subscriber or not. Legacy Libraries remain available to everyone.\n+The world is changing fast, and customers have told us they don\u2019t want to wait two years to get new and improved features that would help them get deeper insights in less time. As a result, Logos must evolve to enable truth-seeking at the same pace as the world we live in. With a subscription, you\u2019ll get new features and improvements as soon as they\u2019re ready\u2014no more waiting for two years.\n+We\u2019ll also be able to respond to your needs faster, turning good features into great ones and releasing new capabilities created to meet specific needs. Plus, we can include advanced AI and cloud-backed features that require ongoing support and help make Logos both easier to use and more powerful so that you can focus on understanding and communicating Scripture. You\u2019ll also enjoy valuable perks and lower upfront costs, making it easier to try Logos without a big commitment.\n+No! Your investment in Logos is safe. You\u2019ll always be able to access your content in Logos for free.\n+You aren\u2019t required to subscribe to keep access to content or features you already own (via a Logos package). The subscription is for anyone who wants access to the latest version of Logos which will get new features or improvements roughly every six weeks.\n+If you\u2019ve already purchased Logos packages or feature sets, those are yours to keep\u2014you won\u2019t lose them. You\u2019ll continue to be able to use the features you\u2019ve paid for, regardless of whether you subscribe to the latest version.\n+No, you won\u2019t be forced to subscribe to Logos.\n+Unlike most software companies, we make our latest software available to everyone. Even if the last feature set you bought was Logos 4 in 2009 (or even version 1 in 1992!), you\u2019ll continue to receive free app updates, ensuring you can keep using Logos anytime you change computers or upgrade your operating system. You\u2019ll continue to receive bug fixes for free, too. But you won\u2019t get access to the powerful new and improved features offered in the subscription version of Logos.\n+There is no Dynamic Pricing on subscriptions. However, those who purchased a Logos package (i.e., Logos 1\u2013Logos 10) were able to start a subscription at a special ownership-discount rate. The period to begin a new subscription at a discounted ownership rate has now passed.\n+However, those who subscribed at an ownership-discounted rate will be able to keep that discount for as long as they stay subscribed. Even if the price goes up, their price will remain lower than the everyday price for new customers.\n+If you\u2019re currently subscribed at your special ownership rate, you\u2019ll save month after month, year after year, unless you cancel. You can manage your subscription from your\n+account page.\n+Yes, you can manage your Logos subscription by going to\n+https://www.logos.com/account/subscriptions\n+. From there, you can turn off auto-renew, switch your term length, or change your subscription plan.\n+You can update your subscription to take advantage of the two-year up-front offer. To lock in two years of access,\n+go to this page\n+, select your plan\u2014billed annually\u2014and check the box to \u201cAdd an extra year.\u201d You\u2019ll see the entire plan summary there, and don\u2019t worry: We\u2019ll prorate your subscription to account for what you\u2019ve already paid.\n+You can start one free trial to any Logos tier for 30 days and manage your auto-renew from your account. If you choose a free trial to one tier and later would like to try another, you'd need to subscribe to that tier since your free trial has already been used.\n+Yes, just visit\n+https://www.logos.com/account/subscriptions\n+No. Our 30-day return policy applies to one-time product purchases, not to subscriptions. When you subscribe, you receive immediate access to books and tools, along with exclusive benefits and updates. For this reason, we do not offer refunds on subscription fees.\n+Yes, it will still be available. We want Logos to continue to be the most accessible and powerful place for believers to study the Word.\n+You can see what\u2019s in the\n+free edition here\n+. With it, any Christian can still go deeper in the Word with access to resources and features like Bible Word Study, the Basic Bible Study Workflow, and a limited version of Factbook without having to pay anything.\n+You\u2019ll still be able to purchase books individually or in a collection and own them forever.\n+You\u2019ll also still be able to buy permanent access to\n+Logos libraries\n+and any other books from our catalog. In the future, we may offer book subscription options for those who want it, but we don\u2019t foresee a time when we\u2019ll stop selling permanent licenses to books and curated libraries.\n+No, the books or libraries you buy are yours forever. If you unsubscribe, you will only lose access to what was included in the subscription.\n+Yes,\n+contact our sales team\n+to get help blessing a friend with a Logos subscription or library.\n+Yes, Logos is in a strong financial position and well-equipped to serve you and our mission for the long haul. We\u2019re committed to increasing biblical literacy and accessibility for every Christian in the world, and our work isn\u2019t anywhere near done yet.\n+Logos terms of service\n+Logos privacy policy\n+You can update your subscription to take advantage of the two-year up-front offer. To lock in two years of access,\n+go to this page\n+, select your plan\u2014billed annually\u2014and check the box to\n+\"Get 24 months for the price of 19\".\n+You\u2019ll see the entire plan summary there, and don\u2019t worry: We\u2019ll prorate your subscription to account for what you\u2019ve already paid.\n+No, your software won\u2019t stop working. If you don\u2019t subscribe, you\u2019ll miss out on the powerful new and improved features that are exclusive to subscribers \u2013 but all Logos users will continue to receive bug fixes and compatibility updates to ensure you can continue to keep using Logos far into the future.\n+No, you won\u2019t lose features you already own just because you\u2019re not a subscriber. All Logos users can continue to use features and books that they\u2019ve purchased in the past. You won\u2019t lose those features or books you already own just because you don\u2019t subscribe or because you cancel your subscription. (We occasionally remove old features from the software if they\u2019re no longer helpful. For example, in 2024, we removed Community Notes, Handout Documents, and Faithlife Assistant. That happens only rarely, and if so, it would affect all users, including subscribers.)\n+Your\n+account page\n+will list your current subscription and price. To compare that to the current standard price, first sign out of your account and then go to\n+this page\n+Yes. You can switch tiers, including upgrading or downgrading, adjust billing terms (monthly or annual), or even your track (e.g., Verbum or language-specific versions) and still keep your discount as long as you don\u2019t cancel.\n+You can turn auto-renew off, but would need to turn it back on again before your subscription expires. Alternatively, you can also check out with a new subscription before your subscription expires. As long as you make a payment before your subscription ends and remain subscribed, your discount will stay with you.\n+If you cancel, you\u2019ll lose your ownership discount and won\u2019t be able to get it back. If you choose to resubscribe later, it will be for the current, standard price.\n+And of course, you won\u2019t lose features you already own just because you\u2019re not a subscriber. All Logos users can continue to use features and books that they\u2019ve purchased in the past. You won\u2019t lose those features or books you already own just because you don\u2019t subscribe or because you cancel your subscription.\n+If you're subscribed, you can find your new price by going to\n+logos.com/account/subscriptions\n+. If you're not yet subscribed, sign in and go to\n+this page\n+to see pricing. After you check out, you'll be able to manage your subscription from\n+logos.com/account/subscriptions\n+, including seeing your pricing and renewal-date details.\n+We\u2019re committed to giving you the very best, and increasing prices will allow us to continue to do that. As prices rise for us in all areas, this adjustment will allow us to continue reinvesting in offering more products on our storefront and creating new features and updates to meet the needs of believers as well as possible. Since beginning to offer subscriptions in 2024, we\u2019ve launched sixteen releases\n+through October 2026\n+, including new features like Study Assistant and improvements on all platforms.\n+You can see highlights from each release here\n+. We thank you for the product-improvement suggestions you've shared and welcome your\n+feedback\n+as we expand Logos's capabilities for you.\n+When subscriptions launched in 2024, we priced them for what Logos offered at the time and current market costs for operations and development. Since then, we\u2019ve added more tools and kept improving the app on desktop and mobile with releases every six weeks. The new price reflects what Logos is today and helps us keep building for the future. We can\u2019t promise that prices will never change. What we can promise is that you\u2019ll hear from us before your price changes, and we\u2019ll always keep working to make Logos worth every penny.\n+You sure can. Simply\n+select the subscription plan and duration you\u2019d like\n+and add it to your cart. Your new subscription term will start today, and we\u2019ll reduce your annual or 2-year cost based on the amount of time left on your previous subscription.\n+Nope! These aren't affected by this price change.\n+Your base rate goes up to match the current price on your subscription plan, but your discount remains the same\u2014students still get 30% off their subscription, and faculty get 40% off.\n+It depends on your billing cycle. If you\u2019re on a monthly subscription, the new price starts with your first payment on or after <DATE>. If you\u2019re on an annual or two-year subscription, nothing changes until your next renewal after <DATE>. We\u2019ll email you 30 days before your first payment at the new price. Your new price is also available on your\n+account subscription page\n+Prices vary based on factors like whether you have an academic or partner discount and how often you pay. To make sure you see the right number, we show it on your\n+account subscription page\n+. You\u2019ll also get an email with your price before you\u2019re charged.\n+Your current two-year term isn\u2019t affected, and you won\u2019t pay anything more until it ends. When it renews, it renews for a year at the new annual price. If you\u2019d like the two-year option, see our\n+plans\n+, check the two-year box, select the tier you\u2019re interested in and complete checkout. You\u2019ll be credited any unused time and provided a discount for choosing the two-year option. You can find your end date on your\n+account subscription page\n+You still do if you subscribed while we offered the ownership discount. Your ownership discount stays, so you\u2019ll keep paying less than the new everyday price of $10.99/month for Premium, $16.49/month for Pro, and $21.99/month for Max. Sign in to your\n+account subscription page\n+to see your price.\n+Yes. Verbum Premium, Pro, and Max subscriptions change on <DATE>, by the same amounts as Logos.\n+No. You\u2019ll get the same features, books, and billing options. Only the price is changing. If you\u2019d like to see what\u2019s been added to Logos recently, check out our release notes:\n+https://www.logos.com/release-notes\n+Yes. If you switch before <DATE>, you\u2019ll pay the current annual price for your next 12 months. An annual plan costs about the same as 10 monthly payments, and a two-year plan costs about the same as 19 monthly payments. You can do this online if you\u2019re currently subscribed or aren\u2019t eligible for a free trial. If you\u2019re eligible for a free trial,\n+contact customer support or Sales\n+to help you after November 7, before December 6.\n+Your\n+account subscription page\n+shows what your first payment will be. If your trial ends on or after <DATE>, you\u2019ll pay the new price. You\u2019ll also receive an email 7 days before your payment at the new price listing the exact amount. If you started a 60-day trial in October, we\u2019ll also email you at least seven days before it ends so you know what to expect.\n+Before November 7, you can buy an annual or two-year subscription at the current price\n+on our site\n+. From November 7 through December 6,\n+contact customer service or sales\n+and they can set it up for you.\n+No. You\u2019ll keep earning your license as long as you stay subscribed, and it\u2019ll be added to your account after 24 months in a row. After <DATE>, no one can start earning a Legacy Fallback License. So if your subscription lapses, you won\u2019t be able to start over. You also can\u2019t upgrade to earn a higher-tier license after that date.\n+If you're a base package owner subscribed to Logos, check your earning date here.\n+Subscribe before <DATE>, and stay subscribed for 24 months in a row. Your license will include non-AI and non-cloud features released through <DATE>.\n+See what\u2019s included.\n+Your license is yours to keep. If you upgrade to a higher tier before <DATE>, and remain subscribed for 24 months, you\u2019ll earn a Legacy Fallback License for that tier as well.\n+See what\u2019s included\n+Yes, if you start a free trial or subscribe before <DATE>, you\u2019ll be eligible to earn a Legacy Fallback License as long as you stay subscribed for 24 months.\n+See more details here\n+Yes, if you have an English Logos or Verbum subscription. You\u2019ll get an email before your first payment at the new price.\n+Yes, if you have an English Logos or Verbum subscription. You\u2019ll get an email before your first payment at the new price.\n Common questions about subscription perks\n+Subscribers at every level will enjoy:\n+An additional 5% off across the entire Logos catalog*\n+An extra free book every month\n+Access to a selection of Logos Mobile Education courses each quarter\n+Additionally, subscribers of Pro and Max will get:\n+A 5% annual reward coupon (more details here)*\n+Access to all the features of\n+Logos Sermons\n+*Some exclusions apply\n+If you subscribe to Logos, you will see an additional 5% discount when shopping for products sold on logos.com. Here are a few details:\n+This discount stacks on top of other promotions (e.g., if a product is 30% off during a promotion, subscribers will save 35%).\n+This discount applies automatically when you\u2019re signed in. You don\u2019t need to enter a coupon code.\n+This applies to most products sellable on logos.com, excluding:\n+Gift cards\n+Subscriptions\n+Book Cache or purchased credit\n+Payment plan fees\n+Pre-Pub and Pre-orders\n+Group licenses\n+Other\n+exclusions may apply.\n+Logos subscribers will receive an extra free book and access to exclusive, deeply discounted books each month. Subscribers can go to\n+https://logos.com/free-book/subscriber\n+to redeem their extra free book and shop the sale items.\n+The Logos Mobile Ed perk includes access to a rotating selection of up to 8 Logos Mobile Ed courses. Each subscription tier adds to the courses from the prior tier and is refreshed with new content quarterly. There are:\n+1 course in Plus\n+3 courses in Premium\n+5 courses in Pro\n+8 courses in Max\n+If you\u2019re already subscribed, open your Logos and\n+go to the Courses tool\n+to start watching. (\n+Courses tool help here\n+.) If you\u2019re not yet subscribed,\n+subscribe today\n+to get access to these courses and many other perks and benefits.\n+See which courses are currently included on the\n+Mobile Ed perks page.\n+Pro and Max subscribers are eligible for the 5% annual reward program. This program gives subscribers a coupon worth 5% off all qualifying purchases made while continuously subscribed during the past calendar year\u2014including qualifying items in the transaction that initiated the subscription.\n+To receive the reward, subscribers must remain active on a Pro or Max subscription until the reward coupon is issued. For example, if you downgrade from or cancel a Pro or Max subscription, and restart it later in the year, only the purchases made after returning to the subscription will be included in the 5% annual reward.\n+Reward coupon codes will be sent each February. If you\u2019re eligible, you\u2019ll receive an email providing the code and the amount earned. We\u2019ll share reminders in other places as well (e.g., our\n+community\n+Reward coupon codes must be used on a single purchase and expire 90 days from issuance. Since the reward is one-time use only, any unused amount will not carry over to any other transaction. (For example, if your reward code is $6, use it on a purchase greater than $6 to redeem the entire value.)\n+Usage restrictions:\n+Must be an active Pro or Max subscriber.\n+Purchases of credit, subscriptions, bulk licenses, and group licenses will not count toward the 5% promo code, nor will tax or payment plan fees.\n+5% promo code can NOT be used to purchase the following items: purchase of credit, bulk licenses, and is subject to other exemptions.\n+Only purchases made during the time you are a subscriber qualify for rewards.\n+Purchases made with Logos credit will earn rewards.\n+Promo codes are non-transferable and not retroactive.\n+Single-use only.\n+Logos Sermons allows you to archive and share your sermon with the world. Sermons is an online sermon database where you can export your sermon directly from the Logos Bible study app. If you\u2019ve recorded your sermon, you can upload, transcribe, and podcast your sermon there. In addition to being a sermon database, you can find sermon outlines, illustrations, and media.\n+To access Logos Sermons, go to\n+https://sermons.logos.com\n+and sign in with your Logos account.\n Common questions about the Legacy Fallback License\n+If you\u2019ve ever purchased a Logos 10 or earlier package and subscribe before <DATE>, you are eligible to earn the Legacy Fallback License. It will be delivered starting <DATE>, to those who have been subscribed for 24 months.\n+Sign in to see features included on\n+his page\n+. The Legacy Fallback License is static and will not change to add additional features after <DATE>.\n+No, the ability to earn a Legacy Fallback License was made available only for previous Logos package customers who stuck with us as we moved to a subscription model.\n+A Legacy Fallback License allows eligible users to keep offline features after subscribing for 24 consecutive months. Instead of falling back to a previous version of Logos, you'll keep features from your subscription tier that don't rely on the cloud or AI.*\n+Please\n+see this page\n+for more details on what\u2019s included.\n+The Legacy Fallback License will be available beginning on <DATE>. After 24 consecutive months, even if that falls before <DATE>, you'll be eligible to receive the Legacy Fallback License associated with your subscription tier.\n+For example: If you subscribed to Logos Pro (early access) via a 30-day free trial on <DATE>, after renewing on <DATE> (your 24th consecutive month), you will receive the license as soon as it is available on <DATE>.\n+*If you\u2019ve already purchased Logos packages or feature sets, those are yours to keep\u2014you won\u2019t lose them. You\u2019ll continue to be able to use the features you\u2019ve paid for.\n+Sign in on\n+this page\n+to see your customized list if you\u2019ve earned your Legacy Fallback License or are eligible to earn one.\n+The Legacy Fallback License will become available on <DATE>, and will include features from your subscription tier that were available at that time but that don't rely on the cloud or AI.\n+Your Legacy Fallback License will be automatically processed as a free order on the date you\u2019ve earned it. Nothing for you to do after that.\n+Thanks for raising that! If you\u2019re not seeing your unlocked Legacy Fallback License, it may be because your two-year anniversary date hasn\u2019t passed yet. Sign in and\n+take a look here\n+, and if that date has passed, you can\n+reach out to our team\n+for help.\n+No, the Legacy Fallback License allows you to retain access to non-AI and non-cloud-based Logos features released before <DATE>, but it won\u2019t give you permanent book ownership to the books included in the subscription.\n+Please\n+see this page\n+for more details on what\u2019s included.\n+For Logos Premium: Study Assistant, Smart Search, Smart Synopsis, Print Library Catalog*, Search Result Summarization, Summarize tool, Bible Study Builder AI questions, Factbook Tags*, Community Tags*, Fuzzy Bible Search*, Insert Media in Notes*, Bible Browser*, Atlas tool*, Media tool*, Assorted Media*\n+For Logos Pro: All tools listed above with Premium. Additionally, Sermon Assistant, Lemma in Passage*, Sermon Manager Import*, Sermon Builder Popular Quotations sidebar*, Text Comparison Interlinears (Deuterocanon, New Testament, Old Testament)*",
+   "added": 272,
+   "removed": 0
+  },
+  {
+   "service": "ZWILLING",
+   "page": "terms",
+   "url": "https://www.zwilling.com/us/magazine/faqs-app-exit.html",
+   "diff": "@@ -1,3 +1,3 @@\n SKIP TO MAIN CONTENT\n-Shop End-of-Year Sale + Free knife personalization.\n+Shop End-of-Year Sale + Free utility knife with purchase\n \u2714\ufe0e\ufe0eFree shipping above $79 \u2714\ufe0e\ufe0eQuality since 1731",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Runna",
+   "page": "terms",
+   "url": "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription",
+   "diff": "@@ -29,3 +29,3 @@\n New to Running, Return to Running and Path to parkrun plans\n-Runna Labs: Strava + Runna Subscription Guide\n+Strava + Runna Subscription Guide\n Did this answer your question?",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Citi",
+   "page": "pricing",
+   "url": "https://www.citi.com/banking/checking-account",
+   "diff": "@@ -47,4 +47,2 @@\n Start your application\n-Apply in person\n-Schedule an appointment\n Looking for a lower-cost checking account?",
+   "added": 0,
+   "removed": 2
+  },
+  {
+   "service": "Citi",
+   "page": "terms",
+   "url": "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf",
+   "diff": "@@ -3,3 +3,3 @@\n U.S. Markets\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Contents\n@@ -35,3 +35,3 @@\n Design are registered service marks of Citigroup Inc.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Introduction\n@@ -78,3 +78,3 @@\n be able to go to court, have a jury trial or initiate or participate in a class action.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n 1 General Terms\n@@ -116,3 +116,3 @@\n Consumer Use. Accounts are for personal purposes only and not for business purposes.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n 2 Simplified banking\n@@ -161,3 +161,3 @@\n applicable, please refer to your separate agreements with Citi Global Wealth at Work and Citi Private Bank.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Family Links. Starting in the first month existing deposit customers who are Eligible Family Members\n@@ -208,3 +208,3 @@\n Linking pursuant to separate notice.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n \u201cEligible Family Members\u201d and \u201cLR Members\u201d are immediate family who reside at the same\n@@ -231,3 +231,3 @@\n combined balance advantages.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n 3 Relationship Tiers\n@@ -279,3 +279,3 @@\n ANY FEDERAL GOVERNMENT AGENCY \u2022 NO BANK GUARANTEE \u2022 MAY LOSE VALUE\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n 3.2 What is\n@@ -321,3 +321,3 @@\n Up-Tiering or Re-Tiering Out change.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Existing accounts and Re-Tiering.\n@@ -367,3 +367,3 @@\n or more eligible months, you will maintain or join Relationship Tier on the first day of the next calendar month.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n If your EOD Balances are lower than the Relationship Tier you are currently in, Re-Tiering will control your\n@@ -405,3 +405,3 @@\n ANY FEDERAL GOVERNMENT AGENCY \u2022 NO BANK GUARANTEE \u2022 MAY LOSE VALUE\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n 4 Account Statements\n@@ -443,3 +443,3 @@\n Addresses, Mailing Address or other relevant contact information.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Notification is considered delivered to you on the date we first place the Account Statement in the U.S. mail or on\n@@ -466,3 +466,3 @@\n reserve the right, at our discretion, to mail certain correspondence to your Residential Address.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n 5 Products\n@@ -522,3 +522,3 @@\n or if it fails to meet our specifications. You agree not to issue checks with features or marks that obscure, alter or\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n impair information on the front or back of a check or that otherwise prevents us or another bank from capturing\n@@ -572,3 +572,3 @@\n provided at the time of a transaction or when a service is provided.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n What options do I have to avoid a Monthly Service Fee and\n@@ -637,3 +637,3 @@\n charged a Monthly Service Fee or Non-Citi ATM Fee when the beneficiary is younger than 18 years of age.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n What is a Non-Citi ATM fee?\n@@ -679,3 +679,3 @@\n Mobile App or by calling the phone number on the back of your Citibank Banking Card.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Key\n@@ -730,3 +730,3 @@\n eligible to apply for a Citi Savings account.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Key\n@@ -784,3 +784,3 @@\n location or with an employee in a physical branch by phone (including video calls).\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Applicants must use a residential address in one of the following locations when applying\n@@ -834,3 +834,3 @@\n 50,000 miles\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Second, on the 46th Day after you open your Citi Miles Ahead Savings account we will check\n@@ -888,3 +888,3 @@\n to existing cardmembers.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Changes to\n@@ -949,3 +949,3 @@\n for additional APY and interest rate information.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Relationship\n@@ -1002,3 +1002,3 @@\n not qualify as New-to-Citibank Funds, or Direct Deposits, for this Promotional Rate.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n \u2022 So long as the New-to-Citibank Funds does not pre-date the opening of the New Citi\n@@ -1052,3 +1052,3 @@\n and Interest Calculation for Savings accounts for additional APY and interest rate information.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n 5.4.6 Rate Information and Interest Calculation for Savings accounts\n@@ -1100,3 +1100,3 @@\n $1,000,000 +\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Interest Compounding and Crediting. Interest is compounded daily for the actual number of days your money is\n@@ -1136,3 +1136,3 @@\n No Penalty CD\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Available for a 12 month term with the no penalty feature for the first term only, and\n@@ -1194,3 +1194,3 @@\n $1,000,000+\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Every CD account is assigned to a Rate Region at account opening, which is identified on the Rate Sheet\n@@ -1242,3 +1242,3 @@\n will not apply to renewing CDs, unless specifically stated otherwise.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n If you do not want your CD to automatically renew, you can make changes during the Grace Period. The Grace\n@@ -1286,3 +1286,3 @@\n we provide at no charge to all deposit customers include:\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Services provided at no charge\n@@ -1301,3 +1301,3 @@\n Statement was issued within 7 years of the request\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n \u2022 Domestic bank collections\n@@ -1357,3 +1357,3 @@\n video calls), the Governing State applicable to your account will be the state where the branch is located.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Opening an account through other methods:\n@@ -1402,3 +1402,3 @@\n account when assigning the Rate Region for accounts opened through other channels.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n a. If you open your account online (including Citi Mobile) or by telephone other than with an employee in\n@@ -1448,3 +1448,3 @@\n independent tax advisor.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Interest received by U.S Persons will be reported on IRS Form 1099-INT for the year received, as required by\n@@ -1493,3 +1493,3 @@\n Account\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Sometimes referred to as a \u201cTotten Trust\u201d, \u201cPay on Death (POD)\u201d or \u201cIn Trust For (ITF)\u201d\n@@ -1558,3 +1558,3 @@\n the FDIC is considered a third party beneficiary of this section.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n FDIC Format for Account Beneficiary Information (To be completed for each account beneficiary)\n@@ -1621,3 +1621,3 @@\n teller machine or similar terminal or unit.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Field Number\n@@ -1677,3 +1677,3 @@\n the change on our records.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n Restricted Access\n@@ -1724,3 +1724,3 @@\n retirement benefits payments payable to the deceased) if an owner dies or is legally determined incompetent.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n In case of death or legally determined incompetence of an account owner, we will continue to honor checks\n@@ -1756,3 +1756,3 @@\n instructions on other items and documents are authorized by you.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n 7 Account Transactions\n@@ -1799,3 +1799,3 @@\n Agreement. We may discontinue accepting remotely created checks at any time without cause or prior notice.\n-CMDPAGE0_260924\n+CMDPAGE0_261208\n If you provide your account number to a third party with instructions to charge your account by means of one",
+   "added": 442,
+   "removed": 170
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+[
+ {
+  "service": "Citi",
+  "page": "terms",
+  "headline": "Citi's deposit agreement now says instructions from a third-party AI agent count as authorized by you, even when they go beyond your prompts",
+  "tldr": "A Dec 8 amendment to Citi's Consumer Deposit Account Agreement makes you solely responsible for anything an outside AI agent tells Citi about your account, even if it ignores your settings.",
+  "impact": 2,
+  "themes": [
+   "not-our-problem"
+  ],
+  "url": "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf",
+  "who": "Citibank consumer checking, savings and CD customers in the U.S., especially anyone who lets an AI assistant or agent check balances, call or chat with Citi customer service, or move money for them. Also CD holders whose CDs are pledged under a separate Pledge Agreement",
+  "effective": "2026-12-08",
+  "deadline": "Took effect",
+  "redline": [
+   {
+    "before": "",
+    "after": "Citi shall deem such instructions as authorized by you even if they exceed or otherwise conflict with any prompts, settings or instructions you have given to, or actions you have taken with the AI agents.",
+    "label": "Consumer Deposit Account Agreement · Amendment, Section 1 General Terms",
+    "note": "If an AI agent you use goes off-script, Citi treats its instructions as yours and says it has no duty to check.",
+    "src": "quoted"
+   },
+   {
+    "before": "Any early withdrawal penalties resulting from early termination of Pledged Accounts will be refunded.",
+    "after": "Pledged Accounts may terminate earlier than the maturity date pursuant to obligations arising in a Pledge Agreement and the early withdrawal penalty fee will be charged, if applicable.",
+    "label": "Consumer Deposit Account Agreement · Section 5.5 CDs, Pledge",
+    "note": "Early withdrawal penalties on pledged CDs that are closed early were refunded; now they are charged.",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "If you use an AI assistant or agent with your Citi account, limit what it can do (read-only where possible) and review its activity in Citi Online or the Citi Mobile App",
+   "If you think an AI agent accessed your account without permission, call the number on the back of your Citibank Banking Card right away, as the amendment requires",
+   "If your CD is pledged as collateral, check your Pledge Agreement for when an early withdrawal penalty can now be charged"
+  ],
+  "what": "Citi republished its [Consumer Deposit Account Agreement](https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf) PDF (page code CMDPAGE0_261208, up from CMDPAGE0_260924) with a section of amendments at the end. Two of them carry \"PUBLICATION DATE: DECEMBER 8, 2026\" and \"EFFECTIVE DATE: IMMEDIATELY\". We saw them in our December 9 fetch; the December 8 copy did not have them.\n\nChange 1: a new rule for third-party AI agents. A new subsection, \"Use of Third-Party Artificial Intelligence (“AI”) Agents\", is added to Section 1, General Terms, right after \"Consumer Use\". It begins: \"You are cautioned against using or allowing any third-party AI agents to access your account\". It covers getting account information or making transactions \"by any telephone or electronic means\", including \"customer service functions provided by phone agents, IVR, or digital chat features\". If you use one anyway, \"you are solely responsible for all instructions provided to Citi or its service providers by any third-party AI agent you have engaged or by any other AI agent engaged, directly or indirectly, by that third-party AI agent\". And: \"Citi shall deem such instructions as authorized by you even if they exceed or otherwise conflict with any prompts, settings or instructions you have given to, or actions you have taken with the AI agents.\" Citi adds that any activity started by the agent \"will be deemed to have been initiated by you and authorized directly by you and Citi has no obligation to investigate the validity or scope of such authority.\" If you believe an AI agent got into your account without permission, \"you agree to immediately notify us at the phone number on the back of your Citibank Banking Card.\"\n\nWhy it matters: the clause doesn't ban AI agents, but it puts the risk of an agent that misreads or exceeds your instructions on you, including agents that your agent hires. The agreement says other terms, such as those for funds transfers, may also apply.\n\nChange 2: pledged CDs. The Pledge paragraph in Section 5.5, Certificates of Deposit, used to end: \"Any early withdrawal penalties resulting from early termination of Pledged Accounts will be refunded.\" The replacement says pledged CDs \"may terminate earlier than the maturity date pursuant to obligations arising in a Pledge Agreement and the early withdrawal penalty fee will be charged, if applicable.\"\n\nOther changes: the same amendments section also lists older amendments we hadn't seen in this PDF before: a Nov 10, 2026 list of the only customer-initiated account conversions allowed (for example Regular Checking to Access Checking and back), a Nov 10, 2026 rule that only \"New to Relationship\" customers can pick their Relationship Tier when opening a new account, and an Oct 27, 2026 rewrite of the CD section (for example a 90-day simple interest penalty for CD terms of 1 year or less and 180 days for longer terms, and a $500 minimum to open)."
+ },
+ {
+  "service": "Roblox",
+  "page": "terms",
+  "headline": "Roblox's Terms of Use add that it can terminate an account \"or its alternates\" and that its moderation \"is not perfect\"",
+  "tldr": "Roblox's terms now say a rule break can get your alt accounts terminated too, and warn that moderation and chat filters can't stop all rule-breaking content.",
+  "impact": 1,
+  "themes": [
+   "not-our-problem"
+  ],
+  "url": "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+  "who": "Roblox players, especially people with more than one account, and parents of kids who use Roblox chat. Players in Vietnam get a new local publisher",
+  "redline": [
+   {
+    "before": "",
+    "after": "Roblox can in its sole discretion terminate an account, or its alternates, for a violation of the Roblox Terms.",
+    "label": "Terms of Use · Section 2, Accounts",
+    "note": "Alternate accounts are now named as fair game when one account breaks the rules.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "While Roblox’s goal is to provide industry-leading moderation and text filtration on the Services to enforce its Terms of Use and Community Standards, no such system is perfect, and Roblox cannot ensure that Users will not encounter content that violates Roblox’s Terms of Use or Community Standards.",
+    "label": "Terms of Use · Communication Features",
+    "note": "A plain warning that filters miss things, placed just before the list of actions Roblox may take.",
+    "src": "raw"
+   },
+   {
+    "before": "Roblox Vietnam is published and operated in Vietnam by Minh Phuong Thinh Communication Company Limited",
+    "after": "Roblox Vietnam is published and operated in Vietnam by VNGGames Co., Ltd",
+    "label": "Terms of Use · Roblox Vietnam",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you have alt accounts, keep every one of them within the Roblox Terms and Community Standards; a violation on one can now cost the others",
+   "Parents: review Parental Controls and chat settings for your child's account rather than relying on Roblox's filters alone"
+  ],
+  "what": "Roblox edited its [Terms of Use](https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use). We found the edits in our December 9 fetch; our previous successful copy is from December 5 (the page returned HTTP 403 to us December 6 to 8).\n\nChange 1: alternate accounts. A sentence is added in the accounts section, just before \"2.4 Account security\": \"Roblox can in its sole discretion terminate an account, or its alternates, for a violation of the Roblox Terms.\"\n\nChange 2: a moderation disclaimer. Just before \"4.2 Actions we may take\", the terms now say: \"While Roblox’s goal is to provide industry-leading moderation and text filtration on the Services to enforce its Terms of Use and Community Standards, no such system is perfect, and Roblox cannot ensure that Users will not encounter content that violates Roblox’s Terms of Use or Community Standards.\"\n\nOther changes: Roblox Vietnam's local publisher changes from Minh Phuong Thinh Communication Company Limited to VNGGames Co., Ltd. The page shows no new effective date for these edits."
+ }
+]

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Citi · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-09-citi-citi-s-deposit-agreement-now-says-instructions-from-a-
+ third-party-ai-agent@quietlychanged.com
+DTSTAMP:20261209T132122Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Citi: Took effect
+DESCRIPTION:A Dec 8 amendment to Citi's Consumer Deposit Account Agreement
+  makes you solely responsible for anything an outside AI agent tells Citi
+  about your account\, even if it ignores your settings.\n\nhttps://quietl
+ ychanged.com/changes/2026-12-09-citi-citi-s-deposit-agreement-now-says-in
+ structions-from-a-third-party-ai-agent/
+URL:https://quietlychanged.com/changes/2026-12-09-citi-citi-s-deposit-agre
+ ement-now-says-instructions-from-a-third-party-ai-agent/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Citi — Took effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR
