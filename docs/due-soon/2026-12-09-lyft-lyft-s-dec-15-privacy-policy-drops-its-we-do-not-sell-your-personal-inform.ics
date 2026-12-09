@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lyft · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-09-lyft-lyft-s-dec-15-privacy-policy-drops-its-we-do-not-sell-
+ your-personal-inform@quietlychanged.com
+DTSTAMP:20261209T200315Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Lyft: Takes effect
+DESCRIPTION:Lyft's Dec 15 privacy policy removes its pledge not to sell pe
+ rsonal info for money and drops the "If you are a Driver" limit on phone 
+ sensor data\; its new terms make a signed pre-arbitration notice mandator
+ y.\n\nhttps://quietlychanged.com/changes/2026-12-09-lyft-lyft-s-dec-15-pr
+ ivacy-policy-drops-its-we-do-not-sell-your-personal-inform/
+URL:https://quietlychanged.com/changes/2026-12-09-lyft-lyft-s-dec-15-priva
+ cy-policy-drops-its-we-do-not-sell-your-personal-inform/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Lyft — Takes effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

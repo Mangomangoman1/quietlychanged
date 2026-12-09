@@ -1,77 +1,187 @@
 [
- {
-  "service": "Citi",
-  "page": "terms",
-  "headline": "Citi's deposit agreement now says instructions from a third-party AI agent count as authorized by you, even when they go beyond your prompts",
-  "tldr": "A Dec 8 amendment to Citi's Consumer Deposit Account Agreement makes you solely responsible for anything an outside AI agent tells Citi about your account, even if it ignores your settings.",
-  "impact": 2,
-  "themes": [
-   "not-our-problem"
-  ],
-  "url": "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf",
-  "who": "Citibank consumer checking, savings and CD customers in the U.S., especially anyone who lets an AI assistant or agent check balances, call or chat with Citi customer service, or move money for them. Also CD holders whose CDs are pledged under a separate Pledge Agreement",
-  "effective": "2026-12-08",
-  "deadline": "Took effect",
-  "redline": [
-   {
-    "before": "",
-    "after": "Citi shall deem such instructions as authorized by you even if they exceed or otherwise conflict with any prompts, settings or instructions you have given to, or actions you have taken with the AI agents.",
-    "label": "Consumer Deposit Account Agreement · Amendment, Section 1 General Terms",
-    "note": "If an AI agent you use goes off-script, Citi treats its instructions as yours and says it has no duty to check.",
-    "src": "quoted"
-   },
-   {
-    "before": "Any early withdrawal penalties resulting from early termination of Pledged Accounts will be refunded.",
-    "after": "Pledged Accounts may terminate earlier than the maturity date pursuant to obligations arising in a Pledge Agreement and the early withdrawal penalty fee will be charged, if applicable.",
-    "label": "Consumer Deposit Account Agreement · Section 5.5 CDs, Pledge",
-    "note": "Early withdrawal penalties on pledged CDs that are closed early were refunded; now they are charged.",
-    "src": "quoted"
-   }
-  ],
-  "actions": [
-   "If you use an AI assistant or agent with your Citi account, limit what it can do (read-only where possible) and review its activity in Citi Online or the Citi Mobile App",
-   "If you think an AI agent accessed your account without permission, call the number on the back of your Citibank Banking Card right away, as the amendment requires",
-   "If your CD is pledged as collateral, check your Pledge Agreement for when an early withdrawal penalty can now be charged"
-  ],
-  "what": "Citi republished its [Consumer Deposit Account Agreement](https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf) PDF (page code CMDPAGE0_261208, up from CMDPAGE0_260924) with a section of amendments at the end. Two of them carry \"PUBLICATION DATE: DECEMBER 8, 2026\" and \"EFFECTIVE DATE: IMMEDIATELY\". We saw them in our December 9 fetch; the December 8 copy did not have them.\n\nChange 1: a new rule for third-party AI agents. A new subsection, \"Use of Third-Party Artificial Intelligence (“AI”) Agents\", is added to Section 1, General Terms, right after \"Consumer Use\". It begins: \"You are cautioned against using or allowing any third-party AI agents to access your account\". It covers getting account information or making transactions \"by any telephone or electronic means\", including \"customer service functions provided by phone agents, IVR, or digital chat features\". If you use one anyway, \"you are solely responsible for all instructions provided to Citi or its service providers by any third-party AI agent you have engaged or by any other AI agent engaged, directly or indirectly, by that third-party AI agent\". And: \"Citi shall deem such instructions as authorized by you even if they exceed or otherwise conflict with any prompts, settings or instructions you have given to, or actions you have taken with the AI agents.\" Citi adds that any activity started by the agent \"will be deemed to have been initiated by you and authorized directly by you and Citi has no obligation to investigate the validity or scope of such authority.\" If you believe an AI agent got into your account without permission, \"you agree to immediately notify us at the phone number on the back of your Citibank Banking Card.\"\n\nWhy it matters: the clause doesn't ban AI agents, but it puts the risk of an agent that misreads or exceeds your instructions on you, including agents that your agent hires. The agreement says other terms, such as those for funds transfers, may also apply.\n\nChange 2: pledged CDs. The Pledge paragraph in Section 5.5, Certificates of Deposit, used to end: \"Any early withdrawal penalties resulting from early termination of Pledged Accounts will be refunded.\" The replacement says pledged CDs \"may terminate earlier than the maturity date pursuant to obligations arising in a Pledge Agreement and the early withdrawal penalty fee will be charged, if applicable.\"\n\nOther changes: the same amendments section also lists older amendments we hadn't seen in this PDF before: a Nov 10, 2026 list of the only customer-initiated account conversions allowed (for example Regular Checking to Access Checking and back), a Nov 10, 2026 rule that only \"New to Relationship\" customers can pick their Relationship Tier when opening a new account, and an Oct 27, 2026 rewrite of the CD section (for example a 90-day simple interest penalty for CD terms of 1 year or less and 180 days for longer terms, and a $500 minimum to open)."
- },
- {
-  "service": "Roblox",
-  "page": "terms",
-  "headline": "Roblox's Terms of Use add that it can terminate an account \"or its alternates\" and that its moderation \"is not perfect\"",
-  "tldr": "Roblox's terms now say a rule break can get your alt accounts terminated too, and warn that moderation and chat filters can't stop all rule-breaking content.",
-  "impact": 1,
-  "themes": [
-   "not-our-problem"
-  ],
-  "url": "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
-  "who": "Roblox players, especially people with more than one account, and parents of kids who use Roblox chat. Players in Vietnam get a new local publisher",
-  "redline": [
-   {
-    "before": "",
-    "after": "Roblox can in its sole discretion terminate an account, or its alternates, for a violation of the Roblox Terms.",
-    "label": "Terms of Use · Section 2, Accounts",
-    "note": "Alternate accounts are now named as fair game when one account breaks the rules.",
-    "src": "raw"
-   },
-   {
-    "before": "",
-    "after": "While Roblox’s goal is to provide industry-leading moderation and text filtration on the Services to enforce its Terms of Use and Community Standards, no such system is perfect, and Roblox cannot ensure that Users will not encounter content that violates Roblox’s Terms of Use or Community Standards.",
-    "label": "Terms of Use · Communication Features",
-    "note": "A plain warning that filters miss things, placed just before the list of actions Roblox may take.",
-    "src": "raw"
-   },
-   {
-    "before": "Roblox Vietnam is published and operated in Vietnam by Minh Phuong Thinh Communication Company Limited",
-    "after": "Roblox Vietnam is published and operated in Vietnam by VNGGames Co., Ltd",
-    "label": "Terms of Use · Roblox Vietnam",
-    "src": "raw"
-   }
-  ],
-  "actions": [
-   "If you have alt accounts, keep every one of them within the Roblox Terms and Community Standards; a violation on one can now cost the others",
-   "Parents: review Parental Controls and chat settings for your child's account rather than relying on Roblox's filters alone"
-  ],
-  "what": "Roblox edited its [Terms of Use](https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use). We found the edits in our December 9 fetch; our previous successful copy is from December 5 (the page returned HTTP 403 to us December 6 to 8).\n\nChange 1: alternate accounts. A sentence is added in the accounts section, just before \"2.4 Account security\": \"Roblox can in its sole discretion terminate an account, or its alternates, for a violation of the Roblox Terms.\"\n\nChange 2: a moderation disclaimer. Just before \"4.2 Actions we may take\", the terms now say: \"While Roblox’s goal is to provide industry-leading moderation and text filtration on the Services to enforce its Terms of Use and Community Standards, no such system is perfect, and Roblox cannot ensure that Users will not encounter content that violates Roblox’s Terms of Use or Community Standards.\"\n\nOther changes: Roblox Vietnam's local publisher changes from Minh Phuong Thinh Communication Company Limited to VNGGames Co., Ltd. The page shows no new effective date for these edits."
- }
+  {
+    "service": "Citi",
+    "page": "terms",
+    "headline": "Citi's deposit agreement now says instructions from a third-party AI agent count as authorized by you, even when they go beyond your prompts",
+    "tldr": "A Dec 8 amendment to Citi's Consumer Deposit Account Agreement makes you solely responsible for anything an outside AI agent tells Citi about your account, even if it ignores your settings.",
+    "impact": 2,
+    "themes": [
+      "not-our-problem"
+    ],
+    "url": "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf",
+    "who": "Citibank consumer checking, savings and CD customers in the U.S., especially anyone who lets an AI assistant or agent check balances, call or chat with Citi customer service, or move money for them. Also CD holders whose CDs are pledged under a separate Pledge Agreement",
+    "effective": "2026-12-08",
+    "deadline": "Took effect",
+    "redline": [
+      {
+        "before": "",
+        "after": "Citi shall deem such instructions as authorized by you even if they exceed or otherwise conflict with any prompts, settings or instructions you have given to, or actions you have taken with the AI agents.",
+        "label": "Consumer Deposit Account Agreement · Amendment, Section 1 General Terms",
+        "note": "If an AI agent you use goes off-script, Citi treats its instructions as yours and says it has no duty to check.",
+        "src": "quoted"
+      },
+      {
+        "before": "Any early withdrawal penalties resulting from early termination of Pledged Accounts will be refunded.",
+        "after": "Pledged Accounts may terminate earlier than the maturity date pursuant to obligations arising in a Pledge Agreement and the early withdrawal penalty fee will be charged, if applicable.",
+        "label": "Consumer Deposit Account Agreement · Section 5.5 CDs, Pledge",
+        "note": "Early withdrawal penalties on pledged CDs that are closed early were refunded; now they are charged.",
+        "src": "quoted"
+      }
+    ],
+    "actions": [
+      "If you use an AI assistant or agent with your Citi account, limit what it can do (read-only where possible) and review its activity in Citi Online or the Citi Mobile App",
+      "If you think an AI agent accessed your account without permission, call the number on the back of your Citibank Banking Card right away, as the amendment requires",
+      "If your CD is pledged as collateral, check your Pledge Agreement for when an early withdrawal penalty can now be charged"
+    ],
+    "what": "Citi republished its [Consumer Deposit Account Agreement](https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf) PDF (page code CMDPAGE0_261208, up from CMDPAGE0_260924) with a section of amendments at the end. Two of them carry \"PUBLICATION DATE: DECEMBER 8, 2026\" and \"EFFECTIVE DATE: IMMEDIATELY\". We saw them in our December 9 fetch; the December 8 copy did not have them.\n\nChange 1: a new rule for third-party AI agents. A new subsection, \"Use of Third-Party Artificial Intelligence (“AI”) Agents\", is added to Section 1, General Terms, right after \"Consumer Use\". It begins: \"You are cautioned against using or allowing any third-party AI agents to access your account\". It covers getting account information or making transactions \"by any telephone or electronic means\", including \"customer service functions provided by phone agents, IVR, or digital chat features\". If you use one anyway, \"you are solely responsible for all instructions provided to Citi or its service providers by any third-party AI agent you have engaged or by any other AI agent engaged, directly or indirectly, by that third-party AI agent\". And: \"Citi shall deem such instructions as authorized by you even if they exceed or otherwise conflict with any prompts, settings or instructions you have given to, or actions you have taken with the AI agents.\" Citi adds that any activity started by the agent \"will be deemed to have been initiated by you and authorized directly by you and Citi has no obligation to investigate the validity or scope of such authority.\" If you believe an AI agent got into your account without permission, \"you agree to immediately notify us at the phone number on the back of your Citibank Banking Card.\"\n\nWhy it matters: the clause doesn't ban AI agents, but it puts the risk of an agent that misreads or exceeds your instructions on you, including agents that your agent hires. The agreement says other terms, such as those for funds transfers, may also apply.\n\nChange 2: pledged CDs. The Pledge paragraph in Section 5.5, Certificates of Deposit, used to end: \"Any early withdrawal penalties resulting from early termination of Pledged Accounts will be refunded.\" The replacement says pledged CDs \"may terminate earlier than the maturity date pursuant to obligations arising in a Pledge Agreement and the early withdrawal penalty fee will be charged, if applicable.\"\n\nOther changes: the same amendments section also lists older amendments we hadn't seen in this PDF before: a Nov 10, 2026 list of the only customer-initiated account conversions allowed (for example Regular Checking to Access Checking and back), a Nov 10, 2026 rule that only \"New to Relationship\" customers can pick their Relationship Tier when opening a new account, and an Oct 27, 2026 rewrite of the CD section (for example a 90-day simple interest penalty for CD terms of 1 year or less and 180 days for longer terms, and a $500 minimum to open)."
+  },
+  {
+    "service": "Roblox",
+    "page": "terms",
+    "headline": "Roblox's Terms of Use add that it can terminate an account \"or its alternates\" and that its moderation \"is not perfect\"",
+    "tldr": "Roblox's terms now say a rule break can get your alt accounts terminated too, and warn that moderation and chat filters can't stop all rule-breaking content.",
+    "impact": 1,
+    "themes": [
+      "not-our-problem"
+    ],
+    "url": "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+    "who": "Roblox players, especially people with more than one account, and parents of kids who use Roblox chat. Players in Vietnam get a new local publisher",
+    "redline": [
+      {
+        "before": "",
+        "after": "Roblox can in its sole discretion terminate an account, or its alternates, for a violation of the Roblox Terms.",
+        "label": "Terms of Use · Section 2, Accounts",
+        "note": "Alternate accounts are now named as fair game when one account breaks the rules.",
+        "src": "raw"
+      },
+      {
+        "before": "",
+        "after": "While Roblox’s goal is to provide industry-leading moderation and text filtration on the Services to enforce its Terms of Use and Community Standards, no such system is perfect, and Roblox cannot ensure that Users will not encounter content that violates Roblox’s Terms of Use or Community Standards.",
+        "label": "Terms of Use · Communication Features",
+        "note": "A plain warning that filters miss things, placed just before the list of actions Roblox may take.",
+        "src": "raw"
+      },
+      {
+        "before": "Roblox Vietnam is published and operated in Vietnam by Minh Phuong Thinh Communication Company Limited",
+        "after": "Roblox Vietnam is published and operated in Vietnam by VNGGames Co., Ltd",
+        "label": "Terms of Use · Roblox Vietnam",
+        "src": "raw"
+      }
+    ],
+    "actions": [
+      "If you have alt accounts, keep every one of them within the Roblox Terms and Community Standards; a violation on one can now cost the others",
+      "Parents: review Parental Controls and chat settings for your child's account rather than relying on Roblox's filters alone"
+    ],
+    "what": "Roblox edited its [Terms of Use](https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use). We found the edits in our December 9 fetch; our previous successful copy is from December 5 (the page returned HTTP 403 to us December 6 to 8).\n\nChange 1: alternate accounts. A sentence is added in the accounts section, just before \"2.4 Account security\": \"Roblox can in its sole discretion terminate an account, or its alternates, for a violation of the Roblox Terms.\"\n\nChange 2: a moderation disclaimer. Just before \"4.2 Actions we may take\", the terms now say: \"While Roblox’s goal is to provide industry-leading moderation and text filtration on the Services to enforce its Terms of Use and Community Standards, no such system is perfect, and Roblox cannot ensure that Users will not encounter content that violates Roblox’s Terms of Use or Community Standards.\"\n\nOther changes: Roblox Vietnam's local publisher changes from Minh Phuong Thinh Communication Company Limited to VNGGames Co., Ltd. The page shows no new effective date for these edits."
+  },
+  {
+    "service": "Lyft",
+    "page": "privacy",
+    "headline": "Lyft's Dec 15 privacy policy drops its \"we do not sell your personal information to third parties for money\" promise and extends phone sensor-data collection beyond drivers",
+    "tldr": "Lyft's Dec 15 privacy policy removes its pledge not to sell personal info for money and drops the \"If you are a Driver\" limit on phone sensor data; its new terms make a signed pre-arbitration notice mandatory.",
+    "impact": 2,
+    "effective": "2026-12-15",
+    "deadline": "Takes effect",
+    "themes": [
+      "ads-and-tracking",
+      "forced-arbitration"
+    ],
+    "url": "https://www.lyft.com/privacy/preview",
+    "who": "Anyone with a Lyft account in the U.S., riders and drivers alike: the sensor-data line no longer singles out drivers, and the removed no-sale pledge and new arbitration-notice rules are in the U.S. versions.",
+    "seo_title": "Lyft Dec 15, 2026 privacy policy: no-sale pledge removed, rider sensor data, new arbitration notice and insurance terms",
+    "seo_desc": "Lyft's preview privacy policy dated Dec 15, 2026 drops \"We do not sell your personal information to third parties for money\" and the \"If you are a Driver\" limit on mobile sensor data. Its Dec 15 Terms of Service add a mandatory, personally signed pre-arbitration notice and a new Insurance section.",
+    "redline": [
+      {
+        "before": "We do not sell your personal information to third parties for money–no one can buy the personal information we collect from and about you and we do not act as a data broker.",
+        "after": "",
+        "label": "Privacy Policy · How We Disclose Your Information (removed in the Dec 15 version)",
+        "note": "The sentence that opened the disclosure section is gone; the section now opens with sharing for marketing and ads.",
+        "src": "quoted"
+      },
+      {
+        "before": "If you are a Driver, we also collect mobile sensor data from your device (such as speed, direction, height, acceleration, deceleration, and other technical data).",
+        "after": "We also collect mobile sensor data from your device (such as speed, direction, height, acceleration, deceleration, and other technical data).",
+        "label": "Privacy Policy · Device Information (Dec 15, 2026)",
+        "note": "Deleting four words extends this line from drivers to every user.",
+        "src": "quoted"
+      },
+      {
+        "before": "A party who intends to initiate arbitration may first send to the other a written notice of the dispute (\"Informal Notice\")",
+        "after": "A party who intends to initiate arbitration must first send to the other a written notice of the dispute (\"Notice\" or \"Informal Notice\").",
+        "label": "Terms of Service · Section 17(d) Informal Notice (Dec 15, 2026)",
+        "note": "An optional first step becomes a required one, and the notice must be personally signed.",
+        "src": "quoted"
+      }
+    ],
+    "actions": [
+      "To limit ad-related sharing, open the Privacy menu in the Lyft app (the Dec 15 policy points there and to lyft.com/privacy/sharing); the policy adds that if you opt out \"you may still see ads on the Lyft Platform based on your activity with Lyft\"",
+      "Check your phone's settings for the Lyft app (motion/fitness activity on iPhone, physical activity on Android) if you don't want it to read motion sensors",
+      "If you ever have a dispute with Lyft, note that from Dec 15 you \"must\" send a written notice first, it must be personally signed by you, and you then wait 60 days; the notice pauses the statute of limitations for up to 60 days"
+    ],
+    "what": "Lyft has published preview copies of its U.S. [Privacy Policy](https://www.lyft.com/privacy/preview) and [Terms of Service](https://www.lyft.com/terms/preview), both marked \"Last Updated: December 15, 2026\", alongside the versions in force now: the [Privacy Policy dated July 1, 2026](https://www.lyft.com/privacy) and the [Terms of Service dated February 9, 2026](https://www.lyft.com/terms). We fetched both previews on December 9, 2026; the Wayback Machine has a copy of the privacy preview from December 8. Lyft emailed users about the update on December 8, according to WKRN.\n\nChange 1: the no-sale promise is gone. The current policy opens its \"How We Disclose Your Information\" section with: \"We do not sell your personal information to third parties for money–no one can buy the personal information we collect from and about you and we do not act as a data broker.\" The December 15 version deletes that sentence. The section now opens: \"We share your personal information with third parties for marketing and advertising purposes, including to deliver personalized ads to you on and off the Lyft Platform.\"\n\nWhat stays the same: Lyft already told readers, in both versions, that \"Some of these disclosures may constitute \"sharing\" or the \"sale\" of personal information for \"targeted advertising\" purposes under certain local (e.g., U.S. state) privacy laws\". The state-law [privacy addendum](https://www.lyft.com/privacy/addendum/preview) dated December 15 still has a section titled \"Categories of Personal Information Sold or Shared\", listing identifiers, commercial information, internet activity, geolocation information and inferences. So the December 15 change removes a promise about sales \"for money\"; it does not newly disclose ad-related sharing. On October 29, 2026, California Attorney General Rob Bonta [announced a $1.8 million settlement](https://oag.ca.gov/news/press-releases/privacy-rights-can%E2%80%99t-be-left-rearview-attorney-general-bonta-secures-18-million) with Lyft over allegations that it sold and shared users' personal information for targeted advertising in the app without an in-app opt-out; the settlement requires an in-app opt-out. The December 15 policy now points to \"the Privacy menu of the Lyft app\" for personalized-advertising settings, and adds: \"If you opt out, you may still see ads on the Lyft Platform based on your activity with Lyft.\"\n\nChange 2: phone sensor data is no longer limited to drivers. The current policy says: \"If you are a Driver, we also collect mobile sensor data from your device (such as speed, direction, height, acceleration, deceleration, and other technical data).\" In the December 15 version the words \"If you are a Driver,\" are gone, so the sentence covers every user's device. In a statement quoted by WKRN and Wisevoter, Lyft said: \"We may also now collect motion data from rider mobile devices to help with service improvements, like responding to incidents and supporting rides in autonomous vehicles.\" For comparison, Uber's rider privacy notice (last updated December 4, 2026) already lists \"Device motion data\" under device data.\n\nChange 3: a new section on automated pricing. The privacy policy replaces one sentence about automated processes with sections on Matching, Pricing and Driver Earnings, and Safety, Security, and Fraud Prevention. The pricing part says \"Our systems calculate the price a Rider pays and the amount a Driver earns for each ride, and consider factors such as ride type, estimated time and distance, demand and Driver availability in the area, time of day, tolls and surcharges, and promotions or incentives.\"\n\n## The Terms of Service dated December 15, 2026\n\nChange 4: the pre-arbitration notice becomes mandatory and must be signed. Today, Section 17(d) says \"A party who intends to initiate arbitration may first send to the other a written notice of the dispute (\"Informal Notice\")\", and \"sending an Informal Notice will not toll the statute of limitations unless Lyft and you agree to tolling.\" From December 15: \"A party who intends to initiate arbitration must first send to the other a written notice of the dispute\". The notice \"must be personally signed by you (and by your attorney if you are represented by counsel)\", and after it \"Whoever sends the Notice must give the other party 60 days from receipt of the Notice to investigate the claim before commencing an arbitration.\" One part helps claimants: \"The submission of a Notice will toll any applicable statute of limitations or other limitations period for the claims and requested relief in the Notice until 60 days from when the other party receives the Notice.\" If the requirements aren't met, the arbitration provider \"shall not accept, assess, demand fees for, or administer an arbitration commenced\".\n\nChange 5: a new Insurance section, inserted between Third-Party Services and General. It says \"Lyft is not an insurance company\" and, \"To the extent permitted by applicable law, Lyft may elect, reject, waive, or select reduced limits for any optional coverage, and may change, reduce, or discontinue any Lyft-Procured Insurance, in each case subject to any notice, election, or other requirements imposed by applicable law.\" It also says nothing in the agreement, Help Center or a certificate of insurance \"creates, amends, extends, or expands any insurance coverage\".\n\nOther changes: the restricted-activities list now bars using \"any unauthorized robot, spider, artificial intelligence agent\" to scrape or access the platform (it was \"any robot, spider\"); a new line says \"Coupons may not be applied to rides that result in a variable fare or when a Rider adds a stop or changes the destination during the ride\"; both documents add that you authorize your wireless carrier to share account and device information with Lyft for verification and fraud prevention; the modification clause adds \"Each modification is an amendment to the existing Agreement between you and Lyft and does not create a new or separate Agreement\"; and Alabama, Louisiana and Oklahoma join the list of states with jurisdiction-specific privacy rights.\n\nCoverage (checked Dec 9, 2026): [WKRN](https://www.wkrn.com/news/local-news/nashville/lyft-expanding-phone-tracking-to-support-driverless-rides-in-nashville/) (Dec 8) and [Wisevoter](https://wisevoter.com/world/us/2026/12/08/lyft-rider-phone-motion-data-privacy-policy) (Dec 8) reported the rider motion-data expansion and the removed no-sale line from Lyft's email and the privacy preview. We found no coverage of the Terms of Service side: the mandatory, personally signed pre-arbitration notice, the new Insurance section, the AI-agent scraping line or the coupon limit. Our additions are those terms changes, the full before/after wording from Lyft's own preview pages, and the context that Lyft's disclosure section already said some sharing may be a \"sale\" under state law.",
+    "faq": [
+      [
+        "When do Lyft's new privacy policy and terms take effect?",
+        "December 15, 2026. Lyft's preview pages are marked \"Last Updated: December 15, 2026\"; the versions in force now are dated July 1, 2026 (privacy) and February 9, 2026 (terms)."
+      ],
+      [
+        "Did Lyft remove its promise not to sell my data?",
+        "It removed the sentence \"We do not sell your personal information to third parties for money–no one can buy the personal information we collect from and about you and we do not act as a data broker.\" Both versions still say some disclosures for ads \"may constitute \"sharing\" or the \"sale\" of personal information\" under state privacy laws."
+      ],
+      [
+        "Will Lyft collect motion data from riders' phones?",
+        "The December 15 privacy policy drops \"If you are a Driver,\" from its mobile sensor data sentence, so it covers every user's device. Lyft said it may now collect rider motion data for service improvements such as incident response and autonomous rides."
+      ],
+      [
+        "What changes for arbitration with Lyft?",
+        "From December 15, a party who wants to start arbitration \"must\" first send a written notice, personally signed, and wait 60 days. Today it \"may\" send one. The notice now pauses the statute of limitations for up to 60 days."
+      ],
+      [
+        "Can I opt out of the new terms?",
+        "WKRN reported that, according to Lyft, users cannot opt out of the updated privacy policy and terms unless they delete their account. The terms' arbitration opt-out is for drivers and driver applicants, for Driver Claims."
+      ]
+    ],
+    "sources": [
+      [
+        "Lyft Privacy Policy preview, \"Last Updated: December 15, 2026\" (fetched Dec 9, 2026)",
+        "https://www.lyft.com/privacy/preview"
+      ],
+      [
+        "Lyft Privacy Policy, current, \"Last Updated: July 1, 2026\" (fetched Dec 9, 2026)",
+        "https://www.lyft.com/privacy"
+      ],
+      [
+        "Lyft Terms of Service preview, \"Last Updated: December 15, 2026\" (fetched Dec 9, 2026)",
+        "https://www.lyft.com/terms/preview"
+      ],
+      [
+        "Lyft Terms of Service, current, \"Last Updated: February 9, 2026\" (fetched Dec 9, 2026)",
+        "https://www.lyft.com/terms"
+      ],
+      [
+        "Lyft jurisdiction-specific privacy addendum preview, \"Last Updated: December 15, 2026\"",
+        "https://www.lyft.com/privacy/addendum/preview"
+      ],
+      [
+        "Lyft privacy preview, Wayback Machine copy of Dec 8, 2026",
+        "https://web.archive.org/web/20261208084115/https://www.lyft.com/privacy/preview"
+      ],
+      [
+        "California Attorney General: $1.8 million settlement with Lyft (Oct 29, 2026)",
+        "https://oag.ca.gov/news/press-releases/privacy-rights-can%E2%80%99t-be-left-rearview-attorney-general-bonta-secures-18-million"
+      ],
+      [
+        "WKRN: Lyft expanding phone tracking to support driverless rides in Nashville (Dec 8, 2026)",
+        "https://www.wkrn.com/news/local-news/nashville/lyft-expanding-phone-tracking-to-support-driverless-rides-in-nashville/"
+      ],
+      [
+        "Wisevoter: Lyft to Expand Rider Phone Data Collection in December (Dec 8, 2026)",
+        "https://wisevoter.com/world/us/2026/12/08/lyft-rider-phone-motion-data-privacy-policy"
+      ],
+      [
+        "Uber Privacy Notice: Riders and Order Recipients (last updated Dec 4, 2026)",
+        "https://www.uber.com/legal/en/document/?name=privacy-notice"
+      ]
+    ]
+  }
 ]

@@ -76,21 +76,6 @@
       "statusCode": 301
     },
     {
-      "source": "/services/lyft",
-      "destination": "/services.html#lyft",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/lyft/",
-      "destination": "/services.html#lyft",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/lyft/index.html",
-      "destination": "/services.html#lyft",
-      "statusCode": 301
-    },
-    {
       "source": "/services/mailchimp",
       "destination": "/services.html#mailchimp",
       "statusCode": 301
