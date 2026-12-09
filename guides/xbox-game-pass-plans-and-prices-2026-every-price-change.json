@@ -3,7 +3,7 @@
  "desc": "Xbox Game Pass costs $22.99 a month for Ultimate, $14.99 for Premium, $9.99 for Essential and $13.99 for PC Game Pass (US, rechecked Dec 2, 2026). Yearly cost, the $1 offers, cloud gaming hour limits, and every price change since 2017.",
  "dek": "Short answer: when we rechecked Microsoft's US store on December 2, 2026, Game Pass Ultimate was $22.99 a month ($275.88 a year paid monthly), Premium $14.99, Essential $9.99 and PC Game Pass $13.99, unchanged since the April 2026 cut. Ultimate peaked at $29.99 in October 2025, and since November every console plan includes only a set number of cloud gaming hours a month.",
  "published": "2026-11-09",
- "modified": "2026-12-02",
+ "modified": "2026-12-09",
  "services": [
   "Xbox Game Pass"
  ],
@@ -86,7 +86,7 @@
    "p": "On September 3, 2026, Microsoft announced on Xbox Wire that \"beginning in November\" Game Pass plans would include a set number of cloud gaming hours each month: 15 on Ultimate, 10 on Premium and 5 on Essential. Until then, eligible subscribers could stream without monthly hour limits. Microsoft said it expected the change to affect 4% of Game Pass subscribers and acknowledged that \"for some players the practical result is a higher cost.\" Microsoft's US store listings for Ultimate, Premium and Essential describe those same hour allowances as of November 9."
   },
   {
-   "p": "Once you use your included hours, Microsoft says you can buy more cloud playtime through the Xbox Store. On October 21, 2026, it began letting Xbox Insiders without an active Game Pass subscription buy playtime packs at what it called introductory launch pricing: 10 hours for $3.99, 25 hours for $7.99 and 50 hours for $11.99, with playtime that \"remains available until it's used.\" Microsoft said that option would roll out more broadly in November. It has not said in those posts whether Game Pass members topping up pay the same, so check the Xbox Store for the prices offered to your account."
+   "p": "Once you use your included hours, you can buy more cloud playtime through the Xbox Store, with or without Game Pass. Microsoft began testing this with Xbox Insiders on October 21, 2026 at what it called introductory launch pricing, and on December 9 its [cloud gaming page](https://www.xbox.com/en-US/cloud-gaming) listed the same packs for everyone: 10 hours for $3.99, 25 hours for $7.99 and 50 hours for $11.99. Bought playtime \"remains in your account until used,\" while included hours are \"used first and resets each month; unused hours do not roll over.\" The same page now also offers a free fallback: \"Stream your games for free with ad-supported cloud gaming. Session limits apply.\" Microsoft doesn't say how long a free session lasts."
   },
   {
    "p": "Microsoft's cloud gaming FAQ also says included hours don't stack: if you have more than one eligible Game Pass subscription (for example one through a partner offer plus Ultimate), the subscription with the higher number of hours applies."
@@ -161,7 +161,7 @@
    ]
   },
   {
-   "p": "Prepaid prices have not moved since our earlier check: Microsoft's US store listings showed the same $68.99 / $137.99 / $275.99 Ultimate prices on October 22, 2026. Check the listing before you buy, since prepaid prices can change. For comparison, a 12-month PlayStation Plus Essential plan is also $79.99 (Extra $134.99, Premium $159.99); see our [PlayStation Plus price guide](../../guides/playstation-plus-plans-and-prices-2026-every-price-increase/)."
+   "p": "Prepaid prices have not moved since our earlier check: Microsoft's US store listings showed the same $68.99 / $137.99 / $275.99 Ultimate prices on October 22, 2026. Check the listing before you buy, since prepaid prices can change. For comparison, a 12-month PlayStation Plus Essential plan is also $79.99 (Extra $134.99, Premium $159.99); see our [PlayStation Plus price guide](../../guides/playstation-plus-plans-and-prices-2026-every-price-increase/). Our [Game Pass vs PlayStation Plus comparison](../../guides/xbox-game-pass-vs-playstation-plus-price-comparison-2026/) puts both services' yearly costs, cloud limits and refund terms side by side."
   },
   {
    "h": "Xbox Game Pass price history: every US change since 2017"
