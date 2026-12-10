@@ -1,0 +1,242 @@
+{
+ "title": "Can you let an AI agent into your bank account? What Chase, Wells Fargo, Bank of America and Citi's terms now say",
+ "short": "AI agents and your bank account",
+ "desc": "Chase, Bank of America, Wells Fargo and Citi all added AI-agent clauses in late 2026. Who bans agents and screen-scrapers, who allows them at your risk, who's liable when an agent goes wrong, and what to do now.",
+ "dek": "Short answer: the four biggest US banks now all have a clause about AI agents, and none of them takes on the risk for you. Chase bars outside AI, automated tools and data aggregators from using your login (it allows approved API connections). Bank of America's new agreement, effective January 25, 2027, bans AI agents, including aggregators and screen-scrapers, unless it authorizes them. Wells Fargo and Citi don't ban agents, but treat whatever an agent does as done by you. Each agreement says the law still comes first where it can't be waived. Quotes from each bank's own agreement, rechecked December 10, 2026.",
+ "published": "2026-12-10",
+ "modified": "2026-12-10",
+ "services": [
+  "Chase",
+  "Bank of America",
+  "Wells Fargo",
+  "Citi",
+  "Lyft",
+  "Canva"
+ ],
+ "changes": [
+  "2026-12-10-bank-of-america-bank-of-america-s-jan-25-online-banking-agreement-bans-outside",
+  "2026-12-09-citi-citi-s-deposit-agreement-now-says-instructions-from-a-third-party-ai-agent",
+  "2026-11-25-wells-fargo-wells-fargo-s-ai-agent-terms-are-now-in-force-with-must-keep-proof",
+  "2026-11-11-chase-chase-bars-external-ai-and-data-aggregators-from-using-your-login-and-may",
+  "2026-11-06-wells-fargo-wells-fargo-s-nov-24-online-access-agreement-ai-agents-act-as-you-a",
+  "2026-11-30-canva-canva-s-nov-30-terms-let-you-run-canva-from-ai-assistants-and-authorize-i"
+ ],
+ "body": [
+  {
+   "h": "The four banks side by side"
+  },
+  {
+   "p": "An \"AI agent\" here means any tool that signs in or acts on your account for you: an AI assistant or browser agent, but also, in some of these definitions, a budgeting app, a data aggregator or a screen-scraper. Here is where each bank stands, from the agreements we fetched on December 10, 2026."
+  },
+  {
+   "table": {
+    "headers": [
+     "Bank",
+     "Agreement",
+     "In force",
+     "Can an outside agent use your login?",
+     "If the agent gets it wrong"
+    ],
+    "rows": [
+     [
+      "**Chase**",
+      "[Digital Services Agreement](https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf) (last updated October 2026)",
+      "Oct 27, 2026",
+      "**No.** External AI, automated tools and data aggregators \"are prohibited from using your Login Credentials\". Approved API connections are allowed.",
+      "You are \"responsible for any resulting errors\"; Chase treats the third party's actions \"as if you personally took or gave those actions\"."
+     ],
+     [
+      "**Bank of America**",
+      "[Online Banking Service Agreement](https://www.bankofamerica.com/content/documents/agreement/OBSAUpdateEN.pdf) (new version)",
+      "**Jan 25, 2027**",
+      "**No, unless Bank of America authorizes it.** Covers aggregators and screen-scrapers, and phone banking too.",
+      "You are liable \"as if you had made those transactions or taken those actions yourself\", to the maximum extent the law allows."
+     ],
+     [
+      "**Wells Fargo**",
+      "[Online Access Agreement](https://www.wellsfargo.com/online-banking/online-access-agreement/), Section 15",
+      "Nov 24, 2026",
+      "**Allowed, at your own risk.** Wells Fargo can require registration or block agents later.",
+      "Agent instructions \"are deemed to have been initiated and authorized directly by you, without further verification\"."
+     ],
+     [
+      "**Citi**",
+      "[Consumer Deposit Account Agreement](https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf), new Section 1 subsection",
+      "Dec 8, 2026 (\"effective immediately\")",
+      "**Discouraged, not banned.** \"You are cautioned against using or allowing any third-party AI agents to access your account\".",
+      "Citi deems instructions authorized by you \"even if they exceed or otherwise conflict with\" your prompts or settings."
+     ]
+    ]
+   }
+  },
+  {
+   "p": "Two things are common to all four. First, none of them promises to check whether an instruction really came from you: Wells Fargo, Citi and Bank of America each say they have \"no obligation to investigate\", and Chase says it has no obligation to review or screen a third party's activities. Second, each keeps an exception for the law. Bank of America's section says nothing in it limits any right \"that cannot be waived, limited or modified under applicable law\", and Wells Fargo's key clauses begin \"Unless otherwise provided by law or regulation\". None of the agreements says which federal error and fraud protections still apply to an agent's transaction, so treat an agent's mistake as yours until a regulator or court says otherwise."
+  },
+  {
+   "h": "Chase: no logins for outside AI or aggregators, APIs only"
+  },
+  {
+   "p": "Chase moved first. The October 2026 [Digital Services Agreement](https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf) opens with a \"We're making key changes\" notice dated October 27, 2026: \"third parties — including External AI, automated tools, or data aggregators — are prohibited from using your Login Credentials to access the Digital Platforms or your accounts or Services thereon.\" The next sentence is the escape hatch: \"We permit third-party applications and tools, including External AI, to access customer account data through approved application programming interfaces (\"APIs\") with your authorization.\""
+  },
+  {
+   "p": "If you already gave a tool your password, the agreement tells you to fix it: \"If you have shared your Login Credentials with any third party, you must change those credentials to ensure that the third party can no longer use them or access your information through the Digital Platforms.\" If you let a third party in anyway, you \"Expressly authorize that third party to transact in your account\" and agree \"that you are responsible for any resulting errors, including where the third party performs unintended actions, makes transactions you did not intend, or exceeds the authority you gave it\"."
+  },
+  {
+   "p": "Chase's public website [Terms of Use](https://www.chase.com/digital/resources/terms-of-use) add rules for the agents themselves: an agent must identify itself, and \"AI Agents must clearly and deterministically label all agentic traffic.\" Our [November 11 breakdown](../../changes/2026-11-11-chase-chase-bars-external-ai-and-data-aggregators-from-using-your-login-and-may/) also covers Chase's separate January 1, 2027 rule that it may require the Chase Mobile app and a Trusted Device."
+  },
+  {
+   "h": "Bank of America: a ban from January 25, 2027, aggregators and screen-scrapers included"
+  },
+  {
+   "p": "Bank of America's [Online Banking Service Agreement page](https://www.bankofamerica.com/online-banking/service-agreement.go) now carries the banner \"UPDATING OUR ONLINE BANKING SERVICE AGREEMENT EFFECTIVE JANUARY 25, 2027\" and links the new text. Its new Section 1.C, \"Access and AI Agents\", has the broadest definition of the four. An AI Agent is \"any artificial intelligence (“AI”) tool, chatbot, virtual assistant, agentic AI system, application, browser, plugin, automated workflow, account or data aggregation service, screen-scraping service or other technology\" that touches your accounts. Bank of America's own Erica, password managers and mobile wallets are excluded."
+  },
+  {
+   "quote": "You further agree that you will not use any AI Agent to access the Services, or any other account or banking services with us, whether online, by phone or by any other means, unless expressly authorized by us.",
+   "cite": "Bank of America Online Banking Service Agreement, effective January 25, 2027, Section 1.C",
+   "url": "https://www.bankofamerica.com/content/documents/agreement/OBSAUpdateEN.pdf"
+  },
+  {
+   "p": "Use one anyway and \"you do so in breach of this Agreement and at your own risk.\" You are liable \"for any transactions made or other actions taken by an AI Agent as if you had made those transactions or taken those actions yourself\", even, the reliance clause adds, \"whether or not you authorized such activity or such AI Agent acted beyond the scope of access or permissions that you approved\" (both subject to the law). You also agree to identify agent activity and not let an agent hide, \"such as by using a different IP address\", and the bank can block an agent \"for any or no reason in our sole discretion\". Full breakdown: [Bank of America's Jan 25 agreement](../../changes/2026-12-10-bank-of-america-bank-of-america-s-jan-25-online-banking-agreement-bans-outside/)."
+  },
+  {
+   "h": "Wells Fargo: agents allowed, every action is yours"
+  },
+  {
+   "p": "Wells Fargo's [Online Access Agreement](https://www.wellsfargo.com/online-banking/online-access-agreement/) (\"Version Effective November 24, 2026\") added Section 15, \"Third-Party Artificial Intelligence Agents or Agentic AI\". It doesn't ban agents. Instead it defines them very widely, as technology that \"takes autonomous, semi-autonomous, or non-autonomous action on behalf of any person or entity\", which on a literal reading can reach a simple script or a budgeting app, and then puts the risk on you: \"Your use of any AI Agent is AT YOUR OWN RISK.\""
+  },
+  {
+   "p": "Three details matter in practice. Wells Fargo says \"our privacy and security policies do not apply to any AI Agent\". It reserves the right to require \"that you register your AI Agents with us\" or to cut off any agent's access. And when you stop using one, you stay on the hook until you tell the bank: \"Until you notify us of such revocation pursuant to Section 17(d), you remain responsible for all the AI Agent’s activities, to the extent permitted by law or regulation.\" The preview said you \"must\" keep proof that you revoked an agent; the live version says \"You should retain evidence of such revocation\" ([what changed](../../changes/2026-11-25-wells-fargo-wells-fargo-s-ai-agent-terms-are-now-in-force-with-must-keep-proof/), [full breakdown](../../changes/2026-11-06-wells-fargo-wells-fargo-s-nov-24-online-access-agreement-ai-agents-act-as-you-a/))."
+  },
+  {
+   "h": "Citi: \"cautioned against\", but liable even beyond your prompts"
+  },
+  {
+   "p": "Citi added its clause to the [Consumer Deposit Account Agreement](https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf) as an amendment with \"PUBLICATION DATE: DECEMBER 8, 2026\" and \"EFFECTIVE DATE: IMMEDIATELY\". It covers phone and chat too, including \"customer service functions provided by phone agents, IVR, or digital chat features\". The sharpest line deals with an agent that goes off script:"
+  },
+  {
+   "quote": "Citi shall deem such instructions as authorized by you even if they exceed or otherwise conflict with any prompts, settings or instructions you have given to, or actions you have taken with the AI agents.",
+   "cite": "Citi Consumer Deposit Account Agreement, amendment published December 8, 2026",
+   "url": "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  },
+  {
+   "p": "Citi also makes you responsible for agents your agent hires: instructions \"by any other AI agent engaged, directly or indirectly, by that third-party AI agent\". If you think an agent got in without your permission, the agreement says to call the number on the back of your Citibank Banking Card immediately. Full breakdown: [Citi's AI agent clause](../../changes/2026-12-09-citi-citi-s-deposit-agreement-now-says-instructions-from-a-third-party-ai-agent/)."
+  },
+  {
+   "h": "Beyond banks: Instacart and Lyft restrict agents, Canva invites them"
+  },
+  {
+   "p": "The same split is showing up outside banking. Three examples from terms we fetched on December 10:"
+  },
+  {
+   "ul": [
+    "**Instacart** ([Terms of Service](https://www.instacart.com/terms), \"Effective Date: December 8, 2026\") has a new Section 4.4, \"Automated Systems and AI Agents\". \"You may not use, authorize, permit, enable, deploy, delegate to, or otherwise cause any Automated System to access or operate the Services unless Instacart has expressly authorized that access.\" Approved agents must announce themselves by \"including \"Agent/[agent name]\" in the user-agent string\", and \"If you connect any third-party Automated System to Instacart, you do so at your own risk.\" Screen readers and other assistive technology used in real time are not counted as Automated Systems.",
+    "**Lyft** ([Terms of Service preview](https://www.lyft.com/terms/preview), \"Last Updated: December 15, 2026\") adds two things to its list of banned tools: the word \"unauthorized\" and \"artificial intelligence agent\". The current terms ban \"any robot, spider, site search/retrieval application, or other manual or automatic device or process\"; the December 15 version bans \"any unauthorized robot, spider, artificial intelligence agent, site search/retrieval application\". Lyft's other December 15 changes are in our [Lyft breakdown](../../changes/2026-12-09-lyft-lyft-s-dec-15-privacy-policy-drops-its-we-do-not-sell-your-personal-inform/).",
+    "**Canva** ([Terms of Use](https://www.canva.com/policies/terms-of-use/), \"effective as of 30 November 2026\") goes the other way: the service is now offered \"through certain Third Party Services (such as AI assistants)\", and \"You authorise us to access, retrieve, use and share your information, including your Designs, with or from those services as necessary to carry out your instructions.\" The catch: \"Canva is not responsible for Third Party Services or for your information once it has been provided to them.\" ([Canva breakdown](../../changes/2026-11-30-canva-canva-s-nov-30-terms-let-you-run-canva-from-ai-assistants-and-authorize-i/))"
+   ]
+  },
+  {
+   "p": "The pattern: companies either ban agents they haven't approved, or allow them and move the risk to you. In both cases, the agent you use is your responsibility."
+  },
+  {
+   "h": "What it means if you use a budgeting app or AI assistant"
+  },
+  {
+   "ul": [
+    "**Budgeting and money apps:** if the app connects through your bank's official connection (you're sent to the bank's own site or app to approve access, and you never type your bank password into the app), that's typically an API connection, the kind Chase says it permits when approved. If the app asked for your bank username and password, Chase now prohibits that, and Bank of America will from January 25, 2027 unless it has authorized the tool.",
+    "**AI assistants and browser agents:** letting a general-purpose agent log in to your bank is either prohibited (Chase, Bank of America from Jan 25 without authorization) or done at your own risk (Wells Fargo, Citi). Under all four agreements, a payment or transfer the agent makes by mistake is treated as yours, subject to the law.",
+    "**Phone banking:** Bank of America's and Citi's clauses also cover the phone, so an AI that calls the bank for you is covered too.",
+    "**Delegates and joint owners:** Wells Fargo makes you responsible for agents your Delegates use; Bank of America's definition covers agents used by co-owners and authorized signers."
+   ]
+  },
+  {
+   "h": "What to do now"
+  },
+  {
+   "ol": [
+    "List every app, AI assistant and browser extension that has ever had your bank login. Your bank's security settings may also list connected apps.",
+    "For any tool you don't need, revoke its access in the tool and **change your bank password**. Chase's agreement says you must if you've shared it.",
+    "For tools you keep, switch to the bank-approved connection if the app offers one, rather than giving it your password.",
+    "If you end an agent's access at Wells Fargo or Bank of America, tell the bank, and keep a dated screenshot. Both agreements say they may keep treating the agent's actions as yours until you notify them.",
+    "Bank of America customers: you have until January 25, 2027 to sort this out before the ban takes effect."
+   ]
+  },
+  {
+   "h": "How we keep this page current"
+  },
+  {
+   "p": "QuietlyChanged saves the agreements quoted here every day and publishes a dated breakdown when one changes. Every quote on this page was checked against the banks' and companies' own documents on December 10, 2026. Follow the [Chase](../../services/chase/), [Bank of America](../../services/bank-of-america/), [Wells Fargo](../../services/wells-fargo/) and [Citi](../../services/citi/) pages for the next change. This guide is a summary, not legal advice."
+  }
+ ],
+ "sources": [
+  [
+   "Chase Digital Services Agreement (last updated October 2026, fetched Dec 10, 2026)",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Chase website Terms of Use: AI Agent or Agentic AI Notices (fetched Dec 10, 2026)",
+   "https://www.chase.com/digital/resources/terms-of-use"
+  ],
+  [
+   "Bank of America Online Banking Service Agreement page (banner, fetched Dec 10, 2026)",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Bank of America Online Banking Service Agreement, effective January 25, 2027 (PDF, fetched Dec 10, 2026)",
+   "https://www.bankofamerica.com/content/documents/agreement/OBSAUpdateEN.pdf"
+  ],
+  [
+   "Wells Fargo Online Access Agreement, Version Effective November 24, 2026, Section 15 (fetched Dec 10, 2026)",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Citi Consumer Deposit Account Agreement, amendments (CMDPAGE0_261208, fetched Dec 10, 2026)",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  ],
+  [
+   "Instacart Terms of Service, effective December 8, 2026, Section 4.4 (fetched Dec 10, 2026)",
+   "https://www.instacart.com/terms"
+  ],
+  [
+   "Lyft Terms of Service preview, last updated December 15, 2026 (fetched Dec 10, 2026)",
+   "https://www.lyft.com/terms/preview"
+  ],
+  [
+   "Lyft Terms of Service, current version (fetched Dec 10, 2026)",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Canva Terms of Use, effective 30 November 2026 (fetched Dec 10, 2026)",
+   "https://www.canva.com/policies/terms-of-use/"
+  ]
+ ],
+ "faq": [
+  [
+   "Can I give an AI agent my bank login?",
+   "At Chase, no: since October 27, 2026 its Digital Services Agreement prohibits External AI, automated tools and data aggregators from using your login (approved API connections are allowed). At Bank of America, not from January 25, 2027 unless the bank authorizes it. Wells Fargo and Citi don't ban it, but treat everything the agent does as done by you."
+  ],
+  [
+   "Is it legal for my bank to ban AI agents?",
+   "The banks set these rules in the account agreements you accept by using online banking. Each agreement keeps an exception for rights the law doesn't let them take away; Bank of America's says nothing in its AI section limits any right \"that cannot be waived, limited or modified under applicable law\". This guide is not legal advice."
+  ],
+  [
+   "Who is liable if an AI agent makes a wrong payment from my bank account?",
+   "Under all four agreements, you are, subject to the law. Bank of America says you are liable \"as if you had made those transactions or taken those actions yourself\"; Citi deems an agent's instructions authorized \"even if they exceed or otherwise conflict with\" your prompts; Wells Fargo deems them authorized \"without further verification\"; Chase says you are responsible for any resulting errors."
+  ],
+  [
+   "Will my budgeting app still work with Chase or Bank of America?",
+   "Chase says it permits third-party apps, including AI, \"through approved application programming interfaces\" with your authorization. Apps that log in with your username and password are prohibited at Chase, and at Bank of America from January 25, 2027 unless the bank authorizes them. Check how your app connects."
+  ],
+  [
+   "Does Bank of America's AI agent ban include Erica or password managers?",
+   "No. The definition excludes AI tools provided by Bank of America or its affiliates \"(such as Erica)\", password management software and mobile wallet technology."
+  ],
+  [
+   "What should I do if I already gave an app or AI my bank password?",
+   "Revoke its access, change your password (Chase's agreement says you must), and tell your bank you ended the access. Wells Fargo and Bank of America say they may keep treating the agent's actions as yours until you notify them. Keep a dated screenshot."
+  ],
+  [
+   "Do other companies restrict AI agents in their terms?",
+   "Yes. Instacart's December 8, 2026 terms bar any Automated System or AI Agent it hasn't expressly authorized, and Lyft's December 15, 2026 terms add \"artificial intelligence agent\" to the tools users may not use without authorization. Canva went the other way, allowing AI assistants from November 30, 2026, but says it isn't responsible for your information once it's handed over."
+  ]
+ ]
+}
