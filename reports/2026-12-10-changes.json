@@ -186,5 +186,98 @@
    "On a 6-month price-lock bundle, a switch or cancellation takes effect at the end of the 6-month term"
   ],
   "what": "Disney+'s [plans page](https://www.disneyplus.com/) changed in our December 10 fetch.\n\nChange 1: a new \"STARZ Add-on\" appears under \"Looking for more?\" on the bundle plans, with \"Try free for 7 days, then $11.99 / mo\" and \"Stream STARZ content directly in the Disney+ app\". The footnote: \"STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only.\"\n\nChange 2: the Disney+, Hulu Bundle line \"Reg. monthly or 6 month plan options\" now reads \"Reg. monthly or 6-month price lock plan options\". Prices are unchanged: $11.99 / mo for 6 months, $19.99 / mo for 6 months for Premium, then renewing monthly at $12.99 and $21.99.\n\nChange 3: the footnote on \"Switch or cancel** anytime\" changed from \"Effective at the end of billing period\" to \"Effective at the end of the subscription term.\"\n\nOther changes: the bundle cards were reworded (for example \"The entire Disney+ and Hulu library\"), and the ESPN College Football line now reads \"2 ESPN College Football games every Saturday during football season on Disney+\"."
+ },
+ {
+  "service": "Rocket Money",
+  "page": "terms",
+  "headline": "FTC and five states sue Rocket Money, with a $27.5 million settlement: the complaint's fine print on its \"$700 a year\" savings claim, a pre-checked Auto Negotiations box and a 15-screen cancellation flow",
+  "tldr": "The FTC and five states say Rocket Money's \"$700 a year\" claim, small-print sign-up and 15-screen cancel flow were deceptive. It will pay $27.5M under a proposed order awaiting the judge.",
+  "impact": 2,
+  "themes": [],
+  "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/2323024-Complaint-RM.pdf",
+  "who": "Anyone who has used or been charged by Rocket Money (formerly Truebill): the Premium subscription and the Auto Negotiations bill-negotiation add-on",
+  "seo_title": "Rocket Money FTC complaint: $27.5M settlement, \"$700 a year\" claim, 15-screen cancellation, pre-checked Auto Negotiations box",
+  "seo_desc": "What the FTC and five states' Dec 10, 2026 complaint says about Rocket Money's fine print: savings claims vs its own data ($200 average), the sign-up screens, a pre-checked Auto Negotiations box and a cancel flow of up to 15 screens. $27.5M settlement terms.",
+  "redline": [
+   {
+    "before": "Users save $720/year on average.",
+    "after": "When using these features [Subscription Cancellation, Smart Savings, and Bill Negotiation], users are saving $740 a year on average",
+    "label": "Rocket Money ad claims · Figure 1 and a recent Facebook video (complaint ¶¶ 42, 51)",
+    "note": "After the FTC's investigative demand, the complaint says, the claim was limited to users of three services, with small on-screen text that actual savings may vary.",
+    "src": "quoted"
+   },
+   {
+    "before": "I agree to the Rocket Money Terms of Service and to be charged [amount per month/year] after my 7-day free trial has ended.",
+    "after": "I authorize Rocket Money to electronically debit my account for [amount per month/year] after the trial period of 7 days. I understand I may cancel at any time in the app or by emailing support@rocketmoney.com.",
+    "label": "Premium sign-up screen, small grey print (2023 text and text after the FTC's demand, complaint ¶ 65)",
+    "note": "The complaint says this small print was the only place on that screen telling people they would be charged regularly.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "We'll automatically re-negotiate this bill whenever it increases or if new deals become available.",
+    "label": "Bill Negotiation sign-up · \"Auto Negotiations\" next to a prechecked box (complaint ¶ 93)",
+    "note": "Per the complaint, leaving this box checked enrolls you in an auto-renewing service, and nothing else on the screen explains it.",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "Open Rocket Money's Manage/History screen and check the Bill Negotiation toggles: the complaint says a toggle moved to the right (green) means Auto Negotiations is on for that provider",
+   "To cancel Premium, use Cancel Membership in the app, or write to support@rocketmoney.com or use in-app chat and keep the confirmation; the complaint says representatives answer only weekdays 9am-8pm Eastern",
+   "Check your bank and card statements for Rocket Money Premium and bill-negotiation charges you don't recognize, and dispute any you didn't authorize"
+  ],
+  "what": "On December 10, 2026 the FTC, joined by Florida, Maryland, North Carolina, Pennsylvania and Utah, filed a [complaint](https://www.ftc.gov/system/files/ftc_gov/pdf/2323024-Complaint-RM.pdf) against Rocket Money, Inc. (formerly Truebill, Inc.), the budgeting and \"cancel your subscriptions\" app, in the U.S. District Court for the District of Maryland (Case 8:26-cv-05156-TDC, Doc 1; the public copy is marked \"REDACTED VERSION\"). The same day the plaintiffs filed a [consent motion](https://www.ftc.gov/system/files/ftc_gov/pdf/2323024-Order-RM.pdf) (Doc 6) asking the court to enter a proposed Stipulated Order. The [FTC's press release](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions) says Rocket Money must pay $27.5 million and stop the conduct described below. The complaint is a set of allegations; the order has to be approved and signed by the judge before it has the force of law, and we have not seen the order itself. For its terms we rely on the FTC's press release.\n\n## The \"$700 a year\" claim, and the company's own numbers\n\nThe complaint says Rocket Money told consumers it saves them roughly $700 a year on average. It quotes the ads: \"Users save $720/year on average\" (an on-screen claim, Figure 1), \"On average, we save our members up to $630 a year\" (a 2022 TV ad), \"Users save an average of $720 a year\" (2023 radio) and, in emails until at least August 2024, \"[D]id you know the average Rocket Money user saves $708 per year?\" (paragraphs 42-45).\n\nAgainst that, the complaint says Rocket Money's own data, using Rocket Money's own method, showed that users who signed up between May 2020 and May 2025 \"saved less than $200 per year on average\" as of November 2025, that only 6.3% saved more than $600 a year, and that only 5.6% saved more than $700 a year (paragraph 48). It adds that the company's method counted every deposit a user made to its Smart Savings account as \"savings\" and at times ignored withdrawals, so a user who deposited $1,000 and immediately took out $900 was still counted as saving $1,000 (paragraph 47).\n\nThe share of users who saved nothing is **redacted** in the public complaint: paragraph 49 reads \"[redacted] of consumers who signed up for Rocket Money between May 2020 and May 2025 saved no money as of November 2025.\" The same paragraph calls them \"the vast majority\" of users, and paragraph 8 says the app \"has 'saved' most users nothing at all\". We can't give you the percentage because it is blacked out.\n\nThe complaint also quotes an internal Rocket Money analysis that \"looked at users who had used [Subscription Cancellation, Smart Savings, or Bill Negotiation] successfully\" and recommended \"mentioning that in any marketing messages\", adding that the number \"is not meant to be a representation of the average savings for the average user\" (paragraph 50). It says the company used no such disclaimer. After receiving the FTC's Civil Investigative Demand, the complaint says, Rocket Money began qualifying some claims, for example a Facebook video saying \"When using these features [Subscription Cancellation, Smart Savings, and Bill Negotiation], users are saving $740 a year on average\", with small on-screen text saying the figure \"is based on members' combined usage\" of those services and \"Actual savings may vary and are not guaranteed\" (paragraph 51).\n\n## The Premium sign-up: bank login first, price second, \"Premium\" last\n\nPremium is an auto-renewing monthly subscription that costs \"approximately $10 per month\"; the complaint says the vast majority of Rocket Money's revenue has come from Premium fees (paragraphs 27-28). In the mobile app, where it says most sign-ups happen, the complaint describes this order of screens (paragraphs 54-66):\n\n- The app asks you to link your financial accounts so Rocket Money can \"detect your subscriptions and help you save money\" (paragraph 57). The complaint says this is the billing information Rocket Money later uses, and that Rocket Money gets it before it tells you \"what Premium is, that it is an auto-renewing subscription, that it costs money, how much money it costs, how the consumer will be billed, when the consumer will be billed, or how to cancel\". The word \"Premium\" does not appear in the mobile flow before the bank account is linked (paragraph 58).\n- A small link to the Terms of Service appears earlier. The complaint notes the Terms are \"more than forty pages long\" when printed, only sparingly mention Premium, and do not explain how to cancel it (paragraph 59).\n- The next screen asks you to \"pay what you think is fair\", with buttons of $11, $12 and $13 (in 2023: $9, $10 and $11) and \"7 day free trial, cancel anytime\" at the bottom. A \"Choose custom amount\" link opens a slider; at $0 the free-trial text is crossed out (paragraphs 60-61). As of January 2026 the mobile price range was $7 to $14 a month (paragraph 27).\n- The only text saying you will be charged on a recurring basis is small, grey print. In 2023 the first version read \"I agree to the Rocket Money Terms of Service and to be charged [amount per month/year] after my 7-day free trial has ended.\" After the FTC's CID the complaint says it was changed to add \"I authorize Rocket Money to electronically debit my account for [amount per month/year] after the trial period of 7 days. I understand I may cancel at any time in the app or by emailing support@rocketmoney.com.\" (paragraph 65).\n- The complaint says Rocket Money knew people were signing up by mistake: \"I accidentally signed up\" is one of the reasons offered on the cancellation screen (paragraph 10), and customer service used a conversation tag, \"Billing: Confusion Premium charge\", on \"thousands\" of conversations (paragraph 87).\n\n## Auto Negotiations: a pre-checked box on the wrong screen\n\nRocket Money's Bill Negotiation service charges a percentage of your \"first year's savings\" if it lowers a bill. The complaint says people are enrolled in a second, auto-renewing service, Auto Negotiations, by default: on the \"Additional Info Screen\" there is \"a prechecked box, text in a small grey font that fades progressively states, 'We'll automatically re-negotiate this bill whenever it increases or if new deals become available.'\" The complaint says there is no other information on that screen about Auto Negotiations, and that the later screens do not mention it (paragraphs 90-94).\n\nOn the fee screens, the mobile app offers 40%, 50% or 60% \"of savings\" with a custom slider (paragraph 95); the web app slider runs from 35% to 70% (paragraph 104). The complaint says the sign-up flow never clearly says that Auto Negotiations is recurring, how the fee is calculated, that you are charged \"within 48 to 72 hours of a successful Auto Negotiation\", or how to cancel it (paragraph 106). Consumers quoted in the complaint wrote things like \"I do not consent to being charged $120\" (paragraph 108).\n\n## Cancelling: as many as fifteen screens\n\nFor Premium, the complaint says the mobile app cancellation flow \"requires consumers to navigate as many as fifteen screens, including twelve screens after clicking on 'Cancel Membership'\", and up to thirteen buttons indicating a desire to cancel (paragraph 133). It describes a screen with a prominent \"Keep My Premium Benefits\" button and a less conspicuous white \"Continue With Cancellation\" button, and, for people who pick \"I accidentally signed up\", an offer of a free month with a bold red \"Get A Free Month\" button next to a less conspicuous \"No Thanks, Just Cancel\" (paragraphs 122-124). The web app flow takes \"at least six screens\" (paragraph 135).\n\nThere is no phone number. The complaint says Rocket Money \"provides no customer service telephone number\", that cancelling in writing by chat or email does not happen instantly, and that representatives are only available \"during the week from 9am to 8pm Eastern Time\", so a request sent at 5:01pm Friday from Los Angeles waits until Monday morning (paragraphs 136-137). In late 2023 only about 6-8% of Premium cancellations were done with a customer service representative's help (paragraph 139).\n\nAuto Negotiations is harder to find. To cancel it you go to \"Manage/History\", find the \"Bill Negotiation\" section, and move a toggle for each provider to the left; the screen never says what the toggles do or refers to cancelling (paragraphs 152-154). Between July 2022 and September 2024, only 29% of Auto Negotiations cancellations were the result of a consumer working it out on their own in the mobile app (paragraph 162). The complaint quotes one customer: \"I . . . find it nearly impossible to cancel which is somewhat a joke because the service you offer is to help people cancel\" (paragraph 7).\n\n## What the settlement says\n\nAccording to the FTC's press release, besides paying $27.5 million, Rocket Money may not: misrepresent how much money its products save consumers or misrepresent the terms of its negative option offerings; fail to clearly and conspicuously disclose all material terms of its subscription offerings before getting billing information; fail to get express informed consent before charging; fail to provide simple cancellation that is \"not difficult, costly, confusing or time consuming\" and \"at least as easy to use as the mechanism the consumer used to consent\"; or debit a consumer's account on a recurring basis without valid written preauthorization and a copy of it. The press release does not say how the $27.5 million will be split or whether refunds go to customers; the order was not available to us. The Commission vote was 2-0. The motion says the order resolves \"all issues in this matter\".\n\nThe complaint has 15 counts: five brought by the FTC and all plaintiffs under the FTC Act, the Restore Online Shoppers' Confidence Act (ROSCA) and the Electronic Fund Transfer Act, and ten more under the five states' consumer protection laws (Counts I-XV). It also alleges that Rocket Money submitted modified \"Certification of Compliance\" forms to the FTC in May 2024 and April 2026 that left out the word \"all\" (paragraph 24); we report that as an allegation.\n\n## What you can do\n\nThe complaint describes the app as it was in screenshots from 2023 through January 2026, and the settlement will change it, so check the current screens. If you use Rocket Money, look at what you're paying and whether Auto Negotiations is on, using the path the complaint describes. Cancel in the app, or in writing by chat or email, and keep the confirmation.\n\nCoverage (checked Dec 10, 2026): the FTC's [press release](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions) was the only coverage we read. This article adds the complaint's own wording for the sign-up screens, cancellation steps and savings figures, and marks the figure that is redacted.",
+  "faq": [
+   [
+    "How much is the Rocket Money settlement?",
+    "$27.5 million, according to the FTC's Dec 10, 2026 press release. It says the money is paid under settlement terms; the proposed Stipulated Order still has to be approved and signed by the judge. The press release doesn't say how it will be divided or whether customers get refunds."
+   ],
+   [
+    "What did Rocket Money allegedly claim about savings?",
+    "That users save about $700 a year on average, in ads quoting $720, $630 and $708 and, more recently, $740 for users of three features. The complaint says Rocket Money's own data showed users who signed up from May 2020 to May 2025 saved less than $200 a year on average as of November 2025, and only 5.6% saved more than $700."
+   ],
+   [
+    "What share of Rocket Money users saved nothing?",
+    "The public complaint doesn't say: the figure is redacted. Paragraph 49 calls them \"the vast majority\" of users."
+   ],
+   [
+    "How many screens does it take to cancel Rocket Money Premium?",
+    "The complaint says up to fifteen in the mobile app (twelve after tapping Cancel Membership) and at least six on the web. It says there is no phone number and that representatives are only available on weekdays, 9am to 8pm Eastern."
+   ],
+   [
+    "What is Rocket Money Auto Negotiations?",
+    "An auto-renewing add-on to Bill Negotiation that, per the complaint, re-negotiates a bill whenever it increases or new deals appear, with a fee of a percentage of the first year's savings each time. The complaint says the sign-up box is pre-checked."
+   ],
+   [
+    "Does the settlement mean Rocket Money admitted this?",
+    "We can't say. The complaint contains allegations and we have not seen the Stipulated Order. The FTC's note says the Commission files a complaint when it has \"reason to believe\" the law has been violated."
+   ],
+   [
+    "What does the settlement make Rocket Money change?",
+    "Per the press release: no misrepresenting savings or negative-option terms, clear disclosure of material terms before getting billing information, express informed consent before charging, a simple cancellation method at least as easy as the sign-up, and written preauthorization for recurring debits."
+   ]
+  ],
+  "sources": [
+   [
+    "FTC complaint, FTC et al. v. Rocket Money, Inc., Case 8:26-cv-05156-TDC (D. Md.), Doc 1, redacted version, 97 pages (read Dec 10, 2026)",
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323024-Complaint-RM.pdf"
+   ],
+   [
+    "Consent Motion for Entry of Proposed Stipulated Order, Doc 6, 8 pages (read Dec 10, 2026)",
+    "https://www.ftc.gov/system/files/ftc_gov/pdf/2323024-Order-RM.pdf"
+   ],
+   [
+    "FTC press release, \"FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions\", Dec 10, 2026",
+    "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions"
+   ],
+   [
+    "FTC case page: Rocket Money, Inc.",
+    "https://www.ftc.gov/legal-library/browse/cases-proceedings/232-3024-rocket-money-inc"
+   ],
+   [
+    "Rocket Money Terms of Service (tracked by QuietlyChanged)",
+    "https://www.rocketmoney.com/terms"
+   ]
+  ]
  }
 ]

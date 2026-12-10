@@ -1673,3 +1673,8 @@ Samuel approved at 5:09 PM MT Nov 15 ("Send the 5 Hinge pitches now as drafted")
 - SEO compare: **370 -> 370, 0 missing**, 2 JSON-LD changes. Built with QC_NO_INDEXNOW.
 - Next: Rocket Money FTC order (get primary text, 15-screen cancel flow); watch for named companies from the sweep.
 - Deploy: commit 722bf4e2, Vercel gitSource -> dpl_FKbHDKAFqSY4eEKLkGAnzMJ5w2oQ; guide live 200 (Googlebot UA) with new section; IndexNow sent for the guide.
+
+## 2026-12-10 (afternoon): deep dive follow-up: FTC + 5 states v. Rocket Money ($27.5M)
+- Lead from this morning's deep dive, now verified against primary documents: complaint (Doc 1, redacted, 97 pp) and the consent motion for entry of the stipulated order (Doc 6, 8 pp; the file the FTC links as "Order-RM.pdf" is the motion, not the order). Order terms come from the FTC press release only; the order itself was not read. All quotes machine-checked against pdftotext output.
+- Redaction noted in the article: the share of users who saved nothing (complaint para 49) is blacked out; we say so instead of guessing. Other sourced figures: <$200 average savings (Nov 2025 data), 6.3% saved >$600, 5.6% saved >$700; 15-screen / 12-after-Cancel / 13-button mobile cancel flow; web >= 6 screens; 6-8% of Premium cancels via a rep; 29% of Auto Negotiations cancels self-served; pre-checked Auto Negotiations box (para 93).
+- Shipped: appended to reports/2026-12-10-changes.json (service Rocket Money, impact 2, no themes, no effective date because no sourced one applies). SEO compare 370 -> 371, 0 missing. services.json: no change (Rocket Money terms already tracked).
