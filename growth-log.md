@@ -1672,3 +1672,4 @@ Samuel approved at 5:09 PM MT Nov 15 ("Send the 5 Hinge pitches now as drafted")
 - Find: states' joint GPC/OOPS sweep. CA release dated Dec 9 (lists CT, DE, MD, MN, NJ, NH, OR + CalPrivacy); CT release Dec 10 lists CO instead of CT, so 9 states across both; no companies named. Added guide section + FAQ + 2 sources; quotes machine-checked against /workspace/qc-dd-1210/{ca,ct}.txt. Niche-ish for X: site only.
 - SEO compare: **370 -> 370, 0 missing**, 2 JSON-LD changes. Built with QC_NO_INDEXNOW.
 - Next: Rocket Money FTC order (get primary text, 15-screen cancel flow); watch for named companies from the sweep.
+- Deploy: commit 722bf4e2, Vercel gitSource -> dpl_FKbHDKAFqSY4eEKLkGAnzMJ5w2oQ; guide live 200 (Googlebot UA) with new section; IndexNow sent for the guide.
