@@ -1,0 +1,1065 @@
+{
+ "date": "2026-12-10",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Bank of America",
+   "pricing",
+   "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ],
+  [
+   "Citi",
+   "pricing",
+   "https://www.citi.com/banking/checking-account"
+  ],
+  [
+   "Citi",
+   "terms",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  ],
+  [
+   "USPS",
+   "pricing",
+   "https://pe.usps.com/FuelSurcharge"
+  ],
+  [
+   "SiriusXM",
+   "pricing",
+   "https://www.siriusxm.com/plans/more"
+  ],
+  [
+   "SiriusXM",
+   "terms",
+   "https://www.siriusxm.com/customeragreement"
+  ],
+  [
+   "Gemini",
+   "terms",
+   "https://policies.google.com/terms/generative-ai/use-policy?hl=en-US&gl=US"
+  ],
+  [
+   "Gemini",
+   "privacy",
+   "https://support.google.com/gemini/answer/13594961?hl=en"
+  ],
+  [
+   "Google Chrome",
+   "privacy",
+   "https://support.google.com/chrome/answer/18797212?hl=en"
+  ]
+ ],
+ "failed": [
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+   "ReadTimeout"
+  ],
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Spotify",
+   "page": "pricing",
+   "url": "https://www.spotify.com/us/premium/",
+   "diff": "@@ -15,48 +15,8 @@\n Premium\n-Concert tickets, saved for real fans\n-With Reserved, you can get exclusive access to select tours for your favorite artists.\n-Limited eligibility; tickets not guaranteed; select tours; purchase required.\n-Terms apply.\n-Premium Individual\n+All Premium plans include:\n Ad-free music listening\n-All the music, without all the ads. Just nonstop beats.\n-Lossless music\n-Lose yourself in music with sound quality up to 24-bit/44.1 kHz.\n-Offline listening\n-Download thousands of songs, or let Offline Backup do it automatically.\n+Lossless music audio quality\n+Download to listen offline\n Play songs in any order\n-Repeat songs, play albums in any order, and skip as many times as you want.\n-Try 3 months for $0\n-View all plans\n-$0 for 3 months, then $12.99 per month after. Offer only available if you haven't tried Premium before.\n-Terms apply.\n-Offer ends <DATE>.\n-Premium\n-DJ spins tracks just for you\n-Watch where you listen with just one tap\n-Soundtrack your mood with daylist\n-Premium\n-Play any song with friends in real time with Jam\n-Discover your taste match with Blend\n-Premium\n-Fitness\n-Take your workouts further with 1.4k additional classes, powered by Peloton.\n-Premium\n-Audiobooks\n-Discover hundreds of thousands of titles available in our audiobooks subscriber catalog\n-Premium\n-Podcasts\n-Watch and listen to millions of shows across topics for every listener.\n-On the road\n-Connect Spotify to Apple CarPlay, Android Auto, or your car's built-in system and listen hands-free.\n-On the go\n-Spotify runs on smartwatches and wearables, so your music comes with you without your phone having to.\n-At home\n-Listen on smart speakers, your TV, game console, and more. Plus switch between devices without missing a beat.\n-Celebrating Addison Rae's new album with her top listeners on Spotify.\n-Miley Cyrus celebrates her greatest hits at Billions Club Live in Paris.\n-Shaboozey electrifying the Spotify House stage during CMA Fest this year.\n-Selena Gomez and Benny Blanco discuss making their album on an episode of Spotify's Countdown To.\n-Marking the countdown to Clipse's new album with an exclusive video.\n-Marshmello pumping up the crowd at Spotify House in Nashville.\n+And more\n $0 for 3 months\n@@ -111 +71,48 @@\n Or sign up to Spotify for free.\n+Premium\n+Concert tickets, saved for real fans\n+With Reserved, you can get exclusive access to select tours for your favorite artists.\n+Limited eligibility; tickets not guaranteed; select tours; purchase required.\n+Terms apply.\n+Premium\n+DJ spins tracks just for you\n+Watch where you listen with just one tap\n+Soundtrack your mood with daylist\n+Premium\n+Play any song with friends in real time with Jam\n+Discover your taste match with Blend\n+Premium\n+Fitness\n+Take your workouts further with 1.4k additional classes, powered by Peloton.\n+Premium\n+Audiobooks\n+Discover hundreds of thousands of titles available in our audiobooks subscriber catalog\n+Premium\n+Podcasts\n+Watch and listen to millions of shows across topics for every listener.\n+On the road\n+Connect Spotify to Apple CarPlay, Android Auto, or your car's built-in system and listen hands-free.\n+On the go\n+Spotify runs on smartwatches and wearables, so your music comes with you without your phone having to.\n+At home\n+Listen on smart speakers, your TV, game console, and more. Plus switch between devices without missing a beat.\n+Celebrating Addison Rae's new album with her top listeners on Spotify.\n+Miley Cyrus celebrates her greatest hits at Billions Club Live in Paris.\n+Shaboozey electrifying the Spotify House stage during CMA Fest this year.\n+Selena Gomez and Benny Blanco discuss making their album on an episode of Spotify's Countdown To.\n+Marking the countdown to Clipse's new album with an exclusive video.\n+Marshmello pumping up the crowd at Spotify House in Nashville.\n+Premium Individual\n+Ad-free music listening\n+All the music, without all the ads. Just nonstop beats.\n+Lossless music\n+Lose yourself in music with sound quality up to 24-bit/44.1 kHz.\n+Offline listening\n+Download thousands of songs, or let Offline Backup do it automatically.\n+Play songs in any order\n+Repeat songs, play albums in any order, and skip as many times as you want.\n+Try 3 months for $0\n+View all plans\n+$0 for 3 months, then $12.99 per month after. Offer only available if you haven't tried Premium before.\n+Terms apply.\n+Offer ends <DATE>.",
+   "added": 51,
+   "removed": 44
+  },
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -32,4 +32,4 @@\n New\n-New\n-New\n+Finale\n+Finale\n New\n@@ -48,6 +48,6 @@\n Animation\n+Comedy, Fantasy\n+Sitcom, Adult Animation, Comedy, Animation\n Reality\n-Sitcom, Adult Animation, Comedy, Animation\n-Comedy, Fantasy\n-Drama, Coming of Age, Comedy, Horror, Fantasy\n+Super Heroes, Action and Adventure, Animation\n Top 10 Movies in the US today\n@@ -62,4 +62,4 @@\n Comedy, Fantasy\n-Comedy, Crime\n Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+Animation, Musicals, Fantasy\n Choose your plan\n@@ -81,3 +81,3 @@\n $19.99 / mo for 6 months\n-Reg. monthly or 6 month plan options\n+Reg. monthly or 6-month price lock plan options\n Monthly savings\n@@ -86,17 +86,23 @@\n Movies and series without ad breaks****\n-NEW: ESPN College GameDay and select live ESPN College Football games on Disney+\n-Services included\n+The entire Disney+ and Hulu library\n Disney+, Hulu\n Disney+, Hulu\n-Access to all ESPN networks, ESPN+, and now NFL Network in the ESPN and Disney+ apps\n+2 ESPN College Football games every Saturday during football season on Disney+\n Access to select Hulu content in the Disney+ app\n Downloads\n+Access to all of ESPN's networks and services, including ESPN+ and now NFL Network\n+Looking for more?\n+STARZ Add-on\n+STARZ\n+ADD TO PLAN\n+ADD TO PLAN\n+Monthly Add-on price\n+Try free for 7 days, then $11.99 / mo\n+Try free for 7 days, then $11.99 / mo\n+Stream groundbreaking originals, riveting docuseries, blockbuster movies, and more\n+Stream STARZ content directly in the Disney+ app\n Terms Apply\n for Bundle and Disney+, Hulu, HBO Max Bundle.\n-**Effective at the end of billing period.\n-^Savings for 6 months, as compared to the monthly price of each service. Cost for Disney+, Hulu Bundle for 6 months: $71.94, then renews to monthly plan at\n-$12.99/\n-month. Cost for Disney+, Hulu Bundle Premium for 6 months: $119.94, then renews to monthly plan at\n-$21.99/\n-month. Cancel anytime. If cancelled during the initial 6 month term, effective at the end of your 6 month term; if cancelled after initial term, effective at the end of your monthly billing period.\n+**Effective at the end of the subscription term.\n+^Savings for 6 months, as compared to the monthly price of each service. Cost for Disney+, Hulu Bundle for 6 months: $71.94, then renews to monthly plan at $12.99/month. Cost for Disney+, Hulu Bundle Premium for 6 months: $119.94, then renews to monthly plan at $21.99/month. Cancel anytime. If cancelled during the initial 6 month term, effective at the end of your 6 month term; if cancelled after initial term, effective at the end of your monthly billing period.\n Select Hulu content available via Disney+; additional content only available via Hulu app.\n@@ -106,2 +112,3 @@\n ****Ads will be served in select live and linear content.\n+1. STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only. STARZ content available via Disney+ and Hulu.\n Disney+, Hulu, HBO Max Bundle (With Ads)\n@@ -123,7 +130,7 @@\n Movies and series without ad breaks****\n-NEW: ESPN College GameDay and select live ESPN College Football games on Disney+\n-Services included\n+Access to live sports on HBO Max\n+ESPN College GameDay and select live ESPN College Football games on Disney+\n+The entire Disney+ and Hulu library and access to all of HBO Max\n Disney+, Hulu, HBO Max\n Disney+, Hulu, HBO Max\n-Access to all ESPN networks, ESPN+, and now NFL Network in the ESPN and Disney+ apps\n Access to select Hulu content in the Disney+ app\n@@ -131,4 +138,5 @@\n Downloads\n-Available Add-Ons\n-Add-ons available at an additional cost.\n+Access to all of ESPN's networks and services, including ESPN+ and now NFL Network\n+Looking for more?\n+ESPN Unlimited\n ESPN Unlimited\n@@ -141,5 +149,15 @@\n Access all of ESPN+ in the Disney+ app\n+STARZ Add-on\n+STARZ\n+Add to plan\n+Add to plan\n+Monthly Add-on price\n+Try free for 7 days, then $11.99 / mo\n+Try free for 7 days, then $11.99 / mo\n+Stream groundbreaking originals, riveting docuseries, blockbuster movies, and more\n+Stream STARZ content directly in the Disney+ app\n Terms Apply\n for Bundle and Disney+, Hulu, HBO Max Bundle.\n-**Effective at the end of billing period.\n+**Effective at the en\n+d of the subscription term.\n ^Savings compared to the regular monthly price of each service.\n@@ -149,5 +167,6 @@\n Disney+ Help Center\n-^^ESPN Unlimited plan add-on includes all ESPN networks and services.\n+****Ads will be served in select live and linear content.\n+ESPN Unlimited plan add-on includes all ESPN networks and services.\n Additional terms apply\n-****Ads will be served in select live and linear content.\n+2. STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only. STARZ content available via Disney+ and Hulu.\n Disney+, Hulu, ESPN Unlimited Bundle\n@@ -167,3 +186,3 @@\n Movies and series without ad breaks****\n-Services included\n+The entire Disney+ and Hulu library and access to ESPN Unlimited\n Disney+, Hulu, ESPN Unlimited\n@@ -174,3 +193,4 @@\n Looking for more?\n-NFL+ Premium^^\n+NFL+ Premium\n+NFL+ Premium\n Bundle\n@@ -184,5 +204,14 @@\n Access NFL RedZone, NFL live local and primetime games on mobile, game replays, and more\n+STARZ Add-on\n+STARZ\n+Add to plan\n+Add to plan\n+Monthly Add-on price\n+Try free for 7 days, then $11.99 / mo\n+Try free for 7 days, then $11.99 / mo\n+Stream groundbreaking originals, riveting docuseries, blockbuster movies, and more\n+Stream STARZ content directly in the Disney+ app\n Terms Apply\n for Bundle and Disney+, Hulu, HBO Max Bundle.\n-**Effective at the end of billing period.\n+**Effective at the end of the subscription term.\n ^Savings compared to the regular monthly price of each service.\n@@ -192,2 +221,3 @@\n Disney+ Help Center\n+****Ads will be served in select live and linear content.\n NFL+ Premium:\n@@ -195,3 +225,3 @@\n Additional Terms Apply\n-****Ads will be served in select live and linear content. ESPN includes ads.\n+2. STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only. STARZ content available via Disney+ and Hulu.\n 3 Day Free Trial\n@@ -199,27 +229,35 @@\n Hulu Premium + Live TV, Disney+ Premium, and ESPN Select\n-SIGN UP ON HULU\n-SIGN UP ON HULU\n+START YOUR FREE TRIAL\n+SELECT\n Hulu + Live TV, Disney+, and ESPN Select\n Hulu Premium + Live TV, Disney+ Premium, and ESPN Select\n-SIGN UP ON HULU\n-SIGN UP ON HULU\n+START YOUR FREE TRIAL\n+SELECT\n Monthly price\n-$99.99 / mo^\n+$99.99 / mo\n $109.99 / mo\n-Services included\n-Hulu + Live TV, Disney+, and ESPN Select\n-Hulu + Live TV, Disney+, and ESPN Select\n+On-demand movies and series without ad breaks\n+Access to Hulu and Disney+ streaming libraries\n Live sports with ESPN\n-On-demand movies and series without ad breaks\n-Live TV on Hulu with 100+ top channels. No cable required\n-Access to Hulu and Disney+ streaming libraries\n+Live TV on Hulu with 100+ top channels.\n+No cable required\n Downloads\n+Looking for more?\n+STARZ Add-on\n+STARZ\n+Add to plan\n+Add to plan\n+Monthly Add-on price\n+Try free for 7 days, then $11.99 / mo\n+Try free for 7 days, then $11.99 / mo\n+Stream groundbreaking originals, riveting docuseries, blockbuster movies, and more\n+Stream STARZ content directly in the Disney+ app\n Terms Apply\n for Bundle and Disney+, Hulu, HBO Max Bundle.\n-**Effective at the end of billing period.\n+**Effective at the end of the subscription term.\n Hulu (With Ads) + Live TV Plan $99.99/mo. after 3-day free trial (if any) unless canceled. Cancel anytime. Offer valid for new and eligible returning subscribers only.\n-Live TV plans also includes access to additional ESPN Unlimited content in the ESPN app.\n+Ads will be served in select live and linear content. ESPN includes ads.\n Download restrictions vary across bundled services. For more information, visit the\n Disney+ Help Center\n-****Ads will be served in select live and linear content.\n+1.STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only. STARZ content available via Disney+ and Hulu.\n College & Grad Students get the Disney+, Hulu Bundle for just\n@@ -241,3 +279,3 @@\n In 2027, the Super Bowl will air on Disney+ and ESPN for the first time in history. The occasion will also mark the first Super Bowl on ABC since 2006.\n-Learn more here\n+Learn more",
+   "added": 136,
+   "removed": 45
+  },
+  {
+   "service": "Proton",
+   "page": "pricing",
+   "url": "https://proton.me/pricing",
+   "diff": "@@ -217,6 +217,5 @@\n 1 Project\n-recommended\n 23% off\n-Lumo AI Plus\n-Unlimited access. AI that respects your privacy\n+Lumo Basic\n+For everyday chats\n $12.99\n@@ -224,9 +223,36 @@\n /month\n-Use Lumo AI Plus\n-More Max model usage\n-More messages & chat history\n-More image generations\n-Unlimited Projects\n-Unlimited Custom Lumos\n+Get Lumo Basic\n+30-day money-back guarantee\n+Everything in Free, and:\n+More usage\n+More image generation\n+More skills, projects, and scheduled tasks\n Billed at $119.88 every 12 months.\n+Recommended\n+23% off\n+Lumo Plus\n+For getting more done\n+$12.99\n+$9.99\n+/month\n+Get Lumo Plus\n+30-day money-back guarantee\n+Everything in Basic, and:\n+2x Basic usage\n+Extended image generation\n+Maximum skills and projects\n+Billed at $119.88 every 12 months.\n+20% off\n+Lumo Ultra\n+For coding and building\n+$49.99\n+$39.99\n+/month\n+Get Lumo Ultra\n+30-day money-back guarantee\n+Everything in Plus, and:\n+5x Plus usage\n+Maximum image generation\n+API access with $50 a month credit\n+Billed at $479.88 every 12 months.\n All features",
+   "added": 35,
+   "removed": 9
+  },
+  {
+   "service": "Cloudflare",
+   "page": "privacy",
+   "url": "https://www.cloudflare.com/privacypolicy/",
+   "diff": "@@ -31,3 +31,3 @@\n We have updated our <DATE> Privacy Policy to include our new Addendum applicable to users in South Korea\n-This Cloudflare Privacy Policy (\u201cPolicy\u201d) outlines the personal information that Cloudflare, Inc. (\u201cCloudflare\u201d, \u201cwe\u201d, \u201cus\u201d or \u201cour\u201d) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information.\n+This Cloudflare Privacy Policy (\u201cPolicy\u201d) outlines the personal information that Cloudflare, Inc. (\u0000\u201cCloudflare\u201d, \u201cwe\u201d, \u201cus\u201d or \u201cour\u201d) gathers, how we use that personal information, and the options you have to access, correct, or delete such personal information.\n CLOUDFLARE\u2019S PROMISE",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Mailchimp",
+   "page": "pricing",
+   "url": "https://mailchimp.com/pricing/marketing/",
+   "diff": "@@ -64,3 +64,2 @@\n Then, starts at\n-$20\n /month\u2020\n@@ -96,3 +95,3 @@\n Phone & Priority Support\n-Custom-Coded and Pre-built Email Templates\n+Popup Forms\n Multivariate and A/B Testing",
+   "added": 1,
+   "removed": 2
+  },
+  {
+   "service": "Mailchimp",
+   "page": "privacy",
+   "url": "https://www.intuit.com/privacy/statement/",
+   "diff": "@@ -253,14 +253,15 @@\n Some of these recipients of your personal information are located in countries for which the European Commission, the UK (and Gibraltar) Government, and the Swiss Government (as and where applicable) have issued \u201cadequacy decisions\u201d or \u201cadequacy regulations\u201d (data bridges), which means that these countries are recognized as providing an adequate level of data protection under applicable UK (and Gibraltar), European, and Swiss data protection laws.\n-Other recipients of your personal information are located in countries outside the EEA, Switzerland, and/or the UK that are not the subject of an adequacy decision. In these cases, the safeguards we use to transfer personal information of: (i) Intuit group companies (where that Intuit group company is not certified under the EU-U.S. Data Privacy Framework (EU-U.S. DPF), the UK Extension to the EU-U.S. DPF, or the Swiss-U.S. Data Privacy Framework (Swiss-U.S. DDF)); and (ii) third party service providers and partners, are the\n+Other recipients of your personal information are located in countries outside the EEA, Switzerland, and/or the UK that are not the subject of an adequacy decision. In these cases, the safeguards we use to transfer personal information of: (i) Intuit group companies (where that Intuit group company is not certified under the EU-U.S. Data Privacy Framework (EU-U.S. DPF), the UK Extension to the EU-U.S. DPF, or the Swiss-U.S. Data Privacy Framework (Swiss-U.S. DPF)); and (ii) third party service providers and partners, are the\n European Commission\u2019s Standard Contractual Clauses\n as issued on 4 June 2021 under Article 46(2) using module 1 (controller to controller), module 2 (controller to processor), module 3 (processor to processor) and module 4 (processor to controller) transfers, including the UK Addendum permitted under Article 46(2) of the UK GDPR for the transfer of data originating in the UK and the Swiss Modifications provided for under the Swiss Federal Data Protection Act for the transfer of data originating from Switzerland.\n-Intuit Inc. and The Rocket Science Group LLC d/b/a Mailchimp complies with the EU-U.S. Data Privacy Framework (EU-U.S. DPF), the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. Data Privacy Framework (Swiss-U.S. DPF) as set forth by the U.S. Department of Commerce. Intuit Inc. and The Rocket Science Group LLC d/b/a Mailchimp has certified to the U.S. Department of Commerce that it adheres to the EU-U.S. Data Privacy Framework Principles (EU-U.S. DPF Principles) with regard to the processing of personal data received from the European Union in reliance on the EU-U.S. DPF and from the United Kingdom (and Gibraltar) in reliance on the UK Extension to the EU-U.S. DPF. The Rocket Science Group LLC d/b/a Mailchimp has certified to the U.S. Department of Commerce that it adheres to the Swiss-U.S. Data Privacy Framework Principles (Swiss-U.S. DPF Principles) with regard to the processing of personal data received from Switzerland in reliance on the Swiss-U.S. DPF. If there is any conflict between the terms in this privacy policy and the EU-U.S. DPF Principles and/or the Swiss-U.S. DPF Principles, the Principles shall govern. To learn more about the Data Privacy Framework (DPF) program, and to view our certification, please visit\n-here\n+Intuit Inc. and The Rocket Science Group LLC d/b/a Mailchimp complies with the EU-U.S. Data Privacy Framework (EU-U.S. DPF), the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. Data Privacy Framework (Swiss-U.S. DPF) as set forth by the U.S. Department of Commerce. Intuit Inc. and The Rocket Science Group LLC d/b/a Mailchimp has certified to the U.S. Department of Commerce that it adheres to the EU-U.S. Data Privacy Framework Principles (EU-U.S. DPF Principles) with regard to the processing of personal data received from the European Union in reliance on the EU-U.S. DPF and from the United Kingdom (and Gibraltar) in reliance on the UK Extension to the EU-U.S. DPF. Intuit Inc. and the Rocket Science Group LLC d/b/a Mailchimp has certified to the U.S. Department of Commerce that it adheres to the Swiss-U.S. Data Privacy Framework Principles (Swiss-U.S. DPF Principles) with regard to the processing of personal data received from Switzerland in reliance on the Swiss-U.S. DPF. If there is any conflict between the terms in this privacy policy and the EU-U.S. DPF Principles and/or the Swiss-U.S. DPF Principles, the Principles shall govern. To learn more about the Data Privacy Framework (DPF) program, and to view our certification, please visit\n+here\n+The Federal Trade Commission (FTC) has jurisdiction over Intuit Inc.'s and The Rocket Science Group LLC d/b/a Mailchimp's compliance with the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF. Intuit Inc. and The Rocket Science Group LLC d/b/a Mailchimp are subject to the investigatory and enforcement powers of the FTC.\n In compliance with the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF and the Swiss-U.S. DPF, The Rocket Science Group LLC d/b/a Mailchimp commits to resolve DPF Principles-related complaints about our collection and use of your personal information. EU and UK and Swiss individuals with inquiries or complaints regarding our handling of personal data received in reliance on the EU-U.S. DPF and the UK Extension to the EU-U.S. DPF and the Swiss-U.S. DPF should first contact The Rocket Science Group LLC d/b/a Mailchimp by using the details in the \u201cHow to contact us\u201d section below.\n-Should we need to use your personal data for a new purpose that is materially different from the purpose for which the personal data was originally collected, or share it with an external party not covered by this Privacy Policy (i.e., not our processor), The Rocket Science Group LLC d/b/a Mailchimp will offer you the opportunity to opt out through whatever means is most appropriate or collect your opt in consent before engaging in the new use or sharing.\n-In compliance with the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF, The Rocket Science Group LLC d/b/a Mailchimp commits to refer unresolved complaints concerning our handling of personal data received in reliance on the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF to TRUSTe, an alternative dispute resolution provider based in the United States. If you do not receive timely acknowledgment of your DPF Principles-related complaint from us, or if we have not addressed your DPF Principles-related complaint to your satisfaction, please visit https://feedback-form.trustarc.com/watchdog/request for more information or to file a complaint. These dispute resolution services are provided at no cost to you.\n+Should we need to use your personal data for a new purpose that is materially different from the purpose for which the personal data was originally collected, or share it with an external party not covered by this Privacy Policy (i.e., not our processor), Intuit Inc. and the Rocket Science Group LLC d/b/a Mailchimp will offer you the opportunity to opt out through whatever means is most appropriate or collect your opt in consent before engaging in the new use or sharing.\n+In compliance with the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF, Intuit Inc. and the Rocket Science Group LLC d/b/a Mailchimp commit to refer unresolved complaints concerning our handling of personal data received in reliance on the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF to TRUSTe, an alternative dispute resolution provider based in the United States. If you do not receive timely acknowledgment of your DPF Principles-related complaint from us, or if we have not addressed your DPF Principles-related complaint to your satisfaction, please visit https://feedback-form.trustarc.com/watchdog/request for more information or to file a complaint. These dispute resolution services are provided at no cost to you.\n For complaints regarding EU-U.S. DPF, the UK Extension to the EU-U.S DPF, and Swiss-U.S. DPF compliance not resolved by any of the other DPF mechanisms, you have the possibility, under certain conditions, to invoke binding arbitration. Further information can be found on the official DPF website:\n https://www.dataprivacyframework.gov/framework-article/ANNEX-I-introduction\n-In certain situations, The Rocket Science Group LLC d/b/a Mailchimp may be required to disclose personal data in response to lawful requests by public authorities, including to meet national security or law enforcement requirements.\n-In the context of onward transfers, The Rocket Science Group LLC d/b/a Mailchimp is accountable for the processing of personal data it receives, under the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and Swiss-U.S. DPF and subsequently transfers to a third party acting as an agent on its behalf. The Rocket Science Group LLC d/b/a Mailchimp remains liable under the EU-U.S. DPF Principles, and the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF Principles if the The Rocket Science Group LLC d/b/a Mailchimp\u2019s agent processes personal information in a manner inconsistent with the EU-U.S. DPF Principles, and the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF Principles, unless the The Rocket Science Group LLC d/b/a Mailchimp proves that it is not responsible for the event giving rise to damage.\n+In certain situations, Intuit Inc. and the Rocket Science Group LLC d/b/a Mailchimp may be required to disclose personal data in response to lawful requests by public authorities, including to meet national security or law enforcement requirements.\n+In the context of onward transfers, Intuit Inc. and the Rocket Science Group LLC d/b/a Mailchimp is accountable for the processing of personal data received, under the EU-U.S. DPF, the UK Extension to the EU-U.S. DPF, and Swiss-U.S. DPF and subsequently transfers to a third party acting as an agent on its behalf. The Rocket Science Group LLC d/b/a Mailchimp remains liable under the EU-U.S. DPF Principles, and the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF Principles if Intuit Inc. and the Rocket Science Group LLC d/b/a Mailchimp\u2019s agent processes personal information in a manner inconsistent with the EU-U.S. DPF Principles, and the UK Extension to the EU-U.S. DPF, and the Swiss-U.S. DPF Principles, unless Intuit Inc. or the Rocket Science Group LLC d/b/a Mailchimp proves that it is not responsible for the event giving rise to damage.\n Security of your personal information",
+   "added": 8,
+   "removed": 7
+  },
+  {
+   "service": "Bank of America",
+   "page": "terms",
+   "url": "https://www.bankofamerica.com/online-banking/service-agreement.go",
+   "diff": "@@ -11,2 +11,4 @@\n Bank of America Online Banking Service Agreement\n+WE\u2019RE UPDATING OUR ONLINE BANKING SERVICE AGREEMENT EFFECTIVE <DATE>. Preview our new\n+Online Banking Service Agreement\n Table of Contents:\n@@ -473,3 +475,3 @@\n A. Security Procedures\n-By enrolling in the Service and accessing it using your User ID and password, and such other security and identification methods as we may require from time to time, such as security questions or one-time passcodes, you acknowledge and agree that this system includes security procedures for transfers initiated through this Service that are commercially reasonable. You agree to be bound by instructions, whether authorized or unauthorized, which we implement in compliance with these procedures, unless you have given us prior notice of possible unauthorized use of your password and we had a reasonable opportunity to act on such notice.\n+By enrolling in the Service and accessing it using your User ID and password, and such other security and identification methods as we may require from time to time, such as one-time passcodes, you acknowledge and agree that this system includes security procedures for transfers initiated through this Service that are commercially reasonable. You agree to be bound by instructions, whether authorized or unauthorized, which we implement in compliance with these procedures, unless you have given us prior notice of possible unauthorized use of your password and we had a reasonable opportunity to act on such notice.\n B. Types of ACH and Wire Transfers",
+   "added": 3,
+   "removed": 1
+  },
+  {
+   "service": "Verizon",
+   "page": "pricing",
+   "url": "https://www.verizon.com/support/surcharges/",
+   "diff": "@@ -8,3 +8,2 @@\n About the Administrative and Telco Recovery Charge\n-Expand All\n About taxes, fees and Verizon mobile surcharges\n@@ -27,3 +26,2 @@\n taxes and surcharges\n-Expand All\n 1. What is this charge for?\n@@ -53,3 +51,2 @@\n While they may have different names, similar cost recovery charges have been common across the industry for many years.\n-Is this bill info helpful?\n Generated by AI. Verify if needed.\n@@ -76 +73,7 @@\n Back\n+Share account tool feedback\n+I like it!\n+Disliked it\n+Anything else you want to tell us?\n+Optional\n+0/200",
+   "added": 6,
+   "removed": 3
+  },
+  {
+   "service": "Robinhood",
+   "page": "pricing",
+   "url": "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf",
+   "diff": "@@ -86,3 +86,3 @@\n the standard rate\n-20261202-6166790-19630925\n+20261209-6186934-19691813\n Regulatory Trading Fees\n@@ -142,6 +142,6 @@\n Up to $50,000\n-5.25%\n+5.50%\n Inactive Account Fees\n $50,000 up to $100,000\n-5.05%\n+5.30%\n New Card Fees\n@@ -149,10 +149,10 @@\n $100,000 up to $1 million\n-4.75%\n+5.00%\n Out-of-Network ATM Fees\n $1 million up to $10 million\n-4.50%\n+4.75%\n $10 million up to $50 million\n+4.70%\n+$50+ million\n 4.45%\n-$50+ million\n-4.20%\n Out-of-network ATM Providers\n@@ -193,3 +193,3 @@\n margin.\n-20261202-6166790-19630925\n+20261209-6186934-19691813\n Robinhood Gold\n@@ -254,2 +254,2 @@\n settles.\n-20261202-6166790-19630925\n+20261209-6186934-19691813",
+   "added": 9,
+   "removed": 9
+  },
+  {
+   "service": "Oura",
+   "page": "terms",
+   "url": "https://ouraring.com/terms-and-conditions",
+   "diff": "@@ -123,5 +123,11 @@\n Under California Civil Code Section 1789.3, California users of the Services are entitled to the following specific consumer rights notice:\n-The provider of Services in the United States Ouraring, Inc. with its principal address at 415 Kearny Street, San Francisco, CA 94108. For inquiries or complaints, you may contact us by email at support@ouraring.com or by writing to us at the address above.\n+The provider of Services in the United States Ouraring, Inc. with its principal address at 415 Kearny Street, San Francisco, CA 94108. For inquiries or complaints, you may contact us at\n+support.ouraring.com\n+opens in new tab\n+or by writing to us at the address above.\n The charges for the Services are as set forth in the applicable subscription or pricing page at the time of purchase and as further described herein.\n-If you have a complaint regarding the service or wish to receive further information regarding use of the service, please contact us at the address above or at support@ouraring.com. If the matter is not resolved to your satisfaction, you may contact the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs in writing at 1625 North Market Blvd., Suite N 112, Sacramento, California 95834, or by telephone at (800) 952-5210 or (916) 445-1254.\n+If you have a complaint regarding the service or wish to receive further information regarding use of the service, please contact us at the address above or at\n+support.ouraring.com\n+opens in new tab\n+. If the matter is not resolved to your satisfaction, you may contact the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs in writing at 1625 North Market Blvd., Suite N 112, Sacramento, California 95834, or by telephone at (800) 952-5210 or (916) 445-1254.\n XIII. Termination; Cancellation",
+   "added": 8,
+   "removed": 2
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -578,4 +578,4 @@\n Tubi Mixtapes Lets You Make a Watchlist Worth Sharing\n-November Is Booked and Busy With These 10 New Movies on Tubi\n-Space Jam Turns 30, Harry Potter Turns 25, and Our Childhood Watchlists Are Calling\n+December's New Arrivals on Tubi Are Ready for Their Close-Up\n+Old Movies, New Obsessions: The Internet's 2026 Movie Rewatch List\n Holiday Eats Serves Up 10 Cooking Shows Worth a Seat at Your Table\n@@ -585,2 +585,2 @@\n All rights reserved.\n-Device ID: b9b80c8e-7c57-4458-acde-2bf46acd30b4\n+Device ID: 44a3ca3e-eb46-4c0a-814a-3abfd21e80b4",
+   "added": 3,
+   "removed": 3
+  },
+  {
+   "service": "Booking.com",
+   "page": "terms",
+   "url": "https://www.booking.com/content/terms.html",
+   "diff": "@@ -2,6 +2,718 @@\n Select a page\n-Customer Terms of Service update\n-We are updating our Customer Terms of Service, effective <DATE>. You can\n-consult the new version\n Customer terms of service\n+Review\n+section A20\n+carefully, as it contains provisions governing how to resolve disputes between you and Booking.com (the \u201carbitration agreement\u201d). Among other things, section A20 includes an agreement to arbitrate that requires, with limited exceptions, that all disputes between you and us will be resolved by binding and final arbitration. Section A20 also contains a class action and jury trial waiver.\n+Unless you opt out of the agreement to arbitrate within 30 days: (1) you will only be permitted to pursue disputes or claims and seek relief against us through binding, final arbitration, with limited exceptions, and you waive your right to participate in a class action lawsuit or other representative proceeding or class-wide arbitration; and (2) you are waiving your right to pursue disputes or claims and seek relief in a court of law and to have a jury trial.\n+A. All Travel Experiences\n+A1. Definitions\n+A2. About these terms\n+A3. About Booking.com\n+A4. Our Platform\n+A5. Our values\n+A6. Your experience with our Platform\n+A7. Prices\n+A8. Payment\n+A9. Policies\n+A11. Accessibility requests\n+A12. Insurance\n+A13. Genius\n+A14. Rewards, Credits & Wallet\n+A15. Intellectual property rights\n+A16. What if something goes wrong?\n+A17. Communication with the Service Provider\n+A18. Measures against unacceptable behavior\n+A19. Limitation of liability\n+A20. Arbitration agreement\n+A1. Definitions\n+1. Some words here have specific meanings, so be sure to refer to the\n+Booking.com dictionary\n+at the end of these Terms.\n+A2. About these terms\n+1. When you complete your booking, you accept these Terms and any other terms provided during the booking process. These Terms include an agreement to mandatory, binding individual arbitration, which means that you agree to submit most disputes related to our Platform, the use of the services on our Platform, or these Terms, to binding arbitration rather than proceeding in court. You may opt out of this arbitration agreement only by following the procedures in\n+section A20\n+. These Terms also include the waiving of any class action or jury trial.\n+2. If anything in these Terms is (or becomes) invalid or unenforceable:\n+It will still be enforced to the fullest extent permitted by law;\n+You will still be bound by everything else in the Terms.\n+3. These Terms are laid out like this:\n+Section A: General terms for all types of Travel Experiences.\n+Sections B to F: Specific terms for just one type of Travel Experience:\n+Section B: Accommodations\n+Section C: Attractions\n+Section D: Car rentals\n+Section E: Flights\n+Section F: Private and public transportation\n+The specific terms will apply if there\u2019s any mismatch between general and specific terms.\n+4. The English version of these Terms is the original. If there\u2019s any dispute about the Terms or any mismatch between the Terms in English and another language, the Terms as they appear in English will apply unless local law requires otherwise. (You can change the language at the top of this page.)\n+A3. About Booking.com\n+1. When you book an accommodation, flight, or attraction,\n+Booking.com B.V.\n+provides and is responsible for the Platform, but not the Travel Experience itself (section A4.4).\n+2. When you book a rental car (on Booking.com or Rentalcars.com) or private or public transportation, Booking.com Transport Limited provides and is responsible for the Platform \u2013 but not the Travel Experience itself (section A4.3).\n+3. We work with companies that provide local support services (e.g. customer support or account management). They don\u2019t:\n+control or manage our Platform\n+have their own Platform\n+have any legal or contractual relationship with you\n+provide Travel Experiences\n+represent us, or enter into contracts, or accept legal documents in our name\n+operate as our \u201cprocess or service agents.\u201d\n+4. When using Rentalcars.com to make Car Rental Bookings, clauses A13 and A14 are not applicable.\n+A4. Our Platform\n+1. We operate as an intermediary. This means we provide the Platform to connect you with independent Service Providers. We do not own or deliver the Travel Experiences. When you make a booking, your legal contract(s) for the Travel Experience(s) is directly with the Service Provider, not with us. We\u2019re not a party to such contract(s) between you and the Service Provider. The Service Provider is solely responsible for the Travel Experience.\n+2. We take reasonable care in providing our Platform, but we can\u2019t guarantee that everything on it is accurate (we get information from the Service Providers). To the extent permitted by law, we can\u2019t be held responsible for any errors, interruptions, or missing bits of information\u2014although we will do everything we can to correct/fix them as soon as we can.\n+3. Our Platform is not a recommendation or endorsement of any Service Provider or its products, services, facilities, vehicles, etc.\n+4. To make a booking, you may need to create an Account and/or undergo mandatory identity verification (if applicable). Make sure all your info (including payment and contact details) is correct and up to date, or you might not be able to access your Travel Experience(s). You\u2019re responsible for anything that happens with your Account, so don\u2019t let anyone else use it and keep your username and password secret.\n+5. We\u2019ll show you the offers available to you in (what we think is) the right language for you. You can change to another language whenever you like.\n+6. Unless otherwise indicated, you must be at least 18 to use the Platform.\n+A5. Our values\n+1. You will:\n+abide by\n+Our values\n+Our community guidelines\n+and\n+Content guidelines\n+comply with all applicable laws and not take any act that causes Booking.com to breach applicable laws\n+cooperate with any trust and safety, content integrity, anti-fraud/anti-money laundering, counter-terrorist financing, or sanctions checks or requests we need to carry out\n+not use the Platform to cause a nuisance or make fake bookings\n+use the Travel Experience and/or Platform for their intended purpose\n+not engage in criminal activity or violations of human rights on our platform and during the travel experience, including but not limited to discrimination, harassment, sexual harassment, abusive behavior, violence, or human trafficking and modern slavery\n+be responsible for any content that you submit on our platform and ensure that the content is truthful and lawful, and not discriminatory, harassing, hateful, misleading, deceptive, fraudulent, or otherwise dangerous, disrespectful or inappropriate\n+not cause any nuisance or damage, and not behave inappropriately to the Service Provider\u2019s personnel (or anyone else, for that matter).\n+A6. Your experience with our Platform\n+1. Based on your interaction with our Platform and your personalization preferences (which you can access in your account settings under the\n+Customization preferences\n+section), we may enable features intended to make your experience more convenient and offer you personalized services (including personalized marketing messages) to enhance your experience and make it easier for you to book your ideal Travel Experience.\n+2. We\u2019re always working to improve our customers\u2019 experience with Booking.com. So, sometimes we show different people different designs, phrasings, products, etc., to find out how they react. As a result, you might not come across some services or conditions when you visit our Platform.\n+A7. Prices\n+1. When you make a booking, you agree to pay the cost of the Travel Experience, including any charges and taxes that may apply.\n+2. Some of the prices may have been rounded to the nearest whole number. The price you pay will be based on the original, \u201cnon-rounded\u201d price (although the actual difference will be tiny anyway).\n+3. Obvious errors and obvious misprints are not binding. For example, if you book a premium car or a night in a luxury suite mistakenly offered for $1, your booking may be canceled, and we\u2019ll refund anything you\u2019ve paid. We\u2019ll remove obvious pricing errors as soon as we become aware of them.\n+4. A crossed-out price indicates the price of a like-for-like booking without the price reduction applied (\u201clike-for-like\u201d means same dates, same policies, same quality of accommodation/vehicle/class of travel, etc.).\n+A8. Payment\n+1. For some products/services, the Service Provider will require an upfront payment and/or payment during your Travel Experience.\n+If we organize your payment, we (or, in some cases, our affiliate) will be responsible for managing it and ensuring the completion of your transaction with our Service Provider. In this case, your payment constitutes the final settlement of the \u201cdue and payable\u201d price. Any refund that you are entitled to is dependent on the amounts actually received by Us and recoverable from the Service Provider under their policy.\n+If the Service Provider charges you, this will usually be in person at the start of your Travel Experience, but it could also be, for example, that your credit card is charged when you book or you pay when you check out of your Accommodation. This depends on the Service Provider\u2019s upfront payment policy, as communicated to you in the booking process. Any refund that you might be entitled to is the responsibility of and will be processed by the Service Provider.\n+2. If the Service Provider requires an upfront payment, it may be taken or pre-authorized when you make your booking, and it may be non-refundable. So, before you book, be sure to check the Service Provider\u2019s upfront payments policy (available during the booking process), which we don\u2019t influence and aren\u2019t responsible for.\n+3. If you know of or suspect any fraudulent behavior or unauthorized use of your Payment Method, contact your payment provider as soon as possible.\n+4. If the currency selected on the Platform isn't the same as the Service Provider's currency, we may:\n+show prices in your own currency\n+offer you the Pay In Your Own Currency option.\n+You can check our currency conversion rate during checkout, in the Booking details of your Account, or in the email we send you if you don\u2019t have an account. If we charge you fees in connection with any such services, the fee will be expressed as a percentage over European Central Bank rates. Your card issuer may charge you a foreign transaction fee.\n+5. We\u2019ll store your Payment Method details for future transactions after collecting your consent.\n+Installments.\n+Where available, you may choose to pay for your Booking in installments. Installment payment options are only available in selected countries and for eligible payment methods. Availability, eligibility, and the applicable terms, including the number of installments, interest, fees, and other conditions, are determined by the relevant payment provider, financing provider, or card issuer, and may vary based on applicable requirements and/or your individual circumstances. You are responsible for reviewing and accepting the installment terms presented to you during checkout before completing your booking.\n+A9. Policies\n+1. When you make a booking, you accept the applicable policies as displayed in the booking process. You\u2019ll find each Service Provider\u2019s cancellation policy and any other policies (about age requirements, security/damage deposits, identity verification (if applicable), additional supplements for group bookings, extra beds, breakfast, pets, cards accepted, etc.) on our Platform: on the Service Provider information pages, during or after the booking process, in the fine print, and in the confirmation email or ticket (if applicable).\n+2. If you cancel a booking or don\u2019t show up, any cancellation/no-show fee and any refund will depend on the Service Provider\u2019s cancellation/no-show policy.\n+3. Some bookings can\u2019t be canceled for free, while others can only be canceled for free before a deadline.\n+4. If you book a Travel Experience by paying in advance (including all price components and/or a damage deposit if applicable), the Service Provider may cancel the booking without notice if they can't collect the balance on the specified date. If they do cancel, any non-refundable payment you\u2019ve made will only be refunded at their discretion. It's your responsibility to make sure the payment goes ahead on time (that your bank, debit card, or credit card details are correct and that there's enough money available in your account).\n+5. If you think you\u2019re not going to arrive on time, contact your Service Provider and tell them when they can expect you. It\u2019s your responsibility to ensure you\u2019re on time, and if you aren\u2019t, we aren\u2019t responsible for any associated costs (e.g. the cancellation of your booking, or any fees the Service Provider may charge).\n+6. If you book an Accommodation which requires mandatory identity verification, we retain the right to cancel your Booking if your identity cannot be verified by one of the prescribed methods. In that case, we will cancel your booking and refund anything you\u2019ve paid.\n+7. As the person making the booking, you are responsible for the actions and behavior (in relation to the Travel Experience) of everyone in the group. You are also responsible for obtaining their permission before providing us with their personal data.\n+1. If you book a Travel Experience, please refer to our\n+Privacy Notice\n+A11. Accessibility requests\n+1. If you have any accessibility requests:\n+about our Platform and/or services, contact our Customer Service team\n+about your Travel Experience (e.g. wheelchair access, walk-in baths, etc.), be sure to contact your Service Provider or the airport, train station, etc.\n+A12. Insurance\n+1. If you have bought insurance through our Platform, please refer to the specific insurance policy document(s) provided by the insurance provider for all terms, conditions, and coverage details. These general Customer Terms of Service govern your use of the Platform to facilitate the booking of Travel Services, but do not govern the insurance coverage, exclusions, or claims process.\n+A13. Genius\n+1. The Genius rate is a discounted rate offered by participating Service Providers or funded by Booking.com for certain products/services.\n+2. Genius rates are for members of the Booking.com Genius program. It\u2019s easy to become a member\u2014simply create an account. Membership and rates are non-transferable. Membership is linked to a specific account. Membership can also be linked to specific campaigns or incentives.\n+3. There are different \u201cGenius Levels\u201d based on the number of completed bookings made within a given period for any vertical offered by the program. Each level provides different travel rewards. Your Genius level is based on your booking activity on our Platform, as further explained on our Genius dedicated page.\n+4. The following types of reservations made through Booking.com are excluded from the Genius program: Cruises, insurance, public transportation, and free options. Any additional purchases such as room upgrades for stays, car seats for rental cars, and additional luggage for flights will not incur Genius discounts.\n+5. We may change any feature of the Genius program, including the membership levels, eligible booking types for progression, and the way the program is structured.\n+6. To ensure a fair and secure program, we may investigate instances of fraud, misuse, or abuse. This may result in a membership being canceled and earned rewards being lost.\n+7. For more details, visit\n+https://www.booking.com/genius.html\n+A14. Rewards, Credits & Wallet\n+1. We may issue Rewards to you \u2013 at our sole discretion, and subject to (a) the terms here in A14 and (b) any Individual Reward Criteria that apply. If we make a clerical error (i) in calculating your Rewards or (ii) in converting currencies related to your Rewards, we can always change or correct any balances shown.\n+2. How to get Rewards: You may, for example, earn and receive a Reward by booking and completing Accommodation stays with participating Service Providers, or by making a certain number of Eligible bookings in a given time period. Note that the amount/quantity of Rewards earned will depend on each promotional campaign. We\u2019ll provide details about earning/spending a Reward when it becomes available to earn and/or spend.\n+3. Where to find your Rewards: If and when you receive any Rewards, you\u2019ll be able to manage and spend them from the Wallet, which is automatically created when you create a verified Account. You\u2019ll find the Wallet in your Account menu, and you must be signed in to your Account to access it. If you need to do anything to receive a Reward, we\u2019ll tell you how (through Account notifications, push notifications, and/or emails). Once you have Rewards in your Wallet, we\u2019ll provide any terms and conditions related to spending them.\n+4. Types of Rewards: Although we only award (a) Credits and (b) vouchers into your Wallet, your Wallet may also help you track the processing of (c) other types of Reward (e.g., Credit Card Cashback) from us. We\u2019ll tell you what you need to know about receiving each Reward at the appropriate time.\n+5. How to get Credits: Credits are usually issued as a result of getting a Reward, but we may issue Credits for other reasons.\n+6. Where to find your Credits: Your Rewards are always stored in the Wallet until they\u2019re spent. Your Wallet balance will indicate how much is stored and spendable on Eligible bookings. You\u2019ll also be able to access detailed information such as when your Rewards were earned, were awarded, and will expire. If you\u2019re entitled to Cash Credits, you\u2019ll also find out how to transfer them to a credit or debit card (of certain brands).\n+7. Types of Credits: Each Reward type has its own set of spending and/or usage conditions. In general, all Rewards can only be spent on Travel Experiences that accept Wallet payments. Travel Credits can be spent across different bookings, but vouchers can only be spent on specific bookings stated within each voucher's terms and conditions. Cash Credits can also be spent like Travel Credits or be transferred to a credit or debit card (of certain brands).\n+We reserve the right to audit any and all accounts in the Rewards & Wallet program at any time and without notice to the Member to ensure compliance with the Rewards & Wallet program or investigate (alleged) fraud or misuse.\n+Rewards: eligibility\n+8. To be able to receive any type of Rewards from us, you must, at the time of qualification and spending:\n+have a verified Account with us\n+be at least 18 years old\n+meet the Individual Reward Criteria\n+not violate the Rewards & Wallet Terms, and\n+have a valid credit card, if you need to qualify for Credit Card Cashback Rewards.\n+9. When a Reward is available for earning, the Individual Reward Criteria will explain how (and if) you can qualify for it. These criteria may contain and not be limited to:\n+time-sensitive restrictions (e.g. offers with expiration dates)\n+platform restrictions (e.g. promotional codes that can only be used in our app)\n+Accommodation service restrictions (e.g. offers that can only be used with specific Service Providers)\n+a minimum spend (e.g. a Reward that you\u2019ll only earn when you spend at least a certain amount on a Booking), and\n+a maximum Reward value (for both monetary and non-monetary Rewards).\n+10. Rewards can\u2019t be sold, encumbered, or transferred in any way to a third party. In the event of an Account holder\u2019s death, their Account will be closed and any Rewards that are pending or available for spending in the Wallet will be canceled.\n+Rewards: Credits and vouchers\n+11. You can spend any amount of Travel Credits and/or Cash Credits that you have to offset the cost of an eligible booking on participating Platforms (e.g.,\n+www.booking.com\n+or a Group Company website). However, you may only spend one voucher on each booking, and if you have multiple vouchers in your Wallet, their value cannot be combined for spending on any Booking.\n+12. If that booking costs less than you have in Rewards, your unspent Rewards will remain available for spending in your Wallet until expiration, unless otherwise stated in each Reward's terms and conditions.\n+13. If that Travel Experience costs more than you have in Rewards, you must make payment for the remaining amount using a different Payment Method. Failure to do so in time may result in your booking being canceled, and your Rewards returned to your Wallet with the original Reward terms and conditions, including expiration dates.\n+14. You may spend both Credits and vouchers at the same time on any Eligible bookings. We do our best to unlock the most savings for you, but it is your sole responsibility to manage how the Rewards are spent. If you have multiple Rewards of a single type, the Reward with the earliest expiration date will be selected for spending by default during payment confirmation. While you may not choose Credits with later expiration dates to spend first, you are free to choose the voucher you prefer to spend first.\n+15. If you cancel a Travel Experience that you have already paid for (in part or in full) with Rewards, the Service Provider\u2019s cancellation policy will determine whether or not your money and/or Rewards are refunded. Our Customer Service team will be able to refund any Rewards that you may be entitled to.\n+16. You can transfer Cash Credits (but not Travel Credits) to a credit or debit card of certain brands.\n+17. Your Wallet\u2019s default currency is determined by your location, residency, or another currency we may elect. If you get any Rewards in a different currency, we may convert them to your Wallet\u2019s default currency, or another currency we may elect, using our Currency Conversion Rate. You can also ask our Customer Service team to make this conversion for you. We can do this once a year, following the policies that apply when you make your request.\n+18. If a Reward was issued because you booked a Travel Experience, any associated Rewards that haven\u2019t been spent will be deleted from your Wallet if that Travel Experience is canceled.\n+19. We reserve the right to, without notice, cancel any Reward that was obtained by fraud or misuse.\n+20. If you didn\u2019t receive a Reward that you should have, contact our Customer Service team no more than 12 months after you did what you believe qualified you for it. Please provide any supporting documentation you have. If you don\u2019t do this within 12 months, you will automatically be ineligible for the Reward and will not be able to claim it.\n+21. The validity of all Credits can be found in the Rewards & Wallet activity of your Wallet. If you have any Rewards that may expire soon, we may choose to notify you through emails and push notifications.\n+For some products/services, the Service Provider will require an Upfront Payment and/or a payment taken during your Travel Experience. Note that if Wallet payments are involved (for example, when you choose to pay later for an Accommodation Booking), we will charge your Wallet for the selected Rewards during booking confirmation\u2014so your Rewards will be spent immediately\u2014while any remaining amount will be charged according to the payment policy of your Booking.\n+Wallet\n+22. All data, including personal data, will be processed in accordance with our Privacy Notice and applicable data protection laws and regulations. It will be shared with Group Companies or Service Providers as required by the Wallet program. Lost, stolen, or expired Rewards will not be replaced.\n+23. Your obligations:\n+You\u2019re responsible for making sure that all information is (and stays) correct, complete, and up to date\n+If we ask you for proof of ID, be sure to provide it within 30 days\n+You\u2019re responsible for keeping your Account sign-in details safe and secure in order to safeguard your Wallet.\n+24. If you don\u2019t follow the rules in this section, we may automatically suspend or cancel your Wallet.\n+25. You may not use your Wallet or Rewards in any way that is misleading, unfair, harmful, or illegal.\n+26. We may set off or settle any or all of your Rewards against any claim we (or a Group Company) have against you. We may do this at any time, and without advance notice.\n+27. We may change, suspend, or end any aspect of the Wallet or Rewards program. In particular, we might change:\n+these Rewards & Wallet terms\n+eligibility criteria\n+which Rewards we provide\n+28. We will make reasonable efforts to give you prior notice if we make any changes or stop providing the Wallet service altogether.\n+29. If we stop providing the Wallet service, all Rewards that haven\u2019t expired will be valid for another 12 months.\n+A15. Intellectual property rights\n+1. Unless otherwise stated, all rights in our Platform (technology, content, trademarks, look & feel, etc.) are owned by Booking.com (or its licensors) and by using our Platform you agree to do so for its intended purpose only and respecting the requirements set out in paragraphs A15.2 and A15.3.\n+2. Whether or not you have a commercial purpose, you\u2019re not allowed to access, monitor, copy, scrape/crawl, download, reproduce, or otherwise use anything on our Platform using any robot, spider, scraper, other automated means, or automated assistants (including, but not limited to, those that operate by interacting with or otherwise making use of your browser, such as AI-powered assistants) for any purpose without the prior, express written permission of Booking.com. For the avoidance of doubt, Booking.com does not authorize the use of automated means or automated assistants (including, but not limited to, those that operate by interacting with or otherwise making use of your browser, such as AI-powered assistants) to make bookings or reservations using anything on our Platform without the prior, express written permission of Booking.com. You are also not allowed to use any AI-powered features made available on our Platform to infringe third-party Intellectual Property rights, such as copyrights or trademarks.\n+3. We keep a close eye on every visit to our Platform, and we\u2019ll block anyone (and any automated system) we suspect of:\n+conducting an unreasonable amount of searches\n+using any device or software to gather prices or other information\n+doing anything that places undue stress on our Platform.\n+using automated assistants (including AI-powered assistants) to access the Platform without express permission\n+4. By uploading a review/picture to our Platform, you\u2019re confirming that it meets our\n+Content Standards and Guidelines\n+and that:\n+it\u2019s truthful (e.g. you haven\u2019t altered the picture or uploaded one of a different property)\n+it doesn\u2019t contain any viruses\n+you\u2019re allowed to share it with us",
+   "added": 715,
+   "removed": 742
+  },
+  {
+   "service": "Runna",
+   "page": "terms",
+   "url": "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription",
+   "diff": "@@ -3,2 +3,3 @@\n Tech Team\n+<DATE>\n Table of contents",
+   "added": 1,
+   "removed": 0
+  },
+  {
+   "service": "Citi",
+   "page": "pricing",
+   "url": "https://www.citi.com/banking/checking-account",
+   "diff": "@@ -47,2 +47,4 @@\n Start your application\n+Apply in person\n+Schedule an appointment\n Looking for a lower-cost checking account?",
+   "added": 2,
+   "removed": 0
+  }
+ ]
+}

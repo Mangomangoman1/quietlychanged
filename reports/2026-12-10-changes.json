@@ -1,0 +1,190 @@
+[
+ {
+  "service": "Bank of America",
+  "page": "terms",
+  "headline": "Bank of America's Jan 25 online banking agreement bans outside AI agents, including data aggregators and screen-scrapers, unless it approves them, and makes you liable for what they do",
+  "tldr": "From Jan 25, 2027, Bank of America's online banking terms say you can't use an outside AI agent with your account unless it approves, and you're liable for anything one does.",
+  "impact": 2,
+  "themes": [
+   "ai-and-your-data",
+   "not-our-problem"
+  ],
+  "url": "https://www.bankofamerica.com/online-banking/service-agreement.go",
+  "who": "Bank of America customers who use online or mobile banking, especially anyone who gives an AI assistant, browser agent, budgeting app or other outside tool their login or lets it act on their accounts",
+  "effective": "2027-01-25",
+  "deadline": "Takes effect",
+  "redline": [
+   {
+    "before": "",
+    "after": "You further agree that you will not use any AI Agent to access the Services, or any other account or banking services with us, whether online, by phone or by any other means, unless expressly authorized by us.",
+    "label": "Online Banking Service Agreement (Jan 25, 2027) · 1.C Access and AI Agents",
+    "note": "A flat ban, covering phone banking too, unless Bank of America says yes.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "account or data aggregation service, screen-scraping service or other technology",
+    "label": "Online Banking Service Agreement (Jan 25, 2027) · 1.C Definition of “AI Agent”",
+    "note": "The definition goes well beyond chatbots: aggregators and screen-scrapers count too. Erica, password managers and mobile wallets are excluded.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "You are responsible and, to the maximum extent permitted by law, liable for any transactions made or other actions taken by an AI Agent as if you had made those transactions or taken those actions yourself.",
+    "label": "Online Banking Service Agreement (Jan 25, 2027) · 1.C Risks of AI Technology and AI Agents",
+    "note": "If an agent misreads your instructions, the loss is yours unless the law says otherwise.",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "Before Jan 25, 2027, check which apps, AI assistants and browser agents have your Bank of America login, and revoke or change your password for any you don't need",
+   "If you stop using an AI agent, change your credentials and tell Bank of America: the new terms say it may keep treating the agent's actions as yours until you notify it under Section 8.B",
+   "Read the new agreement before it takes effect: bankofamerica.com/content/documents/agreement/OBSAUpdateEN.pdf"
+  ],
+  "what": "Bank of America's [Online Banking Service Agreement](https://www.bankofamerica.com/online-banking/service-agreement.go) page now opens with a banner: \"WE’RE UPDATING OUR ONLINE BANKING SERVICE AGREEMENT EFFECTIVE JANUARY 25, 2027.\" It links a [preview of the new agreement](https://www.bankofamerica.com/content/documents/agreement/OBSAUpdateEN.pdf) (PDF, \"Effective Date: January 25, 2027\"). We saw the banner in our December 10 fetch and compared the preview with the current agreement, which is dated December 9, 2026.\n\nChange 1: a new Section 1.C, \"Access and AI Agents\". It defines an \"AI Agent\" as \"any artificial intelligence (“AI”) tool, chatbot, virtual assistant, agentic AI system, application, browser, plugin, automated workflow, account or data aggregation service, screen-scraping service or other technology\" that touches your accounts or Bank of America's digital platforms. Erica, password managers and mobile wallets are excluded. The section says Bank of America does \"not permit you to use any AI Agent in connection with the Services or any portion thereof unless otherwise expressly authorized by us.\" You agree not to give an agent your account number or credentials, and: \"You further agree that you will not use any AI Agent to access the Services, or any other account or banking services with us, whether online, by phone or by any other means, unless expressly authorized by us.\"\n\nChange 2: if you use one anyway, it's on you. \"You are responsible and, to the maximum extent permitted by law, liable for any transactions made or other actions taken by an AI Agent as if you had made those transactions or taken those actions yourself.\" Bank of America \"may rely on any instructions or actions that such AI Agent may provide or take as though authorized by you\", and says it has \"no obligation to investigate\" whether instructions came from you or an agent. Using an agent without its authorization means \"you do so in breach of this Agreement and at your own risk.\" A new line in the security-procedures section says Bank of America \"shall have no liability to you or any third party for any action that any AI Agent may take on your behalf\", and the Zelle section adds, in capital letters, that you, not the bank or Zelle, are responsible for resolving disputes \"WITH ANY THIRD PARTY THAT PROVIDES AN AI AGENT.\"\n\nChange 3: you must identify agent activity. You agree to \"clearly identify\" access or instructions made through an AI agent, and you \"may not obfuscate or obscure your identity\" or let an agent hide its own, \"such as by using a different IP address\". You must track what your agent does, and if you share information with an agent, you \"authorize and direct Bank of America to disclose your information, including without limitation personal information and personal financial information, to such AI Agent.\" Bank of America can also require you to register an agent, or block one \"for any or no reason in our sole discretion\". If you end an agent's access, the bank \"may continue to treat transactions or actions taken by your AI Agent as authorized by you until you notify us pursuant to Section 8.B\".\n\nWhat stays the same: every limit in Section 1.C is subject to rights that \"cannot be waived, limited or modified under applicable law\", so federal error and fraud protections still apply where the law requires them. The arbitration clause with its consumer opt-out is still there.\n\nOther changes: in the current agreement (effective December 9), \"security questions\" is no longer listed as an example of the security methods Bank of America may require; it now gives only \"one-time passcodes\".\n\nHow it compares (checked Dec 10): Citi's deposit agreement added a similar AI-agent clause on December 8, but it \"cautioned against\" agents rather than banning them. Bank of America's definition also sweeps in account aggregators and screen-scrapers. Coverage (checked Dec 10): a Dec 2 HelloWarrant roundup of bank AI-agent terms listed only Bank of America's Security Center guidance; we found no report of this agreement update.",
+  "sources": [
+   [
+    "Bank of America Online Banking Service Agreement (current, effective Dec 9, 2026, with Jan 25, 2027 update banner)",
+    "https://www.bankofamerica.com/online-banking/service-agreement.go"
+   ],
+   [
+    "Bank of America Online Banking Service Agreement preview, effective Jan 25, 2027 (PDF)",
+    "https://www.bankofamerica.com/content/documents/agreement/OBSAUpdateEN.pdf"
+   ],
+   [
+    "QuietlyChanged: Citi's AI-agent clause (Dec 9, 2026)",
+    "https://quietlychanged.com/services/citi/"
+   ]
+  ],
+  "seo_title": "Bank of America bans outside AI agents in its Jan 25, 2027 online banking agreement",
+  "seo_desc": "Bank of America's new Online Banking Service Agreement (effective Jan 25, 2027) bans AI agents, aggregators and screen-scrapers unless approved and makes you liable for what they do."
+ },
+ {
+  "service": "Robinhood",
+  "page": "pricing",
+  "headline": "Robinhood raises margin interest rates by 0.25 points on every tier, to 5.50% on balances up to $50,000, a day after the Fed's hike",
+  "tldr": "Robinhood's fee schedule now shows margin rates as of Dec 10, each 0.25 points higher: 5.50% up to $50,000 (was 5.25%), down to 4.45% above $50 million.",
+  "impact": 2,
+  "themes": [
+   "price-creep"
+  ],
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf",
+  "who": "Robinhood customers who borrow on margin, as the higher rate applies to their full settled margin balance",
+  "effective": "2026-12-10",
+  "deadline": "Took effect",
+  "redline": [
+   {
+    "before": "Up to $50,000\n5.25%",
+    "after": "Up to $50,000\n5.50%",
+    "label": "Fee Schedule · Margin interest rate, up to $50,000",
+    "note": "The tier most retail borrowers fall in.",
+    "src": "raw"
+   },
+   {
+    "before": "$50,000 up to $100,000\n5.05%",
+    "after": "$50,000 up to $100,000\n5.30%",
+    "label": "Fee Schedule · Margin interest rate, $50,000 up to $100,000",
+    "src": "raw"
+   },
+   {
+    "before": "$100,000 up to $1 million\n4.75%",
+    "after": "$100,000 up to $1 million\n5.00%",
+    "label": "Fee Schedule · Margin interest rate, $100,000 up to $1 million",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you carry a margin balance, check your new rate in the Robinhood app: it applies to the full settled margin balance",
+   "Compare the cost with paying down the balance; on $10,000 borrowed for a year, 0.25 points is about $25 more",
+   "Expect further moves: the fee schedule ties the rate to the upper bound of the Fed's target range, and Fed officials projected more hikes in 2027"
+  ],
+  "what": "Robinhood Financial's [Fee Schedule](https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf) (document ID 20261209) now says \"Margin rates shown are as of December 10, 2026.\" Every margin tier is 0.25 percentage points higher than in the version we fetched December 9.\n\n## New margin rates\n\nUp to $50,000: 5.50% (was 5.25%). $50,000 up to $100,000: 5.30% (was 5.05%). $100,000 up to $1 million: 5.00% (was 4.75%). $1 million up to $10 million: 4.75% (was 4.50%). $10 million up to $50 million: 4.70% (was 4.45%). $50+ million: 4.45% (was 4.20%). The schedule says these rates apply \"to the full settled margin balance\" depending on how much you borrow.\n\nWhy now: the schedule says Robinhood's rate \"varies depending on your settled margin balance and the upper bound of the Target Federal Funds Rate\". On December 9 the Federal Reserve raised its target range by a quarter point, to 4 to 4-1/4 percent, so each tier moved by the same amount. The schedule adds that the formulas \"are subject to change at Robinhood Financial’s discretion\" and rates \"might change at any time without notice\".\n\nWhat stays the same: incidental margin use (trading on unsettled funds or certain options trades) still carries no fee, and Robinhood Gold pricing is in the separate Gold Agreement.",
+  "sources": [
+   [
+    "Robinhood Financial Fee Schedule (margin rates as of Dec 10, 2026)",
+    "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+   ],
+   [
+    "Federal Reserve FOMC statement, Dec 9, 2026",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   ]
+  ]
+ },
+ {
+  "service": "Proton",
+  "page": "pricing",
+  "headline": "Proton splits Lumo AI Plus into Basic and Plus tiers and adds a $39.99-a-month Lumo Ultra with API access",
+  "tldr": "Proton's pricing page renames Lumo AI Plus to Lumo Basic, adds a new Lumo Plus with 2x Basic usage, and a $39.99/month (billed yearly) Ultra tier with API credit.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://proton.me/pricing",
+  "who": "Lumo AI Plus subscribers and anyone comparing Proton's Lumo AI plans",
+  "redline": [
+   {
+    "before": "Unlimited access. AI that respects your privacy",
+    "after": "For everyday chats",
+    "label": "Pricing · Lumo, $9.99/mo billed yearly (was Lumo AI Plus, now Lumo Basic)",
+    "note": "The \"Unlimited access\" pitch is gone from the paid plan.",
+    "src": "raw"
+   },
+   {
+    "before": "Unlimited Projects",
+    "after": "More skills, projects, and scheduled tasks",
+    "label": "Pricing · Lumo Basic features",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "API access with $50 a month credit",
+    "label": "Pricing · new Lumo Ultra, $39.99/mo billed yearly",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you pay for Lumo AI Plus, check in your Proton account which new tier your plan maps to",
+   "Compare Basic and Plus on proton.me/pricing before renewing: on Dec 10 both were listed at $9.99/month billed at $119.88 a year"
+  ],
+  "what": "Proton's [pricing page](https://proton.me/pricing) reworked its Lumo AI plans (seen in our December 10 fetch).\n\nChange 1: the paid plan formerly called \"Lumo AI Plus\" (\"Unlimited access. AI that respects your privacy\", $12.99 crossed out to $9.99 a month, \"Billed at $119.88 every 12 months\") is now \"Lumo Basic\" (\"For everyday chats\") at the same listed price. Its feature list changed from \"More Max model usage\", \"More messages & chat history\", \"More image generations\", \"Unlimited Projects\" and \"Unlimited Custom Lumos\" to \"More usage\", \"More image generation\" and \"More skills, projects, and scheduled tasks\".\n\nChange 2: a new \"Lumo Plus\" (\"For getting more done\", marked Recommended) offers \"2x Basic usage\", \"Extended image generation\" and \"Maximum skills and projects\". On December 10 the page listed it at the same $12.99 crossed out to $9.99 a month, \"Billed at $119.88 every 12 months\", as Basic.\n\nChange 3: a new \"Lumo Ultra\" (\"For coding and building\") at $49.99 crossed out to $39.99 a month, \"Billed at $479.88 every 12 months\", with \"5x Plus usage\", \"Maximum image generation\" and \"API access with $50 a month credit\". All three paid tiers show a \"30-day money-back guarantee\"."
+ },
+ {
+  "service": "Disney+",
+  "page": "pricing",
+  "headline": "Disney+ adds a STARZ add-on at $11.99 a month and relabels its 6-month bundles as \"price lock\" plans",
+  "tldr": "Disney+'s plan page now offers STARZ as an add-on inside the Disney+ app: 7-day free trial, then $11.99/month, auto-renewing. Its 6-month bundles are now called price-lock plans.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://www.disneyplus.com/",
+  "who": "Disney+ and Hulu subscribers in the US, especially anyone considering STARZ or a 6-month bundle",
+  "redline": [
+   {
+    "before": "",
+    "after": "STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled.",
+    "label": "Plans · STARZ Add-on footnote",
+    "note": "A trial that rolls into a paid add-on unless you cancel.",
+    "src": "raw"
+   },
+   {
+    "before": "Reg. monthly or 6 month plan options",
+    "after": "Reg. monthly or 6-month price lock plan options",
+    "label": "Plans · Disney+, Hulu Bundle",
+    "src": "raw"
+   },
+   {
+    "before": "**Effective at the end of billing period.",
+    "after": "**Effective at the end of the subscription term.",
+    "label": "Plans · \"Switch or cancel** anytime\" footnote",
+    "note": "On a 6-month plan, a switch or cancellation waits until the 6 months are up.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you start the STARZ trial, set a reminder: it auto-renews at $11.99/month after 7 days unless you cancel",
+   "On a 6-month price-lock bundle, a switch or cancellation takes effect at the end of the 6-month term"
+  ],
+  "what": "Disney+'s [plans page](https://www.disneyplus.com/) changed in our December 10 fetch.\n\nChange 1: a new \"STARZ Add-on\" appears under \"Looking for more?\" on the bundle plans, with \"Try free for 7 days, then $11.99 / mo\" and \"Stream STARZ content directly in the Disney+ app\". The footnote: \"STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only.\"\n\nChange 2: the Disney+, Hulu Bundle line \"Reg. monthly or 6 month plan options\" now reads \"Reg. monthly or 6-month price lock plan options\". Prices are unchanged: $11.99 / mo for 6 months, $19.99 / mo for 6 months for Premium, then renewing monthly at $12.99 and $21.99.\n\nChange 3: the footnote on \"Switch or cancel** anytime\" changed from \"Effective at the end of billing period\" to \"Effective at the end of the subscription term.\"\n\nOther changes: the bundle cards were reworded (for example \"The entire Disney+ and Hulu library\"), and the ESPN College Football line now reads \"2 ESPN College Football games every Saturday during football season on Disney+\"."
+ }
+]

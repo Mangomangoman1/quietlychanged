@@ -1202,5 +1202,35 @@
    "note",
    "183 ok / 4 failed, 11 changed; no real changes (Temu Dec 7 terms now in effect, covered Nov 13). No swap."
   ]
+ ],
+ "flaky_2026-12-10": [
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars) continues; kept"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",
+   "ReadTimeout (one-off); kept"
+  ],
+  [
+   "note",
+   "184 ok / 4 failed, 14 changed; 4 changes (Bank of America Jan 25 AI-agent terms, Robinhood margin +0.25, Proton Lumo tiers, Disney+ STARZ add-on); Booking.com Dec 10 terms now in effect (covered Nov 8). Roblox fetched OK today. No swap."
+  ]
  ]
 }

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Robinhood · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-10-robinhood-robinhood-raises-margin-interest-rates-by-0-25-po
+ ints-on-every-tier-t@quietlychanged.com
+DTSTAMP:20261210T131731Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Robinhood: Took effect
+DESCRIPTION:Robinhood's fee schedule now shows margin rates as of Dec 10\,
+  each 0.25 points higher: 5.50% up to $50\,000 (was 5.25%)\, down to 4.45
+ % above $50 million.\n\nhttps://quietlychanged.com/changes/2026-12-10-rob
+ inhood-robinhood-raises-margin-interest-rates-by-0-25-points-on-every-tie
+ r-t/
+URL:https://quietlychanged.com/changes/2026-12-10-robinhood-robinhood-rais
+ es-margin-interest-rates-by-0-25-points-on-every-tier-t/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Robinhood — Took effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

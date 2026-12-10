@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bank of America · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-10-bank-of-america-bank-of-america-s-jan-25-online-banking-agr
+ eement-bans-outside@quietlychanged.com
+DTSTAMP:20261210T131731Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Bank of America: Takes effect
+DESCRIPTION:From Jan 25\, 2027\, Bank of America's online banking terms sa
+ y you can't use an outside AI agent with your account unless it approves\
+ , and you're liable for anything one does.\n\nhttps://quietlychanged.com/
+ changes/2026-12-10-bank-of-america-bank-of-america-s-jan-25-online-bankin
+ g-agreement-bans-outside/
+URL:https://quietlychanged.com/changes/2026-12-10-bank-of-america-bank-of-
+ america-s-jan-25-online-banking-agreement-bans-outside/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Bank of America — Takes effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR
