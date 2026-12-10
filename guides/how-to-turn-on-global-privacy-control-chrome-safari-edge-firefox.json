@@ -2,9 +2,9 @@
  "title": "How to turn on Global Privacy Control in Chrome, Safari, Edge and Firefox (and why Chrome's is California-only)",
  "short": "Global Privacy Control guide",
  "desc": "Where the 'don't sell or share my data' (Global Privacy Control) switch is in Chrome, Edge, Firefox and Safari, who gets it (Chrome: California only), what California's Jan 1, 2027 browser law requires, and CalPrivacy's new rules.",
- "dek": "Short answer: Chrome 157 and later has the switch under Settings > Privacy and security > Third-party cookies & site data > Site requests, but Google only shows it in California. Edge has it across the US, Firefox for everyone, and Safari only in the iOS 27.3 beta. California's law requiring a switch in every browser starts January 1, 2027.",
+ "dek": "Short answer: Chrome 157 and later has the switch under Settings > Privacy and security > Third-party cookies & site data > Site requests, but Google only shows it in California. Edge has it across the US, Firefox for everyone, and Safari only in the iOS 27.3 beta. California's law requiring a switch in every browser starts January 1, 2027. Update Dec 10: nine states opened a sweep of businesses that ignore the signal.",
  "published": "2026-12-07",
- "modified": "2026-12-07",
+ "modified": "2026-12-10",
  "services": [
   "Google Chrome"
  ],
@@ -91,6 +91,18 @@
    ]
   },
   {
+   "h": "Update, December 10: nine states open a sweep of companies that ignore the signal"
+  },
+  {
+   "p": "On December 9–10, 2026, state regulators announced a joint investigation into whether businesses actually honor these signals. California's Attorney General's release ([oag.ca.gov](https://oag.ca.gov/news/press-releases/attorney-general-bonta-nationwide-partners-announce-bipartisan-privacy-sweep)) says the sweep covers \"potential noncompliance with the Global Privacy Control (GPC) and other opt-out preference signals (OOPS)\" and that \"participating states are contacting businesses that do not appear to be processing consumers' opt-out requests as required by law.\" It was announced with CalPrivacy and the attorneys general of Connecticut, Delaware, Maryland, Minnesota, New Jersey, New Hampshire and Oregon. Connecticut's release ([portal.ct.gov](https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-bipartisan-privacy-sweep-to-enforce-consumer-rights)) names Colorado instead of Connecticut itself in the list, so across the two releases nine states are involved: California, Colorado, Connecticut, Delaware, Maryland, Minnesota, New Jersey, New Hampshire and Oregon. Neither release names the companies being contacted."
+  },
+  {
+   "p": "What it means for you: turning the signal on is now the option regulators themselves recommend. Both releases list \"Enabling Global Privacy Control\" as Option 1 and say \"GPC can be downloaded via a browser extension; some browsers offer a GPC setting.\" California's release adds that \"Since 2021, Californians have been able to use GPC to opt out of the sale of their personal information.\" If a site's opt-out link is not working or hard to find, California's release says you may report it at oag.ca.gov/report, and Connecticut's says you can file a complaint online with its Attorney General."
+  },
+  {
+   "p": "One catch for Chrome users outside California: Connecticut's release says a signal \"must be sent using a platform, technology, or mechanism that allows the business to reasonably determine whether the consumer is a Connecticut resident,\" and Chrome's built-in switch is shown only in California (see above). A browser extension or one of the browsers that offers the setting everywhere avoids that gap. The Connecticut release also says the law does not cover every business, noting \"specific revenue thresholds\" and exemptions such as HIPAA-regulated health care companies."
+  },
+  {
    "h": "What California's January 1, 2027 browser law requires"
   },
   {
@@ -131,6 +143,10 @@
   [
    "What changes on January 1, 2027?",
    "California's Opt Me Out Act requires every browser to include an opt-out preference signal setting that is \"easy for a reasonable person to locate and configure\"."
+  ],
+  [
+   "Are regulators checking whether websites honor Global Privacy Control?",
+   "Yes. On December 9–10, 2026, California, Connecticut and other states announced a joint sweep contacting businesses that \"do not appear to be processing consumers' opt-out requests as required by law.\" Neither state's release names the companies."
   ]
  ],
  "sources": [
@@ -177,6 +193,14 @@
   [
    "CalPrivacy: Initial Statement of Reasons, OOPS",
    "https://cppa.ca.gov/regulations/pdf/initial_statement_of_reasons_oops.pdf"
+  ],
+  [
+   "California Attorney General: bipartisan privacy sweep on Global Privacy Control (Dec 9, 2026)",
+   "https://oag.ca.gov/news/press-releases/attorney-general-bonta-nationwide-partners-announce-bipartisan-privacy-sweep"
+  ],
+  [
+   "Connecticut Attorney General: bipartisan privacy sweep (Dec 10, 2026)",
+   "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-tong-announces-bipartisan-privacy-sweep-to-enforce-consumer-rights"
   ]
  ]
 }
