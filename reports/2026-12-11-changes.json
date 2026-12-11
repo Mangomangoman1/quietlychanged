@@ -1,0 +1,206 @@
+[
+ {
+  "service": "Anthropic Claude",
+  "page": "privacy",
+  "headline": "Anthropic's privacy policy now says AI systems may review activity across your Claude conversations and account, and a flagged account can be used for training even if you opted out",
+  "tldr": "Anthropic now says automated systems, including AI models, may review activity across your conversations and account, and a flagged account can feed training even after you opt out.",
+  "impact": 2,
+  "themes": [
+   "ai-and-your-data"
+  ],
+  "url": "https://www.anthropic.com/legal/privacy",
+  "who": "Anyone who uses Claude on the web, desktop, mobile or Claude Code, especially people who opted out of model training or use voice dictation",
+  "redline": [
+   {
+    "before": "Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations are flagged for safety review",
+    "after": "Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations or account are flagged for safety review",
+    "label": "Privacy Policy · Training and the opt-out",
+    "note": "The safety exception to the training opt-out now covers a whole flagged account, not just flagged conversations.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "We may use automated systems, including AI models, to review activity across your conversations and account for potential harm.",
+    "label": "Privacy Policy · Training and the opt-out",
+    "note": "New: AI review of everything you do, not only single chats.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "By default, we don’t keep your audio and delete the recording after converting the speech to text. You can choose to share the audio recordings and voice chat data from your dictation sessions with Anthropic to improve Anthropic AI models. Audio sharing is off unless you turn it on.",
+    "label": "Privacy Policy · Inputs and Outputs",
+    "note": "Voice recordings are deleted by default; sharing them for training is opt-in.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "Check your Claude privacy settings to confirm whether model training is on or off for your account",
+   "Leave audio sharing off unless you want your dictation recordings used to improve Anthropic's models",
+   "If you set up a public Claude profile, review what it shows: the policy says profile details may be visible to other users or the public depending on your settings"
+  ],
+  "what": "Anthropic edited its [privacy policy](https://www.anthropic.com/legal/privacy) (seen in our December 11 fetch, compared with December 10).\n\nChange 1: the exception to the training opt-out got wider. The policy still says Anthropic may train on your Inputs and Outputs \"unless you opt out through your account settings\", and that it will use them anyway when content is flagged for safety review. That used to read \"your conversations are flagged for safety review\"; it now reads \"your conversations or account are flagged for safety review\". A new sentence follows: \"We may use automated systems, including AI models, to review activity across your conversations and account for potential harm.\"\n\nChange 2: voice. A new passage says that if you use audio features such as dictation, \"your speech is converted to a text Input. By default, we don’t keep your audio and delete the recording after converting the speech to text.\" You can choose to share \"the audio recordings and voice chat data from your dictation sessions with Anthropic to improve Anthropic AI models. Audio sharing is off unless you turn it on.\"\n\nChange 3: profiles. Some services \"may also allow you to create a username, upload a profile picture, or share other information as part of a profile, which may be visible to other users or the public depending on the Service and your settings.\"\n\nOther changes: the list of things you need rights to share now includes \"sharing audio\", and \"instructing Claude to retrieve or act on information\" became \"enabling Claude to retrieve or act on information\". Third-party data Claude pulls in now covers services \"you connect or interact with\"."
+ },
+ {
+  "service": "Google",
+  "page": "privacy",
+  "headline": "Google's privacy policy adds age-range data from third parties and sharing with partners for advertising on certain YouTube content when you direct it",
+  "tldr": "Google now says it may get your general age range from third parties for age-appropriate experiences, and share data with partners on some YouTube content for ads if you direct it to.",
+  "impact": 2,
+  "themes": [
+   "ads-and-tracking"
+  ],
+  "url": "https://policies.google.com/privacy?hl=en",
+  "who": "Everyone with a Google Account, especially YouTube viewers and US residents in states with new privacy laws",
+  "redline": [
+   {
+    "before": "",
+    "after": "We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences.",
+    "label": "Privacy Policy · Information we collect",
+    "note": "Age signals can now come from outside Google.",
+    "src": "raw"
+   },
+   {
+    "before": "We also provide you with controls to",
+    "after": "Or if you direct us to, we’ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising. We provide you with controls to",
+    "label": "Privacy Policy · Sharing with your consent",
+    "note": "A new consent-based sharing route tied to YouTube advertising.",
+    "src": "raw"
+   },
+   {
+    "before": "Protect against harm to the rights, property or safety of Google, our",
+    "after": "Protect against harm to the rights, property or safety of Google, our users (including taking measures to ensure age-appropriate experiences), or the public.",
+    "label": "Privacy Policy · Legal reasons",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "Review third-party access in your Google Account under \"review and manage third party apps and sites\", which the policy links next to the new YouTube sharing line",
+   "Check My Activity in your Google Account to see the activity data Google stores"
+  ],
+  "what": "Google updated its [privacy policy](https://policies.google.com/privacy?hl=en) (seen in our December 11 fetch).\n\nChange 1: age data from outside Google. A new sentence: \"We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences.\" The legal-reasons list now says Google protects \"our users (including taking measures to ensure age-appropriate experiences)\".\n\nChange 2: YouTube advertising partners. After the restaurant-booking example of sharing with your permission, the policy adds: \"Or if you direct us to, we’ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising.\" The list of sharing \"with your consent\" now includes \"for advertising on certain YouTube content where you direct us.\"\n\nOther changes: Google says that when improving services, \"Where possible, we anonymize your information before using it for these purposes.\" Activity data now includes \"system activity or other unique identifiers\". A sentence about enforcing terms adds \"identifying and addressing illegal activity, such as activity involving child sexual abuse material.\" A \"Consumer Health Privacy Notice\" joins the list of service notices, the Louisiana Data Privacy Act and Oklahoma Senate Bill 546 join the US state-law list, and the government-requests paragraph now points to Google's \"data disclosure policies\" instead of the line about its legal team reviewing \"each and every request\"."
+ },
+ {
+  "service": "YouTube TV",
+  "page": "pricing",
+  "headline": "YouTube TV cuts its free trial to 10 days on every plan, down from 21",
+  "tldr": "YouTube TV's plans page now offers a 10-day free trial on every plan, down from 21 days on Dec 10.",
+  "impact": 2,
+  "themes": [],
+  "url": "https://tv.youtube.com/learn/explore-plans/",
+  "who": "People thinking about trying YouTube TV",
+  "redline": [
+   {
+    "before": "21-day free trial",
+    "after": "10-day free trial",
+    "label": "Plans · every plan card",
+    "note": "The trial has moved from 10 to 5 to 2 to 21 and now 10 days since mid-November.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you were planning to try YouTube TV, check the trial length shown at signup and set a reminder to cancel before it ends",
+   "Note the main plan rises to $89.99 a month for current members from the first bill on or after Jan 6, 2027"
+  ],
+  "what": "Every plan card on YouTube TV's [plans page](https://tv.youtube.com/learn/explore-plans/) changed from \"21-day free trial\" to \"10-day free trial\" (seen in our December 11 fetch). Prices on the cards did not change: the 100+ channel plans still show $89.99/mo.\n\nHow it compares: we logged the trial at 10 days in mid-November, 5 days after that, 2 days on November 26, and 21 days on December 1. The 21-day trial lasted about ten days."
+ },
+ {
+  "service": "Anthropic Claude",
+  "page": "pricing",
+  "headline": "Claude's pricing page adds Claude Duet, included with Pro, Max, Ultra and Team, and drops Claude Cowork from the Team premium seat",
+  "tldr": "Anthropic lists a new Claude Duet as included with Pro, Max, Ultra and Team, sharing your plan's usage limits; Team premium seats now list Duet where Cowork was.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://www.anthropic.com/pricing",
+  "who": "Claude Pro, Max, Ultra and Team subscribers",
+  "redline": [
+   {
+    "before": "Claude Code and Claude Cowork",
+    "after": "Claude Code and Claude Duet",
+    "label": "Pricing · Team, premium seat",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "Claude Duet is included with Pro, Max, Ultra and Team plans. It shares your plan's usage limits with the rest of Claude. Enterprises can request the private beta through our sales team.",
+    "label": "Pricing · FAQ",
+    "note": "Duet draws from the same usage pool as everything else.",
+    "src": "raw"
+   }
+  ],
+  "what": "Anthropic's [pricing page](https://www.anthropic.com/pricing) added a product called Claude Duet (seen in our December 11 fetch). It appears in the plan comparison marked \"New\", with \"Claude Duet availability depends on your billing country.\" The FAQ says: \"Claude Duet is included with Pro, Max, Ultra and Team plans. It shares your plan's usage limits with the rest of Claude. Enterprises can request the private beta through our sales team.\" The Enterprise column lists \"Claude Duet (private beta, on request)\".\n\nThe usage-limits FAQ now says activity across Claude on web, desktop, mobile, \"Claude Code, and Claude Duet all draws from the same pool.\" On the Team premium seat, \"Claude Code and Claude Cowork\" became \"Claude Code and Claude Duet\"; Claude Cowork no longer appears anywhere on the page. The page does not describe what Duet does."
+ },
+ {
+  "service": "Proton",
+  "page": "pricing",
+  "headline": "Proton's new Lumo Plus is now listed at $19.99 a month billed yearly, double the price the page showed a day earlier",
+  "tldr": "Lumo Plus now shows $24.99 crossed out to $19.99 a month, billed $239.88 a year. On Dec 10 the page listed it at $9.99, the same as Lumo Basic.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://proton.me/pricing",
+  "who": "People considering Proton's Lumo AI plans",
+  "redline": [
+   {
+    "before": "Billed at $119.88 every 12 months.",
+    "after": "Billed at $239.88 every 12 months.",
+    "label": "Pricing · Lumo Plus",
+    "note": "The Dec 10 price looks like it was a placeholder copied from Lumo Basic.",
+    "src": "raw"
+   }
+  ],
+  "what": "On Proton's [pricing page](https://proton.me/pricing), the new Lumo Plus plan (\"For getting more done\", marked Recommended) changed from \"23% off\", $12.99 crossed out to $9.99 a month, \"Billed at $119.88 every 12 months\" to \"20% off\", $24.99 crossed out to $19.99 a month, \"Billed at $239.88 every 12 months\" (seen in our December 11 fetch).\n\nWhat it replaces: on December 10 Proton split its Lumo AI plans into Basic, Plus and Ultra ([our coverage](/changes/2026-12-10-proton-proton-splits-lumo-ai-plus-into-basic-and-plus-tiers-and-adds-a-39-99-a/)). That day Plus showed the same price as Basic. Lumo Basic is unchanged at $9.99 a month billed yearly."
+ },
+ {
+  "service": "Canva",
+  "page": "privacy",
+  "headline": "Canva moves its student privacy rules out of the main privacy policy and into a separate Canva Education Privacy Notice",
+  "tldr": "Canva's main privacy policy no longer spells out its student protections, such as no ads and no AI training on Canva Education content; it now points to a separate notice.",
+  "impact": 1,
+  "themes": [],
+  "url": "https://www.canva.com/policies/privacy-policy/",
+  "who": "Teachers, schools and parents of students using Canva Education",
+  "redline": [
+   {
+    "before": "We do not serve advertising to students using Canva Education. We will not use User Content of Canva Education for AI training.",
+    "after": "",
+    "label": "Privacy Policy · Section 2",
+    "note": "Removed from the main policy; we could not fetch the new notice to confirm it carries the same promise.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "Students (including children under 13) may only use Canva through Canva Education in a school-managed environment, as authorized by the relevant Educational Institution.",
+    "label": "Privacy Policy · 9.2 Canva Education (K-12)",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you manage a school's Canva Education account, read the Canva Education Privacy Notice linked from the privacy policy's \"Other policies\" list"
+  ],
+  "what": "Canva rewrote Section 9 of its [privacy policy](https://www.canva.com/policies/privacy-policy/) (seen in our December 11 fetch). The old \"9. Canva Education\" section, with its list of service providers that process student data (including OpenAI for \"Canva AI products\"), the inactive-account deletion schedule, and the COPPA and FERPA certification note, is gone. The new \"9. Children and Canva Education (K-12)\" says student practices \"are described in the Canva Education Privacy Notice\" and that if the two conflict, \"the Notice applies.\" Canva Campus (higher education) is covered by the main policy.\n\nCanva also removed the Canva Education carve-outs scattered through the policy, including \"We do not serve advertising to students using Canva Education. We will not use User Content of Canva Education for AI training.\" and \"We do not sell or share personal information of students using Canva Education.\" The new notice returned an error when we tried to fetch it on December 11, so we haven't confirmed it repeats those lines.\n\nOther changes: the general policy now says children under 13 \"may not access or use the Service other than through Canva Education\", and the AI personalization settings link moved next to the Memories paragraph."
+ },
+ {
+  "service": "Audible",
+  "page": "pricing",
+  "headline": "Audible's member benefits page drops its $99-for-a-year Premium offer",
+  "tldr": "Audible removed the \"LIMITED TIME OFFER | $99 for a year of Premium\" banner; the yearly plan is listed at $229.50.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://www.audible.com/ep/memberbenefits",
+  "who": "People thinking about buying a year of Audible Premium",
+  "redline": [
+   {
+    "before": "LIMITED TIME OFFER | $99 for a year of Premium",
+    "after": "",
+    "label": "Member benefits · yearly plan",
+    "src": "raw"
+   }
+  ],
+  "what": "Audible's [member benefits page](https://www.audible.com/ep/memberbenefits) no longer shows \"LIMITED TIME OFFER | $99 for a year of Premium\" or \"That's like $8.25/mo. Terms apply.\" (seen in our December 11 fetch). The yearly plan next to it is still listed at \"$229.50/year\"."
+ }
+]
