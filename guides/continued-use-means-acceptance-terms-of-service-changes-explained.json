@@ -1,0 +1,286 @@
+{
+ "title": "What \"continued use means acceptance\" means: terms of service update emails explained (13 services compared)",
+ "short": "Continued use = acceptance, explained",
+ "desc": "Got a \"we're updating our terms\" email? Most services say that simply keeping your account means you accept. What 13 companies' terms promise on notice, timing and your way out, quoted and checked Dec 11, 2026.",
+ "dek": "Short answer: in almost every consumer terms of service, doing nothing is saying yes. If you keep using the service after the new terms take effect, the company treats that as your agreement. What differs is how much warning you get and what you can do instead. Dropbox promises at least 30 days and a prorated refund; Netflix and GitHub promise 30 days or a month for big changes; Apple's media terms say changes take effect immediately. We compared the change clauses of 13 services, quoted from the terms we saved on December 11, 2026.",
+ "published": "2026-12-11",
+ "modified": "2026-12-11",
+ "services": [
+  "Netflix",
+  "Spotify",
+  "Apple",
+  "Google",
+  "Microsoft 365",
+  "TikTok",
+  "Discord",
+  "DoorDash",
+  "PlayStation Plus",
+  "GitHub",
+  "LinkedIn",
+  "Pinterest",
+  "Dropbox"
+ ],
+ "changes": [
+  "2026-11-24-discord-discord-s-dec-15-terms-let-server-admins-show-server-content-in-search",
+  "2026-11-13-pinterest-pinterest-s-new-terms-are-live-the-30-day-window-to-opt-out-of-arbitr",
+  "2026-11-10-dropbox-dropbox-s-jan-1-terms-free-accounts-can-be-closed-after-6-months-withou",
+  "2026-10-16-doordash-arbitration-now-covers-vendors-like-stripe-robot-deliveries-added"
+ ],
+ "body": [
+  {
+   "h": "What \"continued use means acceptance\" means"
+  },
+  {
+   "p": "Most terms of service have a clause that lets the company rewrite the contract later. Instead of asking you to click \"I agree\" again, the clause says that if you keep using the service once the new version is in effect, you have accepted it. So the \"we're updating our terms\" email is usually not a request. It's a notice, and the deadline in it is the date your silence turns into agreement."
+  },
+  {
+   "p": "That's why QuietlyChanged exists: the changes that matter (arbitration, price rules, what happens to your data) often arrive this way. Here is what 13 widely used services actually promise when they change their terms."
+  },
+  {
+   "h": "13 services side by side"
+  },
+  {
+   "table": {
+    "headers": [
+     "Service",
+     "Notice they promise",
+     "When changes take effect",
+     "How you \"accept\"",
+     "Your way out"
+    ],
+    "rows": [
+     [
+      "**Apple** (Media Services)",
+      "None promised in the change clause",
+      "\"effective immediately\"",
+      "\"Your continued use of the Services will be deemed acceptance thereof.\"",
+      "Stop using the services"
+     ],
+     [
+      "**Netflix**",
+      "Notice to existing members for material changes; \"at least one month\" before price or plan changes",
+      "Immediately, but material changes for existing members \"one month following notice\"",
+      "Keeping your membership",
+      "\"you can cancel your subscription before the change takes effect\""
+     ],
+     [
+      "**Spotify**",
+      "\"any reasonable means, including by posting the revised Terms\"; for material changes it \"will seek to\" add email or a pop-up",
+      "On the stated effective date",
+      "\"Your use of the Spotify Service following any changes to these Terms will constitute your acceptance of such changes.\"",
+      "Premium: close the account before your renewal date or 30 days after the effective date, \"whichever occurs first\""
+     ],
+     [
+      "**Google**",
+      "\"reasonable advance notice and the opportunity to review the changes\" for material changes, with exceptions",
+      "After the notice period",
+      "Continuing to use the services",
+      "\"remove your content and stop using the services\""
+     ],
+     [
+      "**Microsoft** (incl. Microsoft 365, Xbox)",
+      "\"we'll tell you when we do\"",
+      "When the changes \"become effective\"",
+      "\"Using the Services after the changes become effective means you agree to the new terms.\"",
+      "Stop using the services and close your Microsoft account"
+     ],
+     [
+      "**TikTok**",
+      "Notice of updates, but \"You agree to regularly review the Terms\"",
+      "The \"Last Updated\" date",
+      "\"If you continue to use the Platform after any updated Terms are in effect, you agree to be bound\"",
+      "Stop using TikTok"
+     ],
+     [
+      "**Discord**",
+      "\"reasonable advance notice (unless the updates are urgent)\"; 30 days for arbitration changes",
+      "After the changes have taken effect",
+      "\"If you continue to use our services after the changes have taken effect, it means that you agree to the changes.\"",
+      "Stop using Discord; arbitration changes can be rejected by opting out"
+     ],
+     [
+      "**DoorDash**",
+      "Email \"or by other means\" for material changes",
+      "After the notice",
+      "\"Your continued use of the Services after any such notice constitutes your agreement to such changes.\"",
+      "Stop using DoorDash"
+     ],
+     [
+      "**PlayStation**",
+      "\"by e-mail or other communication when you sign in\" for material changes",
+      "Not stated",
+      "Continued use, \"including use by your children on the associated Accounts\"",
+      "Contact customer service to terminate the agreement and your accounts"
+     ],
+     [
+      "**GitHub**",
+      "\"at least 30 days\" for material changes \"such as price increases\"",
+      "30 days after notice; other changes on posting",
+      "\"Customer's continued use of the Service after those 30 days constitutes agreement\"",
+      "Stop using GitHub"
+     ],
+     [
+      "**LinkedIn**",
+      "\"publish or send a notice\"",
+      "The updated terms' effective date",
+      "Continued use \"means that you are consenting to the updated terms as of their effective date\"",
+      "Close your account"
+     ],
+     [
+      "**Pinterest**",
+      "Notice of material changes \"before any update enters into effect\", \"Unless otherwise required by law\"",
+      "When the update enters into effect",
+      "\"Your continued access to or use of Pinterest after such an update constitutes your binding acceptance of such changes.\"",
+      "Stop using Pinterest"
+     ],
+     [
+      "**Dropbox**",
+      "Email or in-product notice if an update affects your use or legal rights",
+      "\"no less than 30 days from when we notify you\"",
+      "\"By continuing to use or access the Services after the updates come into effect, you agree to be bound by the revised Terms.\"",
+      "Cancel before the effective date; \"Where applicable, we'll offer you a prorated refund\""
+     ]
+    ]
+   }
+  },
+  {
+   "h": "Who gives you the most warning, and who gives the least"
+  },
+  {
+   "p": "**Most protective: Dropbox.** It is the only one of the 13 that puts a floor on the notice period (\"no less than 30 days\"), says how it will tell you (email or in-product), and offers money back: \"Where applicable, we'll offer you a prorated refund based on the amounts you have prepaid for Services and your account cancellation date.\" Its January 1, 2027 terms are the current test of that promise ([what they change](../../changes/2026-11-10-dropbox-dropbox-s-jan-1-terms-free-accounts-can-be-closed-after-6-months-withou/))."
+  },
+  {
+   "p": "**Fixed windows: Netflix and GitHub.** Netflix says that for existing members, \"material revisions shall, unless otherwise stated, be effective one month following notice to you\", and separately promises to notify you \"at least one month before any price changes or changes to your subscription plan\". GitHub promises \"at least 30 days\" for material changes, \"such as price increases\"."
+  },
+  {
+   "p": "**Least protective: Apple and TikTok.** Apple's Media Services terms (the contract for the App Store, Apple Music, Apple TV and iCloud purchases) say Apple can modify the agreement \"at any time\" and that changes \"will be effective immediately\". TikTok puts the work on you: \"You agree to regularly review the Terms to stay informed of the latest changes\"."
+  },
+  {
+   "p": "**Soft promises.** Spotify \"will seek to\" email you about material changes, and Pinterest's notice promise begins \"Unless otherwise required by law\". Google's \"reasonable advance notice\" doesn't apply \"when we launch a new service or feature\" or \"in urgent situations\"; Discord's doesn't apply if \"the updates are urgent\"."
+  },
+  {
+   "h": "Price increases work the same way"
+  },
+  {
+   "p": "Several services apply the same rule to prices. Spotify's terms say \"by continuing to use the Spotify Service after the price change takes effect, you will have accepted the new price\", and that you can reject a price change \"by unsubscribing from the applicable Paid Subscription prior to the price change going into effect\". Netflix: \"If you do not wish to accept the price change or change to your subscription plan, you can cancel your subscription before the change takes effect.\" In both cases, missing the email means paying the new price. Our [price guides](../) track every increase."
+  },
+  {
+   "h": "The exception worth knowing: arbitration changes"
+  },
+  {
+   "p": "When a company changes its arbitration clause, the terms sometimes give you a real choice instead of just \"accept or leave\". Discord \"will provide 30 days' notice of the date of any material changes to this Agreement to Arbitrate\", and if you opt out of those changes, \"any prior existing agreement to arbitrate Disputes under a prior version of the Agreement to Arbitrate will not apply to claims not yet filed\" ([Discord's December 15 terms](../../changes/2026-11-24-discord-discord-s-dec-15-terms-let-server-admins-show-server-content-in-search/)). Pinterest's November 12 terms came with a 30-day window to opt out of arbitration ([details](../../changes/2026-11-13-pinterest-pinterest-s-new-terms-are-live-the-30-day-window-to-opt-out-of-arbitr/)). DoorDash says a future material change \"will not apply to any individual claim(s) that you had already provided notice of to DoorDash\" ([DoorDash's arbitration update](../../changes/2026-10-16-doordash-arbitration-now-covers-vendors-like-stripe-robot-deliveries-added/)). Opt-out windows are short and usually require an email or letter, so read the arbitration section of any update email first ([how to opt out of arbitration](../how-to-opt-out-of-forced-arbitration-2026/)). Not every company offers one: Oura's 2026 terms didn't ([our Oura guide](../oura-arbitration-terms-nov-4/))."
+  },
+  {
+   "h": "Can a company just quietly change its terms?"
+  },
+  {
+   "p": "The terms say yes; regulators set limits. In February 2024, FTC staff warned that \"It may be unfair or deceptive for a company to adopt more permissive data practices—for example, to start sharing consumers' data with third parties or using that data for AI training—and to only inform consumers of this change through a surreptitious, retroactive amendment to its terms of service or privacy policy.\". Whether a court would hold you to a specific change depends on the notice you got and where you live. This guide is not legal advice."
+  },
+  {
+   "h": "What to do when the email arrives"
+  },
+  {
+   "ol": [
+    "**Find the effective date.** That's the deadline. Using the service after it counts as agreeing to most of these terms.",
+    "**Look for the arbitration section first.** If there's an opt-out, note the window (often 30 days) and how to send it (usually email or mail). Keep a copy of what you send.",
+    "**Check for price or plan changes.** If you prepaid for a year, check whether a refund applies. Dropbox offers prorated refunds; Spotify Premium users who don't accept must close the account before the renewal date or within 30 days of the effective date, whichever comes first.",
+    "**Save the old version.** TikTok even tells you to: \"You should print off or save a local copy of the Terms for your records.\" QuietlyChanged saves the terms of every service we track daily, so you can compare.",
+    "**Decide before the date, not after.** Under most of these clauses, quitting later doesn't undo your acceptance for the time you kept using the service."
+   ]
+  },
+  {
+   "h": "How we keep this page current"
+  },
+  {
+   "p": "QuietlyChanged saves the terms of 100+ services every day and publishes a dated breakdown when one changes. Every quote on this page was checked against the copies we saved on December 11, 2026. Follow a service's page, for example [Spotify](../../services/spotify/), [Netflix](../../services/netflix/), [Discord](../../services/discord/) or [Dropbox](../../services/dropbox/), to see its next change. This guide is a summary, not legal advice."
+  }
+ ],
+ "sources": [
+  [
+   "Apple Media Services Terms and Conditions, Contract Changes (saved Dec 11, 2026)",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Netflix Terms of Use, sections 2.7 and 7.6 (saved Dec 11, 2026)",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Spotify Terms of Use, Price and tax changes; Changes (saved Dec 11, 2026)",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Google Terms of Service, About these terms (saved Dec 11, 2026)",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Microsoft Services Agreement, Changes to These Terms (saved Dec 11, 2026)",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "TikTok Terms of Service (US), Changes to the Terms (saved Dec 11, 2026)",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "Discord Terms of Service, Changes; Changes to this Agreement to Arbitrate (saved Dec 11, 2026)",
+   "https://discord.com/terms"
+  ],
+  [
+   "DoorDash Consumer Terms and Conditions, Modifications (saved Dec 11, 2026)",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "PlayStation Network Terms of Service, 1.3 and 16.1 (saved Dec 11, 2026)",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "GitHub Terms of Service, Changes to These Terms (saved Dec 11, 2026)",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "LinkedIn User Agreement, 1.3 Changes (saved Dec 11, 2026)",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "Pinterest Terms of Service, 13a Notification procedures and changes (saved Dec 11, 2026)",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Dropbox Terms of Service, Modifications (saved Dec 11, 2026)",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "FTC Office of Technology and Division of Privacy and Identity Protection staff, \"AI (and other) Companies: Quietly Changing Your Terms of Service Could Be Unfair or Deceptive\" (Feb 13, 2024)",
+   "https://www.ftc.gov/policy/advocacy-research/tech-at-ftc/2024/02/ai-other-companies-quietly-changing-your-terms-service-could-be-unfair-or-deceptive"
+  ]
+ ],
+ "faq": [
+  [
+   "What does \"continued use constitutes acceptance\" mean?",
+   "It means the company treats you as having agreed to its new terms if you keep using the service after they take effect. You don't have to click anything. Microsoft's version: \"Using the Services after the changes become effective means you agree to the new terms.\""
+  ],
+  [
+   "Do I have to accept updated terms of service?",
+   "Under most consumer terms, your only alternative is to stop using the service, usually by closing your account before the effective date. Some arbitration changes are an exception: Discord and Pinterest have offered opt-outs that keep the old dispute rules without leaving."
+  ],
+  [
+   "How much notice do companies have to give before changing their terms?",
+   "It depends on the contract and the law. Of the 13 terms we compared, Dropbox promises \"no less than 30 days\", GitHub \"at least 30 days\" for material changes, and Netflix one month for material changes and price changes. Apple's media terms say changes are \"effective immediately\"."
+  ],
+  [
+   "Is a terms-of-service change binding if I didn't read the email?",
+   "The companies' terms say yes: the trigger is using the service, not reading the notice. Whether a court agrees in a particular case depends on the notice given and the law where you live. The FTC has warned that quietly making retroactive changes to how data is used may be unfair or deceptive. This is not legal advice."
+  ],
+  [
+   "Can I get a refund if I don't agree to new terms?",
+   "Only if the terms or the law give you one. Dropbox says that \"Where applicable, we'll offer you a prorated refund\" for prepaid time if you cancel before updated terms take effect. Most of the other terms we compared offer cancellation, not a refund."
+  ],
+  [
+   "Does continuing to use a service mean I accept a price increase?",
+   "At Spotify, yes: \"by continuing to use the Spotify Service after the price change takes effect, you will have accepted the new price.\" Netflix says you can cancel before a price change takes effect if you don't accept it."
+  ],
+  [
+   "How do I know when a company changes its terms?",
+   "Watch for the email, in-app banner or sign-in notice, and check the effective date. QuietlyChanged also saves the terms of 100+ services daily and publishes what changed, in plain English, with the date it takes effect."
+  ]
+ ]
+}
