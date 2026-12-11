@@ -202,5 +202,123 @@
    }
   ],
   "what": "Audible's [member benefits page](https://www.audible.com/ep/memberbenefits) no longer shows \"LIMITED TIME OFFER | $99 for a year of Premium\" or \"That's like $8.25/mo. Terms apply.\" (seen in our December 11 fetch). The yearly plan next to it is still listed at \"$229.50/year\"."
+ },
+ {
+  "service": "Capital One",
+  "page": "terms",
+  "headline": "Capital One's Jan 23 bank arbitration clause reaches disputes 'regardless of when' they arose, and opting out takes a letter it must receive",
+  "tldr": "From Jan 23, 2027, Capital One can force checking, savings and CD disputes into private arbitration, even old ones, unless it receives your signed letter within 30 days.",
+  "impact": 3,
+  "themes": [
+   "forced-arbitration",
+   "not-our-problem"
+  ],
+  "url": "https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/",
+  "who": "Capital One 360 Checking, MONEY Teen Checking, 360 Savings, 360 Performance Savings, Kids Savings, 360 Money Market and 360 CD customers in the U.S., including joint account holders and authorized users; also Discover bank customers whose accounts are moving to Capital One, and anyone who lets an AI assistant, app or other person use their Capital One bank account",
+  "effective": "2027-01-23",
+  "deadline": "Takes effect",
+  "seo_title": "Capital One arbitration opt-out (Jan 23, 2027): the fine print, the deadline and how to reject it",
+  "seo_desc": "Capital One's new bank-account arbitration clause takes effect Jan 23, 2027. It covers past disputes too, needs a signed letter Capital One must receive within 30 days, and adds Rule 68 cost-shifting and an AI-agent liability rule.",
+  "redline": [
+   {
+    "before": "",
+    "after": "regardless of when that dispute arose, including, for example, a dispute based on a federal or state statute or local ordinance (“Claim”), either you or we may choose to resolve the Claim by binding arbitration, as described below, instead of in court",
+    "label": "360 Checking disclosures · Arbitration Agreement, Agreement to Arbitrate",
+    "note": "The clause isn't limited to new problems: disputes about what happened before January 23 are covered too.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "You may reject the arbitration agreement but only if we receive from you a written notice of rejection within 30 days of the effective date of this arbitration agreement, the effective date of a modification to this arbitration agreement, or your your Account opening date, whichever is later.",
+    "label": "360 Checking disclosures · Rejecting this Arbitration Agreement",
+    "note": "Received, not mailed: a letter to a P.O. box in Richmond, Virginia, sent on its own. There is no online option in the text.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "if you authorize or allow any other person, service (automated or otherwise), or Agentic AI to use your account or to assist in making transactions, you are responsible for those actions, including any resulting transactions, even if they do not follow your instructions.",
+    "label": "360 Checking disclosures · Access and use of your account (from Jan 23, 2027)",
+    "note": "A second Jan 23 change: an AI agent's mistakes are yours.",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "To keep your right to go to court, mail a signed rejection notice to Capital One - Arbitration, P.O. Box 85123, Richmond, VA 23285 with your name, address, phone number, account number and signature, in an envelope with nothing else in it, one for each account",
+   "Mail it early with tracking (certified mail with return receipt) and keep a copy: Capital One has to receive it within the window, and our reading of the text is that the window runs to February 22, 2027 (30 days after January 23), but check the date in your own notice",
+   "If an AI assistant, budgeting app or anyone else uses your Capital One bank login, decide before January 23 whether to keep it; from then on its transactions are your responsibility"
+  ],
+  "what": "Capital One has posted new disclosures, all dated 11/17/2026, for its consumer bank accounts: [360 Checking](https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/), [360 Savings](https://www.capitalone.com/bank/disclosures/savings-accounts/online-savings-account/), [360 Performance Savings](https://www.capitalone.com/bank/disclosures/savings-accounts/online-performance-savings-account/), [360 CDs](https://www.capitalone.com/bank/disclosures/cds/online-cds/), [360 Money Market](https://www.capitalone.com/bank/disclosures/savings-accounts/online-money-market-account/), [MONEY Teen Checking](https://www.capitalone.com/bank/disclosures/checking-accounts/teen-checking-account/) and [Kids Savings](https://www.capitalone.com/bank/disclosures/savings-accounts/online-kids-savings-account/). Each now opens with an all-caps warning: \"THIS AGREEMENT CONTAINS AN “ARBITRATION AGREEMENT,” WHICH INCLUDES WAIVERS OF YOUR RIGHT TO A JURY TRIAL AND YOUR CLASS ACTION RIGHTS.\" Each also says: \"Please note that the Arbitration Agreement will not go into effect until January 23, 2027.\" The National Consumer Law Center said on November 18 that Capital One had begun sending notices to retail checking and savings customers. We read all seven pages on December 11, 2026; the quotes below are from the 360 Checking page, and the arbitration text on the savings and CD pages matches.\n\n## Change 1: arbitration, including for old disputes\nUnless you reject it, for any dispute \"arising out of or relating to this Account or the relationships resulting from this Account, regardless of when that dispute arose\", \"either you or we may choose to resolve the Claim by binding arbitration, as described below, instead of in court.\" The caps paragraph spells out what that means: \"THIS MEANS IF EITHER YOU OR WE CHOOSE ARBITRATION, NEITHER PARTY WILL HAVE THE RIGHT TO LITIGATE SUCH CLAIM IN COURT OR TO HAVE A JURY TRIAL OR PARTICIPATE IN A CLASS OR REPRESENTATIVE ACTION. ALSO DISCOVERY AND APPEAL RIGHTS ARE LIMITED IN ARBITRATION.\" Arbitration must go through the American Arbitration Association. Small claims court stays open for individual claims.\n\nWhy \"regardless of when that dispute arose\" matters: Capital One paid to settle a class action over its 360 Savings accounts this year. A federal judge in Virginia gave final approval on April 20, 2026 to a settlement under which Capital One pays \"$425 million in the form of a settlement fund\" and also pays the 360 Performance Savings rate to 360 Savings holders going forward. That case was a class action in court, exactly the kind of case the new waiver is written to stop.\n\n## Change 2: fine print most coverage hasn't mentioned\n- **Cost-shifting:** \"The arbitrator shall apply the cost-shifting provisions of Federal Rule of Civil Procedure 68 after entry of an award.\" In federal court, Rule 68 lets a defendant make a formal settlement offer; if the other side turns it down and ends up with a result no better than the offer, it pays the costs incurred after the offer.\n- **Sanctions:** \"By submitting an arbitration demand, the party and counsel represent that, as in court, they are complying with the requirements of Federal Rule of Civil Procedure 11(b).\" The arbitrator can impose Rule 11 sanctions.\n- **A signed notice first:** before arbitration, you must send a \"Claim Notice\" at least 30 days ahead, and it \"must be personally signed by you\", to Capital One, P.O. Box 30035, Salt Lake City, UT 84130-0035.\n- **Mass claims queue up:** if 25 or more similar claims are filed with the same or coordinated lawyers, each side picks \"up to twenty-five (25) cases to proceed first\"; the next round is another 50, then rounds of \"one hundred (100) cases\" unless an arbitrator speeds things up. The statute of limitations is paused while cases wait.\n- **Appeals only for big cases:** \"if more than $100,000 was genuinely in dispute, then either you or we may choose to appeal to a new panel of three arbitrators.\"\n- **It outlives the account:** the agreement survives \"closing of your Account\" and \"any bankruptcy by you\", among other events.\n\n## Change 3: you answer for AI agents and anyone else you let in\nA new \"Access and use of your account\" section, which \"will not go into effect until January 23, 2027\", says: \"if you authorize or allow any other person, service (automated or otherwise), or Agentic AI to use your account or to assist in making transactions, you are responsible for those actions, including any resulting transactions, even if they do not follow your instructions.\" \"Agentic AI\" is defined as \"any artificial intelligence, autonomous software, algorithm, electronic agent, or system that you deploy or authorize to act on your behalf\". The clause begins \"Except as otherwise prohibited by applicable law\", so federal rules on unauthorized electronic transfers may still apply in some cases; the agreement doesn't say which.\n\n## How to opt out of arbitration\nThe rules are in \"Rejecting this Arbitration Agreement\". \"You may reject the arbitration agreement but only if we receive from you a written notice of rejection within 30 days of the effective date of this arbitration agreement, the effective date of a modification to this arbitration agreement, or your your Account opening date, whichever is later.\" (The doubled \"your\" is Capital One's.) Send it to \"Capital One - Arbitration, P.O. Box 85123, Richmond, VA 23285.\" It \"must include your name, address, phone number, Account number and personal signature. No one else may sign the rejection notice for you. Your rejection notice must not be sent with any other correspondence.\" A rejection covers that account, \"including any joint account holders and Authorized Users\", but \"will not constitute rejection of any prior or future arbitration agreement\", so if you have several Capital One accounts, reject for each one.\n\nThe deadline has been reported two ways. CBS Philadelphia, citing NCLC, describes 30 days from receiving the notice; NCLC's release says the agreement \"only gives customers 30 days to opt-out of the new arbitration clause in writing\". The agreement's own text counts from the effective date (January 23, 2027), a later modification, or the account opening date, whichever is later, and only counts letters Capital One has received. Our reading: for an existing account, the last day for Capital One to receive it is February 22, 2027. The text doesn't say whether a letter that arrives before January 23 counts, but NCLC tells customers to act now. Your notice may give its own date; go by the earliest date you see, and mail it with tracking.\n\nWhat stays the same: you can still use small claims court, the clause is not in force until January 23, 2027, and if Capital One later changes the arbitration agreement, it says it will give \"advance written notice\" and a new 30-day chance to reject the change.\n\nOther changes: Capital One also posts 360 Performance Savings disclosures for Discover savings customers whose accounts are moving to Capital One ([page](https://www.capitalone.com/bank/disclosures/discover-savings/), also dated 11/17/2026). That version has the same arbitration agreement and the same AI clause, without the \"will not go into effect until January 23, 2027\" notes.\n\nHow it compares (checked Dec 11): NCLC's Patrick Crotty told Corporate Crime Reporter: \"I think Capital One was basically the last holdout to introduce an arbitration clause.\" The AI clause is close to Citi's December 8 deposit-agreement amendment (\"even if they exceed or otherwise conflict with any prompts\") and to Bank of America's January 25, 2027 ban on outside AI agents; see our guide to [AI agents and bank account terms](../../guides/ai-agents-bank-account-terms-chase-wells-fargo-bank-of-america-citi/). Our [arbitration opt-out guide](../../guides/how-to-opt-out-of-forced-arbitration-2026/) lists other companies' windows.\n\nCoverage (checked Dec 11): NCLC's November 18 press release, Uprise RI (Nov 19), Corporate Crime Reporter (Dec 9), CBS Philadelphia (Dec 9) and Everyday States (Dec 10) reported the arbitration clause and the mailed opt-out, and Uprise RI noted that it reaches past disputes; Warrant's December 2 roundup of bank AI-agent terms quoted the AI clause. We found no coverage of the Rule 68 and Rule 11 provisions, the mass-claims rounds or the Discover-customer version.",
+  "faq": [
+   [
+    "When does Capital One's arbitration clause take effect?",
+    "January 23, 2027. Every 360 disclosure page dated 11/17/2026 says: \"Please note that the Arbitration Agreement will not go into effect until January 23, 2027.\""
+   ],
+   [
+    "How do I opt out of Capital One arbitration?",
+    "Mail a written rejection to Capital One - Arbitration, P.O. Box 85123, Richmond, VA 23285. It must include your name, address, phone number, account number and personal signature, and must not be sent with any other correspondence. There is no online opt-out in the agreement text, and NCLC says there is no easily accessible online way to do it."
+   ],
+   [
+    "What is the deadline to reject Capital One's arbitration agreement?",
+    "Capital One must receive the letter within 30 days of the effective date (January 23, 2027), a later modification, or your account opening date, whichever is later. For existing accounts that points to February 22, 2027, by our count. Some reports say 30 days from getting the notice, so check your own notice and mail early with tracking."
+   ],
+   [
+    "Does one letter cover all my Capital One accounts?",
+    "No. A rejection covers that account, including joint holders and authorized users, but the agreement says it \"will not constitute rejection of any prior or future arbitration agreement\". Send a rejection for each account."
+   ],
+   [
+    "Does the arbitration clause cover problems from before January 23, 2027?",
+    "The text says it covers disputes relating to the account \"regardless of when that dispute arose\", unless you reject it."
+   ],
+   [
+    "Am I responsible if an AI agent makes a mistake with my Capital One account?",
+    "From January 23, 2027, the agreement says that if you authorize or allow any person, service or \"Agentic AI\" to use your account, you are responsible for those actions \"even if they do not follow your instructions\", except as otherwise prohibited by applicable law."
+   ]
+  ],
+  "sources": [
+   [
+    "Capital One 360 Checking disclosures, dated 11/17/2026 (read Dec 11, 2026)",
+    "https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/"
+   ],
+   [
+    "Capital One 360 Savings disclosures, dated 11/17/2026",
+    "https://www.capitalone.com/bank/disclosures/savings-accounts/online-savings-account/"
+   ],
+   [
+    "Capital One 360 Performance Savings disclosures, dated 11/17/2026",
+    "https://www.capitalone.com/bank/disclosures/savings-accounts/online-performance-savings-account/"
+   ],
+   [
+    "Capital One 360 CD disclosures, dated 11/17/2026",
+    "https://www.capitalone.com/bank/disclosures/cds/online-cds/"
+   ],
+   [
+    "Capital One 360 Money Market disclosures, dated 11/17/2026",
+    "https://www.capitalone.com/bank/disclosures/savings-accounts/online-money-market-account/"
+   ],
+   [
+    "Capital One 360 Performance Savings disclosures for Discover customers, dated 11/17/2026",
+    "https://www.capitalone.com/bank/disclosures/discover-savings/"
+   ],
+   [
+    "Order approving class action settlement, In re Capital One 360 Savings Account Interest Rate Litigation, No. 1:24-md-03111 (E.D. Va.), ECF No. 348, April 20, 2026",
+    "https://storage.courtlistener.com/recap/gov.uscourts.vaed.555308/gov.uscourts.vaed.555308.348.0.pdf"
+   ],
+   [
+    "National Consumer Law Center, \"Capital One Forces Bank Customer Disputes Out of Court and Into Private Arbitration\", Nov 18, 2026",
+    "https://www.nclc.org/capital-one-forces-bank-customer-disputes-out-of-court-and-into-private-arbitration/"
+   ],
+   [
+    "Corporate Crime Reporter, \"Patrick Crotty on Capital One and Forced Arbitration\", Dec 9, 2026",
+    "https://www.corporatecrimereporter.com/news/200/patrick-crotty-on-capital-one-and-forced-arbitration/"
+   ],
+   [
+    "CBS Philadelphia, \"What Capital One customers should know about bank's new arbitration provision\", Dec 9, 2026",
+    "https://www.cbsnews.com/philadelphia/news/capital-one-arbitration-provision-suing/"
+   ],
+   [
+    "Warrant, \"Banks are rewriting their terms for AI agents\", Dec 2, 2026",
+    "https://www.hellowarrant.com/blog/bank-terms-ai-agents-customer-liability"
+   ]
+  ]
  }
 ]

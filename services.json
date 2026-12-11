@@ -392,5 +392,8 @@
  },
  "Google Chrome": {
   "privacy": "https://support.google.com/chrome/answer/18797212?hl=en"
+ },
+ "Capital One": {
+  "terms": "https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/"
  }
 }

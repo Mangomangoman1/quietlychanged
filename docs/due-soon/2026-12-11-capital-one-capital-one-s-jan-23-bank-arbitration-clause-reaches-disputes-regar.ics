@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Capital One · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-11-capital-one-capital-one-s-jan-23-bank-arbitration-clause-re
+ aches-disputes-regar@quietlychanged.com
+DTSTAMP:20261211T194932Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Capital One: Takes effect
+DESCRIPTION:From Jan 23\, 2027\, Capital One can force checking\, savings 
+ and CD disputes into private arbitration\, even old ones\, unless it rece
+ ives your signed letter within 30 days.\n\nhttps://quietlychanged.com/cha
+ nges/2026-12-11-capital-one-capital-one-s-jan-23-bank-arbitration-clause-
+ reaches-disputes-regar/
+URL:https://quietlychanged.com/changes/2026-12-11-capital-one-capital-one-
+ s-jan-23-bank-arbitration-clause-reaches-disputes-regar/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Capital One — Takes effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

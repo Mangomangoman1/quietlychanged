@@ -4,16 +4,18 @@
  "desc": "Chase, Bank of America, Wells Fargo and Citi all added AI-agent clauses in late 2026. Who bans agents and screen-scrapers, who allows them at your risk, who's liable when an agent goes wrong, and what to do now.",
  "dek": "Short answer: the four biggest US banks now all have a clause about AI agents, and none of them takes on the risk for you. Chase bars outside AI, automated tools and data aggregators from using your login (it allows approved API connections). Bank of America's new agreement, effective January 25, 2027, bans AI agents, including aggregators and screen-scrapers, unless it authorizes them. Wells Fargo and Citi don't ban agents, but treat whatever an agent does as done by you. Each agreement says the law still comes first where it can't be waived. Quotes from each bank's own agreement, rechecked December 10, 2026.",
  "published": "2026-12-10",
- "modified": "2026-12-10",
+ "modified": "2026-12-11",
  "services": [
   "Chase",
   "Bank of America",
   "Wells Fargo",
   "Citi",
   "Lyft",
-  "Canva"
+  "Canva",
+  "Capital One"
  ],
  "changes": [
+  "2026-12-11-capital-one-capital-one-s-jan-23-bank-arbitration-clause-reaches-disputes-regar",
   "2026-12-10-bank-of-america-bank-of-america-s-jan-25-online-banking-agreement-bans-outside",
   "2026-12-09-citi-citi-s-deposit-agreement-now-says-instructions-from-a-third-party-ai-agent",
   "2026-11-25-wells-fargo-wells-fargo-s-ai-agent-terms-are-now-in-force-with-must-keep-proof",
@@ -122,6 +124,12 @@
    "p": "Citi also makes you responsible for agents your agent hires: instructions \"by any other AI agent engaged, directly or indirectly, by that third-party AI agent\". If you think an agent got in without your permission, the agreement says to call the number on the back of your Citibank Banking Card immediately. Full breakdown: [Citi's AI agent clause](../../changes/2026-12-09-citi-citi-s-deposit-agreement-now-says-instructions-from-a-third-party-ai-agent/)."
   },
   {
+   "h": "Capital One: responsible \"even if they do not follow your instructions\" (from January 23, 2027)"
+  },
+  {
+   "p": "Capital One's 360 account disclosures (dated 11/17/2026) add an \"Access and use of your account\" section that \"will not go into effect until January 23, 2027\". It doesn't ban agents. It says that \"if you authorize or allow any other person, service (automated or otherwise), or Agentic AI to use your account or to assist in making transactions, you are responsible for those actions, including any resulting transactions, even if they do not follow your instructions.\" \"Agentic AI\" means \"any artificial intelligence, autonomous software, algorithm, electronic agent, or system that you deploy or authorize to act on your behalf\". The same disclosures add an arbitration clause with a mailed-only opt-out; see [our breakdown](../../changes/2026-12-11-capital-one-capital-one-s-jan-23-bank-arbitration-clause-reaches-disputes-regar/)."
+  },
+  {
    "h": "Beyond banks: Instacart and Lyft restrict agents, Canva invites them"
   },
   {
@@ -207,6 +215,10 @@
   [
    "Canva Terms of Use, effective 30 November 2026 (fetched Dec 10, 2026)",
    "https://www.canva.com/policies/terms-of-use/"
+  ],
+  [
+   "Capital One 360 Checking disclosures, dated 11/17/2026 (read Dec 11, 2026)",
+   "https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/"
   ]
  ],
  "faq": [
