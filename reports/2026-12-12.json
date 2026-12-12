@@ -1,0 +1,1072 @@
+{
+ "date": "2026-12-12",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Bank of America",
+   "pricing",
+   "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ],
+  [
+   "Citi",
+   "pricing",
+   "https://www.citi.com/banking/checking-account"
+  ],
+  [
+   "Citi",
+   "terms",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  ],
+  [
+   "USPS",
+   "pricing",
+   "https://pe.usps.com/FuelSurcharge"
+  ],
+  [
+   "SiriusXM",
+   "pricing",
+   "https://www.siriusxm.com/plans/more"
+  ],
+  [
+   "SiriusXM",
+   "terms",
+   "https://www.siriusxm.com/customeragreement"
+  ],
+  [
+   "Gemini",
+   "terms",
+   "https://policies.google.com/terms/generative-ai/use-policy?hl=en-US&gl=US"
+  ],
+  [
+   "Google Chrome",
+   "privacy",
+   "https://support.google.com/chrome/answer/18797212?hl=en"
+  ],
+  [
+   "Capital One",
+   "terms",
+   "https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/"
+  ]
+ ],
+ "failed": [
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ],
+  [
+   "Gemini",
+   "privacy",
+   "https://support.google.com/gemini/answer/13594961?hl=en",
+   "HTTP 429"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Spotify",
+   "page": "pricing",
+   "url": "https://www.spotify.com/us/premium/",
+   "diff": "@@ -6,5 +6,3 @@\n videos\n-Cancel anytime\n-Try 3 months of Premium Individual for $0\n-$12.99 / month after\n+Try 3 months of Premium Individual for $0, then $12.99/month. Cancel anytime.\n Try 3 months for $0",
+   "added": 1,
+   "removed": 3
+  },
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -33,5 +33,4 @@\n Finale\n+New\n Finale\n-New\n-New\n New\n@@ -42,10 +41,10 @@\n Drama, Mystery, Comedy, Crime\n+Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+Crime\n+Drama, Super Heroes, Science Fiction\n Reality\n-Crime\n-Super Heroes, Action and Adventure, Science Fiction, Fantasy\n-Drama, Super Heroes, Science Fiction\n Animation\n+Drama, Coming of Age, Comedy, Horror, Fantasy\n Sitcom, Adult Animation, Comedy, Animation\n Comedy, Fantasy\n-Drama, Coming of Age, Comedy, Horror, Fantasy\n Top 10 Movies in the US today\n@@ -54,10 +53,10 @@\n Comedy\n+Comedy, Fantasy\n Comedy, Animation\n+Super Heroes, Action and Adventure, Science Fiction, Fantasy\n Comedy, Fantasy\n-Action and Adventure, Comedy, Animation\n Comedy, Fantasy\n Animation, Musicals\n-Comedy, Fantasy\n+Action and Adventure, Comedy, Animation\n Animation, Musicals, Fantasy\n-Super Heroes, Action and Adventure, Science Fiction, Fantasy\n Choose your plan",
+   "added": 8,
+   "removed": 9
+  },
+  {
+   "service": "YouTube TV",
+   "page": "pricing",
+   "url": "https://tv.youtube.com/learn/explore-plans/",
+   "diff": "@@ -159,4 +159,2 @@\n We\u00e2\u0080\u0099re here to help 24/7.\n-or visit the\n-Help Center\n Chat now\n@@ -164,2 +162,4 @@\n +1 833-389-2054\n+or visit the\n+Help Center\n What is YouTube TV, and what do I get with it?",
+   "added": 2,
+   "removed": 2
+  },
+  {
+   "service": "Dropbox",
+   "page": "pricing",
+   "url": "https://www.dropbox.com/plans",
+   "diff": "@@ -5,10 +5,9 @@\n Billed yearly\n+Plus\n+Standard\n+Recommended\n For personal use\n For teams and professionals\n-New AI features\n-For teams and professionals\n-For teams and professionals\n-New AI features\n-Plus\n-Standard\n+For teams and professionals\n+For teams and professionals\n $9.99 / month\n@@ -19,18 +18,54 @@\n of storage\n-Stay connected across all devices\n-30 days\n-to restore deleted files\n-Transfer files up to\n-50 GB\n-Integrate with leading AI tools\n+Access from anywhere\n+Work with your files in AI tools\n+Sync files across unlimited devices\n+30 days to restore deleted files\n+Flexible sharing\n+Transfer files up to 50 GB\n Edit PDFs and get signatures\n View all features\n+Standard\n+Recommended\n+Standard\n+Recommended\n+For teams and professionals\n+For teams and professionals\n+For teams and professionals\n+For teams and professionals\n+$15 / user / month\n+$15 / user / month\n+Try for free\n+or buy now\n+For 1 person or more\n+Starts at\n+3 TB\n+for the team\n+AI in Dropbox\n+Organize and rename files in bulk\n+Transform existing content into new work\n+Approve AI actions and undo changes\n+Get answers grounded in your files\n+250 AI credits per person, per month\n+Access from anywhere\n+Work with your files in AI tools\n+Sync files across unlimited devices\n+180 days to restore deleted files\n+Flexible sharing\n+Password protect files\n+Transfer files up to 100 GB\n+Edit PDFs and get signatures\n+Brand your files to share\n+Teamwork and advanced security\n+Get team folders for organization\n+Manage team sharing\n+Create groups and roles\n+Admin control\n+View all features\n+Advanced\n+Standard\n+Recommended\n For companies\n For teams and professionals\n-New AI features\n-For teams and professionals\n-For teams and professionals\n-New AI features\n-Advanced\n-Standard\n+For teams and professionals\n+For teams and professionals\n $24 / user / month\n@@ -43,11 +78,18 @@\n for the team\n-Stay connected across all devices\n-1 year\n-to restore deleted files\n-Transfer files up to\n-100 GB\n-Integrate with leading AI tools\n+AI in Dropbox\n+Organize and rename files in bulk\n+Transform existing content into new work\n+Approve AI actions and undo changes\n+Get answers grounded in your files\n+250 AI credits per person, per month\n+Access from anywhere\n+Work with your files in AI tools\n+Sync files across unlimited devices\n+1 year to restore deleted files\n+Flexible sharing\n+Password protect files\n+Transfer files up to 100 GB\n Edit PDFs and get signatures\n Brand your files to share\n-Password protect files\n+Teamwork and advanced security\n Get team folders for organization\n@@ -82,2 +124,3 @@\n Plus\n+Best Value\n Standard",
+   "added": 68,
+   "removed": 25
+  },
+  {
+   "service": "Canva",
+   "page": "privacy",
+   "url": "https://www.canva.com/policies/privacy-policy/",
+   "diff": "@@ -390,3 +390,2 @@\n Canva Education Privacy Notice\n-Canva\u2019s Electronic Signature Feature Terms\n Print Marketplace Seller Terms",
+   "added": 0,
+   "removed": 1
+  },
+  {
+   "service": "Peacock",
+   "page": "privacy",
+   "url": "https://www.nbcuniversal.com/privacy",
+   "diff": "@@ -147,3 +147,3 @@\n protecting against threats to our talent, leadership, workforce and organization\n-We may combine all the information we collect from or receive about you for the outlined purposes. We may aggregate or deidentify your information and may use, share, rent or sell aggregated or deidentified information for any purpose, and such information is not subject to this Privacy Policy.\n+Any of the purposes listed above may be supported by artificial intelligence, machine learning, or similar automated tools that we use to provide the Services. We may combine all the information we collect from or receive about you for the outlined purposes. We may aggregate or deidentify your information and may use, share, rent or sell aggregated or deidentified information for any purpose, and such information is not subject to this Privacy Policy.\n Our Related Businesses:\n@@ -169,3 +169,3 @@\n If you participate in a Loyalty Program, we may disclose information to certain Loyalty Program partners.\n-If you use a co-branded service, the co-branded partner may receive your certain of your information.\n+If you use a co-branded service, the co-branded partner may receive certain of your information.\n We disclose information to partners for service authentication.\n@@ -218,3 +218,3 @@\n restrict the use of or object to the processing of your information if you are in the UK, EU, or Switzerland\n-request a list of third parties to which information was disclosed (Connecticut, Minnesota and Oregon residents only)\n+request a list of third parties to which information was disclosed (Connecticut, Delaware, Minnesota and Oregon residents only)\n Opt out of the sale or sharing or processing for targeted advertising as described in the rights described in Privacy Choices: Do Not Sell My Personal Information or Share or Process My Personal Information for Targeted Advertising below.\n@@ -225,7 +225,7 @@\n Making a Request\n-California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah, and Virginia residents with rights under local law may click\n-here\n-In California, Colorado, Connecticut, Delaware, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, and Texas their authorized agents may click\n-here\n-for access, correction, or deletion requests. Alternatively, California and Colorado residents or their authorized agents may call 1-800-447-0663 to make these requests. California residents may view annual California consumer request metrics\n+Alabama*, California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana*, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma*, Oregon, Rhode Island, Tennessee, Texas, Utah, and Virginia residents with rights under local law may click\n+here\n+In Alabama*, California, Colorado, Connecticut, Delaware, Louisiana*, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, and Texas their authorized agents may click\n+here\n+for access, correction, or deletion requests. Alternatively, California, Colorado, Louisiana*, and Oklahoma* residents or (in certain states where required by law) their authorized agents may call 1-800-447-0663 to make these requests. California residents may view annual California consumer request metrics\n here\n@@ -245,3 +245,3 @@\n Appeals and Complaints\n-Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas and Virginia residents may appeal the denial of a request\n+Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana*, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma*, Oregon, Rhode Island, Tennessee, Texas and Virginia residents may appeal the denial of a request\n here\n@@ -249,4 +249,5 @@\n If you have any unresolved concerns, you may have the right to complain to your data protection authority.\n+*Rights for residents of these states apply beginning on the effective date of the applicable state law.\n Privacy Choices: Do Not Sell My Personal Information or Share or Process My Personal Information for Targeted Advertising\n-California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah, and Virginia residents may opt out of the \u201csale\u201d of their personal information. Such residents may also opt out of the sharing or processing of their personal information for targeted advertising.\n+Alabama*, California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana*, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma*, Oregon, Rhode Island, Tennessee, Texas, Utah, and Virginia residents may opt out of the \u201csale\u201d of their personal information. Such residents may also opt out of the sharing or processing of their personal information for targeted advertising.\n We also disclose personal information to Our Related Businesses as described above. In certain locations, such as California, certain of these disclosures may be considered a sale or sharing.\n@@ -254,3 +255,3 @@\n You may still receive advertising, including personalized ads based on NBCUniversal data on the Services. On some of our websites and applications when you click the \u201cYour Privacy Choices\u201d link in the website footer or in the application settings menu, you will be shown a tool that allows you to opt out of the online \u201csales\u201d and sharing/processing of personal information for targeted ads on the website and application. Please note, if you use different browsers, devices, or services you will need to make your elections separately. In some cases, you may also be presented with form fields to complete, in those cases we ask for your email address or other information so we may add it to an appropriate suppression list. In other cases, you will be directed to this page where we provide additional information and options for you to learn more about your choices and how to opt out from interest-based advertising more broadly.\n-If we do not detect that you are in California, Colorado, Connecticut, Delaware, Iowa, Indiana, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah or Virginia, we cannot ensure your opt out of sale or sharing/processing for targeted advertising data choices will be honored by all third parties even if you take the actions described above.\n+If we do not detect that you are in Alabama*, California, Colorado, Connecticut, Delaware, Iowa, Indiana, Kentucky, Louisiana*, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma*, Oregon, Rhode Island, Tennessee, Texas, Utah or Virginia, we cannot ensure your opt out of sale or sharing/processing for targeted advertising data choices will be honored by all third parties even if you take the actions described above.\n Please note that if you have a legally-recognized browser-based opt out preference signal turned on via your device browser (such as Global Privacy Control), we recognize such preference in accordance and to the extent required by applicable law.\n@@ -280,14 +281,2 @@\n . We will maintain your request in the event our practices change.\n-Notice to Customers of Universal Studios Japan\n-For customers of Universal Studios Japan, NBCUniversal and Universal Studios Japan may use your personal information jointly as follows:\n-The information set forth in Section 1 of this Privacy Policy,\n-Personal Information We Collect and Purposes;\n-The scope of entities who will use the personal information are set forth in Section 2 of this Privacy Policy,\n-When We Share Your Information;\n-For questions, requests, or complaints related to the jointly-used personal information, you may contact USJ, LLC, who is responsible for the management of the jointly used personal information, at\n-[email protected]\n-For customers of Universal Studios Japan who have questions or complaints related to Universal Studios Japan\u2019s privacy practices, you may contact Universal Studios Japan directly by emailing\n-[email protected]\n-,or calling 0570-20-0606, or writing to 2-1-33 Sakurajima, Konohana-ku, Osaka 554-0031 Japan, USJ LLC. For issues related to Club Universal please visit the\n-Club Universal Inquiry page\n Marketing Opt Outs",
+   "added": 12,
+   "removed": 23
+  },
+  {
+   "service": "Proton",
+   "page": "pricing",
+   "url": "https://proton.me/pricing",
+   "diff": "@@ -271,6 +271,6 @@\n /month\n-Ontvang gratis\n+Get Free\n $3.99\n /month\n-Koop Plus\n+Buy Plus\n Show only differences\n@@ -312,3 +312,3 @@\n /month\n-Ontvang gratis\n+Get Free\n Mail Plus\n@@ -316,7 +316,7 @@\n /month\n-Koop Plus\n-Onbeperkt\n-$9.99\n-/month\n-Koop Unlimited\n+Buy Plus\n+Unlimited\n+$9.99\n+/month\n+Buy Unlimited\n Highlights",
+   "added": 8,
+   "removed": 8
+  },
+  {
+   "service": "Shopify",
+   "page": "pricing",
+   "url": "https://www.shopify.com/pricing",
+   "diff": "@@ -325,3 +325,3 @@\n Manage money with Shopify Balance\u00b9\n-2.52% earnings rate\n+2.76% earnings rate\n Flexible growth funding through Shopify Capital\u00b2\n@@ -545,6 +545,6 @@\n Manage money with Shopify Balance\u00b9\n-2.52% earnings rate\n-2.52% earnings rate\n-2.52% earnings rate\n-3.55% earnings rate\n+2.76% earnings rate\n+2.76% earnings rate\n+2.76% earnings rate\n+3.79% earnings rate\n Flexible growth funding through Shopify Capital\u00b2\n@@ -623,3 +623,3 @@\n Reward Terms\n-. Stores on Shopify Plus are rewarded with 3.55%, and all other plans receive 2.52%.\n+. Stores on Shopify Plus are rewarded with 3.79%, and all other plans receive 2.76%.\n \"Cashback\" refers to rewards earned as a percentage discount on eligible purchases. Earn 3% cashback as a statement credit on up to US$250,000 of annual eligible purchases in your monthly top spend category\u2014either marketing, fulfillment, or wholesale, and 1% cashback thereafter. Earn 1% cashback on the other two spend categories. Restrictions apply. See",
+   "added": 6,
+   "removed": 6
+  },
+  {
+   "service": "Venmo",
+   "page": "terms",
+   "url": "https://venmo.com/legal/us-user-agreement/",
+   "diff": "@@ -1,13 +1,2 @@\n Venmo Legal Agreements\n-Privacy Statement\n-User Agreement\n-Venmo Long Form Disclosure\n-Licenses\n-Consent\n-Helpful Information\n-Approved Business Account Addendum\n-Mastercard Cardholder Agreement\n-Venmo Mastercard Privacy Policy\n-Cryptocurrency Terms & Conditions\n-Open Source Attribution\n User Agreement",
+   "added": 0,
+   "removed": 11
+  },
+  {
+   "service": "Cash App",
+   "page": "terms",
+   "url": "https://cash.app/legal/us/en-us/tos",
+   "diff": "@@ -390,4 +390,2 @@\n https://cash.app/help\n-5. Use of AI-Powered Features\n-Certain features of Cash App may be powered by artificial intelligence, including a conversational chat feature (AI-Powered Chat), or AI-powered interface displays (AI-Powered Interfaces). These AI-Powered features may display suggestions, potential actions, provide answers to questions, or route to existing Cash App functionality. These AI-Powered Features are informational only and do not provide financial, investment, legal or tax advice. You remain responsible for reviewing and confirming all actions before execution, and no action will occur without your explicit confirmation.\n 6. Sponsored Accounts\n@@ -618,2 +616,3 @@\n 3. Treatment of Funds\n+The Company will hold your funds in your Cash App Balance and/or Savings Balance, separate from its corporate funds, and will not use your funds for any corporate purposes, nor will the Company voluntarily make your funds available to its creditors in the event of bankruptcy. The Company could combine your funds with the funds of other customers and pool these funds into one or more bank accounts in the Company\u2019s name.\n By maintaining funds in your Cash App Balance and/or Savings Balance, you appoint the Company as your agent for the purpose of holding your funds at our Banks or a brokerage at the Company\u2019s sole discretion. This includes the right to conduct cash management through overnight sweep operations. These sweep operations allow the Company, through banking partners, non-bank money market mutual funds, or third-party brokerages to manage your funds. Funds held with our Banks remain eligible for FDIC pass-through deposit insurance, subject to certain conditions, in the event a Bank holding your funds fails. For more information about FDIC pass-through deposit insurance, see\n@@ -1308,4 +1307,7 @@\n XXII. AI Terms of Use\n-By using any of the Generative AI or AI-powered products, features, and tools (\u201cAI Products\u201d) offered via Cash App, you agree to be bound by these Generative AI Terms, and any other applicable terms, policies and guidelines. If you are using the AI Products on behalf of a business or entity, that business or entity accepts these terms. Defined terms have the same meaning as in the General Terms.\n-1. Acceptable Use Policy\n+By using any products, features, and tools that are powered by or offer you access to any artificial intelligence (\u201cAI\u201d) technology (\u201cAI Products\u201d) offered by Cash App or a third party, you agree to be bound by these AI Terms of Use, and any other applicable terms, policies and guidelines. If you are using the AI Products on behalf of a business or entity, that business or entity accepts these terms.\n+1. Use of AI-Powered Features\n+Certain features of Cash App may be powered by artificial intelligence, including a conversational chat feature (\u201cAI-Powered Chat\u201d), AI-powered interface displays (\u201cAI-Powered Interfaces\u201d), AI summaries, AI-powered search functionality, or other AI-powered functionality or tools (collectively, \u201cAI-Powered Features\u201d). These AI-Powered Features may display suggestions, potential actions, provide answers to questions, or route to existing Cash App functionality. These AI-Powered Features are informational only and do not provide financial, investment, legal, tax, or other professional advice. You remain responsible for reviewing and confirming all actions before execution.\n+2. Generative AI Terms of Use\n+a. Acceptable Use Policy\n You are responsible for all content associated with your use of AI Products. You agree that you will not use any AI Product to create any content that is harmful, misleading, or violates the rights of any third party. We reserve the right to suspend, terminate, or otherwise modify your access to AI Products or other Services as determined in our sole discretion if we identify any such misuse.\n@@ -1319,3 +1321,3 @@\n Content that is misleading, illegal, fraudulent, deceptive, or could lead to harm;\n-Personal information or or sensitive information of others in violation of their privacy or data protection rights;\n+Personal information or sensitive information of others in violation of their privacy or data protection rights;\n Content, including images, that infringes or has the potential to infringe the intellectual property or other proprietary rights of another;\n@@ -1329,6 +1331,6 @@\n Intentionally or unintentionally violate any applicable law or regulation.\n-2. Your Content and Licensing\n+b. Your Content and Licensing\n You are responsible for any text you type or images, content, or data you upload into AI Products (\u201cInput\u201d), as well as any text, images, or content generated by AI Products through your use of AI Products or through prompts you provide to AI Products (\u201cOutput\u201d, together \u201cAI Content\u201d). You are also responsible for ensuring that any AI Content complies with all applicable laws, regulations, and terms before generating, using, or sharing it. You agree that you will not include any sensitive personal data of any individual (including your Social Security number, passport, or driver\u2019s license, data revealing racial or ethnic origin, political opinions, religious or philosophical beliefs, or trade union membership, health data or data concerning anyone\u2019s sex life or sexual orientation) in any Input to AI Products. When using Outputs, you agree to inform viewers of those Outputs that the content is AI-generated.\n-By submitting, uploading, or otherwise providing any Input to or through the AI Products, you expressly represent, warrant, and covenant that (i) you own or have secured all necessary rights, licenses, consents, and permissions to provide the Inputs to Cash App and to authorize our use of the Inputs in accordance with these GenAI Terms; and (ii) the Inputs, and the Company\u2019s and your use of the Inputs, do not and will not infringe, misappropriate, or otherwise violate any intellectual property, privacy, publicity, contractual or other proprietary right of any third party.\n-You understand that all Outputs are generated by artificial intelligence and that it is your responsibility to verify the accuracy of all AI Content and ensure its compliance with all applicable law, regulations, and terms, including any intellectual property or privacy rights of third parties.\n+By submitting, uploading, or otherwise providing any Input to or through the AI Products, you expressly represent, warrant, and covenant that (i) you own or have secured all necessary rights, licenses, consents, and permissions to provide the Inputs to Cash App and to authorize our use of the Inputs in accordance with these AI Terms of Use; and (ii) the Inputs, and the Company\u2019s and your use of the Inputs, do not and will not infringe, misappropriate, or otherwise violate any intellectual property, privacy, publicity, contractual or other proprietary right of any third party.\n+You understand that all Outputs are generated by artificial intelligence. AI can make mistakes, and it is your responsibility to verify the accuracy of all AI Content and ensure its compliance with all applicable law, regulations, and terms, including any intellectual property or privacy rights of third parties.\n As between you and the Company, to the extent permitted by law and subject to the applicable terms, you own your AI Content. You grant us and our subsidiaries, affiliates, and successors a worldwide, non-exclusive, royalty-free, fully-paid, transferable, irrevocable, perpetual, and sub-licensable right to use, reproduce, modify, adapt, publish, prepare derivative works of, distribute, publicly perform, and publicly display your AI Content throughout the world in any media for any reason, including to provide, promote, and/or incorporate into the AI Products. You retain all rights in your Inputs and Outputs, subject to the rights you granted to us in these terms.\n@@ -1337,11 +1339,33 @@\n Although we have no obligation to monitor any AI Content, we have absolute discretion to remove AI Content at any time and for any reason without notice. We may also monitor such AI Content to detect and prevent fraudulent activity or violations of these or other applicable terms. You understand that by using the AI Products, you may be exposed to content that is offensive, indecent, or objectionable. We do not warrant or guarantee the accuracy, completeness or reliability of any Output, or that any Output or use of it does not infringe any third-party rights. We take no responsibility and assume no liability for any Content, including any omissions, errors, loss or damage to any of the AI Content. You should not rely on outputs as factual or as a substitute for financial, investment, tax or any professional advice. Block may impose limits on the number of Outputs you can create with AI Products.\n-3. Third-Party Rights\n+c. Third-Party Rights\n You may not use AI Products to create content that violates third-party copyright, trademark, privacy or other rights. This may include, but is not limited to, entering text prompts to generate a third-party brand logo, uploading an Input image that includes a third party\u2019s copyrighted content, or using a third party\u2019s personal information in violation of their privacy or data protection rights. If you are not sure whether your content violates the rights of a third party, we do not recommend you create such content without consulting your own legal advisor.\n-4. No Model Training\n-When using our AI Products, you agree you will not use them to train other AI or Machine Learning models. This means you must not, and must not allow third parties to, use any content, data, Outputs or other information received or derived from AI Products, to directly or indirectly create, train, test, or otherwise improve any machine learning algorithms or artificial intelligence systems, including any architectures, models, or weights.\n-5. Third-Party Technology Partners\n+d. No Model Training\n+When using our AI Products, you agree you will not use them to train other AI or machine learning models. This means you must not, and must not allow third parties to, use any content, data, Outputs or other information received or derived from AI Products, to directly or indirectly create, train, test, or otherwise improve any machine learning algorithms or artificial intelligence systems, including any architectures, models, or weights.\n+e. Third-Party Technology Partners\n We may use technology provided by third party service providers to provide some functionality for AI Products. You acknowledge that any Input you provide, including any personal data you choose to include within that Input, may be shared with such third party service providers to enable functionality within AI Products. By using AI Products, you direct and consent to personal data you include in an Input being transferred to these third parties, and you agree that your use is subject to the terms of those third parties.\n-We may also share your data with select third party service providers we engage to enable functionality within AI Products and they may also use your data to improve their services. This may include any personal data you choose to include within such Input and you acknowledge that our\n-Privacy Notice\n-applies to the handling of such personal data.\n+We may also share your data with select third party service providers we engage to enable functionality within AI Products and they may also use your data to improve their services. This may include any personal data you choose to include within such Input and you acknowledge that our Privacy Notice applies to the handling of such personal data.\n+3. AI Agent Access and Use\n+For purposes of these Cash App Terms, an \u201cAI Agent\u201d means any AI agent, software, application, client, service, bot, model, system, or other AI technology that may perform actions on behalf of, or at the instruction of, any person or entity. Cash App does not currently provide an approved method for AI Agents to access your Account or use the Services on your behalf. These terms do not grant permission for that access or use. You must not share your Cash App password, PIN, one-time verification codes, or other log-in or authentication credentials with any AI Agent or its provider. If you nevertheless enable or permit an AI Agent to access your Account or use the Services, the applicable provisions of this section apply to such access and use; they do not make such access or use permitted. Nothing in this section limits any rights or protections that cannot be waived under applicable law. AI Agents are not affiliated with Cash App and are not a part of the Service. Your use of an AI Agent is governed by the terms of your agreement with its provider. Subject to applicable law, you acknowledge and agree that we are not responsible or liable for any AI Agent, including for how any AI Agent operates, any AI Agent\u2019s availability, security, data practices, outputs, instructions, actions, or omissions, or any disclosure, modification, deletion, corruption, or loss of information resulting from any AI Agent\u2019s access to or use of the Service. We do not review, audit or certify AI Agent providers or their models, and we have no control over their operation and/or any models they employ.\n+AI Agent Access\n+To the extent permitted by law, Cash App may limit or revoke the ability to use any AI Agent in connection with all or part of the Services, at any time in our sole discretion and with or without prior notice. You must ensure that you and any AI Agent you use, or authorize a third party to use, comply with applicable law, these Cash App Terms, and any instructions we provide, including, but not limited to, ensuring that you do not use, authorize, or permit any AI Agent or its provider to: (i) use any content, data, Outputs or other information received or derived from Cash App\u2019s AI Products to directly or indirectly create, train, test, or otherwise improve any machine learning algorithms or artificial intelligence systems; or (ii) decompile, disassemble or otherwise reverse engineer the Services.\n+b. Identification and Labeling.\n+Any AI Agent must, and you are responsible for ensuring any AI Agent you authorize or otherwise connect to the Service, at all times: (i) clearly identify itself as an AI Agent; (ii) clearly and deterministically label its activity in connection with the Services; and (iii) promptly and truthfully respond to any question, prompt, or technical measure seeking to determine whether an interaction is from a human or an AI Agent.\n+c. Our Authority Over Access.\n+We may establish, change, modify, suspend, or remove requirements, conditions, restrictions, policies, specifications, or permissions related to AI Agent access, use, or interaction at any time, with or without notice, in our sole discretion. We may also limit, prevent, suspend, terminate, monitor or otherwise restrict any AI Agent\u2019s access to or use of the Services, any Company platform or system, or any Account. You acknowledge that such actions may prevent an AI Agent from functioning or accessing the Service, and we are not responsible for any resulting impact. No AI Agent may access, use, or interact with the Services, any Company platform or system, or any Account if we have requested that the AI Agent stop doing so. You will not circumvent or attempt to circumvent any limit, condition, safeguard, restriction or other control imposed by Cash App.\n+To the extent Cash App makes authorization controls or methods available to you for purposes of allowing you to authorize an AI Agent, such controls or methods: (i) at our discretion may be the sole and exclusive means through which you may authorize or otherwise connect an AI Agent to the service; and (ii) do not expand any license, entitlement, permission, or access right and remain subject to all restrictions, fees, usage limits, and other terms applicable to the corresponding Service functionality.\n+d. Claims, Disputes, and Requests.\n+Subject to applicable law, we are not obligated to accept, process, investigate, respond to, or treat as valid any notice, claim, dispute, error report, appeal, opt-out, authorization, instruction, or other request submitted by an AI Agent, whether or not you authorized the AI Agent. We may require you to submit or confirm any request directly through a method we specify, and we may require additional authentication or verification. This section does not limit any non-waivable right you have to submit a notice, claim, dispute, or error report yourself.\n+e. Your Responsibility for Agent Activity.\n+For the avoidance of doubt, if you use any designated control or method Cash App makes available for connecting AI Agents to the Service, you share your Cash App password, account number, or any card information with an AI Agent, or you otherwise authorize or connect an AI Agent to the Services, you are personally using the AI agent to make transactions, and expressly authorizing any instructions, transactions or other actions taken by the AI Agent on your behalf or otherwise in connection with your Account, as though you had made such instruction or transaction or had taken such other action yourself without the use of the AI Agent. If you choose to share your card information with an AI Agent, you are also authorizing the AI Agent to use your card, and to initiate transactions and access your Account as you, and on your behalf using such card.\n+This means, without limitation:\n+you acknowledge and agree you are solely responsible for securing your Account and card information and any other applicable authorization materials,\n+you acknowledge and agree you are solely responsible for selecting, evaluating, configuring, authorizing, and using any AI Agent you choose to use, and for reviewing and complying with its provider\u2019s terms, policies, and charges,\n+you acknowledge and agree that we may rely on any request, instruction, confirmation, or other action taken or given by an AI Agent and that we may treat such requests, instructions, confirmation or other actions as evidence of your authorization, including for payments, acceptance of terms, and changes to our records, whether or not you intended to complete those actions and without separately verifying their source, accuracy, completeness or intended effect (or obtaining additional confirmation),\n+you are responsible for any inaccuracy, incompleteness, errors or unintended or inconsistent outcomes in instructions, transactions or other actions that may result from any AI Agent, even if it performs unintended actions, makes transactions you did not intend, or exceeds the authority or instructions you gave it,\n+you are responsible for any use of your personal and Account information by the AI Agent (including by any individual, entity, or tool to whom it may provide that personal and Account information),\n+you acknowledge and agree it is your sole responsibility to monitor, audit and supervise your AI Agent\u2019s activities to ensure they are within your agreed-upon scope and you acknowledge that we have no obligation and will not monitor, audit, supervise, review or screen AI Agent activities, including transactions, for predictability, authorization, practicality or appropriateness, and\n+f. Your Termination of AI Agent Access\n+You are responsible for properly and timely revoking any authorization provided to an AI Agent and taking any necessary further action to cease the AI Agent\u2019s activities. You must also tell us immediately if you have furnished card access to an AI Agent and wish to revoke that access. You agree that we may, without limitation, require you to change your password, change your Account or card numbers, freeze your account(s), or take any other action we deem necessary to protect the security and integrity of your Account and the Services. Any revocation of authorization will be prospective only and will not affect any actions or instructions taken or provided prior to revocation. To the fullest extent permitted by law, you will remain responsible for the actions taken by the AI Agent, even after you have revoked access and notified us.\n+g. Consent to Disclosure of Information\n+If you use or authorize an AI Agent to access or use the Services, you direct us to share and expressly consent to the sharing of your Content and your financial, account and personal information with such AI Agent. You understand that such information may be accessed, used, reused, stored or shared by the AI Agent or the third party providing it (the \u201cThird-Party Agent Provider\u201d) and that such activities are outside our control. The Third-Party Agent Provider\u2019s use of such information is governed by its terms and conditions and privacy policy. As between you and Cash App, you are responsible for the security of any information you make available to an AI Agent and Third-Party Agent Provider, including any unauthorized access.\n XXIII. OTHER LEGAL TERMS\n@@ -1430,3 +1454,4 @@\n 15. Indemnity\n-You will indemnify, defend, and hold us and our processors (and our respective employees, directors, agents, affiliates and representatives) harmless from and against any and all claims, costs, losses, damages, judgments, tax assessments, penalties, interest, and expenses (including without limitation reasonable attorneys\u2019 fees) arising out of any claim, action, audit, investigation, inquiry, or other proceeding instituted by a person or entity that arises out of or relates to: (a) any actual or alleged breach of your representations, warranties, or obligations set forth in these Terms; (b) your wrongful or improper use of the Services; (c) your violation of any third-party right, including without limitation any right of privacy, publicity rights or Intellectual Property Rights; (d) your violation of any law, rule or regulation of the United States or any other country; (e) any third-party claims made by your Buyer regarding the Company's processing of your customer/Buyer\u2019s Personal Information in connection with providing you with the Services; and (f) any other party\u2019s access and/or use of the Services with your unique name, password or other appropriate security code.\n+If you do something using our services that gets us sued or fined, you agree to cover our losses as described below.\n+You will indemnify, defend, and hold us and our processors (and our respective employees, directors, agents, affiliates and representatives) harmless from and against any and all claims, costs, losses, damages, judgments, tax assessments, penalties, interest, and expenses (including without limitation reasonable attorneys\u2019 fees) arising out of any claim, action, audit, investigation, inquiry, or other proceeding instituted by a person or entity that arises out of or relates to: (a) any actual or alleged breach of your representations, warranties, or obligations set forth in these Terms; (b) your wrongful or improper use of the Services; (c) your violation of any third-party right, including without limitation any right of privacy, publicity rights or Intellectual Property Rights; (d) your violation of any law, rule or regulation of the United States or any other country; (e) any third-party claims made by your Buyer regarding the Company's processing of your customer/Buyer\u2019s Personal Information in connection with providing you with the Services; (f) any access and/or use of the Services by an AI Agent that you authorize or otherwise connect to the Services (including any output generated by, or any request, instruction, change, or other action submitted or taken through, such AI Agent); and (g) any other party\u2019s access and/or use of the Services with your unique name, password or other appropriate security code.\n 16. No Warranties\n@@ -1453,5 +1478,3 @@\n Section XXIII.20\n-, \u201cDisputes\u201d are defined as any claim, controversy, or dispute between you and the Company, its processors, suppliers or licensors (or their respective affiliates, agents, directors or employees), whether arising before or during the effective period of these Terms, and including any claim, controversy, or dispute based on any conduct of you or the Company that occurred before the effective date of these Terms,\n-so long as the dispute was not filed in arbitration or, in limited circumstances, in court, prior to the Effective Date of these Terms,\n-including any claims relating in any way to these Terms or the Services, or any other aspect of our relationship.\n+, \u201cDisputes\u201d are defined as any claim, controversy, or dispute between you and the Company, its processors, suppliers or licensors (or their respective affiliates, agents, directors or employees), whether arising before or during the effective period of these Terms, and including any claim, controversy, or dispute based on any conduct of you or the Company that occurred before the effective date of these Terms, so long as the dispute was not filed in arbitration or, in limited circumstances, in court, prior to the Effective Date of these Terms, including any claims relating in any way to these Terms or the Services, or any other aspect of our relationship.\n 20. Binding Arbitration\n@@ -1461,4 +1484,3 @@\n Section XXIII.20\n-is found unenforceable, including the Mass Procedures described below, the unenforceable term will be severed, and the remaining terms will be enforced (but in no case will there be a class action, class arbitration, or representative action arbitration).\n-You acknowledge and agree that this arbitration agreement applies to all Disputes, including Disputes arising from conduct that occurred prior to the effective date of this or any prior version of these Cash App Terms.\n+is found unenforceable, including the Mass Procedures described below, the unenforceable term will be severed, and the remaining terms will be enforced (but in no case will there be a class action, class arbitration, or representative action arbitration). You acknowledge and agree that this arbitration agreement applies to all Disputes, including Disputes arising from conduct that occurred prior to the effective date of this or any prior version of these Cash App Terms.\n Pre-Filing Requirement to Attempt to Resolve Disputes.\n@@ -1489,4 +1511,3 @@\n Opt Out.\n-You have the right to opt out of this arbitration agreement by sending a written notice of your decision to opt out (the \u201cOpt Out\u201d) within thirty (30) days after you first create a Cash App Account, or for existing customers who agree to an amended version of the arbitration agreement as a terms update, within thirty (30) days after first becoming subject to this arbitration agreement\n-. The Opt Out must be mailed to Block, Inc., Attn: Arbitration Agreement, 1955 Broadway, Suite 600, Oakland, 94612 (please note that any correspondence not related to opting out sent to this address will not receive a reply). For your convenience, we are providing an\n+You have the right to opt out of this arbitration agreement by sending a written notice of your decision to opt out (the \u201cOpt Out\u201d) within thirty (30) days after you first create a Cash App Account, or for existing customers who agree to an amended version of the arbitration agreement as a terms update, within thirty (30) days after first becoming subject to this arbitration agreement. The Opt Out must be mailed to Block, Inc., Attn: Arbitration Agreement, 1955 Broadway, Suite 600, Oakland, 94612 (please note that any correspondence not related to opting out sent to this address will not receive a reply). For your convenience, we are providing an\n opt out notice form\n@@ -1497,5 +1518,3 @@\n General\n-. You and the Company agree that any and all Disputes, except those that are resolved informally or brought in a small claims court, will be individually arbitrated by a neutral arbitrator who has the power to award the same individual damages and individual relief that a court can. YOU AND THE COMPANY MAY BRING CLAIMS AGAINST THE OTHER ONLY ON AN INDIVIDUAL BASIS; CLASS ARBITRATIONS, CLASS ACTIONS, AND REPRESENTATIVE ACTIONS ARE NOT PERMITTED. YOU WAIVE ANY RIGHT TO HAVE YOUR CASE DECIDED BY A JURY AND YOU WAIVE ANY RIGHT TO PARTICIPATE IN A CLASS ACTION AGAINST THE COMPANY. Nothing in this agreement prevents you or the Company from settling Disputes on a class, representative, or consolidated basis. If any term of this arbitration agreement in Section XXIII.20 is found unenforceable, including the Mass Procedures described below, the unenforceable term will be severed, and the remaining terms will be enforced (\n-but in no case will there be a class action, class arbitration, or representative action arbitration\n-You acknowledge and agree that this arbitration agreement applies to all Disputes, including Disputes arising from conduct that occurred prior to the effective date of this or any prior version of these Cash App Terms.\n+. You and the Company agree that any and all Disputes, except those that are resolved informally or brought in a small claims court, will be individually arbitrated by a neutral arbitrator who has the power to award the same individual damages and individual relief that a court can. YOU AND THE COMPANY MAY BRING CLAIMS AGAINST THE OTHER ONLY ON AN INDIVIDUAL BASIS; CLASS ARBITRATIONS, CLASS ACTIONS, AND REPRESENTATIVE ACTIONS ARE NOT PERMITTED. YOU WAIVE ANY RIGHT TO HAVE YOUR CASE DECIDED BY A JURY AND YOU WAIVE ANY RIGHT TO PARTICIPATE IN A CLASS ACTION AGAINST THE COMPANY. Nothing in this agreement prevents you or the Company from settling Disputes on a class, representative, or consolidated basis. If any term of this arbitration agreement in Section XXIII.20 is found unenforceable, including the Mass Procedures described below, the unenforceable term will be severed, and the remaining terms will be enforced (but in no case will there be a class action, class arbitration, or representative action arbitration). You acknowledge and agree that this arbitration agreement applies to all Disputes, including Disputes arising from conduct that occurred prior to the effective date of this or any prior version of these Cash App Terms.\n Pre-Filing Requirement to Attempt to Resolve Disputes.\n@@ -1513,3 +1532,3 @@\n The Federal Arbitration Act, 9 U.S.C. \u00a7\u00a7 1-16, including its procedural provisions, fully applies. So long as it is consistent with the NAM Rules, the arbitration shall occur through the submission of documents to one Arbitrator. To the extent the Arbitrator determines that a hearing is required, the arbitration shall be conducted remotely by telephone or video conference. To the extent that the Arbitrator determines that an in-person hearing is required, the arbitration hearing will take place as close to your hometown as practicable. You and the Company will have the right to file early or summary dispositive motions. The Arbitrator\u2019s award will be binding on the parties and may be entered as a judgment in any court of competent jurisdiction. The Company values your privacy, particularly with respect to your financial transactions and data. Each of the parties shall maintain the confidential nature of the arbitration and shall not (without the prior written consent of the other party) disclose to any third party the fact, existence, content, award, or other result of the arbitration, except as may be necessary to enforce, enter, or challenge such award in a court of competent jurisdiction or as otherwise required by applicable law. While an Arbitrator may award declaratory or injunctive relief, the Arbitrator may do so only with respect to the individual party seeking relief and only to the extent necessary to provide relief warranted by the individual party\u2019s claim. The Arbitrator\u2019s decision and judgment thereon will not have a precedential or collateral estoppel effect with respect to disputes involving other parties.\n-Mass Procedures\n+Mass Procedures.\n To increase the efficiency of administration and resolution of arbitrations, you and the Company agree that in the event that there are twenty-five (25) or more individual arbitration demands of a substantially similar nature filed against the Company by or with the assistance of the same or coordinated counsel or entities (\u201cMass Proceeding\u201d), the parties shall select twelve (12) individual arbitration demands (six (6) per side) for which arbitration will initially proceed (\u201cBellwether Arbitrations\u201d). The NAM Supplemental Rules for Mass Arbitration Filings shall apply to Mass Proceedings. While the Bellwether Arbitrations are adjudicated, all other demands for arbitration that are part of the Mass Proceeding shall be held in abeyance and stayed, no other cases may be filed in arbitration, and NAM shall not accept or demand payment of any administration or arbitrator fees in connection with such stayed demands (other than any initial filing fees, and/or Procedural Arbitrator fees, if applicable, already paid or incurred). Any applicable statute of limitations shall be tolled as to non-Bellwether Arbitrations demands when such non-Bellwether Arbitrations are held in abeyance. The tolling period will begin when the claimant first provided the Notice of its intent to initiate an informal resolution conference as described above. Throughout this first stage, the Arbitrators for the Bellwether Arbitrations are encouraged to resolve the cases within 120 days of appointment or as swiftly as possible thereafter, consistent with fairness to the parties.\n@@ -1523,4 +1542,3 @@\n Opt Out\n-You have the right to opt out of this arbitration agreement by sending a written notice of your decision to opt out (the \u201cOpt Out\u201d) within thirty (30) days after you first create a Cash App Account, or for existing customers who agree to an amended version of the arbitration agreement as a terms update, within thirty (30) days after first becoming subject to this arbitration agreement\n-. The Opt Out must be mailed to Block, Inc., Attn: Arbitration Agreement, 1955 Broadway, Suite 600, Oakland, 94612 (please note that any correspondence not related to opting out sent to this address will not receive a reply). For your convenience, we are providing an\n+. You have the right to opt out of this arbitration agreement by sending a written notice of your decision to opt out (the \u201cOpt Out\u201d) within thirty (30) days after you first create a Cash App Account, or for existing customers who agree to an amended version of the arbitration agreement as a terms update, within thirty (30) days after first becoming subject to this arbitration agreement. The Opt Out must be mailed to Block, Inc., Attn: Arbitration Agreement, 1955 Broadway, Suite 600, Oakland, 94612 (please note that any correspondence not related to opting out sent to this address will not receive a reply). For your convenience, we are providing an\n opt out notice form",
+   "added": 47,
+   "removed": 29
+  },
+  {
+   "service": "Audible",
+   "page": "pricing",
+   "url": "https://www.audible.com/ep/memberbenefits",
+   "diff": "@@ -50,2 +50,4 @@\n $229.50/year\n+LIMITED TIME OFFER | $99 for a year of Premium\n+New and former members only, terms apply.\n Frequently Asked Questions",
+   "added": 2,
+   "removed": 0
+  },
+  {
+   "service": "Mailchimp",
+   "page": "pricing",
+   "url": "https://mailchimp.com/pricing/marketing/",
+   "diff": "@@ -64,2 +64,3 @@\n Then, starts at\n+$20\n /month\u2020\n@@ -95,3 +96,3 @@\n Phone & Priority Support\n-Popup Forms\n+Custom-Coded and Pre-built Email Templates\n Multivariate and A/B Testing",
+   "added": 2,
+   "removed": 1
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -585,2 +585,2 @@\n All rights reserved.\n-Device ID: 89f7ffc0-e901-4150-b4ff-2a98d6445992\n+Device ID: 42c06813-5c68-450c-964b-4557eb61985b",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Runna",
+   "page": "terms",
+   "url": "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription",
+   "diff": "@@ -26,3 +26,2 @@\n Related Articles\n-Top Tips for Staying Motivated and Accountable for Your Training\n Strava + Runna Subscription Guide\n@@ -30,2 +29,3 @@\n New to Running, Return to Running and Path to parkrun plans\n+In-app Community\n Strava + Runna Subscription Guide",
+   "added": 1,
+   "removed": 1
+  }
+ ]
+}

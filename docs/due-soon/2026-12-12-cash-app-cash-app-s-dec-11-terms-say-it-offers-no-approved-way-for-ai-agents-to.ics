@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cash App · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-12-cash-app-cash-app-s-dec-11-terms-say-it-offers-no-approved-
+ way-for-ai-agents-to@quietlychanged.com
+DTSTAMP:20261212T131621Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Cash App: Took effect
+DESCRIPTION:Cash App's new terms tell you not to give AI agents your login
+ . If you connect one anyway\, its payments count as yours\, even ones you
+  didn't intend\, and Cash App can ignore disputes it files.\n\nhttps://qu
+ ietlychanged.com/changes/2026-12-12-cash-app-cash-app-s-dec-11-terms-say-
+ it-offers-no-approved-way-for-ai-agents-to/
+URL:https://quietlychanged.com/changes/2026-12-12-cash-app-cash-app-s-dec-
+ 11-terms-say-it-offers-no-approved-way-for-ai-agents-to/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Cash App — Took effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

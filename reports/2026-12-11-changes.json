@@ -201,7 +201,14 @@
     "src": "raw"
    }
   ],
-  "what": "Audible's [member benefits page](https://www.audible.com/ep/memberbenefits) no longer shows \"LIMITED TIME OFFER | $99 for a year of Premium\" or \"That's like $8.25/mo. Terms apply.\" (seen in our December 11 fetch). The yearly plan next to it is still listed at \"$229.50/year\"."
+  "what": "Audible's [member benefits page](https://www.audible.com/ep/memberbenefits) no longer shows \"LIMITED TIME OFFER | $99 for a year of Premium\" or \"That's like $8.25/mo. Terms apply.\" (seen in our December 11 fetch). The yearly plan next to it is still listed at \"$229.50/year\".",
+  "corrections": [
+   {
+    "date": "2026-12-12",
+    "text": "The \"LIMITED TIME OFFER | $99 for a year of Premium\" banner was back on Audible's member benefits page in our December 12 fetch, now with \"New and former members only, terms apply.\" Its removal on December 11 appears to have been temporary."
+   }
+  ],
+  "modified": "2026-12-12"
  },
  {
   "service": "Capital One",

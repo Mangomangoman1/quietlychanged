@@ -1232,5 +1232,47 @@
    "note",
    "184 ok / 4 failed, 14 changed; 4 changes (Bank of America Jan 25 AI-agent terms, Robinhood margin +0.25, Proton Lumo tiers, Disney+ STARZ add-on); Booking.com Dec 10 terms now in effect (covered Nov 8). Roblox fetched OK today. No swap."
   ]
+ ],
+ "flaky_2026-12-12": [
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/",
+   "HTTP 403 (2nd day running; Canva privacy fetched OK); kept"
+  ],
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403 (intermittent); kept"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars) continues; kept"
+  ],
+  [
+   "Gemini",
+   "privacy",
+   "https://support.google.com/gemini/answer/13594961?hl=en",
+   "HTTP 429 (one-off rate limit); kept"
+  ],
+  [
+   "note",
+   "183 ok / 6 failed, 14 changed; 3 changes (Cash App Dec 11 AI-agent terms, NBCUniversal/Peacock privacy AI line + 3 states, Shopify Balance rate 2.76%/3.79%); Audible $99 offer back (correction on Dec 11 article). No swap."
+  ]
  ]
 }

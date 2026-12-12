@@ -1,0 +1,127 @@
+[
+ {
+  "service": "Cash App",
+  "page": "terms",
+  "headline": "Cash App's Dec 11 terms say it offers no approved way for AI agents to use your account, and if you connect one anyway, you're liable for what it does",
+  "tldr": "Cash App's new terms tell you not to give AI agents your login. If you connect one anyway, its payments count as yours, even ones you didn't intend, and Cash App can ignore disputes it files.",
+  "impact": 2,
+  "themes": [
+   "ai-and-your-data",
+   "not-our-problem"
+  ],
+  "url": "https://cash.app/legal/us/en-us/tos",
+  "who": "Cash App customers, especially anyone who lets an AI assistant, browser agent, shopping agent or budgeting tool use their Cash App login, PIN, codes or card number",
+  "effective": "2026-12-11",
+  "deadline": "Took effect",
+  "redline": [
+   {
+    "before": "",
+    "after": "Cash App does not currently provide an approved method for AI Agents to access your Account or use the Services on your behalf. These terms do not grant permission for that access or use. You must not share your Cash App password, PIN, one-time verification codes, or other log-in or authentication credentials with any AI Agent or its provider.",
+    "label": "Terms of Service · XXII.3 AI Agent Access and Use",
+    "note": "No sanctioned way in, and a flat instruction not to hand an agent your credentials.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "you are responsible for any inaccuracy, incompleteness, errors or unintended or inconsistent outcomes in instructions, transactions or other actions that may result from any AI Agent, even if it performs unintended actions, makes transactions you did not intend, or exceeds the authority or instructions you gave it,",
+    "label": "Terms of Service · XXII.3.e Your Responsibility for Agent Activity",
+    "note": "If an agent goes off-script, the loss is yours, subject to applicable law.",
+    "src": "raw"
+   },
+   {
+    "before": "You remain responsible for reviewing and confirming all actions before execution, and no action will occur without your explicit confirmation.",
+    "after": "You remain responsible for reviewing and confirming all actions before execution.",
+    "label": "Terms of Service · Cash App's own AI-Powered Features",
+    "note": "The promise that Cash App's AI features won't act without your explicit confirmation is gone.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "Don't give an AI assistant, browser agent or other tool your Cash App password, PIN, one-time codes or card number; the terms say you must not share credentials with an AI agent",
+   "If you already connected one, revoke it and tell Cash App right away if it had your card; the terms say you stay responsible for what it did before you revoked it",
+   "File disputes, error reports and opt-outs yourself: Cash App says it isn't obligated to accept or act on any request submitted by an AI agent"
+  ],
+  "what": "Cash App's [Terms of Service](https://cash.app/legal/us/en-us/tos) now say \"Last Updated: December 11, 2026\" (seen in our December 12 fetch). The terms say Cash App may change them \"with notice that we deem to be reasonable\", and that \"Your continued use of the Services after the publication of a Revised Version constitutes your acceptance\". The AI Terms of Use (Section XXII) now cover any \"products, features, and tools that are powered by or offer you access to any artificial intelligence\", whether \"offered by Cash App or a third party\", and add a new section, \"3. AI Agent Access and Use\".\n\nChange 1: no approved way in. An \"AI Agent\" is defined as \"any AI agent, software, application, client, service, bot, model, system, or other AI technology that may perform actions on behalf of, or at the instruction of, any person or entity.\" The terms say: \"Cash App does not currently provide an approved method for AI Agents to access your Account or use the Services on your behalf.\" You \"must not share your Cash App password, PIN, one-time verification codes, or other log-in or authentication credentials with any AI Agent or its provider.\" If you connect one anyway, the rules apply but \"they do not make such access or use permitted.\" Cash App says it is \"not responsible or liable for any AI Agent\" and does \"not review, audit or certify AI Agent providers\".\n\nChange 2: what an agent does counts as you. If you connect an agent or share your \"password, account number, or any card information\" with one, \"you are personally using the AI agent to make transactions\". Cash App \"may rely on any request, instruction, confirmation, or other action\" from an agent \"as evidence of your authorization, including for payments, acceptance of terms, and changes to our records, whether or not you intended to complete those actions\". You are responsible \"even if it performs unintended actions, makes transactions you did not intend, or exceeds the authority or instructions you gave it\". Revoking access is \"prospective only\", and \"you will remain responsible for the actions taken by the AI Agent, even after you have revoked access and notified us.\" The indemnity clause now also covers \"any access and/or use of the Services by an AI Agent that you authorize or otherwise connect\".\n\nChange 3: agents can't file your disputes. Cash App is \"not obligated to accept, process, investigate, respond to, or treat as valid any notice, claim, dispute, error report, appeal, opt-out, authorization, instruction, or other request submitted by an AI Agent, whether or not you authorized the AI Agent.\" It adds that this \"does not limit any non-waivable right you have to submit a notice, claim, dispute, or error report yourself.\" Agents must also \"clearly identify itself as an AI Agent\" and label their activity, and Cash App may block any agent \"at any time in our sole discretion and with or without prior notice\".\n\nOther changes: the description of Cash App's own AI features (AI-Powered Chat, AI-Powered Interfaces, now also \"AI summaries, AI-powered search\") still says \"You remain responsible for reviewing and confirming all actions before execution\", but no longer adds \"and no action will occur without your explicit confirmation.\" The AI terms now add \"AI can make mistakes\". Elsewhere, the Treatment of Funds section adds that Cash App \"will hold your funds in your Cash App Balance and/or Savings Balance, separate from its corporate funds, and will not use your funds for any corporate purposes\", and the indemnity section gains a plain-English lead-in: \"If you do something using our services that gets us sued or fined, you agree to cover our losses\". The arbitration section's wording was reflowed, with no change we could find to what it says.\n\nHow it compares: Bank of America's online banking agreement taking effect Jan 25, 2027 also bars outside AI agents unless the bank authorizes them and makes customers liable for their transactions ([our coverage](/changes/2026-12-10-bank-of-america-bank-of-america-s-jan-25-online-banking-agreement-bans-outside/)). Our guide compares the big banks: [Can you let an AI agent into your bank account?](/guides/ai-agents-bank-account-terms-chase-wells-fargo-bank-of-america-citi/)",
+  "faq": [
+   [
+    "Can I use ChatGPT or another AI agent with Cash App?",
+    "Cash App's Dec 11, 2026 terms say it \"does not currently provide an approved method for AI Agents to access your Account\" and that you \"must not share\" your password, PIN or one-time codes with one."
+   ],
+   [
+    "Who pays if an AI agent makes a Cash App payment I didn't want?",
+    "Under the new terms, you do, subject to applicable law: you are responsible \"even if it performs unintended actions, makes transactions you did not intend, or exceeds the authority or instructions you gave it\"."
+   ],
+   [
+    "Can an AI agent dispute a Cash App charge for me?",
+    "Cash App says it is \"not obligated to accept, process, investigate, respond to, or treat as valid\" any dispute or error report submitted by an AI agent. You can still file one yourself."
+   ]
+  ],
+  "sources": [
+   [
+    "Cash App Terms of Service (Last Updated December 11, 2026; fetched Dec 12, 2026)",
+    "https://cash.app/legal/us/en-us/tos"
+   ]
+  ]
+ },
+ {
+  "service": "Peacock",
+  "page": "privacy",
+  "headline": "NBCUniversal's privacy policy, which covers Peacock, says AI tools may support every listed use of your data and adds Alabama, Louisiana and Oklahoma privacy rights",
+  "tldr": "NBCUniversal's Dec 11 privacy policy says AI and machine learning may support any of the ways it uses your data, and lists opt-out and access rights for three more states.",
+  "impact": 1,
+  "themes": [
+   "ai-and-your-data"
+  ],
+  "url": "https://www.nbcuniversal.com/privacy",
+  "who": "Peacock and other NBCUniversal users, especially residents of Alabama, Louisiana, Oklahoma and Delaware",
+  "redline": [
+   {
+    "before": "We may combine all the information we collect from or receive about you for the outlined purposes.",
+    "after": "Any of the purposes listed above may be supported by artificial intelligence, machine learning, or similar automated tools that we use to provide the Services. We may combine all the information we collect from or receive about you for the outlined purposes.",
+    "label": "Privacy Policy · How we use your information",
+    "note": "A blanket AI disclosure that covers every purpose in the list, from ads to security.",
+    "src": "raw"
+   },
+   {
+    "before": "California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota,",
+    "after": "Alabama*, California, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana*, Maryland, Minnesota,",
+    "label": "Privacy Policy · Do Not Sell or Share opt-out",
+    "note": "Starred states get the rights once their state laws take effect.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "To opt out of sale or targeted-ad sharing, use the \"Your Privacy Choices\" link in the site footer or app settings; NBCUniversal says you must repeat it on each browser and device",
+   "Turn on Global Privacy Control in your browser; the policy says NBCUniversal recognizes it \"to the extent required by applicable law\""
+  ],
+  "what": "NBCUniversal's [privacy policy](https://www.nbcuniversal.com/privacy), which covers Peacock, now says \"Last Updated: December 11, 2026\" (changes seen in our December 12 fetch).\n\nChange 1: after the list of ways it uses your information, it now says: \"Any of the purposes listed above may be supported by artificial intelligence, machine learning, or similar automated tools that we use to provide the Services.\"\n\nChange 2: Alabama, Louisiana and Oklahoma are added (marked with an asterisk) to the states whose residents can make access, correction and deletion requests and opt out of the \"sale\" of their personal information and of sharing or processing for targeted advertising; Louisiana and Oklahoma are also added to the appeals list and the 1-800-447-0663 phone option. A new footnote says: \"*Rights for residents of these states apply beginning on the effective date of the applicable state law.\" Delaware residents are added to those who can \"request a list of third parties to which information was disclosed\".\n\nOther changes: the \"Notice to Customers of Universal Studios Japan\" section was removed, and a typo was fixed (\"may receive certain of your information\").",
+  "sources": [
+   [
+    "NBCUniversal Privacy Policy (Last Updated December 11, 2026; fetched Dec 12, 2026)",
+    "https://www.nbcuniversal.com/privacy"
+   ]
+  ]
+ },
+ {
+  "service": "Shopify",
+  "page": "pricing",
+  "headline": "Shopify raises the Shopify Balance earnings rate to 2.76%, and 3.79% on Shopify Plus",
+  "tldr": "Shopify Balance now pays 2.76% on most plans (was 2.52%) and 3.79% on Shopify Plus (was 3.55%), a 0.24-point bump.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://www.shopify.com/pricing",
+  "who": "Shopify merchants who keep money in Shopify Balance",
+  "redline": [
+   {
+    "before": ". Stores on Shopify Plus are rewarded with 3.55%, and all other plans receive 2.52%.",
+    "after": ". Stores on Shopify Plus are rewarded with 3.79%, and all other plans receive 2.76%.",
+    "label": "Pricing · Shopify Balance reward terms",
+    "note": "Up 0.24 points on every plan.",
+    "src": "raw"
+   }
+  ],
+  "what": "Shopify's [pricing page](https://www.shopify.com/pricing) now lists a \"2.76% earnings rate\" for Shopify Balance on its standard plans, up from \"2.52% earnings rate\", and 3.79% for Shopify Plus, up from 3.55% (seen in our December 12 fetch). The reward terms now read: \"Stores on Shopify Plus are rewarded with 3.79%, and all other plans receive 2.76%.\" The rate had been 2.52% in every snapshot we have back to October; the Plus rate went from 3.54% to 3.55% on December 2."
+ }
+]
