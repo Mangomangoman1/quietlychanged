@@ -1,9 +1,9 @@
 {
- "title": "Peacock plans and prices (November 2026): Select vs Premium vs Premium Plus, monthly vs yearly",
- "desc": "Peacock costs $8.99 a month for Select, $12.99 for Premium (with ads) and $19.99 for Premium Plus in the US (Nov 2026), or $89.99, $129.99 and $199.99 a year. What each plan includes, the Apple TV bundle, the student deal and every price increase since 2020.",
- "dek": "Short answer: when we checked peacocktv.com on November 12, 2026, Peacock Select was $8.99 a month, Premium (with ads) $12.99 and Premium Plus $19.99, or $89.99, $129.99 and $199.99 a year. Those prices took effect on August 18, 2026. Peacock has raised prices every summer since 2023, and Premium now costs more than two and a half times its 2020 launch price.",
+ "title": "Peacock price (December 2026): $8.99 Select, $12.99 Premium, $19.99 Premium Plus, yearly cost and every increase",
+ "desc": "Peacock costs $8.99 a month for Select, $12.99 for Premium (with ads) and $19.99 for Premium Plus in the US (rechecked Dec 12, 2026), or $89.99, $129.99 and $199.99 a year. Yearly cost table, the Apple TV bundle, the student deal, December's new terms and every price increase since 2020.",
+ "dek": "Short answer: when we rechecked peacocktv.com on December 12, 2026, Peacock Select was $8.99 a month, Premium (with ads) $12.99 and Premium Plus $19.99, or $89.99, $129.99 and $199.99 a year. Those prices took effect on August 18, 2026. Peacock has raised prices every summer since 2023, and in December it rewrote its terms so future changes apply as soon as they're posted.",
  "published": "2026-11-12",
- "modified": "2026-11-23",
+ "modified": "2026-12-12",
  "services": [
   "Peacock"
  ],
@@ -13,7 +13,7 @@
    "h": "How much does Peacock cost in 2026?"
   },
   {
-   "p": "Peacock sells three plans in the US, each billed monthly or yearly. These are the prices on peacocktv.com when we checked on November 12, 2026, before tax:"
+   "p": "Peacock sells three plans in the US, each billed monthly or yearly. These are the prices on peacocktv.com when we rechecked on December 12, 2026, before tax (unchanged since our November 12 check):"
   },
   {
    "ul": [
@@ -28,13 +28,22 @@
    "p": "All six plan prices took effect on August 18, 2026 for new and returning subscribers, and they match Peacock's own price-increase help page. People who already subscribed moved to them at their next billing date on or after September 17, 2026."
   },
   {
-   "p": "**Black Friday 2026:** until November 30, people who aren't current paying subscribers can get Select for $2.99 a month for 3 months or $29.99 for a year, or Premium for $8.99 a month for 3 months or $89.99 for a year (checked November 23, 2026). Details and every other verified subscription deal: [Subscription Black Friday deals 2026](../subscription-black-friday-deals-2026-when-prices-go-back-up/)."
+   "p": "**Black Friday 2026 is over.** Until November 30, people who weren't current paying subscribers could get Select for $2.99 a month for 3 months or $29.99 for a year, or Premium for $8.99 a month for 3 months or $89.99 for a year. On December 12, Peacock's home page listed only the regular prices. If you took one of those offers, check the Subscriptions tab in your account for when the promo price ends. More: [Subscription Black Friday deals 2026](../subscription-black-friday-deals-2026-when-prices-go-back-up/)."
+  },
+  {
+   "h": "What changed at Peacock in December 2026: new terms and privacy policy"
+  },
+  {
+   "p": "Prices didn't change this month, but the rules around them did. Peacock's rewritten Terms of Service, dated December 2, 2026, drop the old 30-day wait for changes: \"The modified Terms will become effective and govern your use of the Peacock Service when they are posted to Peacock’s website.\" The same terms add a paid Extra Member add-on for someone outside your household, and warn that \"you will continue to be charged each month unless you remove the Extra Member Add-On\", even if that person leaves. If you pause a subscription, \"billing will resume automatically at the then-current subscription fee\" unless you cancel, and the Price Changes section says: \"We will give you advance notice of any price change prior to the next billing date.\" Disputes still go to court, not arbitration. Full breakdown: [Peacock's Dec 2 terms](../../changes/2026-12-02-peacock-peacock-s-dec-2-terms-make-future-changes-take-effect-as-soon-as-they-r/)."
+  },
+  {
+   "p": "On December 11, 2026, NBCUniversal's privacy policy, which covers Peacock, added: \"Any of the purposes listed above may be supported by artificial intelligence, machine learning, or similar automated tools that we use to provide the Services.\" It also lists opt-out and access rights for Alabama, Louisiana and Oklahoma residents once their state laws take effect. Details: [NBCUniversal's Dec 11 privacy update](../../changes/2026-12-12-peacock-nbcuniversal-s-privacy-policy-which-covers-peacock-says-ai-tools-may-su/). For why \"continued use\" counts as accepting these changes, see [what \"continued use means acceptance\" means](../continued-use-means-acceptance-terms-of-service-changes-explained/)."
   },
   {
    "h": "What each Peacock plan includes"
   },
   {
-   "p": "Here is how peacocktv.com describes each plan as of November 12, 2026."
+   "p": "Here is how peacocktv.com describes each plan as of December 12, 2026."
   },
   {
    "h": "Select ($8.99)"
@@ -68,6 +77,60 @@
   },
   {
    "p": "Premium Plus is not completely ad-free. The plan card's footnote says: \"Some features and content are sponsored; ads remain in channels, live sports/events, and a few shows and movies; not all content available for download.\""
+  },
+  {
+   "h": "How much is Peacock for a year?"
+  },
+  {
+   "p": "US list prices before tax, rechecked December 12, 2026. The 12-month column is our math (monthly price x 12). The student price lasts 12 months; after that Peacock charges \"$12.99 or the then-current retail price\"."
+  },
+  {
+   "table": {
+    "headers": [
+     "Plan",
+     "Per month",
+     "12 months paying monthly",
+     "Yearly plan"
+    ],
+    "rows": [
+     [
+      "**Select** (no sports or movies)",
+      "$8.99",
+      "$107.88",
+      "$89.99 (saves $17.89)"
+     ],
+     [
+      "**Premium** (with ads)",
+      "$12.99",
+      "$155.88",
+      "$129.99 (saves $25.89)"
+     ],
+     [
+      "**Premium Plus** (mostly no ads)",
+      "$19.99",
+      "$239.88",
+      "$199.99 (saves $39.89)"
+     ],
+     [
+      "**Apple TV and Peacock Premium bundle**",
+      "$17.99",
+      "$215.88",
+      "No yearly plan"
+     ],
+     [
+      "**Apple TV and Peacock Premium Plus bundle**",
+      "$22.99",
+      "$275.88",
+      "No yearly plan"
+     ],
+     [
+      "Student: Premium for 12 months",
+      "$6.99",
+      "$83.88",
+      "No yearly plan"
+     ]
+    ]
+   }
   },
   {
    "h": "Monthly vs yearly: the yearly plans save about 17%"
@@ -122,7 +185,7 @@
    "h": "How Peacock compares with other streaming services"
   },
   {
-   "p": "At November 2026 US list prices on our service pages, Peacock Premium at $12.99 costs more than the ad-supported plans at Netflix (Standard with ads, $8.99), Paramount+ (Essential, $8.99), HBO Max (Basic with Ads, $10.99), Disney+ (Basic, $12.49) and Hulu (with ads, $12.49). Only Peacock Select, at $8.99, matches the cheapest of them, and it drops sports and movies. The [streaming price history table](../../subscription-price-history/) has every service side by side."
+   "p": "At December 2026 US list prices on our service pages, Peacock Premium at $12.99 costs more than the ad-supported plans at Netflix (Standard with ads, $8.99), Paramount+ (Essential, $8.99), HBO Max (Basic with Ads, $10.99), Disney+ (Basic, $12.49) and Hulu (with ads, $12.49). Only Peacock Select, at $8.99, matches the cheapest of them, and it drops sports and movies. The [streaming price history table](../../subscription-price-history/) has every service side by side."
   },
   {
    "h": "Peacock price history: every increase since 2020"
@@ -151,7 +214,7 @@
    "h": "How often does Peacock raise prices?"
   },
   {
-   "p": "Every summer since 2023: July 2023, July 2024, July 2025 and August 2026, about 12 months apart each time. Existing monthly subscribers have usually paid the new price about a month after new customers. The last increase was on August 18, 2026, less than three months before this guide was written. Peacock hasn't announced another one. If the pattern held, the next would come in summer 2027."
+   "p": "Every summer since 2023: July 2023, July 2024, July 2025 and August 2026, about 12 months apart each time. Existing monthly subscribers have usually paid the new price about a month after new customers. The last increase was on August 18, 2026, about four months before our December 12 recheck. Peacock hasn't announced another one. If the pattern held, the next would come in summer 2027."
   },
   {
    "p": "Peacock says existing users are told by email: \"If you are an existing Peacock user, you will be notified of the price change via email to the address currently associated with your account.\""
@@ -173,20 +236,20 @@
    "h": "How we keep this page current"
   },
   {
-   "p": "QuietlyChanged saves Peacock's terms of use and privacy policy every day and records what changes, and keeps a sourced Peacock price history. We checked the prices in this guide on peacocktv.com and Peacock's help pages on November 12, 2026, and we update the guide when Peacock's prices change. The [Peacock service page](../../services/peacock/) has the same price history with a chart and a dated timeline."
+   "p": "QuietlyChanged saves Peacock's terms of use and privacy policy every day and records what changes, and keeps a sourced Peacock price history. We rechecked the prices in this guide on peacocktv.com and Peacock's help and student pages on December 12, 2026, and we update the guide when Peacock's prices change. The [Peacock service page](../../services/peacock/) has the same price history with a chart and a dated timeline."
   }
  ],
  "sources": [
   [
-   "Peacock home page: plans, bundles and FAQ (checked Nov 12, 2026)",
+   "Peacock home page: plans, bundles and FAQ (rechecked Dec 12, 2026)",
    "https://www.peacocktv.com/"
   ],
   [
-   "Peacock Help: price increase (Aug 18, 2026 plan prices and Sep 1, 2026 bundle prices; checked Nov 12, 2026)",
+   "Peacock Help: price increase (Aug 18, 2026 plan prices and Sep 1, 2026 bundle prices; rechecked Dec 12, 2026)",
    "https://www.peacocktv.com/help/article/price-increase"
   ],
   [
-   "Peacock student discount page (checked Nov 12, 2026)",
+   "Peacock student discount page (rechecked Dec 12, 2026)",
    "https://www.peacocktv.com/student"
   ],
   [
@@ -244,6 +307,44 @@
   [
    "Peacock: Black Friday offer terms (checked Nov 23, 2026)",
    "https://www.peacocktv.com/offer-terms/blackfriday"
+  ],
+  [
+   "Peacock Terms of Service (dated December 2, 2026; our daily snapshots)",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "NBCUniversal Privacy Policy (Last Updated December 11, 2026; our daily snapshots)",
+   "https://www.nbcuniversal.com/privacy"
+  ]
+ ],
+ "faq": [
+  [
+   "How much is Peacock a month?",
+   "In the US, $8.99 a month for Select, $12.99 for Premium (with ads) and $19.99 for Premium Plus, before tax (peacocktv.com, rechecked December 12, 2026)."
+  ],
+  [
+   "How much is Peacock for a year?",
+   "$89.99 for Select, $129.99 for Premium and $199.99 for Premium Plus. Peacock calls it \"12 months for the Price of 10\": against 12 monthly payments ($107.88, $155.88, $239.88 by our math) you save about 17%, but only if you'd keep Peacock at least 11 months."
+  ],
+  [
+   "Does Peacock Premium have ads?",
+   "Yes. Premium is \"with ads\". Premium Plus is \"no ads (limited exceptions)\": Peacock's footnote says ads remain in channels, live sports and events, and a few shows and movies."
+  ],
+  [
+   "Is there a Peacock student discount?",
+   "Yes. Eligible college and university students get Premium for $6.99 a month for 12 months, verified through SheerID. After that Peacock charges \"$12.99 or the then-current retail price (+tax) each month until you cancel\", and verification is annual."
+  ],
+  [
+   "When did Peacock last raise its prices?",
+   "August 18, 2026 for new and returning subscribers: Select $7.99 to $8.99, Premium $10.99 to $12.99, Premium Plus $16.99 to $19.99, with yearly plans up $10 to $30. Existing subscribers paid the new price from their next billing date on or after September 17, 2026. Peacock has raised prices every summer since 2023."
+  ],
+  [
+   "What changed in Peacock's terms in December 2026?",
+   "Peacock's Terms of Service dated December 2, 2026 say future changes take effect when they're posted, instead of 30 days later. They also add a paid Extra Member add-on that keeps billing until you remove it, a pause option that resumes billing at the then-current price, and rules for AI chatbots. Disputes still go to court, not arbitration."
+  ],
+  [
+   "What changed in Peacock's privacy policy on December 11, 2026?",
+   "NBCUniversal's privacy policy, which covers Peacock, now says AI, machine learning or similar automated tools may support any of the listed uses of your data, and adds Alabama, Louisiana and Oklahoma residents' opt-out and access rights once their state laws take effect."
   ]
  ]
 }

@@ -1,9 +1,9 @@
 {
- "title": "Apple TV price (November 2026): $14.99 a month, $119 a year, the Peacock bundle and Apple One compared",
- "desc": "Apple TV (formerly Apple TV+) costs $14.99 a month or $119 a year in the US (Nov 2026). The Apple TV and Peacock bundle is $17.99 or $22.99, and Apple One starts at $21.95. Every price increase since 2019.",
- "dek": "Short answer: when we checked apple.com on November 11, 2026, Apple TV was $14.99 a month after a 7-day free trial, the Apple TV and Peacock bundle started at $17.99 a month, and Apple One, which includes Apple TV, started at $21.95. The yearly plan has been $119 since August 28, 2026. Apple TV now costs three times its 2019 launch price.",
+ "title": "Apple TV price (December 2026): $14.99 a month, $119 a year, the Peacock bundle, Apple One and every increase",
+ "desc": "Apple TV (formerly Apple TV+) costs $14.99 a month or $119 a year in the US (rechecked Dec 12, 2026). Yearly cost of every plan, the $17.99 Apple TV and Peacock bundle, Apple One from $21.95, and every price increase since 2019.",
+ "dek": "Short answer: when we rechecked apple.com on December 12, 2026, Apple TV was still $14.99 a month after a 7-day free trial, the Apple TV and Peacock bundle started at $17.99 a month, and Apple One, which includes Apple TV, started at $21.95. The yearly plan has been $119 since August 28, 2026. Apple hasn't announced another increase, and Apple TV now costs three times its 2019 launch price.",
  "published": "2026-11-11",
- "modified": "2026-11-11",
+ "modified": "2026-12-12",
  "services": [
   "Apple TV"
  ],
@@ -13,7 +13,7 @@
    "h": "How much does Apple TV cost in 2026?"
   },
   {
-   "p": "Apple TV (called Apple TV+ until October 2025) has one plan with no ads. These are the US prices when we checked on November 11, 2026, before tax:"
+   "p": "Apple TV (called Apple TV+ until October 2025) has one plan with no ads. These are the US prices when we rechecked on December 12, 2026, before tax (unchanged since our November 11 check):"
   },
   {
    "ul": [
@@ -31,7 +31,7 @@
    "h": "What an Apple TV subscription includes"
   },
   {
-   "p": "Here is what Apple's Apple TV page lists as of November 11, 2026:"
+   "p": "Here is what Apple's Apple TV page lists as of December 12, 2026:"
   },
   {
    "ul": [
@@ -50,6 +50,66 @@
   },
   {
    "p": "Twelve months at $14.99 costs $179.88. The yearly plan is $119, so paying for a year up front saves $60.88 (about 34%) and works out to about $9.92 a month. For comparison, yearly Peacock and Paramount+ plans save about 17%. It only pays off if you'd keep Apple TV for at least eight months: eight months at $14.99 is $119.92."
+  },
+  {
+   "h": "How much is Apple TV for a year?"
+  },
+  {
+   "p": "US list prices before tax, rechecked December 12, 2026. The 12-month column is our math (monthly price x 12). Only Apple TV on its own has a yearly plan; the bundles and Apple One are monthly only."
+  },
+  {
+   "table": {
+    "headers": [
+     "Plan",
+     "Per month",
+     "12 months paying monthly",
+     "Yearly plan"
+    ],
+    "rows": [
+     [
+      "**Apple TV**",
+      "$14.99",
+      "$179.88",
+      "$119.00 (saves $60.88)"
+     ],
+     [
+      "**Apple TV and Peacock Premium bundle**",
+      "$17.99",
+      "$215.88",
+      "No yearly plan"
+     ],
+     [
+      "**Apple TV and Peacock Premium Plus bundle**",
+      "$22.99",
+      "$275.88",
+      "No yearly plan"
+     ],
+     [
+      "**Apple One Individual** (Apple TV, Music, Arcade, 50GB iCloud+)",
+      "$21.95",
+      "$263.40",
+      "No yearly plan"
+     ],
+     [
+      "**Apple One Family** (200GB, up to 6 people)",
+      "$27.95",
+      "$335.40",
+      "No yearly plan"
+     ],
+     [
+      "**Apple One Premier** (adds Fitness+, News+, 2TB)",
+      "$39.95",
+      "$479.40",
+      "No yearly plan"
+     ],
+     [
+      "Apple Music Student (includes Apple TV)",
+      "$6.99",
+      "$83.88",
+      "No yearly plan"
+     ]
+    ]
+   }
   },
   {
    "h": "Is the Apple TV and Peacock bundle worth it?"
@@ -76,7 +136,7 @@
    "h": "Apple One vs Apple TV on its own"
   },
   {
-   "p": "Apple One bundles Apple TV with other Apple services. These are the prices and the separate-price totals on Apple's Apple One page on November 11, 2026:"
+   "p": "Apple One bundles Apple TV with other Apple services. These are the prices and the separate-price totals on Apple's Apple One page on December 12, 2026 (unchanged since November 11):"
   },
   {
    "ul": [
@@ -117,7 +177,7 @@
    "h": "How often does Apple TV raise prices?"
   },
   {
-   "p": "After the first increase in October 2022, Apple raised the price 12 months later (October 2023), then about 22 months later (August 2025), then 12 months later (August 2026). The last increase was on August 28, 2026, less than three months before this guide was written. Apple hasn't announced another one. If the recent pace held, the next would come some time in 2027 or later."
+   "p": "After the first increase in October 2022, Apple raised the price 12 months later (October 2023), then about 22 months later (August 2025), then 12 months later (August 2026). The last increase was on August 28, 2026, about three and a half months before our December 12 recheck. Apple hasn't announced another one. If the recent pace held, the next would come some time in 2027 or later."
   },
   {
    "h": "What you can do"
@@ -141,11 +201,11 @@
  ],
  "sources": [
   [
-   "Apple TV page on apple.com (our daily snapshots, October 19 to November 11, 2026; checked Nov 11)",
+   "Apple TV page on apple.com (our daily snapshots, October 19 to December 12, 2026; rechecked Dec 12)",
    "https://www.apple.com/apple-tv/"
   ],
   [
-   "Apple One page on apple.com (prices and FAQ, checked Nov 11, 2026)",
+   "Apple One page on apple.com (prices and FAQ, rechecked Dec 12, 2026)",
    "https://www.apple.com/apple-one/"
   ],
   [
@@ -157,7 +217,7 @@
    "https://www.peacocktv.com/bundle/apple-tv"
   ],
   [
-   "Peacock Help: Apple TV and Peacock bundle price increase, Sep 1, 2026",
+   "Peacock Help: Apple TV and Peacock bundle price increase, Sep 1, 2026 (rechecked Dec 12, 2026)",
    "https://www.peacocktv.com/help/article/price-increase"
   ],
   [
@@ -203,6 +263,36 @@
   [
    "Apple Support: Cancel a subscription from Apple",
    "https://support.apple.com/en-us/118428"
+  ]
+ ],
+ "faq": [
+  [
+   "How much is Apple TV a month?",
+   "$14.99 a month in the US after a free 7-day trial for new subscribers, before tax (apple.com, rechecked December 12, 2026). Apple TV is the service formerly called Apple TV+."
+  ],
+  [
+   "How much is Apple TV for a year?",
+   "The yearly plan is $119, a price Apple set on August 28, 2026. Paying $14.99 monthly for 12 months costs $179.88 (our math), so the yearly plan saves $60.88 if you'd keep Apple TV for at least eight months."
+  ],
+  [
+   "Is Apple TV the same as Apple TV+?",
+   "Yes. Apple renamed Apple TV+ to Apple TV on October 13, 2025. The service and the prices didn't change with the name."
+  ],
+  [
+   "How much is the Apple TV and Peacock bundle?",
+   "$17.99 a month with Peacock Premium (ads on Peacock) or $22.99 with Peacock Premium Plus, monthly only. At current list prices that is $9.99 or $11.99 a month less than paying for both separately. Peacock raised both bundles by $3 on September 1, 2026."
+  ],
+  [
+   "Is Apple TV included in Apple One?",
+   "Yes. Apple One Individual ($21.95 a month), Family ($27.95) and Premier ($39.95) all include Apple TV. If you already pay for Apple TV and Apple Music separately ($26.98 a month at list prices), Apple One Individual is cheaper."
+  ],
+  [
+   "Does Apple TV have ads?",
+   "No. Apple TV has one plan and Apple says \"Apple Originals are always commercial-free.\" Even in the Peacock bundle, the Apple TV side has no ads; Peacock Premium in that bundle does."
+  ],
+  [
+   "When did Apple TV last raise its price, and is another increase coming?",
+   "The last increase was August 28, 2026: $12.99 to $14.99 a month and $99 to $119 a year. As of December 12, 2026, Apple hadn't announced another one. It has raised the price four times since 2022."
   ]
  ]
 }
