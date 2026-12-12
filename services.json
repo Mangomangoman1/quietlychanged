@@ -395,5 +395,9 @@
  },
  "Capital One": {
   "terms": "https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/"
+ },
+ "Grubhub": {
+  "terms": "https://www.grubhub.com/legal/terms-of-use",
+  "privacy": "https://www.grubhub.com/legal/privacy-policy"
  }
 }

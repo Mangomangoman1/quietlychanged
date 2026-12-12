@@ -1,11 +1,12 @@
 {
  "title": "How to opt out of arbitration (2026): opt-out deadlines at Pinterest, Grindr, DoorDash, AT&T and more",
- "desc": "Arbitration opt-out windows and addresses at Pinterest, Grindr, DoorDash, Evernote, Shein, AT&T, Cricket, Roblox, Oura and Xero, from the companies' terms.",
+ "desc": "Arbitration opt-out windows and addresses at Grubhub, Pinterest, Grindr, DoorDash, Evernote, Shein, AT&T, Cricket, Roblox, Oura and Xero, from the companies' terms.",
  "dek": "Short answer: many companies give you 30 or 31 days to opt out of arbitration, usually by email or mail, starting when you sign up or when you're notified of new terms. Some offer none. Here is what each company's terms say, with the dates that matter now.",
  "published": "2026-10-30",
- "modified": "2026-12-11",
+ "modified": "2026-12-12",
  "services": [
   "Capital One",
+  "Grubhub",
   "Pinterest",
   "Grindr",
   "DoorDash",
@@ -22,6 +23,7 @@
  ],
  "changes": [
   "2026-12-11-capital-one-capital-one-s-jan-23-bank-arbitration-clause-reaches-disputes-regar",
+  "2026-12-12-grubhub-grubhub-s-dec-15-terms-ask-you-to-waive-claims-over-its-email-subject-l",
   "2026-10-20-pinterest-nov-12-terms-mass-claims-go-to-one-arbitrator-ads-follow-you-to-your",
   "2026-10-28-grindr-grindr-s-new-terms-ai-can-summarize-your-chats-for-other-users-even-if-y",
   "2026-10-16-doordash-arbitration-now-covers-vendors-like-stripe-robot-deliveries-added",
@@ -58,6 +60,7 @@
   {
    "ul": [
     "**Capital One (checking, savings, CDs, money market): new clause, opt out by mail only.** The arbitration agreement in Capital One's 360 account disclosures (dated 11/17/2026) \"will not go into effect until January 23, 2027\". \"You may reject the arbitration agreement but only if we receive from you a written notice of rejection within 30 days of the effective date of this arbitration agreement, the effective date of a modification to this arbitration agreement, or your your Account opening date, whichever is later.\" Mail it to \"Capital One - Arbitration, P.O. Box 85123, Richmond, VA 23285\" with your name, address, phone number, account number and personal signature, in an envelope with nothing else in it, one per account. By our count, Capital One must receive it by **February 22, 2027** for existing accounts; check your own notice and mail early. [Our breakdown](../../changes/2026-12-11-capital-one-capital-one-s-jan-23-bank-arbitration-clause-reaches-disputes-regar/).",
+    "**Grubhub and Seamless: new terms Dec 15, 2026, reject by signed email.** The terms effective December 15, 2026 move arbitration from AAA to JAMS and drop Grubhub's promise to reimburse arbitration fees that would be \"cost-prohibitive\" for you. You can reject changes to the Dispute Resolution section \"no later than 30 days from the date such change became effective\" (January 14, 2027 by our count): \"your notice must be personally signed and include your full name, telephone number, address\", sent \"from the email address associated with your Grubhub account to: disputeresolution@grubhub.com\". Mail is no longer an option. Rejecting keeps your earlier arbitration terms; new accounts created on or after December 15, 2026 can opt out of arbitration entirely within 30 days. [Our coverage](../../changes/2026-12-12-grubhub-grubhub-s-dec-15-terms-ask-you-to-waive-claims-over-its-email-subject-l/).",
     "**Pinterest: opt-out added, 30 days.** The new terms take effect **November 12, 2026**: \"You may opt out of this Section 11 within 30 days of first becoming subject to it by emailing litigation@pinterest.com with your name, account email, and a statement that you're opting out.\" For existing users, the safest window is November 12 to December 12, 2026. The current terms (effective April 30, 2025) have no opt-out. [Our article](../../changes/2026-10-20-pinterest-nov-12-terms-mass-claims-go-to-one-arbitrator-ads-follow-you-to-your/)",
     "**Grindr: 31 days.** New terms effective \"The earlier of October 27, 2026 or user acceptance.\" Existing users can opt out of a material amendment with a notice \"received within thirty-one (31) days after we notify you of the amendment\" (Grindr's help-center notice was posted October 27). New users get 31 days after first accepting the terms. Email your legal name, mailing address, account email(s) and a copy of your signature to arbitrationoptout@grindr.com, yourself. Opting out of an amendment doesn't cancel an earlier arbitration agreement. [Our article](../../changes/2026-10-28-grindr-grindr-s-new-terms-ai-can-summarize-your-chats-for-other-users-even-if-y/)",
     "**DoorDash: new accounts only, 30 days.** Terms effective October 16, 2026. Only people creating a DoorDash or Caviar account for the first time can opt out, by emailing opt-out@doordash.com within 30 days with your name and address, username, account email and a clear statement. It must come from you personally and cover only you. The terms say updates don't give existing customers a new chance to opt out. [Our article](../../changes/2026-10-16-doordash-arbitration-now-covers-vendors-like-stripe-robot-deliveries-added/)",

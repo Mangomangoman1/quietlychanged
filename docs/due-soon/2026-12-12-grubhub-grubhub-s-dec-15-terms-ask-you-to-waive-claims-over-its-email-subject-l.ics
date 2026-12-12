@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Grubhub · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-12-grubhub-grubhub-s-dec-15-terms-ask-you-to-waive-claims-over
+ -its-email-subject-l@quietlychanged.com
+DTSTAMP:20261212T195251Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Grubhub: Takes effect
+DESCRIPTION:From Dec 15\, staying on Grubhub's promo emails means agreeing
+  to waive claims over their subject lines. Arbitration moves to JAMS\, an
+ d Grubhub no longer promises to cover unaffordable fees.\n\nhttps://quiet
+ lychanged.com/changes/2026-12-12-grubhub-grubhub-s-dec-15-terms-ask-you-t
+ o-waive-claims-over-its-email-subject-l/
+URL:https://quietlychanged.com/changes/2026-12-12-grubhub-grubhub-s-dec-15
+ -terms-ask-you-to-waive-claims-over-its-email-subject-l/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Grubhub — Takes effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR
