@@ -3,7 +3,7 @@
  "desc": "HBO Max costs $10.99 a month with ads, $18.49 for Standard and $22.99 for Premium, or $109.99 to $229.99 a year (US, checked Dec 5, 2026). Yearly cost, what each plan includes, the Disney+ bundle, whether prices are going up, and every increase since 2020.",
  "dek": "Short answer: HBO Max has three US plans as of our December 5, 2026 check: Basic with Ads at $10.99 a month ($109.99 a year), Standard at $18.49 ($184.99 a year) and Premium at $22.99 ($229.99 a year). Prices haven't changed since October 21, 2025, and no increase has been announced since Paramount Skydance took over Warner Bros. Discovery. Standard has risen three times since HBO Max launched at $14.99 in May 2020.",
  "published": "2026-11-05",
- "modified": "2026-12-05",
+ "modified": "2026-12-13",
  "services": [
   "HBO Max"
  ],
@@ -71,7 +71,7 @@
    ]
   },
   {
-   "p": "The page also mentions an Extra Member Add-On: WarnerMedia-billed subscribers \"can share their HBO Max plan with someone who doesn't live with them.\" The plans page gives no price for it, so check HBO Max's Extra Member Add-On page before you count on it."
+   "p": "HBO Max also sells an Extra Member Add-On: WarnerMedia-billed subscribers \"can share their HBO Max plan with someone who doesn't live with them.\" Its help page (checked December 13, 2026) says \"Account owners pay $7.99/month (plus applicable taxes) for the Extra Member Add-On\", and the extra member gets the same plan features as the owner (on Premium, 4K on select titles), one stream at a time. It isn't available if you're billed through an app store, an internet, mobile or TV provider, or the Disney+, Hulu, HBO Max Bundle. How that compares with Netflix, Disney+, Hulu and Peacock: [extra member fees compared](../extra-member-fees-netflix-disney-plus-hulu-hbo-max-peacock-password-sharing/)."
   },
   {
    "h": "How much is HBO Max for a year?"
@@ -275,6 +275,10 @@
   [
    "HBO Max: Black Friday 2026 terms (checked Nov 23, 2026)",
    "https://www.hbomax.com/a/black-friday-2026-terms"
+  ],
+  [
+   "HBO Max Help Center: Extra members on HBO Max (checked Dec 13, 2026)",
+   "https://help.hbomax.com/us/Answer/Detail/000002598"
   ]
  ],
  "faq": [
