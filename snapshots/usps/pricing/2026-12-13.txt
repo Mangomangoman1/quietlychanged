@@ -1,0 +1,49 @@
+Skip top navigation
+Postal Explorer
+USPS Fuel Surcharge – Begins <DATE>
+The USPS Fuel Surcharge is assessed on all retail and commercial priced Priority Mail Express, Priority Mail, and USPS Ground Advantage pieces, including USPS Returns, and Parcel Select pieces (except for USPS Connect Local).
+The data used to determine the Fuel Surcharge is leveraged from the U.S. Energy Information Administration website available at
+eia.gov
+. The ground products (USPS Ground Advantage and Parcel Select) surcharge is based on the weekly National U.S. Average On-Highway Diesel Fuel and the air products (Priority Mail Express and Priority Mail) surcharge is based on the weekly U.S Gulf Coast Kerosene-type Jet Fuel prices.
+The weekly surcharge will be posted below no later than Thursday for use on the second Sunday (10-days) following the posting by product, based on the prices of diesel and jet fuel, as described on the
+eia.gov
+website. A history of the applicable surcharge for the past several weeks can also be found below.
+Priority Mail Express and Priority Mail (Jet Fuel)
+USPS Ground Advantage and Parcel Select (Diesel)
+01/17/27 - 01/23/27
+11.00%
+11.00%
+Priority Mail Express and Priority Mail (Jet Fuel)
+Priority Mail Express and Priority Mail fuel surcharges will be based on
+U.S Gulf Coast Kerosene-type Jet Fuel Prices
+U.S. Gulf Coast Kerosene-Type Jet Fuel Price (EIA) (Greater than)
+Surcharge
+$0.01
+11.00%
+$1.01
+11.00%
+$2.01
+11.00%
+$3.01
+11.00%
+$4.01
+11.00%
+$5.01
+11.00%
+USPS Ground Advantage and Parcel Select (Diesel Fuel)
+USPS Ground Advantage and Parcel Select surcharge will be based on
+National U.S. Average On-Highway Diesel Fuel
+U.S. On-Highway Diesel Fuel Prices (EIA) (Greater than)
+Surcharge
+$0.01
+11.00%
+$1.01
+11.00%
+$2.01
+11.00%
+$3.01
+11.00%
+$4.01
+11.00%
+$5.01
+11.00%
