@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Instacart · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-13-instacart-instacart-s-dec-8-terms-let-it-charge-any-other-c
+ ard-on-file-if-your@quietlychanged.com
+DTSTAMP:20261213T195137Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Instacart: Took effect
+DESCRIPTION:Instacart's new terms say that if your chosen card is declined
+ \, it can retry it or charge any other active payment method saved in you
+ r account\, including for tips and after-delivery changes.\n\nhttps://qui
+ etlychanged.com/changes/2026-12-13-instacart-instacart-s-dec-8-terms-let-
+ it-charge-any-other-card-on-file-if-your/
+URL:https://quietlychanged.com/changes/2026-12-13-instacart-instacart-s-de
+ c-8-terms-let-it-charge-any-other-card-on-file-if-your/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Instacart — Took effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

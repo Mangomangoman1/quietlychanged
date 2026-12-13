@@ -1,1 +1,100 @@
-[]
+[
+ {
+  "service": "Instacart",
+  "page": "terms",
+  "headline": "Instacart's Dec 8 terms let it charge any other card on file if your payment fails, including for tips and post-delivery adjustments",
+  "tldr": "Instacart's new terms say that if your chosen card is declined, it can retry it or charge any other active payment method saved in your account, including for tips and after-delivery changes.",
+  "impact": 2,
+  "themes": [
+   "forced-arbitration",
+   "not-our-problem"
+  ],
+  "url": "https://www.instacart.com/terms",
+  "who": "Instacart customers in the U.S. and Canada, especially anyone with more than one card or payment method saved in their account, and anyone who may have a dispute with Instacart, a store, a shopper or another company involved in an order",
+  "effective": "2026-12-08",
+  "deadline": "Took effect",
+  "seo_title": "Instacart terms update Dec 8, 2026: backup payment methods, third-party arbitration, pickup fees",
+  "seo_desc": "Instacart's Terms of Service effective Dec 8, 2026 let it charge any other saved payment method if yours is declined, including for tips and post-delivery adjustments, and let stores, shoppers and ad partners enforce its arbitration clause. What changed and what you can do.",
+  "redline": [
+   {
+    "before": "",
+    "after": "If your selected payment method is declined or can’t be charged for any amount you owe on an order (including post-delivery adjustments, replacements, or tips), you authorize us to retry it or charge any other active payment method on file in your account.",
+    "label": "Terms of Service · 1.3 Pricing, Fees & Payments · Backup Payment Methods",
+    "note": "New. Before, only Instacart+ membership fees were billed to 'an active payment method on file'; now any amount owed on an order can be.",
+    "src": "quoted"
+   },
+   {
+    "before": "These are all intended third-party beneficiaries of this Arbitration Agreement.",
+    "after": "These third parties are all intended third-party beneficiaries of this Arbitration Agreement and may enforce it as if they were Instacart.",
+    "label": "Terms of Service · 7.4 Disputes Involving Third Parties",
+    "note": "Stores, shoppers, payment processors and advertising partners can now explicitly hold you to Instacart's arbitration clause themselves.",
+    "src": "quoted"
+   },
+   {
+    "before": "These may include delivery fees, priority fees, service fees",
+    "after": "which may include delivery fees, pickup fees, priority fees, service fees",
+    "label": "Terms of Service · 1.3 Pricing, Fees & Payments · Fees",
+    "note": "Pickup orders are now named in the list of Instacart fees.",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "If you don't want a particular card or account charged when your main one fails, remove it: the terms say \"You can update or remove payment methods in your account settings at any time\" (Account settings > Payment methods)",
+   "Check your statements for Instacart charges on cards you didn't pick at checkout, especially after orders with replacements, weight adjustments or tips added after delivery",
+   "If you created your Instacart account in the last 30 days, you can still opt out of arbitration by emailing arbitration-opt-out@instacart.com with your first and last name, your account's email address and a clear statement that you intend to opt out. For older accounts, the terms say the 30-day window \"does not reset if we update them\""
+  ],
+  "what": "Instacart's [Terms of Service](https://www.instacart.com/terms) now say \"Effective Date: December 8, 2026\". The previous version was marked \"Last updated: May 7, 2026\". We compared the two versions line by line, using the May 7 text archived by Open Terms Archive and the live page we fetched on December 13, 2026. Most edits are cleanup (curly quotes, section numbers), but three changes affect customers.\n\n## Change 1: if your card fails, Instacart can charge another one\nA new paragraph called \"Backup Payment Methods\" says: \"If your selected payment method is declined or can’t be charged for any amount you owe on an order (including post-delivery adjustments, replacements, or tips), you authorize us to retry it or charge any other active payment method on file in your account. You can update or remove payment methods in your account settings at any time.\" The May 7 terms had no such paragraph for orders. For Instacart+ membership, both versions already say the fee is charged \"TO AN ACTIVE PAYMENT METHOD ON FILE IN YOUR ACCOUNT AT THE TIME OF RENEWAL\", and both say \"We may retry an authorized payment method\" if a membership payment fails, and that Instacart may suspend your access \"until a valid payment method is successfully charged.\"\n\nWhy it matters: an Instacart order total often changes after checkout. The same terms say Instacart may place a temporary hold \"for an amount higher than the checkout total\" to cover \"special requests, added items, replacements, weight adjustments, or tips added after delivery.\" Under the new clause, if the card you chose can't cover the final amount, the difference can land on any other card, debit card or account you've left saved, including one you had stopped using.\n\nHow it compares (checked Dec 13): Instacart is catching up with its rivals here, not going further. [Uber's U.S. Terms of Use](https://www.uber.com/legal/en/document/?name=general-terms-of-use&country=united-states&lang=en) (last modified November 4, 2026) say: \"If your selected payment method is expired, invalid or otherwise not able to be charged, you agree that Uber may charge any other available payment method saved in your wallet.\" [DoorDash's terms](https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US) include \"our right to charge any payment method on file if your initial form of preferred payment fails.\" Instacart's version spells out that tips and post-delivery adjustments are covered.\n\n## Change 2: stores, shoppers and ad partners can enforce the arbitration clause themselves\nInstacart's arbitration agreement already covered \"Third-Party Disputes\": claims involving retailers, shoppers and delivery workers, payment processors, fraud-prevention partners, \"companies advertising through the Services\", advertising measurement and analytics partners, and co-branding partners. The May 7 version said \"These are all intended third-party beneficiaries of this Arbitration Agreement.\" The December 8 version moves this into its own Section 7.4 and says: \"These third parties are all intended third-party beneficiaries of this Arbitration Agreement and may enforce it as if they were Instacart.\" Three related additions:\n- The 60-day informal dispute step now applies to them too: \"This Section 7.1 also applies to Third-Party Disputes (as described in Section 7.4) as if the third party were Instacart.\" For a Third-Party Dispute you send your notice \"to the third party’s registered agent or principal place of business.\"\n- Instacart's batch rules for mass claims (25 or more similar demands from the same lawyers within 90 days) now apply to demands filed \"against Instacart or any third party described in Section 7.4\".\n- The agreement \"also applies to anyone claiming through you, such as your heirs, assigns, or legal representatives, and, to the extent permitted by law, your spouse or dependents.\" The old list simply named \"your spouses, dependents, heirs, third-party beneficiaries, or assigns.\"\nThe opening notice in capital letters now says all disputes \"BETWEEN YOU AND INSTACART (AND CERTAIN THIRD PARTIES)\" are subject to arbitration.\n\n## Change 3: AI agents and other automated access, account or not\nThe terms already banned unauthorized \"Automated System\" access \"through your account\". The new version drops \"through your account\" (\"You may not use, authorize, permit, enable, deploy, delegate to, or otherwise cause any Automated System to access or operate the Services unless Instacart has expressly authorized that access\") and adds an \"Application of Terms\" paragraph: the terms apply to anyone who runs an automated system to access Instacart \"whether on its own behalf or for someone else and whether or not an account is used.\" Our [guide to AI agents in bank and app terms](../../guides/ai-agents-bank-account-terms-chase-wells-fargo-bank-of-america-citi/) covers similar clauses at Chase, Bank of America, Citi, Wells Fargo and Lyft.\n\nOther changes: \"pickup fees\" join the list of Instacart fees, and bag fees and bottle deposits move to a separate sentence about \"local charges or other fees\" that depend on your location or store. The fee paragraph now says \"We charge these fees for use of the Services\". The prescription age rules now point to the existing \"Household Prescriptions\" exception (ordering for a child or another household member), and Unattended Delivery is carved out of the rules for prescriptions delivered by a Third-Party Provider.\n\nWhat stays the same: you can opt out of arbitration only \"within 30 days of first accepting these Terms\", and the window \"does not reset if we update them\" (both already in the May 7 version). Continued use after a change counts as acceptance. Instacart says it will notify you before a material change to the arbitration agreement takes effect; we didn't find a public announcement of this update.\n\nCoverage (checked Dec 13): we found no news coverage of the December 8 changes. Open Terms Archive recorded the new version on December 8, and a terms-monitoring site lists the new date without describing the changes.",
+  "faq": [
+   [
+    "When did Instacart's new terms take effect?",
+    "The Terms of Service page says \"Effective Date: December 8, 2026\". The previous version was dated May 7, 2026."
+   ],
+   [
+    "Can Instacart charge a different card than the one I picked?",
+    "Yes, if the one you picked fails. The December 8 terms say that if your selected payment method \"is declined or can’t be charged for any amount you owe on an order (including post-delivery adjustments, replacements, or tips)\", you authorize Instacart \"to retry it or charge any other active payment method on file in your account.\""
+   ],
+   [
+    "How do I stop Instacart from charging my other cards?",
+    "Remove the payment methods you don't want used. The terms say \"You can update or remove payment methods in your account settings at any time.\" On the website and in the app this is under Account settings, Payment methods."
+   ],
+   [
+    "Do Uber and DoorDash do the same thing?",
+    "Yes. Uber's U.S. terms say that if your selected payment method can't be charged, \"Uber may charge any other available payment method saved in your wallet.\" DoorDash's terms include \"our right to charge any payment method on file if your initial form of preferred payment fails.\""
+   ],
+   [
+    "Can a store or shopper force me into arbitration with Instacart's terms?",
+    "The new terms say retailers, shoppers, delivery workers, payment processors, advertisers and other listed partners are \"intended third-party beneficiaries\" of the arbitration agreement \"and may enforce it as if they were Instacart.\" Whether a court enforces that in a given case depends on the law where you live."
+   ],
+   [
+    "Can I still opt out of Instacart's arbitration agreement?",
+    "Only within 30 days of first accepting the terms, by emailing arbitration-opt-out@instacart.com with your first and last name, your account's email address and a clear statement that you intend to opt out. The terms say the window \"does not reset if we update them.\""
+   ]
+  ],
+  "sources": [
+   [
+    "Instacart Terms of Service, Effective Date December 8, 2026 (read Dec 13, 2026)",
+    "https://www.instacart.com/terms"
+   ],
+   [
+    "Instacart Terms and Conditions, Last updated May 7, 2026 (Open Terms Archive copy)",
+    "https://github.com/OpenTermsArchive/contrib-versions/commit/0f19e814579e5d1641fc3411137931e400bb7da3"
+   ],
+   [
+    "Open Terms Archive, record of the December 8, 2026 Instacart Terms of Service",
+    "https://github.com/OpenTermsArchive/contrib-versions/commit/59ad7c9de869177d8fedf54baa3b9d9e8cd80373"
+   ],
+   [
+    "Uber U.S. Terms of Use, last modified November 4, 2026 (read Dec 13, 2026)",
+    "https://www.uber.com/legal/en/document/?name=general-terms-of-use&country=united-states&lang=en"
+   ],
+   [
+    "DoorDash Consumer Terms and Conditions (read Dec 13, 2026)",
+    "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+   ],
+   [
+    "Instacart Help Center, Updating your payment methods",
+    "https://www.instacart.com/help/section/360008840551/360043457371"
+   ]
+  ]
+ }
+]

@@ -399,5 +399,9 @@
  "Grubhub": {
   "terms": "https://www.grubhub.com/legal/terms-of-use",
   "privacy": "https://www.grubhub.com/legal/privacy-policy"
+ },
+ "Instacart": {
+  "terms": "https://www.instacart.com/terms",
+  "privacy": "https://www.instacart.com/privacy"
  }
 }
