@@ -1,9 +1,9 @@
 {
- "title": "Notion Free plan limits (Nov 2026): 512 MB storage, 5,000 blocks even for solo users, and what happens when you hit them",
+ "title": "Notion Free plan limits (December 2026): 512 MB storage, 5,000 blocks even for solo users, and what happens when you hit them",
  "desc": "Notion's Free plan now has a 512 MB workspace storage cap and a 5,000-block limit for one-person workspaces (1,000 with two or more people). What counts, how to check, what stops, and your options. Sourced from Notion's own pages.",
- "dek": "Notion's Free plan is no longer unlimited for anyone. Its help center now lists 512 MB of total file storage per workspace and a 5,000-block cap for one-person workspaces, which three weeks ago had \"unlimited blocks\". Here is what each limit counts, where to check your usage, what stops when you hit it, and what you can do, quoted from Notion's own pages.",
+ "dek": "Notion's Free plan is no longer unlimited for anyone. Its help center lists 512 MB of total file storage per workspace and a 5,000-block cap for one-person workspaces, which on November 3 had \"unlimited blocks\". Rechecked December 14, 2026: the limits stand, but Notion's block-usage article no longer prints the numbers. Here is what each limit counts, where to check your usage, what stops when you hit it, and what you can do, quoted from Notion's own pages.",
  "published": "2026-11-25",
- "modified": "2026-11-25",
+ "modified": "2026-12-14",
  "services": [
   "Notion"
  ],
@@ -77,7 +77,7 @@
    }
   },
   {
-   "p": "Sources: Notion's help articles [File storage limits in Notion](https://www.notion.com/help/file-storage-limits-in-notion) and [Understanding block usage](https://www.notion.com/help/understanding-block-usage), and the [pricing page](https://www.notion.com/pricing), all checked November 25, 2026."
+   "p": "Sources: Notion's help articles [File storage limits in Notion](https://www.notion.com/help/file-storage-limits-in-notion), [Understanding block usage](https://www.notion.com/help/understanding-block-usage) and [What happens when I downgrade my plan?](https://www.notion.com/help/plan-downgrade), and the [pricing page](https://www.notion.com/pricing), first checked November 25 and rechecked December 14, 2026."
   },
   {
    "h": "The 512 MB storage limit: what counts"
@@ -171,6 +171,9 @@
   },
   {
    "h": "The 5,000-block limit, even if you work alone"
+  },
+  {
+   "p": "**Update, December 14, 2026:** Notion has trimmed its block-usage article. It no longer gives numbers; it now says \"Free workspaces have a limited number of blocks. To get more blocks, upgrade to a paid plan,\" and its FAQ answers \"I'm the only person in my workspace. Do block limits apply to me?\" with \"Yes.\" The numbers are still on Notion's downgrade help page, which says on December 14: \"If your workspace has two or more people in it, you can use up to 1,000 blocks. If your workspace has just one person in it, you can use up to 5,000 blocks.\" This is how the block-usage article put it on November 25:"
   },
   {
    "quote": "Block usage limits apply to workspaces on the Free Plan. How many blocks you can add depends on how many people are in the workspace. A workspace with just one person can add up to 5,000 blocks. A workspace with two or more people can add up to 1,000 blocks. Paid plans include blocks, so these limits don't apply.",
@@ -287,19 +290,23 @@
  ],
  "sources": [
   [
-   "Notion Help Center: File storage limits in Notion (checked November 25, 2026)",
+   "Notion Help Center: File storage limits in Notion (checked November 25 and December 14, 2026)",
    "https://www.notion.com/help/file-storage-limits-in-notion"
   ],
   [
-   "Notion Help Center: Understanding block usage (checked November 25, 2026)",
+   "Notion Help Center: Understanding block usage (checked November 25, 2026; numbers removed by December 14, 2026)",
    "https://www.notion.com/help/understanding-block-usage"
+  ],
+  [
+   "Notion Help Center: What happens when I downgrade my plan? (block and storage limits; checked December 14, 2026)",
+   "https://www.notion.com/help/plan-downgrade"
   ],
   [
    "Notion Help Center: Understanding block usage, Internet Archive copy of November 3, 2026",
    "https://web.archive.org/web/20261103085941/https://www.notion.com/help/understanding-block-usage"
   ],
   [
-   "Notion pricing page (plan table and FAQ, checked November 25, 2026)",
+   "Notion pricing page (plan table and FAQ, checked November 25 and December 14, 2026)",
    "https://www.notion.com/pricing"
   ],
   [
@@ -313,6 +320,32 @@
   [
    "Notion Help Center: Upgrade or downgrade your plan",
    "https://www.notion.com/help/upgrade-or-downgrade-your-plan"
+  ]
+ ],
+ "faq": [
+  [
+   "How much storage does Notion's Free plan have?",
+   "512 MB of total file storage per workspace, shared by everyone in it. When you reach it, new uploads pause at the next daily check; existing files keep working (Notion help center, rechecked December 14, 2026)."
+  ],
+  [
+   "How many blocks do you get on Notion Free?",
+   "Notion's downgrade help page says a one-person Free workspace can use up to 5,000 blocks and a workspace with two or more people up to 1,000. Paid plans have no block limit."
+  ],
+  [
+   "Does the Notion block limit apply if I work alone?",
+   "Yes. Notion's block-usage FAQ answers \"I'm the only person in my workspace. Do block limits apply to me?\" with \"Yes.\" Until November 2026 one-person workspaces had unlimited blocks."
+  ],
+  [
+   "Does deleting content free up Notion blocks?",
+   "No. Notion counts blocks created since signup, so deleting blocks or emptying the trash doesn't lower the count."
+  ],
+  [
+   "What happens when a Notion Free workspace hits the block limit?",
+   "After a three-day grace period you can still view, edit, move, export and delete existing content, but you can't add new blocks."
+  ],
+  [
+   "How much is Notion Plus?",
+   "$10 per seat a month billed yearly; Business is $20 per seat a month billed yearly. Monthly billing costs more (Notion pricing page, December 14, 2026)."
   ]
  ]
 }

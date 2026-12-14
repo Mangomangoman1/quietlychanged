@@ -1,14 +1,15 @@
 {
- "title": "Audible plans and prices (November 2026): Standard $8.99 vs Premium $14.95, annual plans, the $0.99 deal and every price change",
+ "title": "Audible price (December 2026): Standard $8.99 vs Premium $14.95, annual plans, the $0.99-for-4-months deal and every price change",
  "short": "Audible prices",
- "desc": "Audible costs $8.99 a month for Standard and $14.95 for Premium (1 credit), $22.95 for 2 credits, or $149.50 and $229.50 a year (US, Nov 2026). What each plan lets you keep, the $0.99 deal ending Dec 28, and the price history since 2020.",
- "dek": "Short answer: when we checked Audible's US plans page on November 29, 2026, Audible Standard was $8.99 a month and Audible Premium (the plan formerly called Premium Plus) was $14.95 a month for 1 credit or $22.95 for 2 credits. Premium Annual was $149.50 a year for 12 credits or $229.50 for 24. The big difference: books you buy with a Premium credit are yours to keep, while Standard picks lock when you cancel. The $7.95 Audible Plus plan is closed to new members, Premium's $14.95 hasn't changed since 2020, and right now new members can get Standard for $0.99 a month for 3 months (offer ends December 28, 2026).",
+ "desc": "Audible costs $8.99 a month for Standard and $14.95 for Premium (1 credit), $22.95 for 2 credits, or $149.50 and $229.50 a year (US, rechecked Dec 14, 2026). The new $0.99-for-4-months deal ends Jan 3, 2027. What you keep, and the price history since 2020.",
+ "dek": "Short answer: when we rechecked Audible on December 14, 2026, Audible Standard was $8.99 a month and Audible Premium (the plan formerly called Premium Plus) was $14.95 a month for 1 credit or $22.95 for 2 credits. Premium Annual was $149.50 a year for 12 credits or $229.50 for 24. The big difference: books you buy with a Premium credit are yours to keep, while Standard picks lock when you cancel. The $7.95 Audible Plus plan is closed to new members, Premium's $14.95 hasn't changed since 2020, and the intro deal got longer: new members can now get Standard for $0.99 a month for 4 months (offer ends January 3, 2027).",
  "published": "2026-11-29",
- "modified": "2026-11-29",
+ "modified": "2026-12-14",
  "services": [
   "Audible"
  ],
  "changes": [
+  "2026-12-11-audible-audible-s-member-benefits-page-drops-its-99-for-a-year-premium-offer",
   "2026-11-12-audible-audible-s-plan-page-drops-the-don-t-roll-over-warning-and-lists-its-229",
   "2026-10-23-audible-standard-plan-card-now-says-unused-monthly-picks-don-t-roll-over",
   "2026-10-16-audible-limited-time-offer-99-for-a-year-of-premium",
@@ -16,10 +17,10 @@
  ],
  "body": [
   {
-   "h": "How much is Audible in November 2026?"
+   "h": "How much is Audible in December 2026?"
   },
   {
-   "p": "These are the US prices on Audible's [membership plans page](https://www.audible.com/ep/memberbenefits) and its \"Learn about the Audible Premium Membership\" help article when we checked on November 29, 2026, before tax. Audible's help page adds that if you pay through Apple's App Store or Google Play, \"the price may differ from what's shown here.\""
+   "p": "These are the US prices on Audible's [membership plans page](https://www.audible.com/ep/memberbenefits) (rechecked December 14, 2026) and its \"Learn about the Audible Premium Membership\" help article (checked November 29, 2026), before tax. Audible's help page adds that if you pay through Apple's App Store or Google Play, \"the price may differ from what's shown here.\""
   },
   {
    "table": {
@@ -109,13 +110,13 @@
    ]
   },
   {
-   "h": "Current deals: $0.99 a month for 3 months, or $99 for a year of Premium"
+   "h": "Current deals: $0.99 a month for 4 months, or $99 for a year of Premium"
   },
   {
-   "p": "Audible's home page on November 29 showed: \"Only $0.99/mo for the first 3 months + $20 Audible bonus\" and \"Auto-renews at $8.99/mo after 3 months. Offer ends December 28, 2026. Cancel anytime.\" The $8.99 renewal is the Standard plan. About the bonus: \"Bonus notification will be received via email.\" Our math: $2.97 for the first 3 months, then $8.99. Over the first year that's $83.88 instead of $107.88, or $24.00 less, plus the $20 bonus."
+   "p": "Audible's home page on December 14, 2026 showed: \"Only $0.99/mo for the first 4 months + $20 Audible bonus\" and \"Auto-renews at $8.99/mo after 4 months. Offer ends January 3, 2027. Cancel anytime.\" The $8.99 renewal is the Standard plan. About the bonus: \"Bonus notification will be received via email.\" This replaced the 3-month version (\"$0.99/mo for 3 months\", ending December 28, 2026) that we saw on November 29; our daily snapshots of the plans page show the 4-month banner from December 4. Our math: $3.96 for the first 4 months, then $8.99. Over the first year that's $75.88 instead of $107.88, or $32.00 less, plus the $20 bonus."
   },
   {
-   "p": "Further down the page, Audible also shows \"LIMITED TIME OFFER | $99 for a year of Premium\" (\"That's like $8.25/mo. Terms apply.\"). That's $50.50 less than the regular $149.50 Premium Annual. Audible doesn't say on the page how many credits the $99 year includes or when it ends; we [first logged this offer on October 16](../../changes/2026-10-16-audible-limited-time-offer-99-for-a-year-of-premium/), when it was showing to only some visitors. Check checkout before you pay. Amazon Prime doesn't include Audible (\"Audible is not included with an Amazon Prime subscription\"), but the plans page says \"New-to-Audible Prime members get 2 free titles during trial\". All of our verified Black Friday and Cyber Monday subscription deals are in [the Black Friday roundup](../subscription-black-friday-deals-2026-when-prices-go-back-up/)."
+   "p": "The plans page also shows \"LIMITED TIME OFFER | $99 for a year of Premium\", now with the line \"New and former members only, terms apply.\" That's $50.50 less than the regular $149.50 Premium Annual. Audible doesn't say on the page how many credits the $99 year includes or when it ends; we [first logged this offer on October 16](../../changes/2026-10-16-audible-limited-time-offer-99-for-a-year-of-premium/), and it [vanished for a day on December 11](../../changes/2026-12-11-audible-audible-s-member-benefits-page-drops-its-99-for-a-year-premium-offer/) before coming back. Check checkout before you pay. Amazon Prime doesn't include Audible (Audible's Premium help article said \"Audible is not included with an Amazon Prime subscription\" when we checked on November 29), but the plans page says \"New-to-Audible Prime members get 2 free titles during trial\". More verified subscription deals: [the Black Friday roundup](../subscription-black-friday-deals-2026-when-prices-go-back-up/)."
   },
   {
    "h": "Audible price history: Premium hasn't gone up since 2020"
@@ -144,7 +145,7 @@
       "Audible help"
      ],
      [
-      "Oct 13 to Nov 29, 2026",
+      "Oct 13 to Dec 14, 2026",
       "Our daily snapshots of the plans page: Standard $8.99, Premium $14.95, Premium Annual $149.50 and $229.50 every day. Only offers and wording changed (below).",
       "QuietlyChanged tracker"
      ]
@@ -181,21 +182,21 @@
   },
   {
    "ul": [
-    "Know the prices: Standard $8.99, Premium $14.95 (or $22.95 for 2 credits), Premium Annual $149.50 or $229.50 (US, Nov 29, 2026).",
+    "Know the prices: Standard $8.99, Premium $14.95 (or $22.95 for 2 credits), Premium Annual $149.50 or $229.50 (US, rechecked Dec 14, 2026).",
     "Want to keep your books? Pick Premium. Standard picks lock when you leave.",
     "Leaving Premium? Spend every credit first, because unused credits expire when you cancel.",
-    "New member? The $0.99-for-3-months Standard deal ends December 28, 2026, and then it's $8.99 a month.",
+    "New member? The $0.99-for-4-months Standard deal ends January 3, 2027, and then it's $8.99 a month.",
     "Still on Audible Plus at $7.95? You can keep it, but Audible lists it as available only to current Plus members, so canceling may mean you can't get it back."
    ]
   }
  ],
  "sources": [
   [
-   "Audible: Membership plans & pricing (checked Nov 29, 2026)",
+   "Audible: Membership plans & pricing (our daily snapshots; rechecked Dec 14, 2026)",
    "https://www.audible.com/ep/memberbenefits"
   ],
   [
-   "Audible: home page, $0.99 offer ending Dec 28, 2026 and FAQ (checked Nov 29, 2026)",
+   "Audible: home page, $0.99-for-4-months offer ending Jan 3, 2027 and FAQ (rechecked Dec 14, 2026)",
    "https://www.audible.com/"
   ],
   [
@@ -221,6 +222,36 @@
   [
    "TechCrunch: Audible launches a cheaper 'Standard' subscription plan (Mar 3, 2026)",
    "https://techcrunch.com/2026/03/03/audible-launches-a-cheaper-standard-subscription-plan-challenging-spotify/"
+  ]
+ ],
+ "faq": [
+  [
+   "How much is Audible a month?",
+   "In the US, Audible Standard is $8.99 a month and Audible Premium is $14.95 a month for 1 credit or $22.95 for 2 credits, before tax (rechecked December 14, 2026)."
+  ],
+  [
+   "How much is Audible for a year?",
+   "Premium Annual is $149.50 a year for 12 credits or $229.50 for 24 credits, all given up front. Standard has no yearly plan: 12 months cost $107.88."
+  ],
+  [
+   "What is the Audible $0.99 deal?",
+   "New members can get Standard for $0.99 a month for the first 4 months plus a $20 Audible bonus. It auto-renews at $8.99 a month and the offer ends January 3, 2027, per Audible's home page on December 14, 2026."
+  ],
+  [
+   "What's the difference between Audible Standard and Premium?",
+   "Standard lets you pick 1 audiobook a month to listen to while you're a member; picks lock when you cancel and unused picks don't roll over. Premium gives a credit that buys a book you keep, credits roll over for up to 12 months, and it includes the Plus Catalog."
+  ],
+  [
+   "Is Audible Premium Plus the same as Premium?",
+   "Yes. Audible's help center says Premium Plus is being renamed Premium and \"nothing else has changed\"."
+  ],
+  [
+   "Has Audible raised its prices?",
+   "Not for Premium: it has been $14.95 since 2020. The cheapest plan a new member can join went from $7.95 (Audible Plus, now closed to new members) to $8.99 (Standard) in March 2026."
+  ],
+  [
+   "What happens to my credits if I cancel Audible?",
+   "Unused credits expire when the membership is cancelled. Books bought with credits or cash stay yours. Spend your credits before you cancel."
   ]
  ]
 }
