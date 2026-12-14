@@ -1310,5 +1310,41 @@
    "note",
    "186 ok / 5 failed, 8 changed; no changes (all noise). Tinder US terms served in Spanish today (geo/lang flip)."
   ]
+ ],
+ "flaky_2026-12-14": [
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/",
+   "HTTP 403 (4th run); Canva privacy fetched OK; kept"
+  ],
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403 (intermittent); kept"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars) continues; kept"
+  ],
+  [
+   "note",
+   "188 ok / 5 failed, 12 changed; 1 real change (Proton Scribe -> Lumo writing assistant row). Tinder US terms back in English, identical to Dec 12."
+  ]
  ]
 }

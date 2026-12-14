@@ -1,0 +1,52 @@
+[
+ {
+  "service": "Proton",
+  "page": "pricing",
+  "headline": "Proton Mail's plan table drops the paid Scribe writing add-on and lists a Lumo writing assistant with limited access on every plan, Free included",
+  "tldr": "Proton Mail's plan comparison now lists a \"Lumo writing assistant\" with \"Limited access\" on Free, Mail Plus and Unlimited. Proton Scribe, a paid add-on, is gone from the table.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://proton.me/pricing",
+  "who": "Proton Mail users on Free, Mail Plus or Proton Unlimited, especially anyone who used or considered the Proton Scribe add-on",
+  "redline": [
+   {
+    "before": "Proton Scribe writing assistant",
+    "after": "Lumo writing assistant",
+    "label": "Pricing \u00b7 Compare our plans (Proton Mail)",
+    "note": "The email writing helper is now listed under the Lumo AI brand.",
+    "src": "raw"
+   },
+   {
+    "before": "Not included",
+    "after": "Limited access",
+    "label": "Pricing \u00b7 Writing assistant, Free plan",
+    "note": "Free accounts go from no writing assistant to a limited one.",
+    "src": "raw"
+   },
+   {
+    "before": "Add-on with free trial",
+    "after": "Limited access",
+    "label": "Pricing \u00b7 Writing assistant, Mail Plus and Unlimited",
+    "note": "The paid add-on wording is gone; paid plans show the same \"Limited access\" as Free.",
+    "src": "raw"
+   }
+  ],
+  "what": "On Proton's [pricing page](https://proton.me/pricing), the Proton Mail \"Compare our plans\" table (Free at $0.00, Mail Plus at $3.99 a month, Unlimited at $9.99 a month) changed one row. On December 13 it read \"Proton Scribe writing assistant\" with \"Not included\" for Free and \"Add-on with free trial\" for Mail Plus and Unlimited. In our December 14 fetch it reads \"Lumo writing assistant\" with \"Limited access\" for all three plans. We fetched the page again on December 14 and saw the same row each time.\n\nWhat it means: Proton's email writing helper now appears under its Lumo AI brand. Free accounts are listed with some access for the first time, while the paid plans no longer mention a separately bought add-on. The page doesn't say what \"Limited access\" covers or how much more a Lumo plan unlocks; Proton's older help article, \"How to use the Proton Scribe writing assistant\", was still online when we checked.\n\nOther changes: none to Proton Mail prices. Today's fetch also returned some Dutch button labels (\"Ontvang gratis\", \"Koop Plus\"), which we treat as a language glitch, not a change.\n\nHow it compares: earlier this week Proton split Lumo into Basic, Plus and Ultra plans ([our coverage](/changes/2026-12-10-proton-proton-splits-lumo-ai-plus-into-basic-and-plus-tiers-and-adds-a-39-99-a/)).",
+  "actions": [
+   "Open the Proton Mail composer and check whether the writing assistant is available on your plan",
+   "If you paid for the Scribe add-on, check Settings > Dashboard (Your subscription) to see whether it is still billed"
+  ],
+  "sources": [
+   [
+    "Proton pricing page (fetched Dec 14, 2026)",
+    "https://proton.me/pricing"
+   ],
+   [
+    "Proton support: How to use the Proton Scribe writing assistant",
+    "https://proton.me/support/proton-scribe-writing-assistant"
+   ]
+  ]
+ }
+]
