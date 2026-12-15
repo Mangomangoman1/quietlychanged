@@ -1,0 +1,187 @@
+[
+ {
+  "service": "Gemini",
+  "page": "privacy",
+  "headline": "Google's Gemini privacy hub adds \"proactive help\" that checks your chats, memories, Gmail, Calendar and Drive in the background, and deleting your history doesn't switch it off",
+  "tldr": "Gemini can now send morning briefings and check-ins by scanning your chats, saved memories and connected apps in the background. Deleting your history doesn't stop it; only the setting does.",
+  "impact": 2,
+  "themes": [
+   "ai-and-your-data"
+  ],
+  "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+  "who": "Gemini app users with Gemini History (Keep Activity) and Tasks turned on, especially anyone who has connected Gmail, Calendar or Drive",
+  "redline": [
+   {
+    "before": "",
+    "after": "When proactive help is on, Gemini periodically checks for helpful updates in the background using info from your chats and tasks, what Gemini remembers about you (depending on your settings), and your connected apps (such as Gmail, Calendar, Drive, and other apps you connect).",
+    "label": "Gemini Apps Privacy Hub \u00b7 Background proactive check-ins",
+    "note": "Gemini looks through your chats, memories and connected apps on its own schedule, not only when you ask.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "Deleting your Gemini history does not turn off future proactive updates (turn off proactive help in Settings to stop them).",
+    "label": "Gemini Apps Privacy Hub \u00b7 Keep in mind",
+    "note": "Clearing your history and stopping the feature are two separate switches.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "Gemini can offer proactive help\u2014such as morning briefings, timely check-ins, and suggestions\u2014based on your history and Connected Apps data.",
+    "label": "Gemini Apps Privacy Hub \u00b7 Proactive help",
+    "src": "raw"
+   }
+  ],
+  "what": "Google's [Gemini Apps Privacy Hub](https://support.google.com/gemini/answer/13594961?hl=en) gained a new question in our December 15 fetch: \"What happens to my data when I use proactive help in Gemini?\" It wasn't on the page on December 14.\n\nWhat it says: \"Gemini can offer proactive help\u2014such as morning briefings, timely check-ins, and suggestions\u2014based on your history and Connected Apps data.\" Proactive help requires the Gemini History setting and Tasks to be on. \"When proactive help is on, Gemini periodically checks for helpful updates in the background using info from your chats and tasks, what Gemini remembers about you (depending on your settings), and your connected apps (such as Gmail, Calendar, Drive, and other apps you connect).\" Proactive updates you receive are saved in Gemini History and used under the Gemini Apps Privacy Notice.\n\nHow to stop it: the page says you can turn proactive help off in Gemini settings. \"Turning proactive help off stops future proactive updates and clears Gemini\u2019s background check-in schedules, but does not turn off marketing or other Google communications, does not stop scheduled actions you created, and does not delete your history\" It adds: \"Deleting your Gemini history does not turn off future proactive updates (turn off proactive help in Settings to stop them).\" Turning off Tasks pauses proactive help without deleting your history.\n\nWhat it means: until now, Gemini mostly read your connected apps when you asked it something. Proactive help means it checks them in the background on its own schedule to decide what to tell you. The page doesn't say whether the feature is on by default, how often the check-ins run, or which countries get it.\n\nHow it compares: Google's January 5, 2027 Gemini terms are a separate change ([our coverage](/changes/2026-12-06-gemini-google-s-jan-5-2027-gemini-rules-ban-misrepresenting-where-ai-content-ca/)).",
+  "actions": [
+   "In the Gemini app, open Settings and turn off proactive help if you don't want background check-ins",
+   "Review which apps are connected under Settings > Apps (Connected Apps) and disconnect Gmail, Calendar or Drive if you don't want Gemini reading them",
+   "Remember that deleting Gemini history doesn't stop proactive updates; use the proactive help setting for that"
+  ],
+  "sources": [
+   [
+    "Gemini Apps Privacy Hub (fetched Dec 15, 2026)",
+    "https://support.google.com/gemini/answer/13594961?hl=en"
+   ]
+  ]
+ },
+ {
+  "service": "Apple",
+  "page": "pricing",
+  "headline": "Apple's Apple One page now pitches iCloud+ as the way to get more Siri AI and Apple Intelligence use, as daily limits arrive for free users",
+  "tldr": "Apple One's iCloud+ blurb now sells \"more access to Siri AI\" instead of storage. Apple's support page says free and 50GB users get a daily AI limit; 200GB and up raises it 2x to 20x.",
+  "impact": 2,
+  "themes": [
+   "price-creep"
+  ],
+  "url": "https://www.apple.com/apple-one/",
+  "who": "iPhone, iPad and Mac users who use Siri AI or Apple Intelligence image tools, especially anyone on free iCloud storage or the 50GB plan",
+  "redline": [
+   {
+    "before": "Up to 2TB of storage for everything from photos and videos to device backups and home security videos, synced across all your devices.",
+    "after": "With iCloud+ plans starting at 200GB, you\u2019ll get more access to Siri AI and select Apple Intelligence features so you can edit more photos with Clean Up, Extend, and Reframe, generate more images with Image Playground, and more.",
+    "label": "Apple One \u00b7 iCloud+",
+    "note": "The storage pitch is replaced by an AI-usage pitch.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "For more access, upgrade to an iCloud+ plan with at least 200 GB of storage.",
+    "label": "Apple Support \u00b7 Learn about iCloud+ with Apple Intelligence and Siri AI",
+    "note": "The 50GB plan gets the same limit as free users.",
+    "src": "quoted"
+   }
+  ],
+  "what": "On Apple's [Apple One page](https://www.apple.com/apple-one/), the iCloud+ description changed between our December 14 and December 15 fetches. It used to read: \"Up to 2TB of storage for everything from photos and videos to device backups and home security videos, synced across all your devices.\" It now reads: \"With iCloud+ plans starting at 200GB, you\u2019ll get more access to Siri AI and select Apple Intelligence features so you can edit more photos with Clean Up, Extend, and Reframe, generate more images with Image Playground, and more.\"\n\nWhat's behind it: Apple's support article \"Learn about iCloud+ with Apple Intelligence and Siri AI\" says \"Some features rely on powerful server models and have limits where increased access is available with eligible iCloud+ plans, starting with the 27.3 release.\" That covers Siri AI, Clean Up, Extend, Spatial Reframing, Image Playground, cloud models in Shortcuts, and third-party apps using Apple Foundation Models in Private Cloud Compute. \"For more access, upgrade to an iCloud+ plan with at least 200 GB of storage.\" Apple's table lists the free tier and the 50 GB plan at the \"Standard Device Limit\", then up to 2X on 200 GB, 5X on 2 TB, 10X on 6 TB and 20X on 12 TB.\n\nWhat happens at the limit: \"If you reach your limit, advanced requests are paused until your limit resets or you upgrade to an eligible iCloud+ plan.\" Everyday requests like setting a timer still work. Limits reset around midnight in your time zone and don't roll over. The extra capacity from a paid plan is shared by your devices and anyone in Family Sharing on the plan, \"on a first-come, first-served basis.\" Apple doesn't say how big the standard limit is.\n\nWhat it means: iCloud+ used to be sold mainly as storage. Apple's own bundle page now leads with AI usage, so the cheapest way to get more Siri AI is a 200 GB plan or bigger, not the 50 GB one.\n\nCoverage (checked Dec 15): ZDNET, iThinkDiff and FourWeekMBA reported the iCloud+ limit tiers when Apple's support page was published on November 16.",
+  "actions": [
+   "If you hit Siri AI limits, check your plan in Settings > [your name] > iCloud > Manage Account Storage; only 200 GB and above raise the limit",
+   "If you share iCloud+ through Family Sharing, know that the extra AI capacity is shared first-come, first-served"
+  ],
+  "sources": [
+   [
+    "Apple One page (fetched Dec 15, 2026)",
+    "https://www.apple.com/apple-one/"
+   ],
+   [
+    "Apple Support: Learn about iCloud+ with Apple Intelligence and Siri AI",
+    "https://support.apple.com/en-us/127901"
+   ],
+   [
+    "Apple iCloud page",
+    "https://www.apple.com/icloud/"
+   ]
+  ]
+ },
+ {
+  "service": "Cloudflare",
+  "page": "privacy",
+  "headline": "Cloudflare posts a rewritten privacy policy taking effect Jan 15, 2027, calling itself an \"independent data controller\" for data from traffic on its network",
+  "tldr": "Cloudflare's new privacy policy takes effect January 15, 2027. It says Cloudflare decides for itself how it uses network data (IP addresses, device IDs, traffic records), and adds third-party data enrichment for marketing.",
+  "impact": 1,
+  "themes": [],
+  "url": "https://www.cloudflare.com/privacypolicy/",
+  "effective": "2027-01-15",
+  "deadline": "Takes effect",
+  "who": "Cloudflare customers, 1.1.1.1 users, and visitors to Cloudflare's websites; network data also covers people browsing sites that run on Cloudflare",
+  "redline": [
+   {
+    "before": "Cloudflare collects and stores Network Data",
+    "after": "When operating our global network and infrastructure, we act as an independent data controller for Network Data",
+    "label": "Privacy Policy \u00b7 Network Data",
+    "note": "Cloudflare now says it controls this data in its own right, not only on customers' behalf.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "enriching data with the help of third parties for marketing intelligence purposes",
+    "label": "Privacy Policy \u00b7 How we use information",
+    "note": "Third-party data enrichment for marketing isn't in the current policy.",
+    "src": "quoted"
+   }
+  ],
+  "what": "Cloudflare's [current privacy policy](https://www.cloudflare.com/privacypolicy/) gained a banner in our December 15 fetch: \"An updated version of this Privacy Policy goes into effect January 15, 2027. View the updated policy here.\" The [updated policy](https://www.cloudflare.com/privacypolicy-update/) says it is \"effective as of January 15, 2027\". We compared the two versions on December 15; most of the new text is a reorganization, and \"personal information\" becomes \"personal data\" throughout.\n\nChange 1: network data. The current policy says \"Cloudflare collects and stores Network Data\", described as models, reports and statistics derived from traffic. The new one says: \"When operating our global network and infrastructure, we act as an independent data controller for Network Data\", collected \"to operate, secure, optimize, and maintain the performance and reliability of the Cloudflare Services.\" It lists threat intelligence data (IP addresses, network fingerprints, usage patterns, device reputation), routing and performance data, \"Records of standard system operations and network traffic, which may include IP address, browser type, operating system, device identifiers, pages viewed, referring/exit pages, and date/time stamps\", and crash diagnostics. Cloudflare says it \"will make reasonable efforts to minimize the collection of personal data\" in threat intelligence data.\n\nChange 2: marketing. Among sales and marketing uses, the new policy adds \"enriching data with the help of third parties for marketing intelligence purposes\". That wording isn't in the current policy.\n\nWhat stays the same: \"We will not sell or rent your personal data.\" The 1.1.1.1 resolver section still says Cloudflare does \"not retain any personal data about 1.1.1.1 resolver users that would be subject to the Rights Requests\".\n\nWhat it means: as an \"independent data controller\", Cloudflare decides for itself how network data is used, rather than acting only for the website that uses Cloudflare. For most people this is data about traffic, not account details, and the policy says it's used to run and secure the network.",
+  "actions": [
+   "Read the updated policy before January 15, 2027 at cloudflare.com/privacypolicy-update/",
+   "If you use Cloudflare's 1.1.1.1 app, check its separate 1.1.1.1 Application Privacy Policy"
+  ],
+  "sources": [
+   [
+    "Cloudflare Privacy Policy, current (fetched Dec 15, 2026)",
+    "https://www.cloudflare.com/privacypolicy/"
+   ],
+   [
+    "Cloudflare Privacy Policy, effective January 15, 2027",
+    "https://www.cloudflare.com/privacypolicy-update/"
+   ]
+  ]
+ },
+ {
+  "service": "Mozilla",
+  "page": "privacy",
+  "headline": "Firefox's next privacy notice lets mobile users turn on its VPN without a Mozilla account, sending app store attestation data and a generated ID instead",
+  "tldr": "Mozilla posted the next version of Firefox's privacy notice. Mobile users can use the built-in VPN without an account, Mozilla gets device attestation data and an ID, and a new voice Quick Answers feature uses an AI model.",
+  "impact": 1,
+  "themes": [
+   "ai-and-your-data"
+  ],
+  "url": "https://www.mozilla.org/en-US/privacy/firefox/",
+  "who": "Firefox users, especially on mobile, who use or are considering the built-in VPN or voice search",
+  "redline": [
+   {
+    "before": "",
+    "after": "We\u2019re updating our Privacy Notice. Click here to see the new version.",
+    "label": "Firefox Privacy Notice \u00b7 Banner",
+    "src": "raw"
+   },
+   {
+    "before": "If you are signed in to a Mozilla account, you can enable a Firefox feature to conceal your IP address through a proxy server",
+    "after": "You can enable a Firefox feature to conceal your IP address through a proxy server",
+    "label": "Firefox Privacy Notice (next version) \u00b7 VPN",
+    "note": "A Mozilla account is no longer required on mobile.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "If you enable VPN without an account, Firefox requests app store attestation information from your device and sends this information, along with a generated user identifier, to Mozilla to enable your VPN session.",
+    "label": "Firefox Privacy Notice (next version) \u00b7 VPN without an account",
+    "note": "Instead of an account, Mozilla checks your device through the app store.",
+    "src": "quoted"
+   }
+  ],
+  "what": "Mozilla's [Firefox Privacy Notice](https://www.mozilla.org/en-US/privacy/firefox/) gained a line in our December 15 fetch: \"We\u2019re updating our Privacy Notice. Click here to see the new version.\" The link goes to the [next version](https://www.mozilla.org/en-US/privacy/firefox/next/), which has no effective date. We compared the two on December 15.\n\nChange 1: VPN without an account. The current notice starts: \"If you are signed in to a Mozilla account, you can enable a Firefox feature to conceal your IP address through a proxy server\". The next one starts: \"You can enable a Firefox feature to conceal your IP address through a proxy server\". It adds: \"When using VPN on Desktop, you will need to create or sign in to a Mozilla account. On mobile devices, you have the option to use it with or without an account. If you enable VPN without an account, Firefox requests app store attestation information from your device and sends this information, along with a generated user identifier, to Mozilla to enable your VPN session.\" Mozilla says this \"helps us prevent fraudulent or unauthorized use of the VPN infrastructure.\" The technical data list for VPN adds \"certain app store attestation information\".\n\nChange 2: Quick Answers. \"Firefox mobile has an optional Quick Answers feature, which you can use by tapping the voice icon on your Firefox home page and speaking your search query. When you use this feature, your query will be routed to a Mozilla server and processed by a large language model (\"LLM\").\" If the model can't answer directly, it may use web search results.\n\nOther changes: \"Smart Window chats\" join uploaded images and survey responses in the content Mozilla may process; Firefox Link collections (which need a Mozilla account) and New Tab widgets are described; a personal referral link program is added; Suggestions from Firefox are described for \"some regions\" rather than \"the United States\"; Perplexity is no longer in the list of search provider privacy notices; and the rights section adds \"We acknowledge complaints within 30 days\".\n\nWhat it means: the VPN becomes easier to use on phones, in exchange for a device check and an identifier that Mozilla generates. Voice questions in Quick Answers go to a Mozilla server and an AI model, unlike regular search suggestions.",
+  "actions": [
+   "Read the next version at mozilla.org/en-US/privacy/firefox/next/",
+   "If you'd rather not send app store attestation data, sign in to a Mozilla account before turning on the Firefox VPN on mobile"
+  ],
+  "sources": [
+   [
+    "Firefox Privacy Notice, current (fetched Dec 15, 2026)",
+    "https://www.mozilla.org/en-US/privacy/firefox/"
+   ],
+   [
+    "Firefox Privacy Notice, next version (fetched Dec 15, 2026)",
+    "https://www.mozilla.org/en-US/privacy/firefox/next/"
+   ]
+  ]
+ }
+]

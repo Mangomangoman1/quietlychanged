@@ -47,6 +47,13 @@
     "Proton support: How to use the Proton Scribe writing assistant",
     "https://proton.me/support/proton-scribe-writing-assistant"
    ]
-  ]
+  ],
+  "corrections": [
+   {
+    "date": "2026-12-15",
+    "text": "In our December 15 fetch, Proton's pricing page showed the old row again: \"Proton Scribe writing assistant\" with \"Not included\" on Free and \"Add-on with free trial\" on Mail Plus and Unlimited. The Lumo row we reported on December 14 appears to have been temporary or a test. The same day, Proton's terms and privacy policy renamed \"Proton Scribe\" to \"Scribe writing assistant\" with no other change to those sections."
+   }
+  ],
+  "modified": "2026-12-15"
  }
 ]

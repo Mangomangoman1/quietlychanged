@@ -1,21 +1,6 @@
 {
   "redirects": [
     {
-      "source": "/services/apple",
-      "destination": "/services.html#apple",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/apple/",
-      "destination": "/services.html#apple",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/apple/index.html",
-      "destination": "/services.html#apple",
-      "statusCode": 301
-    },
-    {
       "source": "/services/calendly",
       "destination": "/services.html#calendly",
       "statusCode": 301
@@ -88,21 +73,6 @@
     {
       "source": "/services/mailchimp/index.html",
       "destination": "/services.html#mailchimp",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/mozilla",
-      "destination": "/services.html#mozilla",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/mozilla/",
-      "destination": "/services.html#mozilla",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/mozilla/index.html",
-      "destination": "/services.html#mozilla",
       "statusCode": 301
     },
     {

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cloudflare · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-15-cloudflare-cloudflare-posts-a-rewritten-privacy-policy-taki
+ ng-effect-jan-15-202@quietlychanged.com
+DTSTAMP:20261215T131542Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Cloudflare: Takes effect
+DESCRIPTION:Cloudflare's new privacy policy takes effect January 15\, 2027
+ . It says Cloudflare decides for itself how it uses network data (IP addr
+ esses\, device IDs\, traffic records)\, and adds third-party data enrichm
+ ent for marketing.\n\nhttps://quietlychanged.com/changes/2026-12-15-cloud
+ flare-cloudflare-posts-a-rewritten-privacy-policy-taking-effect-jan-15-20
+ 2/
+URL:https://quietlychanged.com/changes/2026-12-15-cloudflare-cloudflare-po
+ sts-a-rewritten-privacy-policy-taking-effect-jan-15-202/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Cloudflare — Takes effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR
