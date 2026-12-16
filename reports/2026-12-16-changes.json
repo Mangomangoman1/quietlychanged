@@ -1,0 +1,220 @@
+[
+ {
+  "service": "Reddit",
+  "page": "terms",
+  "headline": "Reddit's Dec 15 User Agreement counts AI agents as users and bans outputs or summaries that substitute for Reddit",
+  "tldr": "Reddit's new terms cover anyone using it \"by automated, agentic or any other means\", ban summaries that substitute for Reddit, and bar collecting its data to train products.",
+  "impact": 2,
+  "themes": [
+   "ai-and-your-data"
+  ],
+  "url": "https://redditinc.com/policies/user-agreement",
+  "who": "Everyone who posts on or reads Reddit, and anyone who uses AI agents, bots or tools that read or summarize Reddit",
+  "effective": "2026-12-15",
+  "deadline": "New version dated",
+  "redline": [
+   {
+    "before": "",
+    "after": "The terms “you” and “your” mean any person or entity that accesses or uses the Services, whether or not through an Account, whether by automated, agentic or any other means, and whether acting on its own behalf or on behalf of another.",
+    "label": "User Agreement · Introduction",
+    "note": "An AI agent browsing Reddit for you is bound by the same terms as you, and so are you for what it does.",
+    "src": "quoted"
+   },
+   {
+    "before": "access the Services or Content in order to build a similar or competitive website, product, or service, except as permitted under any Additional Terms",
+    "after": "access the Services or Content in order to build a similar or competitive website, product, or service, including by providing copies, summaries, or outputs that substitute for the Services, except as permitted under any Additional Terms",
+    "label": "User Agreement · Your use of the Services",
+    "note": "AI answers that replace a visit to Reddit are now named as a banned use.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "You retain rights to Your Content and grant Reddit a license to use and share it, including for AI training and other uses as described in our Public Content Policy",
+    "label": "User Agreement · New plain-language summary",
+    "src": "raw"
+   }
+  ],
+  "what": "Reddit published a new [User Agreement](https://redditinc.com/policies/user-agreement), listed in its version menu as December 15, 2026 (the previous version is dated July 1, 2026). We saw it in our December 16 fetch.\n\nChange 1: AI agents count as you. The agreement now defines its terms broadly: \"The terms “you” and “your” mean any person or entity that accesses or uses the Services, whether or not through an Account, whether by automated, agentic or any other means, and whether acting on its own behalf or on behalf of another.\" The acceptance line changes from \"By accessing or using our Services\" to \"By accessing or using our Services by any means\".\n\nChange 2: no substitute summaries. The ban on using Reddit \"to build a similar or competitive website, product, or service\" now adds \"including by providing copies, summaries, or outputs that substitute for the Services\".\n\nChange 3: data collection for training is spelled out. The old rule barred anyone to \"Access, search, or collect data from the Services by any means (automated or otherwise) except as permitted in these Terms or in a separate agreement with Reddit\". The new rule adds \"or cause the access, search or collection of data from the Services\" and \"including to research, train, develop, maintain, or improve any products or services\", and the exception now needs \"a separate written agreement signed by Reddit\". The list of banned uses also now opens with \"you may not, or cause another to, do any of the following\".\n\nChange 4: a plain-language summary at the top. It says: \"You retain rights to Your Content and grant Reddit a license to use and share it, including for AI training and other uses as described in our Public Content Policy, though we reserve the right to remove it from our platform.\" The summary also says Reddit \"can revoke your moderator status or overturn any of your decisions at any time\".\n\nOther changes: the greeting becomes \"Hello, Reddit users, visitors, and people of the Internet!\", Reddit's copyright-agent mailing address moves to 548 Market Street, #16093, San Francisco, and the governing-law clause now names \"disputes pertaining to the interpretation, performance, and enforcement of these Terms\".",
+  "actions": [
+   "Read the new summary at the top of redditinc.com/policies/user-agreement; continuing to use Reddit means accepting it",
+   "If you run an AI agent or browser assistant on Reddit, assume you are responsible for what it does under these terms",
+   "Read Reddit's Public Content Policy to see how your public posts can be licensed, including for AI training"
+  ],
+  "sources": [
+   [
+    "Reddit User Agreement (Dec 15, 2026 version, fetched Dec 16, 2026)",
+    "https://redditinc.com/policies/user-agreement"
+   ]
+  ]
+ },
+ {
+  "service": "Robinhood",
+  "page": "pricing",
+  "headline": "Robinhood adds a fee to cover France, Italy and Spain's stock transaction taxes, and says it may exceed the tax",
+  "tldr": "Buying French or Italian stocks or ADRs on Robinhood now costs a 0.40% fee (0.20% for Spain), plus a 0.10% to 0.30% currency fee. Robinhood says the fee may exceed the tax.",
+  "impact": 2,
+  "themes": [
+   "price-creep"
+  ],
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf",
+  "who": "Robinhood customers who buy U.S.-listed shares or ADRs of French, Italian or Spanish companies",
+  "redline": [
+   {
+    "before": "",
+    "after": "Robinhood Financial collects a percentage of the notional amount of each purchase of such securities as a fee to cover the tax. The percentage varies depending on the country of the issuer and is provided below. The fee collected for a purchase may exceed the tax assessed for that purchase.",
+    "label": "Fee Schedule · Fees to Cover Financial Transaction Tax",
+    "note": "A pass-through fee that Robinhood says can be more than the tax it covers.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "Robinhood Private Client is an optional membership program offered by Robinhood Financial LLC for an annual fee of $2,500, billed in advance.",
+    "label": "Fee Schedule · Robinhood Private Client",
+    "src": "raw"
+   }
+  ],
+  "what": "Robinhood Financial's [fee schedule](https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf) has a new section, \"Fees to Cover Financial Transaction Tax\", in the version we fetched on December 16 (document code 20261214-6198660-19726504; the December 15 copy was 20261209).\n\nWhat it says: \"Certain transactions to purchase U.S. listed equities, or ADRs for non-U.S. equities, of issuers from the countries below are subject to a financial transaction tax assessed by the governments of those countries. Robinhood Financial collects a percentage of the notional amount of each purchase of such securities as a fee to cover the tax.\" The rates listed are France 0.40%, Italy 0.40% and Spain 0.20%. Then: \"The fee collected for a purchase may exceed the tax assessed for that purchase.\"\n\nA currency fee on top: \"Robinhood Financial charges the foreign currency conversion fee provided below. This fee is a percentage of the amount collected for each purchase to cover the financial transaction tax\". It is 0.10% from Sunday 5pm ET to Friday 9pm ET and 0.30% from Friday 9pm ET to Sunday 5pm ET.\n\nOther changes: the schedule now lists Robinhood Private Client, \"an optional membership program offered by Robinhood Financial LLC for an annual fee of $2,500, billed in advance\", which includes advisory services from Robinhood Asset Management, \"third-party tax preparation, estate planning services, and Robinhood Gold\"; Robinhood says the fee \"may be waived or reduced for eligible customers\".\n\nThe fee schedule gives no start date for the new fee.",
+  "actions": [
+   "Before buying shares or ADRs of a French, Italian or Spanish company, add 0.40% (France, Italy) or 0.20% (Spain) to your cost",
+   "Place those buys between Sunday 5pm ET and Friday 9pm ET to pay the 0.10% currency fee instead of 0.30%"
+  ],
+  "sources": [
+   [
+    "Robinhood Financial Fee Schedule (fetched Dec 16, 2026)",
+    "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+   ]
+  ]
+ },
+ {
+  "service": "Lyft",
+  "page": "terms",
+  "headline": "Lyft's Dec 15 terms let it deactivate accounts over reports from courts, police or screening agencies, including about conduct outside Lyft",
+  "tldr": "Lyft can now deactivate you if a court, agency or background-check company tells it about conduct, even off the app, suggesting you can't drive safely or pose a risk.",
+  "impact": 2,
+  "themes": [],
+  "url": "https://www.lyft.com/terms",
+  "who": "Lyft drivers above all, and riders, since the clause covers any user account",
+  "effective": "2026-12-15",
+  "deadline": "Took effect",
+  "redline": [
+   {
+    "before": "(3) you fall below Lyft's star rating threshold; or (4) Lyft has the good faith belief that such action is necessary to protect the safety of the Lyft community or third parties",
+    "after": "(3) you fall below Lyft's star rating threshold; (4) Lyft receives information from a third party (including, but not limited to, a consumer reporting or screening agency, a court, or a local, state or federal enforcement or regulatory agency) regarding your conduct, including conduct occurring outside your use of the Lyft Platform, that indicates that you may be unable to drive safely or may pose a risk to the safety of other Users of the Lyft platform or the public; or (5) Lyft has the good faith belief",
+    "label": "Terms of Service · Term and termination",
+    "note": "A new reason for immediate deactivation, based on what others report about you, on or off the app.",
+    "src": "quoted"
+   }
+  ],
+  "what": "Lyft's [Terms of Service](https://www.lyft.com/terms) marked \"Last Updated: December 15, 2026\" replaced the February 9, 2026 version in our December 16 fetch. We covered most of this version from Lyft's preview on December 9 (the mandatory signed arbitration notice, the new Insurance section, the AI-agent scraping ban and the coupon limits). One change we didn't report then is in the termination section.\n\nWhat changed: the list of reasons Lyft may \"terminate this Agreement or deactivate your User account or cease offering or deny access to Lyft services or any portion thereof immediately\" gains a new item: \"Lyft receives information from a third party (including, but not limited to, a consumer reporting or screening agency, a court, or a local, state or federal enforcement or regulatory agency) regarding your conduct, including conduct occurring outside your use of the Lyft Platform, that indicates that you may be unable to drive safely or may pose a risk to the safety of other Users of the Lyft platform or the public\".\n\nWhat stays the same: for all listed reasons, \"you will be given notice of the potential or actual deactivation and an opportunity to attempt to cure the issue to Lyft's reasonable satisfaction prior to Lyft permanently terminating the Agreement.\"\n\nOther changes: immediate termination for breach now also covers \"cumulative or repeated breaches\" of Sections 9 and 10, and the agreement adds \"We cannot guarantee Driver arrival times displayed on the Lyft Platform and any such Driver arrival times displayed are estimates.\"",
+  "actions": [
+   "If Lyft notifies you of a deactivation, use the cure opportunity the terms promise before it becomes permanent",
+   "Drivers: check what your background-check report says, since Lyft can act on reports from screening agencies"
+  ],
+  "sources": [
+   [
+    "Lyft Terms of Service, Dec 15, 2026 (fetched Dec 16, 2026)",
+    "https://www.lyft.com/terms"
+   ]
+  ]
+ },
+ {
+  "service": "Disney+",
+  "page": "pricing",
+  "headline": "Disney+ adds a Paramount+ with SHOWTIME add-on for $13.99 a month",
+  "tldr": "Disney+ now offers a Paramount+ with SHOWTIME add-on at $13.99 a month after a 7-day trial. It needs a Hulu base plan; some Paramount+ shows stay in Paramount+'s app.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://www.disneyplus.com/",
+  "who": "Disney+ and Hulu subscribers who also want SHOWTIME or Paramount+",
+  "redline": [
+   {
+    "before": "",
+    "after": "Paramount+ with SHOWTIME premium add-on auto-renews at $13.99/month (or then-current regular monthly price) after 7-day free trial (if any) ends, unless canceled.",
+    "label": "Disney+ plans · Add-ons",
+    "src": "raw"
+   }
+  ],
+  "what": "The [Disney+](https://www.disneyplus.com/) plan page lists a new \"Paramount+ with SHOWTIME Add-on\" next to the STARZ add-on on each plan, in our December 16 fetch: \"Try free for 7 days, then $13.99 / mo\" and \"Stream SHOWTIME content and select Paramount+ content via Hulu directly in the Disney+ app\".\n\nThe fine print: \"Paramount+ with SHOWTIME premium add-on auto-renews at $13.99/month (or then-current regular monthly price) after 7-day free trial (if any) ends, unless canceled.\" The trial is \"for new and eligible returning Paramount+ with Showtime add-on subscribers only\", the add-on \"requires Hulu base plan subscription\", and \"Additional Paramount+ content only available via Paramount+ app.\"\n\nWhat stays the same: the STARZ add-on still \"auto-renews at $11.99/month\".",
+  "actions": [
+   "If you add it, cancel before the 7-day trial ends if you don't want the $13.99 monthly charge"
+  ],
+  "sources": [
+   [
+    "Disney+ plans (fetched Dec 16, 2026)",
+    "https://www.disneyplus.com/"
+   ]
+  ]
+ },
+ {
+  "service": "Dropbox",
+  "page": "pricing",
+  "headline": "Dropbox brings back 3 free months on yearly plans again, now until Jan 1",
+  "tldr": "Dropbox's yearly Plus, Essentials and Business plans come with 3 free months for new subscribers until January 1. After 15 months they renew yearly at full price.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://www.dropbox.com/plans",
+  "who": "People thinking of buying a new yearly Dropbox plan",
+  "effective": "2027-01-01",
+  "deadline": "Offer ends",
+  "redline": [
+   {
+    "before": "$9.99 / month",
+    "after": "$7.99 / month",
+    "label": "Dropbox plans · Plus, billed yearly (Get 3 free months. Offer ends January 1.)",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "*The displayed monthly price for each plan is its annual purchase price divided by 15 months, which includes the 3 free months offered through this promotion.",
+    "label": "Dropbox plans · Fine print",
+    "note": "The lower price is a yearly price spread over 15 months, not a cheaper rate.",
+    "src": "raw"
+   }
+  ],
+  "what": "Dropbox's [plans page](https://www.dropbox.com/plans) shows \"Get 3 free months. Offer ends January 1.\" in our December 16 fetch, after earlier rounds that ended December 1 and December 8. Displayed prices drop from $9.99 to $7.99 a month for Plus, from $15 to $12 a month for Essentials and from $24 to $19.20 per user a month for Business.\n\nThe fine print: \"The displayed monthly price for each plan is its annual purchase price divided by 15 months, which includes the 3 free months offered through this promotion. After the first 15 months, your subscription renews every 12 months at the annual renewal price shown at checkout until you cancel. Offer valid for new subscriptions only.\"",
+  "actions": [
+   "If you were going to buy a yearly Dropbox plan anyway, buy before January 1 to get 15 months for the price of 12",
+   "Set a reminder for month 15, when it renews at the full yearly price"
+  ],
+  "sources": [
+   [
+    "Dropbox plans (fetched Dec 16, 2026)",
+    "https://www.dropbox.com/plans"
+   ]
+  ]
+ },
+ {
+  "service": "Figma",
+  "page": "pricing",
+  "headline": "Figma drops Figma Sites from its pricing page and its list of products included with Full seats",
+  "tldr": "Figma's pricing page no longer mentions Figma Sites: its feature rows are gone and the Full seat's list of included products leaves it out.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://www.figma.com/pricing/",
+  "who": "Figma customers who build or publish websites with Figma Sites",
+  "redline": [
+   {
+    "before": "includes full access to all Figma products, including Figma Design, Figma Make, Figma Draw, Figma Motion, Figma Sites, Dev Mode, FigJam, Figma Slides, Figma Buzz, and Figma Specs.",
+    "after": "includes full access to all Figma products, including Figma Design, Figma Make, Figma Draw, Figma Motion, Dev Mode, FigJam, Figma Slides, Figma Buzz, and Figma Specs.",
+    "label": "Pricing · Full seat",
+    "src": "raw"
+   }
+  ],
+  "what": "Figma's [pricing page](https://www.figma.com/pricing/) no longer mentions Figma Sites in our December 16 fetch, and a plain check of the live page the same day found no mention either. The Full seat still \"includes full access to all Figma products\", but the list now leaves out \"Figma Sites\". The Figma Sites section is gone too, including rows such as \"Publish your site to the web, with options to personalize your subdomain or set up a custom domain.\" and \"Set a password to your site to share works publicly with more control.\"\n\nThe pricing page doesn't say whether Figma Sites is being retired, renamed or moved into another product; Figma Make is still listed.",
+  "actions": [
+   "If you publish sites with Figma Sites, check Figma's help center or your admin settings before relying on it for new projects"
+  ],
+  "sources": [
+   [
+    "Figma pricing (fetched Dec 16, 2026)",
+    "https://www.figma.com/pricing/"
+   ]
+  ]
+ }
+]

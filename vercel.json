@@ -106,21 +106,6 @@
       "statusCode": 301
     },
     {
-      "source": "/services/reddit",
-      "destination": "/services.html#reddit",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/reddit/",
-      "destination": "/services.html#reddit",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/reddit/index.html",
-      "destination": "/services.html#reddit",
-      "statusCode": 301
-    },
-    {
       "source": "/services/signal",
       "destination": "/services.html#signal",
       "statusCode": 301

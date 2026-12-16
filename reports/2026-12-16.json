@@ -1,0 +1,1143 @@
+{
+ "date": "2026-12-16",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Bank of America",
+   "pricing",
+   "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ],
+  [
+   "Citi",
+   "pricing",
+   "https://www.citi.com/banking/checking-account"
+  ],
+  [
+   "Citi",
+   "terms",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  ],
+  [
+   "USPS",
+   "pricing",
+   "https://pe.usps.com/FuelSurcharge"
+  ],
+  [
+   "SiriusXM",
+   "pricing",
+   "https://www.siriusxm.com/plans/more"
+  ],
+  [
+   "SiriusXM",
+   "terms",
+   "https://www.siriusxm.com/customeragreement"
+  ],
+  [
+   "Gemini",
+   "terms",
+   "https://policies.google.com/terms/generative-ai/use-policy?hl=en-US&gl=US"
+  ],
+  [
+   "Gemini",
+   "privacy",
+   "https://support.google.com/gemini/answer/13594961?hl=en"
+  ],
+  [
+   "Capital One",
+   "terms",
+   "https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/"
+  ],
+  [
+   "Grubhub",
+   "terms",
+   "https://www.grubhub.com/legal/terms-of-use"
+  ],
+  [
+   "Grubhub",
+   "privacy",
+   "https://www.grubhub.com/legal/privacy-policy"
+  ],
+  [
+   "Instacart",
+   "terms",
+   "https://www.instacart.com/terms"
+  ],
+  [
+   "Instacart",
+   "privacy",
+   "https://www.instacart.com/privacy"
+  ]
+ ],
+ "failed": [
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en",
+   "HTTP 429"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/",
+   "too little text (0 chars; JS-rendered or bot wall)"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html",
+   "HTTP 202"
+  ],
+  [
+   "Google Chrome",
+   "privacy",
+   "https://support.google.com/chrome/answer/18797212?hl=en",
+   "HTTP 429"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -18,3 +18,3 @@\n *Savings compared to the regular monthly price of each service.\n-**Cost for 6 months: $71.94, then renews to monthly plan at $12.99/month. Cancel anytime. If cancelled during the initial 6 month term, effective at the end of your 6 month term; if cancelled after initial term, effective at the end of your monthly billing period.\n+**Cost for 6 months: $71.94, then renews to monthly plan at $12.99/month. Cancel anytime. If cancelled during the initial 6 month term, effective at the end of your 6 month term; if cancelled after initial term, effective at the end of the subscription term.\n ^18+. U.S. only. Offer for Disney+, Hulu, ESPN Unlimited bundle. ESPN Unlimited includes all ESPN networks and services, including ESPN+. \u00a9 2026 Disney and its related entities.\n@@ -25,5 +25,4 @@\n Only in theaters December 18th\n-Stream Marvel Favorites Before Avengers: Doomsday\n-Only in theaters December 18th\n-New from Disney+ and Hulu\n+Brands\n+Newly Added\n New\n@@ -38,26 +37,76 @@\n New\n+Live and Upcoming\n+ESPN Select includes ESPN+ only; ESPN Unlimited includes all ESPN networks and services. Terms apply.\n+LIVE\n+2026/27 World Darts Championship (First Round)\n+Professional Darts Corporation \u2022 2026\n+Upcoming\n+Fairways of Life\n+Fairways of Life with Matt Adams\n+Upcoming\n+The Golics\n+The Golics\n+Upcoming\n+Tennessee Tech vs. Gardner-Webb\n+NCAA Women's Basketball \u2022 2026\n+Upcoming\n+Kennesaw State vs. South Carolina Upstate\n+NCAA Women's Basketball \u2022 2026\n+Upcoming\n+App State vs. Marshall\n+NCAA Women's Basketball \u2022 2026\n+Upcoming\n+Winthrop vs. Charlotte\n+NCAA Women's Basketball \u2022 2026\n+Upcoming\n+Grand Slam of Curling: Players' Cup\n+Grand Slam of Curling \u2022 2026\n+Upcoming\n+The Pat McAfee Show\n+The Pat McAfee Show\n+Upcoming\n+College of Biblical Studies vs. Rice\n+NCAA Men's Basketball \u2022 2026\n Top 10 Series in the US today\n-Top 10 Series in the US Today\n+2021\n+Drama, Mystery, Comedy, Crime\n+2023\n Action and Adventure, Fantasy\n+2021\n Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+2026\n Drama, Super Heroes, Science Fiction\n-Drama, Mystery, Comedy, Crime\n+2026\n+Reality, Game Shows\n+2021\n+Sitcom, Comedy\n+2023\n Animation\n+2026\n Comedy, Animation\n-Crime\n-Reality\n+2022\n+Adventure, Kids, Animation, Holiday\n+2026\n+Adult Animation, Comedy, Holiday\n+Top 10 Movies in the US today\n+1990\n+Comedy\n+1992\n+Comedy\n+1994\n Comedy, Fantasy\n-Sitcom, Adult Animation, Comedy, Animation\n-Top 10 Movies in the US today\n-Top 10 Movies in the US Today\n-Comedy\n-Comedy\n+2004\n+Animation, Holiday, Fantasy, Family\n+2026\n+Comedy, Animation\n+2026\n+Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+2025\n+Super Heroes, Action and Adventure, Science Fiction\n+2002\n Comedy, Fantasy\n-Comedy, Animation\n-Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+2002\n+Comedy, Crime\n+2025\n Super Heroes, Action and Adventure, Science Fiction\n-Comedy, Fantasy\n-Comedy, Crime\n-Comedy, Fantasy\n-Animation, Musicals\n Choose your plan\n@@ -92,2 +141,11 @@\n Looking for more?\n+Paramount+ with SHOWTIME Add-on\n+Paramount+ with SHOWTIME\n+ADD TO PLAN\n+ADD TO PLAN\n+Monthly Add-on price\n+Try free for 7 days, then $13.99 / mo\n+Try free for 7 days, then $13.99 / mo\n+Access award-winning series, blockbuster movies, and hit documentaries\n+Stream SHOWTIME content and select Paramount+ content via Hulu directly in the Disney+ app\n STARZ Add-on\n@@ -110,3 +168,4 @@\n ****Ads will be served in select live and linear content.\n-1. STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only. STARZ content available via Disney+ and Hulu.\n+Paramount+ with SHOWTIME premium add-on auto-renews at $13.99/month (or then-current regular monthly price) after 7-day free trial (if any) ends, unless canceled. Cancel anytime. Free trial offer for new and eligible returning Paramount+ with Showtime add-on subscribers only. Paramount+ with Showtime requires Hulu base plan subscription. Showtime and select Paramount+ content available via Disney+. Additional Paramount+ content only available via Paramount+ app. Terms apply.\n+2. STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only. STARZ content available via Disney+ and Hulu.\n Disney+, Hulu, HBO Max Bundle (With Ads)\n@@ -147,2 +206,11 @@\n Access all of ESPN+ in the Disney+ app\n+Paramount+ with SHOWTIME Add-on\n+Paramount+ with SHOWTIME\n+Add to plan\n+Add to plan\n+Monthly Add-on price\n+Try free for 7 days, then $13.99 / mo\n+Try free for 7 days, then $13.99 / mo\n+Access award-winning series, blockbuster movies, and hit documentaries\n+Stream SHOWTIME content and select Paramount+ content via Hulu directly in the Disney+ app\n STARZ Add-on\n@@ -168,3 +236,4 @@\n Additional terms apply\n-2. STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only. STARZ content available via Disney+ and Hulu.\n+2. Paramount+ with SHOWTIME premium add-on auto-renews at $13.99/month (or then-current regular monthly price) after 7-day free trial (if any) ends, unless canceled. Cancel anytime. Free trial offer for new and eligible returning Paramount+ with Showtime add-on subscribers only. Paramount+ with Showtime requires Hulu base plan subscription. Showtime and select Paramount+ content available via Disney+. Additional Paramount+ content only available via Paramount+ app. Terms apply.\n+3. STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only. STARZ content available via Disney+ and Hulu.\n Disney+, Hulu, ESPN Unlimited Bundle\n@@ -202,2 +271,11 @@\n Access NFL RedZone, NFL live local and primetime games on mobile, game replays, and more\n+Paramount+ with SHOWTIME Add-on\n+Paramount+ with SHOWTIME\n+Add to plan\n+Add to plan\n+Monthly Add-on price\n+Try free for 7 days, then $13.99 / mo\n+Try free for 7 days, then $13.99 / mo\n+Access award-winning series, blockbuster movies, and hit documentaries\n+Stream SHOWTIME content and select Paramount+ content via Hulu directly in the Disney+ app\n STARZ Add-on\n@@ -223,3 +301,4 @@\n Additional Terms Apply\n-2. STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only. STARZ content available via Disney+ and Hulu.\n+2. Paramount+ with SHOWTIME premium add-on auto-renews at $13.99/month (or then-current regular monthly price) after 7-day free trial (if any) ends, unless canceled. Cancel anytime. Free trial offer for new and eligible returning Paramount+ with Showtime add-on subscribers only. Paramount+ with Showtime requires Hulu base plan subscription. Showtime and select Paramount+ content available via Disney+. Additional Paramount+ content only available via Paramount+ app. Terms apply.\n+3. STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only. STARZ content available via Disney+ and Hulu.\n 3 Day Free Trial\n@@ -243,2 +322,11 @@\n Looking for more?\n+Paramount+ with SHOWTIME Add-on\n+Paramount+ with SHOWTIME\n+Add to plan\n+Add to plan\n+Monthly Add-on price\n+Try free for 7 days, then $13.99 / mo\n+Try free for 7 days, then $13.99 / mo\n+Access award-winning series, blockbuster movies, and hit documentaries\n+Stream SHOWTIME content and select Paramount+ content via Hulu directly in the Disney+ app\n STARZ Add-on\n@@ -259,3 +347,4 @@\n Disney+ Help Center\n-1.STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only. STARZ content available via Disney+ and Hulu.\n+1. Paramount+ with SHOWTIME premium add-on auto-renews at $13.99/month (or then-current regular monthly price) after 7-day free trial (if any) ends, unless canceled. Cancel anytime. Free trial offer for new and eligible returning Paramount+ with Showtime add-on subscribers only. Paramount+ with Showtime requires Hulu base plan subscription. Showtime and select Paramount+ content available via Disney+. Additional Paramount+ content only available via Paramount+ app. Terms apply.\n+2.STARZ requires a subscription that includes Disney+ or Hulu. After 7-day free trial (if any), STARZ auto-renews at $11.99/month (or then-currently regular monthly price), unless canceled. Cancel anytime. Free trial offer for new and eligible returning STARZ subscribers only. STARZ content available via Disney+ and Hulu.\n College & Grad Students get the Disney+, Hulu Bundle for just",
+   "added": 112,
+   "removed": 23
+  },
+  {
+   "service": "Dropbox",
+   "page": "pricing",
+   "url": "https://www.dropbox.com/plans",
+   "diff": "@@ -12,4 +12,7 @@\n For teams and professionals\n-$9.99 / month\n-$15 / user / month\n+$9.99\n+$7.99 / month\n+$19.20 / user / month\n+Get 3 free months. Offer ends January 1.\n+Get 3 free months. Offer ends January 1.\n Buy now\n@@ -34,4 +37,7 @@\n For teams and professionals\n-$15 / user / month\n-$15 / user / month\n+$15\n+$12 / user / month\n+$19.20 / user / month\n+Get 3 free months. Offer ends January 1.\n+Get 3 free months. Offer ends January 1.\n Try for free\n@@ -70,4 +76,7 @@\n For teams and professionals\n-$24 / user / month\n-$15 / user / month\n+$24\n+$19.20 / user / month\n+$19.20 / user / month\n+Get 3 free months. Offer ends January 1.\n+Get 3 free months. Offer ends January 1.\n Try for free\n@@ -103,2 +112,3 @@\n View all features\n+*The displayed monthly price for each plan is its annual purchase price divided by 15 months, which includes the 3 free months offered through this promotion. After the first 15 months, your subscription renews every 12 months at the annual renewal price shown at checkout until you cancel. Offer valid for new subscriptions only.\n Basic\n@@ -129,5 +139,8 @@\n Price\n-$9.99 / month\n-$15 / user / month\n-$24 / user / month\n+$9.99\n+$7.99 / month\n+$15\n+$12 / user / month\n+$24\n+$19.20 / user / month\n Billing structure",
+   "added": 22,
+   "removed": 9
+  },
+  {
+   "service": "Reddit",
+   "page": "terms",
+   "url": "https://redditinc.com/policies/user-agreement",
+   "diff": "@@ -4,2 +4,3 @@\n User Agreement\n+<DATE>\n <DATE>\n@@ -56,2 +57,3 @@\n Nutzungsvereinbarung\n+15.12.2026\n 01.07.2026\n@@ -104,2 +106,3 @@\n Acuerdo del usuario\n+15 diciembre 2026\n 1 julio 2026\n@@ -152,2 +155,3 @@\n Acuerdo de Usuario\n+15 diciembre 2026\n 1 julio 2026\n@@ -200,2 +204,3 @@\n Contrat d\u2019Utilisation\n+15 d\u00e9cembre 2026\n 1er juillet 2026\n@@ -248,2 +253,3 @@\n Accordo per gli Utenti\n+15 dicembre 2026\n 1\u00b0 luglio 2026\n@@ -296,2 +302,3 @@\n Gebruikersovereenkomst\n+15 december 2026\n 1 juli 2026\n@@ -343,2 +350,3 @@\n Contrato de Usu\u00e1rio\n+15 de dezembro de 2026\n 1\u00ba de julho de 2026\n@@ -391,2 +399,3 @@\n Contrato de Utilizador\n+15 de dezembro de 2026\n 1 de julho de 2026\n@@ -439,2 +448,3 @@\n Anv\u00e4ndaravtal\n+15 december 2026\n 1 juli 2026\n@@ -484,2 +494,3 @@\n Reddit \u0987\u0989\u099c\u09be\u09b0 \u098f\u0997\u09cd\u09b0\u09bf\u09ae\u09c7\u09a8\u09cd\u099f\n+15 \u09a1\u09bf\u09b8\u09c7\u09ae\u09cd\u09ac\u09b0, 2026\n 1 \u099c\u09c1\u09b2\u09be\u0987, 2026\n@@ -521,2 +532,3 @@\n Reddit \u092f\u0942\u095b\u0930 \u090f\u0917\u094d\u0930\u0940\u092e\u0947\u0902\u091f\n+15 \u0926\u093f\u0938\u0902\u092c\u0930, 2026\n 1 \u091c\u0941\u0932\u093e\u0908, 2026\n@@ -558,2 +570,3 @@\n Kasunduan sa User ng Reddit\n+Disyembre 15, 2026\n Hulyo 1, 2026\n@@ -601,2 +614,3 @@\n \u0e02\u0e49\u0e2d\u0e15\u0e01\u0e25\u0e07\u0e2a\u0e33\u0e2b\u0e23\u0e31\u0e1a\u0e1c\u0e39\u0e49\u0e43\u0e0a\u0e49\u0e02\u0e2d\u0e07 Reddit\n+15 \u0e18\u0e31\u0e19\u0e27\u0e32\u0e04\u0e21 2026\n 1 \u0e01\u0e23\u0e01\u0e0e\u0e32\u0e04\u0e21 2026\n@@ -638,2 +652,3 @@\n Umowa u\u017cytkownika serwisu Reddit\n+15 grudnia 2026\n 1 lipca 2026\n@@ -680,2 +695,3 @@\n Acordul de utilizare Reddit\n+15 decembrie 2026\n 1 iulie 2026\n@@ -716,2 +732,3 @@\n Th\u1ecfa thu\u1eadn ng\u01b0\u1eddi d\u00f9ng Reddit\n+Ng\u00e0y 15 th\u00e1ng 12 n\u0103m 2026\n Ng\u00e0y 01 th\u00e1ng 7 n\u0103m 2026\n@@ -752,2 +769,3 @@\n Perjanjian Pengguna Reddit\n+15 Disember 2026\n 1 Julai 2026\n@@ -789,2 +807,3 @@\n Reddit Felhaszn\u00e1l\u00f3i meg\u00e1llapod\u00e1s\n+2026. december 15\n 2026. j\u00falius 1\n@@ -825,2 +844,3 @@\n \u03a3\u03c5\u03bc\u03c6\u03c9\u03bd\u03af\u03b1 \u03c7\u03c1\u03ae\u03c3\u03c4\u03b7 \u03c4\u03bf\u03c5 Reddit\n+15 \u0394\u03b5\u03ba\u03b5\u03bc\u03b2\u03c1\u03af\u03bf\u03c5 2026\n 1 \u0399\u03bf\u03c5\u03bb\u03af\u03bf\u03c5 2026\n@@ -861,2 +881,3 @@\n Redditin K\u00e4ytt\u00f6ehdot\n+15. joulukuuta 2026\n 1. hein\u00e4kuuta 2026\n@@ -897,2 +918,3 @@\n Brukeravtalen til Reddit\n+15. desember 2026\n 1. juli 2026\n@@ -940,2 +962,3 @@\n \u041f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u044c\u0441\u043a\u043e\u0435 \u0441\u043e\u0433\u043b\u0430\u0448\u0435\u043d\u0438\u0435 Reddit\n+15 \u0434\u0435\u043a\u0430\u0431\u0440\u044f 2026\n 1 \u0438\u044e\u043b\u044f 2026\n@@ -976,2 +999,3 @@\n Reddit Kullan\u0131c\u0131 S\u00f6zle\u015fmesi\n+15 Aral\u0131k 2026\n 1 Temmuz 2026\n@@ -1012,2 +1036,3 @@\n Reddit \u7528\u6237\u534f\u8bae\n+2026 \u5e74 12 \u6708 15 \u65e5\n 2026 \u5e74 7 \u6708 1 \u65e5\n@@ -1048,2 +1073,3 @@\n Reddit \u7684\u4f7f\u7528\u8005\u5354\u8b70\n+2026 \u5e74 12 \u6708 15 \u65e5\n 2026 \u5e74 7 \u6708 1 \u65e5\n@@ -1084,2 +1110,3 @@\n Smlouva Redditu s u\u017eivatelem\n+15. prosince 2026\n 1. \u010dervence 2026\n@@ -1116,2 +1143,3 @@\n Reddits brugeraftale\n+15. december 2026\n 1. juli 2026\n@@ -1148,2 +1176,3 @@\n Reddit \u5229\u7528\u898f\u7d04\n+2026 \u5e74 12 \u6708 15 \u65e5\n 2026 \u5e74 7 \u6708 1 \u65e5\n@@ -1180,2 +1209,3 @@\n Reddit \uc774\uc6a9 \uc57d\uad00\n+2026\ub144 12\uc6d4 15\uc77c\n 2026\ub144 7\uc6d4 1\uc77c\n@@ -1212,2 +1242,3 @@\n Ugovor sa korisnikom platforme Reddit\n+15. decembar 2026\n 1. jul 2026\n@@ -1244,2 +1275,3 @@\n \u0423\u0433\u043e\u0434\u0430 \u043a\u043e\u0440\u0438\u0441\u0442\u0443\u0432\u0430\u0447\u0430 Reddit\n+15 \u0433\u0440\u0443\u0434\u043d\u044f 2026\n 1 \u043b\u0438\u043f\u043d\u044f 2026\n@@ -1276,2 +1308,3 @@\n \u0421\u043f\u043e\u0440\u0430\u0437\u0443\u043c\u0435\u043d\u0438\u0435 \u0441 \u043f\u043e\u0442\u0440\u0435\u0431\u0438\u0442\u0435\u043b\u044f \u043d\u0430 Reddit\n+15 \u0434\u0435\u043a\u0435\u043c\u0432\u0440\u0438 2026\n 1 \u044e\u043b\u0438 2026\n@@ -1310,2 +1343,3 @@\n Redditov Ugovor o kori\u0161tenju\n+15. prosinca 2026\n 1. srpnja 2026\n@@ -1344,2 +1378,3 @@\n Dohoda s pou\u017e\u00edvate\u013eom Redditu\n+15. decembra 2026\n 1. j\u00fala 2026\n@@ -1378,2 +1413,3 @@\n \u0627\u062a\u0641\u0627\u0642\u064a\u0629 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645 \u0627\u0644\u0645\u062a\u0628\u0639\u0629 \u0641\u064a Reddit\n+15 \u062f\u064a\u0633\u0645\u0628\u0631 2026\n 1 \u064a\u0648\u0644\u064a\u0648 2026\n@@ -1412,2 +1448,3 @@\n Perjanjian Pengguna Reddit\n+15 Desember 2026\n 1 Juli 2026\n@@ -1447,2 +1484,3 @@\n \u062a\u0648\u0627\u0641\u0642\u200c\u0646\u0627\u0645\u0647 \u06a9\u0627\u0631\u0628\u0631 Reddit\n+\u06f1\u06f5 \u062f\u0633\u0627\u0645\u0628\u0631 \u06f2\u06f0\u06f2\u06f6\n \u06f1 \u0698\u0648\u0626\u06cc\u0647 \u06f2\u06f0\u06f2\u06f6\n@@ -1480,2 +1518,3 @@\n \u05d4\u05e1\u05db\u05dd \u05d4\u05de\u05e9\u05ea\u05de\u05e9 \u05e9\u05dc Reddit\n+15 \u05d1\u05d3\u05e6\u05de\u05d1\u05e8 2026\n 1 \u05d1\u05d9\u05d5\u05dc\u05d9 2026\n@@ -1513,2 +1552,3 @@\n Reddit \u0635\u0627\u0631\u0641 \u06a9\u0627 \u0645\u0639\u0627\u06c1\u062f\u06c1\n+15 \u062f\u0633\u0645\u0628\u0631 2026\n \u06cc\u06a9\u0645 \u062c\u0648\u0644\u0627\u0626\u06cc 2026\n@@ -1546,2 +1586,3 @@\n Reddit \u0aa8\u0acb \u0aaf\u0ac1\u0a9d\u0ab0 \u0a95\u0ab0\u0abe\u0ab0\n+15 \u0aa1\u0abf\u0ab8\u0ac7\u0aae\u0acd\u0aac\u0ab0, 2026\n 1 \u0a9c\u0ac1\u0ab2\u0abe\u0a88, 2026\n@@ -1579,2 +1620,3 @@\n Reddit \u0ca8 \u0cac\u0cb3\u0c95\u0cc6\u0ca6\u0cbe\u0cb0\u0cb0 \u0c92\u0caa\u0ccd\u0caa\u0c82\u0ca6\n+\u0ca1\u0cbf\u0cb8\u0cc6\u0c82\u0cac\u0cb0\u0ccd 15, 2026\n \u0c9c\u0cc1\u0cb2\u0cc8 1, 2026\n@@ -1612,2 +1654,3 @@\n Reddit \u091a\u093e \u0935\u093e\u092a\u0930\u0915\u0930\u094d\u0924\u093e \u0915\u0930\u093e\u0930\n+15 \u0921\u093f\u0938\u0947\u0902\u092c\u0930 2026\n 1 \u091c\u0941\u0932\u0948 2026\n@@ -1645,2 +1688,3 @@\n Reddit \u0c2f\u0c42\u0c1c\u0c30\u0c4d \u0c12\u0c2a\u0c4d\u0c2a\u0c02\u0c26\u0c02\n+\u0c21\u0c3f\u0c38\u0c46\u0c02\u0c2c\u0c30\u0c4d 15, 2026\n \u0c1c\u0c42\u0c32\u0c48 1, 2026\n@@ -1678,2 +1722,3 @@\n Reddit \u0baa\u0baf\u0ba9\u0bb0\u0bcd \u0b92\u0baa\u0bcd\u0baa\u0ba8\u0bcd\u0ba4\u0bae\u0bcd\n+\u0b9f\u0bbf\u0b9a\u0bae\u0bcd\u0baa\u0bb0\u0bcd 15, 2026\n \u0b9c\u0bc2\u0bb2\u0bc8 1, 2026\n@@ -1801,2 +1846,3 @@\n \u7b80\u4f53\u4e2d\u6587\n+Effective <DATE>. Last Revised <DATE>\n Reddit powers hundreds of thousands of distinct online communities. This User Agreement and your conduct make that possible.\n@@ -1808,4 +1854,32 @@\n here\n+We want this User Agreement to empower you to make informed decisions about how you use Reddit. We\u2019d love for you to read the whole agreement, but here is a quick summary:\n+You must be old enough to use Reddit.\n+You must be at least 13 years old, or the minimum age required in your country (whichever is higher), to use Reddit, and at least 18 years old to view mature content on Reddit.\n+You own Your Content, but Reddit may use, share, or remove it.\n+You retain rights to Your Content and grant Reddit a license to use and share it, including for AI training and other uses as described in our\n+Public Content Policy\n+, though we reserve the right to remove it from our platform.\n+Everyone must play by the rules.\n+Sharing Content you don\u2019t have rights to, breaking the\n+Reddit Rules\n+, or scraping data without permission could lead to legal repercussions.\n+Moderators power our communities.\n+You can volunteer to moderate a subreddit in accordance with the\n+Moderator Code of Conduct",
+   "added": 151,
+   "removed": 56
+  },
+  {
+   "service": "Lyft",
+   "page": "terms",
+   "url": "https://www.lyft.com/terms",
+   "diff": "@@ -7,3 +7,3 @@\n referred to herein as \"Users.\" The driving services provided (a) by Drivers to Riders (including\n-other transportation related services provided by Drivers), or (b) by means of autonomous\n+other transportation-related services provided by Drivers), or (b) by means of autonomous\n vehicles (\"Autonomous Vehicles\" or \"AVs\"), in connection with the Lyft Platform, shall\n@@ -38,6 +38,7 @@\n Lyft reserves the right to modify the terms and conditions of this Agreement, including by\n-changing or deleting existing terms or by adding new ones, and such modifications shall be\n-binding on you upon your acceptance of the modified Agreement. Continued use of the Lyft\n-Platform after modifications to this Agreement shall constitute your acceptance of such\n-modifications. Drivers or driver applicants, however, may opt out of revisions to the\n+changing or deleting existing terms or by adding new ones. Each modification is an amendment to\n+the existing Agreement between you and Lyft and does not create a new or separate Agreement. A\n+modification shall be binding on you upon your acceptance of the modified Agreement. Continued\n+use of the Lyft Platform after modifications to this Agreement shall constitute your acceptance\n+of such modifications. Drivers or driver applicants, however, may opt out of revisions to the\n Agreement's arbitration provisions with respect to certain claims as provided in Section 17\n@@ -71,5 +72,5 @@\n ensure that the minor's use of the Lyft Platform and such Lyft Services and/or Third-Party\n-Services is done in compliance with and acknowledgement of all applicable safety\n-instructions and warnings in this Agreement, any applicable Supplemental Agreements, and the\n-Lyft Platform, and (c) you explain the terms of this Agreement to the minor.\n+Services is done in compliance with and acknowledgment of all applicable safety instructions\n+and warnings in this Agreement, any applicable Supplemental Agreements, and the Lyft\n+Platform, and (c) you explain the terms of this Agreement to the minor.\n Rideshare Services:\n@@ -91,3 +92,3 @@\n this Agreement. Furthermore, you hereby represent that you are fully authorized to execute this\n-Agreement on behalf of yourself and all other parents or legal guardians of the minor rider.\n+Agreement on behalf of yourself and all other parents or legal guardians of the minor Rider.\n Charges\n@@ -134,4 +135,4 @@\n . In some cases, you may be able to\n-select an expected pick up that is faster or slower than standard for a higher or lower\n-Fare, respectively.\n+select an expected pickup that is faster or slower than standard for a higher or lower Fare,\n+respectively.\n Cancellation Fee\n@@ -139,4 +140,5 @@\n Lyft Platform, but note that in certain cases a cancellation fee may apply. Lyft may also\n-charge a fee if you fail to show up after requesting a ride. Please check out our Help\n-Center to learn more about\n+charge a fee if you fail to show up after requesting a ride. Please check out our\n+Help Center\n+to learn more about\n Lyft's rider cancellation policy\n@@ -155,4 +157,7 @@\n . In some instances tolls, toll estimates, and/or return tolls may\n-apply to your ride. Please see our Help Center for more information about toll charges. We\n-do not guarantee that the amount charged by Lyft will match the toll charged to the\n+apply to your ride. Please see our\n+Help Center\n+for more\n+information about toll charges\n+. We do not guarantee that the amount charged by Lyft will match the toll charged to the\n Rideshare Provider, if any.\n@@ -195,5 +200,6 @@\n Fares, Lyft may deduct the amount attributable to the Service Fee, Tolls, or Other Charges\n-before application of the Coupon. Additional restrictions on Coupons may apply as\n-communicated to you in a relevant promotion or by clicking on the relevant Coupon within the\n-Rewards section of the Lyft Platform.\n+before application of the Coupon. Coupons may not be applied to rides that result in a\n+variable fare or when a Rider adds a stop or changes the destination during the ride.\n+Additional restrictions on Coupons may apply as communicated to you in a relevant promotion\n+or by clicking on the relevant Coupon within the Rewards section of the Lyft Platform.\n Supplemental Charges\n@@ -214,6 +220,7 @@\n your bank's next processing cycle. Should the amount of our authorization exceed the total\n-funds on deposit in your account, you may be subject to overdraft of NSF charges by the bank\n+funds on deposit in your account, you may be subject to overdraft or NSF charges by the bank\n issuing your debit or prepaid card. Lyft is not responsible for these charges and is unable\n-to assist you in recovering them from your issuing bank. Check out our Help Center to learn\n-more about\n+to assist you in recovering them from your issuing bank. Check out our\n+Help Center\n+to learn more about\n our use of pre-authorization holds\n@@ -250,6 +257,11 @@\n and message and data rates may apply for text messages and calls. Carriers are not liable for\n-delayed or undelivered messages.\n+delayed or undelivered messages. You authorize your wireless carrier to use or disclose\n+information about your wireless account and your wireless device, if available, to Lyft or its\n+service provider for the duration of your business relationship, solely to help identify you or\n+your wireless device and to prevent fraud. See Lyft's\n+Privacy Policy\n+for how we treat your data.\n Transactional and promotional text messages will be sent from the shortcode 46080, Lyft\n-Concierge flexible rides text messages will be sent from the shortcode 60996, and Driver\n-application support text messages will be sent from the shortcode 61416.\n+Concierge rides text messages will be sent from the shortcode 60996, and Driver application\n+support text messages will be sent from the shortcode 61416.\n IF YOU WISH TO OPT OUT OF PROMOTIONAL EMAILS, YOU CAN UNSUBSCRIBE FROM OUR PROMOTIONAL EMAIL\n@@ -257,5 +269,5 @@\n OUT OF PROMOTIONAL CALLS OR TEXTS, YOU MAY TEXT \"STOP\" TO 46080 FROM THE MOBILE DEVICE RECEIVING\n-THE MESSAGES. IF YOU WISH TO OPT OUT OF LYFT CONCIERGE FLEXIBLE RIDES CALLS OR TEXTS, YOU MAY\n-TEXT \"STOP\" TO 60996 FROM THE MOBILE DEVICE RECEIVING THE MESSAGES. IF YOU WISH TO OPT OUT OF\n-DRIVER APPLICATION SUPPORT CALLS OR TEXTS, YOU MAY TEXT \"STOP\" TO 61416 FROM THE MOBILE DEVICE\n+THE MESSAGES. IF YOU WISH TO OPT OUT OF LYFT CONCIERGE RIDES CALLS OR TEXTS, YOU MAY TEXT \"STOP\"\n+TO 60996 FROM THE MOBILE DEVICE RECEIVING THE MESSAGES. IF YOU WISH TO OPT OUT OF DRIVER\n+APPLICATION SUPPORT CALLS OR TEXTS, YOU MAY TEXT \"STOP\" TO 61416 FROM THE MOBILE DEVICE\n RECEIVING MESSAGES. YOU ACKNOWLEDGE THAT YOU ARE NOT REQUIRED TO CONSENT TO RECEIVE PROMOTIONAL\n@@ -265,3 +277,3 @@\n ACKNOWLEDGE THAT OPTING OUT OF RECEIVING ALL TEXTS MAY IMPACT YOUR USE OF THE LYFT PLATFORM OR\n-RELATED SERVICES. WHEN YOU OPT OUT TEXTS OR CALLS, YOU MAY RECEIVE A ONE-TIME OPT-OUT\n+RELATED SERVICES. WHEN YOU OPT OUT OF TEXTS OR CALLS, YOU MAY RECEIVE A ONE-TIME OPT-OUT\n CONFIRMATION TEXT MESSAGE. NO FURTHER MESSAGES WILL BE SENT TO YOUR MOBILE DEVICE, UNLESS\n@@ -271,6 +283,7 @@\n ISSUES WITH THE MESSAGING PROGRAM FOR PROMOTIONAL OR TRANSACTIONAL CALLS OR TEXTS, YOU CAN TEXT\n-THE WORD \"HELP\" TO 46080 FOR MORE ASSISTANCE; FOR LYFT CONCIERGE FLEXIBLE RIDES CALLS OR TEXTS,\n-YOU CAN TEXT THE WORD \"HELP\" TO 60996 FOR MORE ASSISTANCE; FOR DRIVER APPLICATION SUPPORT CALLS\n-OR TEXTS, YOU CAN TEXT THE WORD \"HELP\" TO 61416 FOR MORE ASSISTANCE; OR YOU CAN GET HELP\n-DIRECTLY AT SUPPORT@LYFT.COM.\n+THE WORD \"HELP\" TO 46080 FOR MORE ASSISTANCE; FOR LYFT CONCIERGE RIDES CALLS OR TEXTS, YOU CAN\n+TEXT THE WORD \"HELP\" TO 60996 FOR MORE ASSISTANCE; FOR DRIVER APPLICATION SUPPORT CALLS OR\n+TEXTS, YOU CAN TEXT THE WORD \"HELP\" TO 61416 FOR MORE ASSISTANCE; OR YOU CAN GET HELP DIRECTLY\n+THROUGH OUR\n+HELP CENTER\n Your Information\n@@ -339,7 +352,8 @@\n any portion of the Lyft Platform;\n-use any robot, spider, site search/retrieval application, or other manual or automatic\n-device or process to retrieve, index, scrape, \"data mine\", copy, access, acquire\n-information, generate impressions or clicks, input or store information, search, monitor any\n-portion of the Lyft Platform, or in any way reproduce or circumvent the navigational\n-structure or presentation of the Lyft Platform or its contents;\n+use any unauthorized robot, spider, artificial intelligence agent, site search/retrieval\n+application, or other manual or automatic device or process to retrieve, index, scrape,\n+\"data mine,\" copy, access, acquire information, generate impressions or clicks, input or\n+store information, search, monitor any portion of the Lyft Platform, or in any way reproduce\n+or circumvent the navigational structure or presentation of the Lyft Platform or its\n+contents;\n link directly or indirectly to any other websites;\n@@ -402,9 +416,13 @@\n take any other action against you available under this Agreement and/or the law.\n-You will not discriminate against Riders with disabilities and agree to review Lyft's\n+You will not discriminate against Riders with disabilities and agree to make reasonable\n+accommodations as required by the law and Lyft's\n Anti-Discrimination Policies\n-. You will make reasonable accommodations as required by law and our\n Service Animal Policy\n-and\n+, and\n Wheelchair Policy\n-for Riders who travel with their service animals or who use wheelchairs (or other mobility\n+, each of which forms part of this Agreement. You understand that under Lyft's\n+Service Animal Policy\n+, accommodations for service animals are always required. You understand that Lyft's\n+Wheelchair Policy\n+requires you to assist Riders in the storage of their wheelchairs (or other mobility\n devices) that can be folded for safe and secure storage in the car's trunk or backseat.\n@@ -478,3 +496,3 @@\n Lyft Marks and any other name, or any trademark, service mark, trade name, symbol or word which\n-is similar to the Lyft Marks; (5) use the Lyft Marks on or in connection with any product,\n+is similar to the Lyft Marks; or (5) use the Lyft Marks on or in connection with any product,\n service or activity that is in violation of any law, statute, government regulation or standard.\n@@ -482,4 +500,4 @@\n Glow, or manufacture, produce, print, sell, distribute, purchase, or display\n-counterfeit/inauthentic Lyft driver Amps, Glows, or other Lyft Marks or (including but not\n-limited to signage, stickers, apparel, or decals) from any source other than directly from Lyft.\n+counterfeit/inauthentic Lyft driver Amps, Glows, or other Lyft Marks (including but not limited\n+to signage, stickers, apparel, or decals) from any source other than directly from Lyft.\n Violation of any provision of this License may result in immediate termination of the License,\n@@ -531,4 +549,5 @@\n Services, or Rideshare Services, including with respect to mapping, navigation, estimated times\n-of arrival, and routing services. You are responsible at all times for your conduct and the\n-consequences of your conduct while using the Lyft Platform.\n+of arrival, and routing services. We cannot guarantee Driver arrival times displayed on the Lyft\n+Platform and any such Driver arrival times displayed are estimates. You are responsible at all\n+times for your conduct and the consequences of your conduct while using the Lyft Platform.\n We cannot guarantee that each Rider or Driver is who he or she claims to be. Please use common\n@@ -544,7 +563,6 @@\n Platform, Lyft Services, Third-Party Services, or Rideshare Services. You are solely responsible\n-for your interactions with other Users. We do not procure insurance for, nor are we responsible\n-for, personal belongings left in the car by Drivers or Riders. By using the Lyft Platform, Lyft\n-Services, Third-Party Services, and participating in the Rideshare Services, you agree to accept\n-such risks and agree that Lyft is not responsible for the acts or omissions of Users on the Lyft\n-Platform, Lyft Services, Third-Party Services, or participating in the Rideshare Services.\n+for your interactions with other Users. By using the Lyft Platform, Lyft Services, Third-Party\n+Services, and participating in the Rideshare Services, you agree to accept such risks and agree\n+that Lyft is not responsible for the acts or omissions of Users on the Lyft Platform, Lyft\n+Services, Third-Party Services, or participating in the Rideshare Services.\n You are responsible for the use of your User account and Lyft expressly disclaims any liability\n@@ -602,8 +620,2 @@\n this usage.\n-As a Rider seeking Rideshare Services on the Lyft Platform, you may be matched with a\n-professionally licensed or otherwise permitted Rideshare Provider who may be subject to state\n-and local regulations, including requirements to carry commercial automobile insurance. Subject\n-to applicable law, in select markets, Lyft may not provide insurance coverage for instances of\n-Rideshare Services provided by these professionally licensed or otherwise permitted Rideshare\n-Providers.\n Lyft shall not be in breach of this Agreement nor liable for failure or delay in performing\n@@ -621,7 +633,8 @@\n earnings information, and where you can access Lyft's certificates of insurance. You can view\n-any disclosures required by your local jurisdiction at\n-www.lyft.com/terms/disclosures\n+any disclosures required by your local jurisdiction on our\n+State and Local Disclosures page\n . By\n accepting this Agreement, you acknowledge that Lyft has provided these disclosures to you and\n-that you have read them. Please check regularly for updates.",
+   "added": 347,
+   "removed": 232
+  },
+  {
+   "service": "Lyft",
+   "page": "privacy",
+   "url": "https://www.lyft.com/privacy",
+   "diff": "@@ -5,3 +5,3 @@\n How We Store and Protect Your Information\n-Your Rights And Choices Regarding Your Data\n+Your Rights and Choices Regarding Your Data\n Children's Data\n@@ -21,5 +21,5 @@\n relevant to your use of those parts of the Lyft Platform.\n-For users in California, Canada, Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky,\n-Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island,\n-Tennessee, Texas, Utah, and Virginia:\n+For users in Alabama, California, Canada, Colorado, Connecticut, Delaware, Indiana, Iowa,\n+Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey,\n+Oklahoma, Oregon, Rhode Island, Tennessee, Texas, Utah, and Virginia:\n Additional information regarding Lyft's privacy practices under jurisdiction-specific privacy laws\n@@ -27,4 +27,9 @@\n here\n-To learn more about the \u201cFreenow by Lyft\u201d autonomous vehicle program and the personal data processed\n-in connection with the operation of that program in the United Kingdom, visit\n+For rides requested in the UK and EU:\n+The\n+Lyft Roaming Privacy Policy\n+explains how your\n+personal information is collected, used, and disclosed in connection with those rides.\n+To learn more about the \u201cFreenow by Lyft\u201d autonomous vehicle program and the personal information\n+processed in connection with the operation of that program in the United Kingdom, visit\n here\n@@ -33,3 +38,3 @@\n information about your device. We also collect information about you from other sources like service\n-providers, and optional programs in which you participate, which we may combine with other\n+providers and optional programs in which you participate, which we may combine with other\n information we have about you. Here are the types of information we collect about you:\n@@ -46,3 +51,6 @@\n accounts like travel rewards), you may provide us additional information relevant to those\n-offerings.\n+offerings. From time to time, we may also collect your phone number for verification with your\n+mobile carrier when you sign up or log in. You authorize your wireless carrier to use or\n+disclose limited account and wireless device information for these verification and fraud\n+prevention purposes.\n Driver Information.\n@@ -50,4 +58,4 @@\n information you provide in your application, including your name, email address, phone number,\n-birth date, profile photo, physical address, government identification number (such as social\n-security number), driver's license information (including gender), vehicle information, and car\n+birth date, profile photo, physical address, government identification number (such as Social\n+Security number), driver's license information (including gender), vehicle information, and car\n insurance information. We collect the payment information you provide us, including your bank\n@@ -73,4 +81,4 @@\n it ends. You may otherwise choose to allow Lyft to collect your device's precise location if\n-you explicitly grant permission to enable certain products or features. Lyft also tracks the\n-precise location of scooters and e-bikes at all times.\n+you explicitly grant permission to enable certain products or features. Lyft may also track\n+the precise location of scooters and bikes at all times.\n Drivers: We collect your device's precise location when you open and use the app, including\n@@ -88,3 +96,3 @@\n including ride information like the date, time, destination, distance, route, payment, and\n-whether you used a promotional or referral code. Our e-bikes and scooters may collect mobile\n+whether you used a promotional or referral code. Our bikes and scooters may collect mobile\n sensor data, such as speed, direction, altitude, acceleration, deceleration, and other technical\n@@ -97,9 +105,9 @@\n (such as preferred language), application installations, device identifiers, advertising\n-identifiers, and push notification tokens. If you are a Driver, we also collect mobile sensor\n-data from your device (such as speed, direction, height, acceleration, deceleration, and other\n-technical data). If you have installed a Lyft Platform device in your vehicle (e.g., a Lyft\n-dashboard device or tablet), that device may similarly collect sensor data and other information\n-like location, as described when you choose and set up such devices. If a Driver chooses to\n-register with Lyft that they use a dashboard recording device, we will receive the information\n-they provide to us about that device (e.g., device serial number).\n+identifiers, and push notification tokens. We also collect mobile sensor data from your device\n+(such as speed, direction, height, acceleration, deceleration, and other technical data). If you\n+have installed a Lyft Platform device in your vehicle (e.g., a Lyft dashboard device or tablet),\n+that device may similarly collect sensor data and other information like location, as described\n+when you choose and set up such devices. If a Driver chooses to register with Lyft that they use\n+a dashboard recording device, we will receive the information they provide to us about that\n+device (e.g., device serial number).\n Communications Between Riders and Drivers.\n@@ -115,8 +123,8 @@\n You may set your device permissions to grant Lyft access\n-to your contact lists and direct Lyft to access your contact list, for example to help you refer\n-friends to Lyft. If you choose to do this, we will access the names and contact information of\n-the people in your address book.\n+to your contact lists and direct Lyft to access your contact lists, for example, to help you\n+refer friends to Lyft. If you choose to do this, we will access the names and contact\n+information of the people in your address book.\n Calendar Information.\n You may set your device permissions or otherwise grant\n-Lyft access to your chosen calendar and direct Lyft to access calendar information, for example\n+Lyft access to your chosen calendar and direct Lyft to access calendar information, for example,\n to help you get alerts to order a ride for your upcoming trip. If you choose to do this, we will\n@@ -125,3 +133,3 @@\n Google's API Services User Data Policy\n-, which impose certain limitations on the use of data collected from user's calendar accounts.\n+, which impose certain limitations on the use of data collected from users' calendar accounts.\n You may remove Lyft's access to your accounts at any time either in-app or through your account\n@@ -138,3 +146,3 @@\n Lyft Platform and other personal information available to us. For example, if you frequently\n-ride to or from airports, we may infer you are a frequent traveler. We may infer your\n+ride to or from airports, we may infer that you are a frequent traveler. We may infer your\n approximate location from your precise location. We may also draw inferences from the\n@@ -147,4 +155,5 @@\n experience. These service providers and other parties include background check providers,\n-insurance partners, financial service providers, marketing providers, and other businesses. We\n-obtain the following information about you from these parties:\n+parties that provide or administer insurance coverage, financial service providers, marketing\n+providers, mobile carriers, and other businesses. We obtain the following information about you\n+from these parties:\n Information to make the Lyft Platform safer, like background check information or identity\n@@ -174,3 +183,3 @@\n law enforcement, insurers, media, or pedestrians may provide us information about you, for\n-example as part of an investigation into an incident or to provide you support.\n+example, as part of an investigation into an incident or to provide you support.\n How We Use Your Information\n@@ -190,3 +199,3 @@\n Connect you to your rides and track their progress;\n-Provide various Lyft Platform offerings to you, such as third party promotional advertisements\n+Provide various Lyft Platform offerings to you, such as third-party promotional advertisements\n that may be personalized to you;\n@@ -238,20 +247,41 @@\n Marketing and Advertising.\n-To grow the Lyft Platform and to share partner\n-opportunities that are relevant to you, we use your personal information, including information we\n-infer about you or receive from marketing parties, to provide Lyft and third party marketing,\n-advertising, and promotions that may be personalized to you. This may include, for example, your\n-observed or inferred approximate location and trip history. To learn more about your choices\n+We use your personal information, including inferred\n+personal information, for marketing, advertising, and promotions from Lyft and third parties,\n+including personalized ads on the Lyft Platform and on other apps and websites. This may include\n+your account and contact information, device identifiers, trip history, approximate location, how\n+you use the Lyft Platform (such as searches and content you view), how you interact with ads, your\n+inferred interests, and information we receive from advertising partners, service providers, and\n+other parties. Some of these activities may be considered \"targeted advertising\" or a \"sale\" or\n+\"sharing\" of personal information under certain state privacy laws. To learn more about your choices\n regarding marketing and advertising, visit\n-here\n+Your Privacy Choices\n+or the Privacy menu of the\n+Lyft app.\n Automated Processes.\n-We use personal information in connection with certain\n-automated processes to operate the Lyft Platform, for example, to match Riders and Drivers, detect\n-and prevent fraud, and enforce our Terms of Service.\n+We use personal information for automated processes to operate\n+the Lyft Platform, including:\n+Matching.\n+When a Rider requests a ride, our systems evaluate available Drivers\n+and select a match, and consider factors such as the Rider's pickup location and destination,\n+the Driver's location and estimated time to pickup, the ride modes the Driver has chosen to\n+accept, and Driver and Rider preferences. The ride request is then offered to the matched\n+Driver.\n+Pricing and Driver Earnings.\n+Our systems calculate the price a Rider pays and\n+the amount a Driver earns for each ride, and consider factors such as ride type, estimated time\n+and distance, demand and Driver availability in the area, time of day, tolls and surcharges, and\n+promotions or incentives.\n+Safety, Security, and Fraud Prevention.\n+Our systems help us verify identities,\n+detect fraud, and identify potentially unsafe activity. For example, they validate driver's\n+licenses and identity documents, check for signs of fraud or unusual account activity, and\n+analyze driving behavior such as speed and acceleration. When these systems identify a potential\n+issue, we may take action on a Rider's or Driver's account. Actions include requiring additional\n+verification, temporarily limiting access to the platform, adjusting earnings, or deactivating\n+the account.\n How We Disclose Your Information\n-We do not sell your personal information to third parties for money\u2013no one can buy the personal\n-information we collect from and about you and we do not act as a data broker. However, we may need\n-to share your personal information with third parties to deliver relevant personalized ads to you on\n-and off the Lyft Platform. Some of these disclosures may constitute \"sharing\" or the \"sale\" of\n-personal information for \"targeted advertising\" purposes under certain local (e.g., U.S. state)\n-privacy laws, which we describe in more detail\n+We share your personal information with third parties for marketing and advertising purposes,\n+including to deliver personalized ads to you on and off the Lyft Platform. Some of these disclosures\n+may constitute \"sharing\" or the \"sale\" of personal information for \"targeted advertising\" purposes\n+under certain local (e.g., U.S. state) privacy laws, which we describe in more detail\n here\n@@ -290,4 +320,4 @@\n a portion of a ride, we may share some or all of that ride's details with that other party,\n-including rider and driver information (e.g., name, rider phone number), the date, time, charge,\n-region of trip, pick up and drop off location of the ride, feedback and rating regarding the\n+including Rider and Driver information (e.g., name, rider phone number), the date, time, charge,\n+region of trip, pickup and drop-off location of the ride, feedback and rating regarding the\n ride, and information related to incidents and accidents that may have occurred.\n@@ -295,3 +325,3 @@\n If you use the Lyft Platform as\n-part of an account linked with others, such as a Lyft Family Account or Lyft Teen account, or if\n+part of an account linked with others, such as a Lyft Family account or Lyft Teen account, or if\n you direct us to share your information with trusted contacts, we will then share with those\n@@ -304,4 +334,4 @@\n such information.\n-B. Disclosures to Service Providers to Provide the Lyft Platform, and Other Parties\n-Depending on whether you're a Rider or a Driver, Lyft may disclose the following categories of\n+B. Disclosures to Service Providers and Other Parties to Provide the Lyft Platform\n+Depending on whether you are a Rider or a Driver, Lyft may disclose the following categories of\n your personal information to provide you with a variety of the Lyft Platform's features and\n@@ -309,3 +339,3 @@\n Personal identifiers, such as your name, address, email address, phone number, date of\n-birth, government identification number (including social security number), driver's license\n+birth, government identification number (including Social Security number), driver's license\n information and image, profile photo, \"selfie\" photos and imagery, vehicle information, and\n@@ -337,3 +367,3 @@\n Facilitating and improving offerings from loyalty and rewards programs and partnerships;\n-Providing marketing and advertising services, including targeted and cross-contextual",
+   "added": 116,
+   "removed": 80
+  },
+  {
+   "service": "Venmo",
+   "page": "privacy",
+   "url": "https://venmo.com/legal/us-privacy-policy/",
+   "diff": "@@ -1,2 +1,13 @@\n Venmo Legal Agreements\n+Privacy Statement\n+User Agreement\n+Venmo Long Form Disclosure\n+Licenses\n+Consent\n+Helpful Information\n+Approved Business Account Addendum\n+Mastercard Cardholder Agreement\n+Venmo Mastercard Privacy Policy\n+Cryptocurrency Terms & Conditions\n+Open Source Attribution\n DATE EFFECTIVE: <DATE>",
+   "added": 11,
+   "removed": 0
+  },
+  {
+   "service": "Cash App",
+   "page": "terms",
+   "url": "https://cash.app/legal/us/en-us/tos",
+   "diff": "@@ -1247,3 +1247,3 @@\n : you will have access to Free Overdraft assuming all other eligibility requirements are met. For more information, see\n-Section VI(5)\n+Section VI(5).\n Borrow access and limits",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Tinder",
+   "page": "terms",
+   "url": "https://policies.tinder.com/terms/us/en",
+   "diff": "@@ -1,418 +1,453 @@\n-Tinder Terms of Use\n-download these Terms of Use as a PDF\n-Here is a short\n-summary\n-of our Terms of Use\n-California subscribers:\n-You may cancel your subscription, without penalty or obligation, at any time prior to midnight of the third business day following the date you subscribed.\n-External Service Subscriptions:\n-If you subscribed using an External Service (e.g., Apple ID, Google Play), you must cancel through your External Service, as set forth in more detail in Section 8a.\n-Apple ID Refunds:\n-If you subscribed through your Apple ID, refunds are handled by Apple, not Tinder. You can request a refund from Apple through your Apple ID account on your phone or at\n+T\u00e9rminos de uso de Tinder\n+En vigor a partir del 1 de marzo de 2026.\n+descargar estos T\u00e9rminos de uso en formato PDF\n+Aqu\u00ed puedes encontrar un breve\n+resumen\n+de nuestros T\u00e9rminos de uso\n+Suscriptores de California:\n+puedes cancelar tu suscripci\u00f3n, sin sanci\u00f3n ni obligaci\u00f3n alguna, en cualquier momento antes de la medianoche del tercer d\u00eda h\u00e1bil siguiente a la fecha en que te suscribiste.\n+Suscripci\u00f3n a Servicios externos:\n+si te suscribiste a trav\u00e9s de un Servicio externo (p. ej., Apple ID o Google Play), puedes realizar la cancelaci\u00f3n a trav\u00e9s de dicho Servicio externo, tal como se estipula de forma m\u00e1s detallada en la Secci\u00f3n 8a.\n+Reembolsos del Apple ID:\n+si te suscribiste a trav\u00e9s de tu Apple ID, los reembolsos se gestionan a trav\u00e9s de Apple, no de Tinder. Puedes solicitar un reembolso a Apple a trav\u00e9s de tu cuenta de Apple ID desde tu tel\u00e9fono o en\n https://getsupport.apple.com\n-All Other Refunds:\n-All other users may request a refund by contacting Tinder Customer Service via our Help Center, or by mailing or delivering a signed and dated notice that states that you, the buyer, are canceling this Agreement, or words of similar effect. Please also include your name and the email address, phone number, or other unique identifier you used to sign up for your account.\n-Contact Information for Cancellations/Notices:\n-Tinder, Attn: Cancellations, P.O. Box 25472, Dallas, Texas 75225, USA.\n-Business Address:\n-The Company's business is conducted, in part, at 8750 N. Central Expressway, Suite 1400, Dallas, TX 75231.\n-Terms Inquiries:\n-You may have these Terms of Use (\"Terms\") emailed to you by sending a letter to Terms Inquiries, P.O. Box 25472, Dallas, Texas 75225, USA.\n-California Consumer Complaints:\n-In accordance with Cal. Civ. Code \u00a71789.3, you may report complaints to the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs by contacting them in writing at Consumer Information Division, 1625 North Market Blvd., Suite N112 Sacramento, CA 95834, or by telephone at (800) 952-5210.\n-Note: We have included brief summaries at the beginning of several sections to make it easier for you to read and understand this Agreement. The summaries are provided for convenience and form a part of, but do not replace, the text of each section, and you should still read each section in its entirety.\n-1. INTRODUCTION\n-By accessing or using Tinder's Services, you agree to be bound by this Terms of Use Agreement (the \"Terms\" or \"Agreement\"), including our\n-Privacy Policy\n-Community Guidelines\n-, and\n-Safety Tips\n-, so it is important that you read this Agreement and these policies and procedures carefully before you create an account.\n-DISPUTE RESOLUTION:\n-PLEASE CAREFULLY REVIEW THE DISPUTE RESOLUTION PROVISIONS IN SECTION 15 BELOW. THESE GOVERN THE MANNER IN WHICH DISPUTES WILL BE ADDRESSED BETWEEN YOU AND TINDER.\n-SECTION 15 REQUIRES WITH LIMITED EXCEPTIONS, THAT ALL DISPUTES BETWEEN YOU AND TINDER SHALL BE RESOLVED BY BINDING AND FINAL ARBITRATION, INCLUDING DISPUTES RELATED TO ARBITRABILITY. SECTION 15 ALSO INCLUDES A MANDATORY PRE-ARBITRATION INFORMAL DISPUTE RESOLUTION PROCESS, SMALL CLAIMS COURT ELECTION, CLASS ACTION AND JURY TRIAL WAIVERS, AND ADDITIONAL PROCEDURES FOR MASS ARBITRATION FILINGS THAT AFFECT YOUR RIGHTS. IN ARBITRATION, THERE IS TYPICALLY LESS DISCOVERY AND APPELLATE REVIEW THAN IN COURT.\n-We may update these Terms from time to time, so check this page regularly for updates.\n-Contracting Entities:\n-Welcome to Tinder.\n-If you live in the European Economic Area, the United Kingdom, or Switzerland\n-, these Terms of Use are between you and:\n+Todos los dem\u00e1s reembolsos:\n+todos los dem\u00e1s usuarios pueden solicitar un reembolso a trav\u00e9s del servicio de a Atenci\u00f3n al cliente de Tinder mediante nuestro Centro de ayuda o enviando una notificaci\u00f3n firmada y fechada, por correo postal o personalmente, en la que t\u00fa, el comprador, indicas que deseas cancelar este Acuerdo o palabras de efecto similar. Tambi\u00e9n incluye tu nombre y direcci\u00f3n de correo electr\u00f3nico, n\u00famero de tel\u00e9fono u otro identificador \u00fanico que hayas usado a fin de registrarte para obtener tu cuenta.\n+Informaci\u00f3n de contacto para cancelaciones/avisos:\n+Tinder, a la atenci\u00f3n de: \"Cancellations\", P.O. Box 25472, Dallas, Texas 75225, USA.\n+Direcci\u00f3n comercial:\n+los negocios de la Empresa se llevan a cabo, de forma parcial, en 8750 N. Central Expressway, Suite 1400, Dallas, TX 75231.\n+Consultas sobre los T\u00e9rminos\n+: si deseas recibir estos T\u00e9rminos de uso (los \"T\u00e9rminos\") por correo electr\u00f3nico, puedes enviar una carta a Terms Inquiries, P.O. Box 25472, Dallas, Texas 75225, USA.\n+Reclamos de consumidores de California:\n+de conformidad con la secci\u00f3n 1789.3 del C\u00f3digo Civil de California, puedes enviar reclamos a la Unidad de Asistencia de Reclamos (Complaint Assistance Unit) de la Divisi\u00f3n de Servicios al Consumidor del Departamento de Asuntos del Consumidor de California. Para ello, puedes comunicarte por escrito a Consumer Information Division, 1625 North Market Blvd., Suite N112 Sacramento, CA 95834 o por tel\u00e9fono al (800) 952-5210.\n+Nota: Incluimos res\u00famenes breves al inicio de varias de las secciones para facilitarte la lectura y comprensi\u00f3n del presente Acuerdo. Los res\u00famenes se proporcionan para mayor comodidad y forman parte de las secciones, pero no reemplazan el texto de cada secci\u00f3n, por lo que de igual modo debes leer cada secci\u00f3n en su totalidad.\n+1. INTRODUCCI\u00d3N\n+Al acceder o utilizar los Servicios de Tinder, aceptas estar sujeto a este Acuerdo de T\u00e9rminos de Uso (los \u201cT\u00e9rminos\u201d o el \u201cAcuerdo\u201d), lo que incluye nuestra\n+Pol\u00edtica de privacidad\n+Reglas de la comunidad\n+Consejos de seguridad\n+, por lo que es importante que leas este Acuerdo y estas pol\u00edticas y procedimientos con atenci\u00f3n antes de crear una cuenta.\n+RESOLUCI\u00d3N DE DISPUTAS:\n+REVISA DETENIDAMENTE LAS DISPOSICIONES SOBRE RESOLUCI\u00d3N DE DISPUTAS EN LA SECCI\u00d3N 15 A CONTINUACI\u00d3N. DICHAS DISPOSICIONES REGIR\u00c1N LA MANERA EN QUE SE ABORDAR\u00c1N LAS DISPUTAS ENTRE T\u00da Y TINDER.\n+LA SECCI\u00d3N 15 EXIGE, SALVO EXCEPCIONES LIMITADAS, QUE TODAS LAS DISPUTAS ENTRE T\u00da Y TINDER SE RESUELVAN MEDIANTE UN ARBITRAJE VINCULANTE Y DEFINITIVO, INCLUSO EN CASO DE DISPUTAS RELACIONADAS CON LA ARBITRABILIDAD. LA SECCI\u00d3N 15 TAMBI\u00c9N INCLUYE UN PROCESO INFORMAL OBLIGATORIO DE RESOLUCI\u00d3N DE DISPUTAS PREVIO AL ARBITRAJE, ELECCI\u00d3N DEL TRIBUNAL DE RECLAMOS MENORES, RENUNCIA A ACCIONES COLECTIVAS Y JUICIO POR JURADO, Y PROCEDIMIENTOS ADICIONALES PARA LA PRESENTACI\u00d3N DE ARBITRAJES COLECTIVOS QUE AFECTAN TUS DERECHOS. EN LOS ARBITRAJES, NORMALMENTE HAY MENOS DESCUBRIMIENTO Y REVISI\u00d3N DE APELACI\u00d3N QUE EN TRIBUNALES.\n+Es posible que actualicemos estos T\u00e9rminos de manera peri\u00f3dica, por lo que debes revisar esta p\u00e1gina con frecuencia para conocer las actualizaciones.\n+Entidades contratantes:\n+Te damos la bienvenida a Tinder.\n+Si vives en el Espacio Econ\u00f3mico Europeo, el Reino Unido o en Suiza\n+, estos T\u00e9rminos de uso se celebran entre t\u00fa y:\n MTCH Technology Services Limited (\"MTCH Technology\")\n 10 Earlsfort Terrace Dublin 2, D01 T380 Ireland\n-If you live in Japan\n-, these Terms of Use apply between you and:\n+Si vives en Jap\u00f3n\n+, estos T\u00e9rminos de uso se celebran entre t\u00fa y:\n MG Japan Services GK (\"MG Japan\")\n Sumitomo Fudosan Azabu Bldg. 1-4-1 Mita Minato-ku, Tokyo 108-0073 Japan\n-If you live anywhere else\n-, these Terms of Use apply between you and:\n+Si vives en cualquier otro lugar\n+, estos T\u00e9rminos de uso se celebran entre t\u00fa y:\n Tinder LLC (\"Tinder\")\n 8750 North Central Expressway, Suite 1400 Dallas, TX 75231, USA\n-The terms \"us\", \"we\", \"Company\" and/or \"Tinder\" refer to MTCH Technology, MG Japan, or Tinder based on your country of residence. Together you and Tinder may be referred to as the \"Parties\" or separately as \"Party\". As used in this Agreement, the terms \"Tinder,\" \"us,\" \"we,\" the \"Company\", and \"our\" shall refer to Tinder LLC and/or MTCH Technology Services Limited, as appropriate.\n-By accessing or using our Services on Tinder.com (the \"Website\"), the Tinder mobile application (the \"App\"), or any other platforms or services Tinder may offer (collectively, the \"Service\" or our \"Services\"), you agree to, and are bound by this Agreement. This Agreement applies to anyone who accesses or uses our Services, regardless of registration or subscription status.\n-Your access and use of our Services is also subject to the\n-Privacy Policy\n-Community Guidelines\n-, and\n-Safety Tips\n-, and any terms disclosed and agreed to by you when you purchase additional features or services from Tinder (\"Additional Terms Upon Purchase\"), which are incorporated into this Agreement by reference. If you do not wish to be bound by this Agreement, do not access or use our Services.\n-Mandatory Features:\n-We reserve the right to introduce mandatory features to our Services at any time. These features may be designed to enhance the functionality, security, safety or overall user experience of our Services. As these features are mandatory, if you do not wish to engage with these features, you may lose access to your account or be required to terminate your account as set forth in Section 9.\n-Changes to Terms:\n-These terms may change from time to time. Notice of material changes will be posted on this page with an updated effective date. We may notify you of a change to the Terms via email, in-app notification, or other means; however, you are responsible for regularly checking this page for any changes. To the maximum extent permitted by applicable law, your continued access or use of our Services after the effective date of the Terms constitutes your consent to any changes, and as a result, you will be legally bound by the updated Terms. If you do not accept a change to the Terms, you must stop accessing or using our Services immediately.\n-Notwithstanding the foregoing, any material changes to the Limitation of Liability in Section 14 and the Dispute Resolution provisions in Section 15, or where otherwise required by law, will require your affirmative acceptance. Further, subject to applicable law, we reserve the right to change the availability of features in our subscription plans in any manner and at any time as we may determine at our sole discretion.\n-2. ACCOUNT ELIGIBILITY; YOUR RESPONSIBILITIES\n-Before you create an account on Tinder, make sure you are eligible to use our Services. This Section also details what you can and can't do when using the Services, as well as the rights you grant Tinder.\n-2a. Eligibility\n-You are not authorized to create an account or use the Services unless all of the following are true, and by using our Services, you represent and warrant that:\n-You are an individual (i.e., not any body corporate, partnership or other business entity) at least 18 years old;\n-You are legally qualified to enter a binding contract with Tinder;\n-You are not located in a country that is subject to a U.S. Government embargo, or that has been designated by the U.S. Government as a \"terrorist supporting\" country;\n-You are not on any list of individuals prohibited from conducting business with the United States (for example, the U.S. Treasury Department's list of Specially Designated Nationals or any similar government agency list) nor do you face any other similar prohibition);\n-You are not prohibited by law from using our Services;\n-You have not committed, been convicted of, or pled no contest to any crime involving violence, the threat of violence, or sexual misconduct;\n-You are not required to register as a sex offender with any state, federal or local sex offender registry;\n-You do not have any other active accounts on our Services; and\n-You have not previously been removed from our Services or our affiliates' services by us or our affiliates, unless you have our express written permission to create a new account.\n-If at any time you cease to meet these requirements, all authorization to access our Services or systems is automatically revoked, and you must immediately delete your account, and we retain the right to delete your account and remove your access to our Services without warning in our sole discretion.\n-2b. Your Responsibilities\n-You agree to:\n-Comply with these Terms, and check this page from time to time to ensure you are aware of any changes;\n-Comply with all applicable laws, including without limitation, privacy laws, intellectual property laws, anti-spam laws, and regulatory requirements;\n-Use the latest version of the Website and/or App;\n-Treat other users in a courteous and respectful manner, both on and off our Services;\n-Be respectful when communicating with any of our customer care representatives or other employees;\n-Review the\n-Safety Tips\n-Review and comply with the\n-Community Guidelines\n-, as updated from time to time; and\n-Take reasonable measures to protect the security of your account and login information.\n-2c. Prohibited Conduct\n-You agree that you will not:\n-Misrepresent your identity, age, employment (current or previous), qualifications or affiliations with a person or entity;\n-Use the Services in a way that damages the Services or prevents their use by other users;\n-Use our Services in a way to interfere with, disrupt or negatively affect the platform, the servers, or our Services' networks;\n-Use our Services for any harmful, illegal, or nefarious purpose, including, but not limited to, using any Virtual Items for purposes of money laundering or other financial crimes;\n-Harass, bully, stalk, intimidate, assault, defame, harm or otherwise or mistreat any person;\n-Post or share Prohibited Content (see below);\n-Solicit passwords for any purpose, or personal identifying information for commercial or unlawful purposes from other users or disseminate another person's personal information without his or her permission;\n-Solicit money or other items of value from another user, whether as a gift, loan, or form of compensation;\n-Use another user's account or share your account with another person;\n-Use our Services in relation to fraud, a pyramid scheme, or other similar practice;\n-Use our Services in relation to any political campaign financing or for the purpose of influencing any election, other than sharing your own personal political opinions;\n-Violate the terms of the license granted to you by Tinder (see Section 6 below);\n-Disclose private or proprietary information that you do not have the right to disclose;\n-Copy, modify, transmit, distribute, or create any derivative works from, any Member Content or Our Content, or any copyrighted material, images, trademarks, trade names, service marks, or other intellectual property, content or proprietary information accessible through our Services without Tinder's prior written consent;\n-Express or imply that any statements you make are endorsed by Tinder;\n-Use any robot, crawler, site search/retrieval application, proxy or other manual or automatic device, method or process to access, retrieve, index, \"data mine,\" or in any way reproduce or circumvent the navigational structure or presentation of our Services or its contents;\n-Upload viruses or other malicious code or otherwise compromise the security of our Services;\n-Forge headers or otherwise manipulate identifiers to disguise the origin of any information transmitted to or through our Services;\n-\"Frame\" or \"mirror\" any part of our Services without Tinder's prior written authorization;\n-Use meta tags or code or other devices containing any reference to Tinder or the platform (or any trademark, trade name, service mark, logo or slogan of Tinder) to direct any person to any other website for any purpose;\n-Modify, adapt, sublicense, translate, sell, reverse engineer, decipher, decompile or otherwise disassemble any portion of our Services, or cause others to do so;\n-Use or develop any third-party applications or services that directly interact with our Services or Member Content or information without our written consent, including but not limited to artificial intelligence or machine learning systems;\n-Use, access, or publish the Tinder application programming interface without our written consent;\n-Probe, scan or test the vulnerability of our Services or any system or network;\n-Encourage, promote, or agree to engage in any activity that violates these Terms;\n-Create a new account after we suspend or terminate your account, unless you receive our express permission; or\n-Submit a report about a member's behavior or content that is false, misleading, or otherwise manifestly unfounded, or abuse any Tinder reporting or appeals request system made available.\n-The license granted to you under these Terms and any authorization to access the Services is automatically revoked in the event that you do any of the above.\n-2d. Prohibited Content\n-Tinder prohibits uploading or sharing content that:\n-Could reasonably be deemed to be offensive or to harass, upset, embarrass, or alarm any other person;\n-Is obscene, pornographic, violent, or otherwise may offend human dignity, or contains nudity;\n-Is abusive, insulting, threatening, discriminatory or that promotes or encourages racism, sexism, hatred or bigotry;\n-Is illegal or encourages or facilitates any illegal activity including, without limitation, terrorism, human trafficking, money muling, child abuse and exploitation, or the incitement of violence or hatred;\n-Encourages or facilitates any activity that may result in harm to the user or another person, including, but not limited to, promotion of self-harm, eating disorders, dangerous challenges, violent extremism, or harmful misinformation;\n-Is defamatory, libelous, or untrue;\n-Relates to commercial activities (including, without limitation, sales, competitions, employment or investment opportunities, promotions, and advertising, solicitation for services, sex work, \"sugar daddy\" or \"sugar baby\" relationships, links to other websites or premium line telephone numbers);\n-Involves or facilitates the transmission of \"junk mail\" or spam;\n-Contains any spyware, adware, viruses, corrupt files, worm programs or other malicious code designed to interrupt, damage or limit the functionality of or disrupt any software, hardware, telecommunications, networks, servers or other equipment, Trojan horse or any other material designed to damage, interfere with, wrongly intercept or expropriate any data or personal information whether from Tinder or otherwise;\n-Infringes upon any third party's rights (including, without limitation, intellectual property rights and privacy rights);\n-Includes the image or likeness of another person without that person's consent (or in the case of a minor, the minor's parent or guardian);\n-Includes an image or likeness of a minor who is unaccompanied by the minor's parent or guardian or not fully clothed or otherwise depicts or implies a minor engaged in sexual activity;\n-Is inconsistent with the intended use of the Services; or\n-May harm the reputation of Tinder or its affiliates, meaning the uploading or sharing of content on the Tinder platform that is defamatory to Tinder or its affiliates or advocates misuse of the Service or any service provided by Tinder's affiliates.\n-The uploading or sharing of content that violates these Terms (\"Prohibited Content\") may result in the immediate suspension or termination of your account.\n-3. CONTENT\n-It is important that you understand your rights and responsibilities with regard to the content on our Services, including any content you provide or post. You are expressly prohibited from posting inappropriate content.\n-While using our Services, you may have access to: (i) content that you upload, provide, or share while using our Services, even if suggested by our Services (\"Your Content\"); (ii) content that other users upload or provide while using our Services (\"Member Content\"); and (iii) content that Tinder provides on and through our Services (\"Our Content\").\n-From time to time, Tinder may itself use or offer to You certain software-enabled technology utilizing artificial intelligence or machine learning systems (\"AI Technology\") as part of the Services. You are solely responsible for any content generated by such AI Technology that you create, upload or share. In this Agreement, \"content\" includes, without limitation, all text, images, video, audio, or other material on our Services, including information on users' profiles and in direct messages between users, and any content generated by AI Technology that you create, upload, or share.\n-3a. YOUR CONTENT\n-You are responsible for Your Content. Don't share anything that you wouldn't want others to see, that would violate this Agreement, or that may expose you or us to legal liability.\n-You are solely responsible and liable for Your Content, and, therefore, you agree to indemnify, defend, release, and hold us harmless from any claims made in connection with Your Content.\n-You represent and warrant to us that the information you provide to us or any other user is accurate, including any information submitted through third-party sources (if applicable), and that you will update your account information as necessary to ensure its accuracy. The content included on your individual profile should be relevant to the intended use of our Services. You may not upload any Prohibited Content, and your content must further comply with the\n-Community Guidelines\n-You may not display any personal contact, banking, or peer-to-peer payment information, whether in relation to you or any other person (for example, names, home addresses or postcodes, telephone numbers, email addresses, URLs, credit/debit card, peer-to-peer payment user name, or other banking details). If you choose to reveal any personal information about yourself to other users, you do so at your own risk. We strongly encourage you to use caution in disclosing any personal information online.\n-Your individual profile will be visible to other people around the world, so be sure that you are comfortable sharing Your Content before you post. You acknowledge and agree that Your Content may be viewed by other users, and, notwithstanding these Terms, other users may share Your Content with third parties. By uploading Your Content, you represent and warrant to us that you have all necessary rights and licenses to do so and automatically grant us a license to use Your Content as provided under Section 7 below.\n-We may provide tools and features to enhance individual expression through Your Content and Member Content, and we're constantly developing new technologies to improve our Services. Certain tools or features may allow you to generate or enhance content based on Your Content, including with the use of AI Technology. This is still Your Content, and you are responsible for it and its accuracy, as well as your use of it on our Services and any and all decisions made, actions taken, and failures to take action based on Your Content. Be careful in choosing and sharing Your Content.\n-You understand and agree that we may analyze, access, store, and use Your Content, including messages and other communications, to monitor, develop, personalize, and improve our Services, including through the use of machine learning and other automated technologies, in accordance with applicable law.\n-You understand and agree that we may monitor or review Your Content, and we have the right to remove, delete, edit, limit, or block or prevent access to any of Your Content at any time at our sole discretion. If Your Content is prohibited under the laws of any jurisdiction where our Services are available, we may remove it even if it is not illegal in your location. Furthermore, you understand and agree that we have no obligation to display or review Your Content.\n-3b. MEMBER CONTENT\n-While you will have access to Member Content, it is not yours and you may not copy or use Member Content for any purpose except as contemplated by these Terms.\n-Other users will also share content on our Services. Member Content belongs to the user who posted the content and is stored on our servers and displayed at the direction of that user.\n-You should always carefully review and independently verify Member Content for accuracy. Other users may use tools to generate or enhance content based on the Member Content they provide. Member Content may include biased, incorrect, harmful, offensive, or misleading information. Other users are responsible for their Member Content, as well as any and all decisions made, actions taken, and failures to take action based on their use of Member Content. Tinder expressly disclaims any responsibility for such Member Content.\n-You do not have any rights in relation to Member Content, and, unless expressly authorized by Tinder, you may only use Member Content to the extent that your use is consistent with our Services' purpose of allowing you to communicate with and meet one another. You may not copy the Member Content or use Member Content for commercial purposes, to spam, to harass, or to make unlawful threats. We reserve the right to terminate your account if you misuse Member Content. The usage limitations set forth in Section 2 with respect to Prohibited Content apply to your use of Member Content, as well as any other content. For information on how recommended profiles are ordered, please see the\n-Method Behind our Matching\n-3c. OUR CONTENT\n-Tinder owns or licenses all other content on our Services.\n-As between you and Tinder, any other text, content, graphics, user interfaces, trademarks, logos, sounds, artwork, images, and other intellectual property appearing on or incorporated into our Services is owned, controlled or licensed by us and protected by copyright, trademark and other intellectual property law rights. All rights, title, and interest in and to Our Content remains with us at all times. We grant you a limited license to access and use Our Content as provided under Section 6 below, and we reserve all other rights.",
+   "added": 435,
+   "removed": 400
+  },
+  {
+   "service": "Audible",
+   "page": "pricing",
+   "url": "https://www.audible.com/ep/memberbenefits",
+   "diff": "@@ -50,2 +50,4 @@\n $229.50/year\n+LIMITED TIME OFFER | $99 for a year of Premium\n+New and former members only, terms apply.\n Frequently Asked Questions",
+   "added": 2,
+   "removed": 0
+  },
+  {
+   "service": "Figma",
+   "page": "pricing",
+   "url": "https://www.figma.com/pricing/",
+   "diff": "@@ -11,3 +11,2 @@\n Figma Specs\n-Figma Sites\n Figma Buzz\n@@ -113,4 +112,2 @@\n Figma Motion\n-beta is available on Full seats.\n-Figma Sites\n beta is available on Full seats.\n@@ -213,10 +210,2 @@\n Design complex shapes or simple patterns more efficiently.\n-Drag-and-drop prebuilt web elements instead of starting from scratch.\n-Customize your design for different screen sizes.\n-Enhance your site by adding animations, transitions, and visual transformations.\n-Add custom interactivity to your site by writing code or using AI.\n-Manage and update content in a dedicated UI within Figma Sites.\n-Add videos to your site for a more engaging experience.\n-Set a password to your site to share works publicly with more control.\n-Publish your site to the web, with options to personalize your subdomain or set up a custom domain.\n Developers can retrieve variable, property, and measurement information for specific layers from the canvas.\n@@ -355,3 +344,3 @@\n Full seat\n-includes full access to all Figma products, including Figma Design, Figma Make, Figma Draw, Figma Motion, Figma Sites, Dev Mode, FigJam, Figma Slides, Figma Buzz, and Figma Specs.\n+includes full access to all Figma products, including Figma Design, Figma Make, Figma Draw, Figma Motion, Dev Mode, FigJam, Figma Slides, Figma Buzz, and Figma Specs.\n The",
+   "added": 1,
+   "removed": 12
+  },
+  {
+   "service": "Mailchimp",
+   "page": "pricing",
+   "url": "https://mailchimp.com/pricing/marketing/",
+   "diff": "@@ -64,2 +64,3 @@\n Then, starts at\n+$20\n /month\u2020\n@@ -95,3 +96,3 @@\n Phone & Priority Support\n-Popup Forms\n+Custom-Coded and Pre-built Email Templates\n Multivariate and A/B Testing\n@@ -411,2 +412,8 @@\n Enterprise SSO\n+New!\n+Included\n+Not included\n+Not included\n+Not included\n+SCIM Provisioning\n New!",
+   "added": 8,
+   "removed": 1
+  },
+  {
+   "service": "Calendly",
+   "page": "pricing",
+   "url": "https://calendly.com/pricing",
+   "diff": "@@ -1,2 +1,2 @@\n-Add Notetaker and Callie to \u00e2\u0080\u00a8Standard or Teams plans\n+Add Notetaker to Standard or Teams plans\n Get meeting recaps and action items, plus an AI assistant to help with the work around meetings.\n@@ -76,9 +76,4 @@\n Inquire about Notetaker access\n-Callie\n-Beta\n-Inquire about Callie access\n-Notetaker\n-and\n-Callie\n-are only available in English at this time.\n+Notetaker\n+is only available in English at this time.\n Compare features\n@@ -86,4 +81,2 @@\n Notetaker\n-Callie\n-Beta\n Payments\n@@ -171,22 +164,2 @@\n Inquire\n-Callie\n-Beta\n-AI assistant for scheduling over email\n-Add callie@calendly.com to an email thread and let Callie suggest times, coordinate replies, and book the meeting.\n-\u00e2\u0080\u0093\n-Standard Plus\n-Teams Plus\n-Inquire\n-Flexible email scheduling for one-time exceptions and changes\n-Callie handles one-off requests and meeting changes in the same email thread, without changing your setup.\n-\u00e2\u0080\u0093\n-Standard Plus\n-Teams Plus\n-Inquire\n-Ask Callie in Calendly for help with meeting tasks\n-Ask Callie for help prepping for a meeting, recalling past conversation details, or figuring out next steps.\n-\u00e2\u0080\u0093\n-Standard Plus\n-Teams Plus\n-Inquire\n Payments\n@@ -346,4 +319,2 @@\n Notetaker\n-Callie\n-Beta\n Payments\n@@ -401,13 +372,2 @@\n \u00e2\u0080\u0093\n-Callie\n-Beta\n-AI assistant for scheduling over email\n-Add callie@calendly.com to an email thread and let Callie suggest times, coordinate replies, and book the meeting.\n-Standard Plus\n-Flexible email scheduling for one-time exceptions and changes\n-Callie handles one-off requests and meeting changes in the same email thread, without changing your setup.\n-Standard Plus\n-Ask Callie in Calendly for help with meeting tasks\n-Ask Callie for help prepping for a meeting, recalling past conversation details, or figuring out next steps.\n-Standard Plus\n Payments",
+   "added": 3,
+   "removed": 43
+  },
+  {
+   "service": "Todoist",
+   "page": "pricing",
+   "url": "https://todoist.com/pricing",
+   "diff": "@@ -1,2 +1,3 @@\n-Plans and pricing\n+A lightweight task system with prices to match\n+Pass on the heavy tools and have Todoist hold it all together.\n 347K+ \u2605\u2605\u2605\u2605\u2605 reviews\n@@ -5,19 +6,17 @@\n Plans\n-Individuals\n-Beginner\n-Start organizing your life for free\n+Beginner\n+Get things out of your head for free\n Get started\n Manage subscription\n-An account with:\n-5 personal projects\n-Quick Add\n-Task reminders\n-Flexible list & board layouts\n-3 filter views\n-1 week reporting history\n-Integrate email, calendar, and more\n-Ramble\n-Individuals\n-Pro\n-Organize your work and life\n+Capture, organize, and plan tasks:\n+5 team projects\n+Quick Add, including Ramble\n+Integrations, including ChatGPT, Claude, calendar, and email\n+Official MCP server\n+API calls\n+Access across devices\n+SOC2 Type II compliance\n+Todoist Comms\n+Pro\n+Give your daily routines structure\n per month\n@@ -26,10 +25,7 @@\n billed monthly\n-Create a free account\n+Start for free\n Manage subscription\n Everything in Beginner, plus:\n-Todoist Automations\n-Beta\n 300 personal projects\n-Calendar layout\n-Table layout\n+Calendar and table layouts\n Task duration\n@@ -38,8 +34,8 @@\n Full reporting history\n+Unlimited AI-powered task capture, including Ramble\n Deadlines\n-Unlimited Ramble\n-Teams\n-Business\n-Manage your teamwork, too\n-Create a team for free, then\n+Todoist Automations\n+Beta\n+Business\n+Bring your team into the system and keep work moving\n plus local tax\n@@ -49,13 +45,11 @@\n per user/month, billed monthly\n-Create a free account\n+Start for free\n Manage subscription\n Everything in Pro for every member, plus:\n-Unlimited message history in Todoist Comms\n-Beta\n Up to 500 team projects\n-Calendar layout for team projects\n-Table layout for team projects\n-Granular team activity reports\n Advanced project insights\n-Shared templates\n+People tab\n+Calendar and table layouts for team projects\n+Full team activity reporting\n+Shared project templates\n 1,000 team members & guests\n@@ -77,3 +71,3 @@\n billed monthly\n-Create a free account\n+Start for free\n Manage subscription\n@@ -85,11 +79,25 @@\n per user/month, billed monthly\n-Create a free account\n-Manage subscription\n-Essentials\n-Beginner\n-Pro\n-Business\n-Personal projects\n-300\n-300 for each member\n+Start for free\n+Manage subscription\n+Capture tasks from anywhere\n+Capture tasks from anywhere\n+Beginner\n+Pro\n+Business\n+Quick Add\n+Available\n+Available\n+Available\n+AI-powered task capture, including Ramble\n+10 sessions/month\n+Unlimited\n+Unlimited\n+Recurring tasks\n+Available\n+Available\n+Available\n+Assigned tasks\n+Available\n+Available\n+Available\n Dates & times\n@@ -98,2 +106,30 @@\n Available\n+Priority levels\n+Available\n+Available\n+Available\n+Sub-tasks\n+Available\n+Available\n+Available\n+Labels\n+Available\n+Available\n+Available\n+Comments\n+Available\n+Available\n+Available\n+Task descriptions\n+Available\n+Available\n+Available\n+Task capture from email\n+Not available\n+Available\n+Available\n+Task duration\n+Not available\n+Available\n+Available\n Task deadlines\n@@ -102,14 +138,16 @@\n Available\n-Priority levels\n-Available\n-Available\n-Available\n-Sub-tasks\n-Available\n-Available\n-Available\n-Task reminders\n-Available\n-Available\n-Available\n+Build your task system\n+Build your task system\n+Beginner\n+Pro\n+Business\n+A team workspace\n+Available\n+Available\n+Available\n+120+ integrations\n+Available\n+Available\n+Available\n+Connected calendars\n File uploads\n@@ -118,68 +156,32 @@\n 100 MB\n-Task views\n-Beginner\n-Pro\n-Business\n-List layout\n-Available\n-Available\n-Available\n-Board layout\n-Available\n-In label, filter, and personal project views\n-In team projects, too\n-Calendar layout\n-Not available",
+   "added": 199,
+   "removed": 186
+  },
+  {
+   "service": "Robinhood",
+   "page": "pricing",
+   "url": "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf",
+   "diff": "@@ -55,6 +55,2 @@\n and sells)\n-(min. fee $1; max.\n-fee $150)\n-(min. fee $1; max.\n-fee $150)\n Total Exchange Fee = (k \u00d7 p \u00d7 (1 \u2212 p) \u00d7 c)\n@@ -86,3 +82,33 @@\n the standard rate\n-20261209-6186934-19691813\n+(min. fee $1; max.\n+fee $150)\n+(min. fee $1; max.\n+fee $150)\n+Fees to Cover Financial\n+Transaction Tax\n+Certain transactions to purchase U.S. listed equities, or\n+ADRs for non-U.S. equities, of issuers from the countries\n+below are subject to a financial transaction tax assessed by\n+the governments of those countries. Robinhood Financial\n+collects a percentage of the notional amount of each\n+purchase of such securities as a fee to cover the tax. The\n+percentage varies depending on the country of the issuer\n+and is provided below. The fee collected for a purchase may\n+exceed the tax assessed for that purchase.\n+France\n+0.40%\n+Italy\n+0.40%\n+Spain\n+0.20%\n+Robinhood Financial charges the foreign currency\n+conversion fee provided below. This fee is a percentage of\n+the amount collected for each purchase to cover the\n+financial transaction tax, described above, and varies\n+depending on when the conversion occurs.\n+Sunday at 5pm ET - Friday at 9pm ET\n+0.10%\n+Friday at 9pm ET - Sunday at 5pm ET\n+0.30%\n+20261214-6198660-19726504\n Regulatory Trading Fees\n@@ -193,4 +219,5 @@\n margin.\n-20261209-6186934-19691813\n+20261214-6198660-19726504\n Robinhood Gold\n+Robinhood Private Client\n Robinhood Gold is a subscription-based membership\n@@ -204,3 +231,16 @@\n customer signs up for the subscription service.\n+Robinhood Private Client is an optional membership\n+program offered by Robinhood Financial LLC for an\n+annual fee of $2,500, billed in advance. The program\n+provides access to investment advisory services from\n+its affiliate, Robinhood Asset Management, LLC, and\n+other benefits, including third-party tax preparation,\n+estate planning services, and Robinhood Gold.\n+Membership fees are payable to Robinhood Financial\n+LLC and may be waived or reduced for eligible\n+customers.\n Please see the Robinhood Gold Agreement for latest pricing.\n+Please see the Robinhood Private Client Program Agreement\n+for additional membership terms and conditions, including\n+cancellation and refunds.\n Robinhood reserves the right to vary its rates and fees among customers in connection with special offers, promotions, or arrangements\n@@ -254,2 +294,2 @@\n settles.\n-20261209-6186934-19691813\n+20261214-6198660-19726504",
+   "added": 47,
+   "removed": 7
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -551,2 +551,3 @@\n The T Blog\n+Explore\n Support\n@@ -585,2 +586,2 @@\n All rights reserved.\n-Device ID: 04e4da76-a917-4ced-8185-0786791290d0\n+Device ID: 54ac4262-9fee-4bd8-9c66-8e40bc253318",
+   "added": 2,
+   "removed": 1
+  },
+  {
+   "service": "cPanel",
+   "page": "pricing",
+   "url": "https://www.cpanel.net/pricing/",
+   "diff": "@@ -10,5 +10,5 @@\n 8.4% OFF\n-$29.99/mo\n+$32.99/mo\n regular monthly price\n-$27.46\n+$30.24\n /mo\n@@ -23,5 +23,5 @@\n 8.4% OFF\n-$35.99/mo\n+$38.99/mo\n regular monthly price\n-$32.96\n+$35.74\n /mo\n@@ -36,5 +36,5 @@\n 8.4% OFF\n-$53.99/mo\n+$58.99/mo\n regular monthly price\n-$49.46\n+$54.07\n /mo\n@@ -49,4 +49,4 @@\n Up to 100 Accounts\n-Additional accounts $0.49 each\n-$69.99\n+Additional accounts $0.55 each\n+$76.99\n /mo\n@@ -94,4 +94,2 @@\n Additional account\n-Important Notice: Please note that effective <DATE>, cPanel license pricing will be adjusted, affecting new orders and all renewals on or after that date. For more information,\n-click here\n Empower Customers With Fast and Intuitive\n@@ -120,9 +118,10 @@\n Starting from\n-$45/mo\n+$47.70/mo\n Learn more\n Starting from\n-$34.95/mo\n+39.99\n+/mo\n Learn more\n Starting from\n-$16.80/mo\n+$17.81/mo\n Learn more\n@@ -132,3 +131,3 @@\n Starting from\n-$3/mo\n+$3.18/mo\n Learn more",
+   "added": 13,
+   "removed": 14
+  },
+  {
+   "service": "Hunter",
+   "page": "terms",
+   "url": "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking",
+   "diff": "@@ -58,7 +58,7 @@\n More Newsroom Stories\n+AC vs. DC Motor Ceiling Fans: Which Saves More Energy?\n+<DATE>\n+Living Room Lighting Ideas: How to Layer Ceiling, Wall & Accent Light\n+<DATE>\n Hunter Fan Company Names Patrick Burke President As It Celebrates 140 Years\n-<DATE>\n-Respecting an Original: An Icon Revisited for a Historic Milestone\n-<DATE>\n-Pendant vs. Chandelier: What's the Difference and Which Do You Need?\n <DATE>",
+   "added": 4,
+   "removed": 4
+  },
+  {
+   "service": "ZWILLING",
+   "page": "terms",
+   "url": "https://www.zwilling.com/us/magazine/faqs-app-exit.html",
+   "diff": "@@ -5,4 +5,4 @@\n End-of-Year Sale\n+Personalization\n Knife Sets\n-Hybrid Cookware\n Steak Knives",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Runna",
+   "page": "terms",
+   "url": "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription",
+   "diff": "@@ -26,3 +26,2 @@\n Related Articles\n-Top Tips for Staying Motivated and Accountable for Your Training\n Strava + Runna Subscription Guide\n@@ -30,2 +29,3 @@\n New to Running, Return to Running and Path to parkrun plans\n+In-app Community\n Strava + Runna Subscription Guide",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Citi",
+   "page": "pricing",
+   "url": "https://www.citi.com/banking/checking-account",
+   "diff": "@@ -47,2 +47,4 @@\n Start your application\n+Apply in person\n+Schedule an appointment\n Looking for a lower-cost checking account?",
+   "added": 2,
+   "removed": 0
+  }
+ ]
+}
