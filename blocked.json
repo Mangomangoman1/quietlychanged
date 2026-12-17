@@ -1450,5 +1450,67 @@
    "https://www.booking.com/content/terms.html",
    "HTTP 202 (bot challenge), first failure; kept"
   ]
+ ],
+ "flaky_2026-12-17": [
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/",
+   "HTTP 403 (7th run); kept"
+  ],
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403 continues; kept"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403 (intermittent); kept"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text continues; kept"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/",
+   "0 chars (JS-rendered); kept"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html",
+   "HTTP 202; kept"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en",
+   "HTTP 429 (Google help rate limit); kept"
+  ],
+  [
+   "Gemini",
+   "privacy",
+   "https://support.google.com/gemini/answer/13594961?hl=en",
+   "HTTP 429 (Google help rate limit); kept"
+  ],
+  [
+   "Google Chrome",
+   "privacy",
+   "https://support.google.com/chrome/answer/18797212?hl=en",
+   "HTTP 429 (Google help rate limit); kept"
+  ]
  ]
 }

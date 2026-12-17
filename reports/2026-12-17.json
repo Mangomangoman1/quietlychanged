@@ -1,0 +1,1072 @@
+{
+ "date": "2026-12-17",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Bank of America",
+   "pricing",
+   "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ],
+  [
+   "Citi",
+   "pricing",
+   "https://www.citi.com/banking/checking-account"
+  ],
+  [
+   "Citi",
+   "terms",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  ],
+  [
+   "USPS",
+   "pricing",
+   "https://pe.usps.com/FuelSurcharge"
+  ],
+  [
+   "SiriusXM",
+   "pricing",
+   "https://www.siriusxm.com/plans/more"
+  ],
+  [
+   "SiriusXM",
+   "terms",
+   "https://www.siriusxm.com/customeragreement"
+  ],
+  [
+   "Gemini",
+   "terms",
+   "https://policies.google.com/terms/generative-ai/use-policy?hl=en-US&gl=US"
+  ],
+  [
+   "Capital One",
+   "terms",
+   "https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/"
+  ],
+  [
+   "Grubhub",
+   "terms",
+   "https://www.grubhub.com/legal/terms-of-use"
+  ],
+  [
+   "Grubhub",
+   "privacy",
+   "https://www.grubhub.com/legal/privacy-policy"
+  ],
+  [
+   "Instacart",
+   "terms",
+   "https://www.instacart.com/terms"
+  ],
+  [
+   "Instacart",
+   "privacy",
+   "https://www.instacart.com/privacy"
+  ]
+ ],
+ "failed": [
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en",
+   "HTTP 429"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/",
+   "too little text (0 chars; JS-rendered or bot wall)"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html",
+   "HTTP 202"
+  ],
+  [
+   "Gemini",
+   "privacy",
+   "https://support.google.com/gemini/answer/13594961?hl=en",
+   "HTTP 429"
+  ],
+  [
+   "Google Chrome",
+   "privacy",
+   "https://support.google.com/chrome/answer/18797212?hl=en",
+   "HTTP 429"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -28,6 +28,4 @@\n New\n-New\n Finale\n-New\n-New\n+Finale\n New\n@@ -43,5 +41,2 @@\n Upcoming\n-Fairways of Life\n-Fairways of Life with Matt Adams\n-Upcoming\n The Golics\n@@ -49,13 +44,10 @@\n Upcoming\n-Tennessee Tech vs. Gardner-Webb\n+Alice Lloyd vs. Morehead State\n NCAA Women's Basketball \u2022 2026\n Upcoming\n-Kennesaw State vs. South Carolina Upstate\n+Campbell vs. East Carolina\n NCAA Women's Basketball \u2022 2026\n Upcoming\n-App State vs. Marshall\n-NCAA Women's Basketball \u2022 2026\n-Upcoming\n-Winthrop vs. Charlotte\n-NCAA Women's Basketball \u2022 2026\n+NCAA Women's Volleyball\n+Christa Cooper Valparaiso Volleyball Introductory Press Conference\n Upcoming\n@@ -64,2 +56,5 @@\n Upcoming\n+Spanish LALIGA\n+Thu, 12/17 - LALIGA Show\n+Upcoming\n The Pat McAfee Show\n@@ -67,9 +62,14 @@\n Upcoming\n-College of Biblical Studies vs. Rice\n-NCAA Men's Basketball \u2022 2026\n+The Rich Eisen Show\n+Thu, 12/17 - The Rich Eisen Show\n+Upcoming\n+Eastern Illinois vs. DePaul\n+NCAA Women's Basketball \u2022 2026\n Top 10 Series in the US today\n+2023\n+Action and Adventure, Fantasy\n 2021\n Drama, Mystery, Comedy, Crime\n-2023\n-Action and Adventure, Fantasy\n+2026\n+Comedy, Animation\n 2021\n@@ -82,8 +82,6 @@\n Sitcom, Comedy\n+2022\n+Adventure, Kids, Animation, Holiday\n 2023\n Animation\n-2026\n-Comedy, Animation\n-2022\n-Adventure, Kids, Animation, Holiday\n 2026\n@@ -99,6 +97,8 @@\n Animation, Holiday, Fantasy, Family\n+2025\n+Super Heroes, Action and Adventure, Science Fiction\n+2026\n+Super Heroes, Action and Adventure, Science Fiction, Fantasy\n 2026\n Comedy, Animation\n-2026\n-Super Heroes, Action and Adventure, Science Fiction, Fantasy\n 2025\n@@ -109,4 +109,2 @@\n Comedy, Crime\n-2025\n-Super Heroes, Action and Adventure, Science Fiction\n Choose your plan",
+   "added": 23,
+   "removed": 25
+  },
+  {
+   "service": "Dropbox",
+   "page": "pricing",
+   "url": "https://www.dropbox.com/plans",
+   "diff": "@@ -12,7 +12,4 @@\n For teams and professionals\n-$9.99\n-$7.99 / month\n-$19.20 / user / month\n-Get 3 free months. Offer ends January 1.\n-Get 3 free months. Offer ends January 1.\n+$9.99 / month\n+$15 / user / month\n Buy now\n@@ -37,7 +34,4 @@\n For teams and professionals\n-$15\n-$12 / user / month\n-$19.20 / user / month\n-Get 3 free months. Offer ends January 1.\n-Get 3 free months. Offer ends January 1.\n+$15 / user / month\n+$15 / user / month\n Try for free\n@@ -76,7 +70,4 @@\n For teams and professionals\n-$24\n-$19.20 / user / month\n-$19.20 / user / month\n-Get 3 free months. Offer ends January 1.\n-Get 3 free months. Offer ends January 1.\n+$24 / user / month\n+$15 / user / month\n Try for free\n@@ -112,3 +103,2 @@\n View all features\n-*The displayed monthly price for each plan is its annual purchase price divided by 15 months, which includes the 3 free months offered through this promotion. After the first 15 months, your subscription renews every 12 months at the annual renewal price shown at checkout until you cancel. Offer valid for new subscriptions only.\n Basic\n@@ -139,8 +129,5 @@\n Price\n-$9.99\n-$7.99 / month\n-$15\n-$12 / user / month\n-$24\n-$19.20 / user / month\n+$9.99 / month\n+$15 / user / month\n+$24 / user / month\n Billing structure",
+   "added": 9,
+   "removed": 22
+  },
+  {
+   "service": "Slack",
+   "page": "pricing",
+   "url": "https://slack.com/pricing",
+   "diff": "@@ -28,3 +28,2 @@\n Native data loss prevention\n-Slack CRM\n Recommended for you\n@@ -59,3 +58,2 @@\n Native data loss prevention\n-Slack CRM\n Recommended for you\n@@ -70,3 +68,2 @@\n $15 USD per user / month, when paying annually\n-Includes Slack CRM\n Unlimited message history\n@@ -99,7 +96,2 @@\n Native data loss prevention\n-Add Slack CRM\n-Free\n-A conversational CRM in Slack, with Slackbot as an AI agent to keep deals up to date. Track pipeline, collaborate in deal channels and stay on top of next steps.\n-Free\n-with Business+. Built on Salesforce.\n Recommended for you\n@@ -141,3 +133,2 @@\n Data loss prevention in Slack Connect scans messages and files sent by members of your organization to reduce the risk of sharing confidential, malicious, or personally identifiable content with external orgs.\n-Slack CRM\n Terms apply\n@@ -224,19 +215,15 @@\n Search across connected apps, databases, and systems with enterprise search.\n-Slack CRM\n+CRM capabilities\n New\n-Sales Tracker\n-Use the Sales Tracker in the Slack sidebar to see every lead, deal and contact in one view. Personalize your sales stages to fit how your team sells.\n+Bring Salesforce data into Slack channels\n+Connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.\n+Track leads & deals\n+Slack CRM: Track deals, log calls, and manage contacts in Slack. Ask Slackbot to surface account details and draft follow-ups.\n Upon Request\n-Pre-built Slackbot Skills\n-Use Slackbot skills like Meeting Prep, Lead or Account Research for more personalized customer interactions. Slackbot\u2019s Pipeline Updates reviews your CRM data, connected email or calendar, and Slack to flag stale records and suggest next steps.\n+Manage support emails\n+Slack CRM: Turn support emails into cases and manage them in Slack channels. Slackbot summarizes issues and helps draft replies.\n Upon Request\n-Deal channels\n-Give each deal its own channel, linked to its CRM record, so everyone stays in one conversation.\n+Prepare for meetings\n+Slack CRM: Ask Slackbot to research accounts, draft emails, and keep customer records up to date.\n Upon Request\n-Meeting insights\n-Connect your calendar and Slackbot uses meeting context to capture insights and action items from your customer call notes.\n-Upon Request\n-Access Salesforce in Slack\n-Bring Salesforce data into Slack channels\n-For existing Salesforce customers, connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.\n Automation tools\n@@ -402,19 +389,14 @@\n Search across connected apps, databases, and systems with enterprise search.\n-Slack CRM\n-New\n-Sales Tracker\n-Use the Sales Tracker in the Slack sidebar to see every lead, deal and contact in one view. Personalize your sales stages to fit how your team sells.\n+CRM capabilities\n+Bring Salesforce data into Slack channels\n+Connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.\n+Track leads & deals\n+Slack CRM: Track deals, log calls, and manage contacts in Slack. Ask Slackbot to surface account details and draft follow-ups.\n Upon Request\n-Pre-built Slackbot Skills\n-Use Slackbot skills like Meeting Prep, Lead or Account Research for more personalized customer interactions. Slackbot\u2019s Pipeline Updates reviews your CRM data, connected email or calendar, and Slack to flag stale records and suggest next steps.\n+Manage support emails\n+Slack CRM: Turn support emails into cases and manage them in Slack channels. Slackbot summarizes issues and helps draft replies.\n Upon Request\n-Deal channels\n-Give each deal its own channel, linked to its CRM record, so everyone stays in one conversation.\n+Prepare for meetings\n+Slack CRM: Ask Slackbot to research accounts, draft emails, and keep customer records up to date.\n Upon Request\n-Meeting insights\n-Connect your calendar and Slackbot uses meeting context to capture insights and action items from your customer call notes.\n-Upon Request\n-Access Salesforce in Slack\n-Bring Salesforce data into Slack channels\n-For existing Salesforce customers, connect Salesforce records (such as accounts, cases, opportunities, leads, etc.) to dedicated Slack channels so customer conversations, context, and data are all side by side. Requires a Salesforce account.\n Automation\n@@ -517,11 +499,2 @@\n Add-on\n-Slack CRM\n-Conversational AI CRM in Slack\n-CRM for lean teams, built into Slack with Slackbot as your AI CRM agent.\n-Manage leads, contacts, and deals in Slack\n-Use Slackbot skills to research accounts, prep for meetings, and stay on top of every next step\n-Give every deal its own channel\n-Built on Salesforce, the world\u2019s #1 AI CRM\n-Included with Business+ at no extra cost.\n-Learn more\n Leading the way in enterprise security\n@@ -554,3 +527,2 @@\n Soon, Slack users across every plan will be able to try Slackbot. Demand has been extraordinary, and we are opening access so every team can experience an agent built directly into their flow of work. Slack Free and Pro users will have the chance to explore Slackbot\u2019s capabilities firsthand through a limited trial experience. Ongoing Slackbot access will continue to be available to Business+ and Enterprise+ customers, and coming soon, Salesforce CRM customers who connect their accounts to Slack will also receive ongoing access to Slackbot!\n-Slack CRM is a simple way for small businesses to get started with a CRM. It\u2019s included in Business+ at no extra cost. Not ready to buy? Try Business+ free for 30 days. Slack CRM is built on Salesforce, the world\u2019s #1 AI CRM.\n We do! Slack wants to support people doing good in the world, which is why we offer special discount pricing for qualified",
+   "added": 18,
+   "removed": 46
+  },
+  {
+   "service": "GitHub",
+   "page": "pricing",
+   "url": "https://github.com/pricing",
+   "diff": "@@ -103,3 +103,2 @@\n Code management\n-Public repositories\n Host open source projects in public GitHub repositories, accessible via web or command line. Public repositories are accessible to anyone at GitHub.com.\n@@ -114,3 +113,2 @@\n Unlimited\n-Private repositories\n Host code in private GitHub repositories, accessible via appliance, web, and command line. Private repositories are only accessible to you and people you share them with.\n@@ -126,3 +124,2 @@\n Code workflow\n-GitHub Codespaces\n Spin up fully configured dev environments in the cloud with the power of your favorite editor. A \"core hour\" denotes compute usage. On a 2-core machine, you would get 60 hours free. On a 4-core machine, you would get 30 hours free, etc. Free hours are assigned to personal accounts, rather than free organizations.\n@@ -135,3 +132,2 @@\n Ability to increase spend limit\n-GitHub Actions\n Use execution minutes with GitHub Actions to automate your software development workflows. Write tasks and combine them to build, test, and deploy any code project on GitHub. Minutes are free for public repositories.\n@@ -147,3 +143,2 @@\n Free for public repositories\n-GitHub Packages\n Host your own software packages or use them as dependencies in other projects. Both private and public hosting available. Packages are free for public repositories.\n@@ -158,3 +153,2 @@\n Free for public repositories\n-GitHub sandbox\n Run agent-generated code safely in isolated, stateful cloud environments with snapshot and resume.\n@@ -166,3 +160,2 @@\n Usage-based\n-Code reviews\n Review new code, see visual code changes, and confidently merge code changes with automated status checks.\n@@ -174,3 +167,2 @@\n Included\n-Pull requests\n Allow contributors to easily notify you of changes they've pushed to a repository \u2013 with access limited to the contributors you specify. Easily merge changes you accept.\n@@ -182,3 +174,2 @@\n Included\n-Repository rules\n Enforce restrictions on how code branches are merged, including requiring reviews by selected collaborators, or allowing only specific contributors to work on a particular branch.\n@@ -190,3 +181,2 @@\n Included\n-Code owners\n Automatically request reviews \u2013 or require approval \u2013 by selected contributors when changes are made to sections of code that they own.\n@@ -198,3 +188,2 @@\n Included\n-Draft pull requests\n Easily discuss and collaborate on pull requests before submitting to formal review.\n@@ -206,3 +195,2 @@\n Included\n-Multiple pull request assignees\n Assign more than one person to a pull request.\n@@ -214,3 +202,2 @@\n Included\n-Repository insights\n See data about activity and contributions within your repositories, including trends. You can use this data to improve collaboration and make development faster and more effective.\n@@ -222,3 +209,2 @@\n Included\n-Scheduled reminders\n Send scheduled messages to you or your team listing open pull requests.\n@@ -230,3 +216,2 @@\n Included\n-Automatic code review assignment\n Automatically assign code reviews to members of your team based on one of two algorithms.\n@@ -238,3 +223,2 @@\n Included\n-Environment protection rules\n When a workflow job references an environment, the job won't start until all of the environment's protection rules pass.\n@@ -246,3 +230,2 @@\n Included\n-Environment deployment branches and secrets\n A job cannot access secrets that are defined in an environment unless it is running on the specified branch.\n@@ -255,3 +238,2 @@\n Collaboration\n-Collaborators for public repositories\n Invite any GitHub member, or all GitHub members, to work with you on code in a public repository you control \u2013 including making changes and opening issues.\n@@ -266,3 +248,2 @@\n Unlimited\n-Collaborators for private repositories\n Invite any GitHub member, or all GitHub members, to work with you on code in a private repository you control \u2013 including making changes and opening issues.\n@@ -276,3 +257,2 @@\n per user/month\n-Issues\n Track bugs, enhancements, and other requests, prioritize work, and communicate with stakeholders as changes are proposed and merged.\n@@ -284,3 +264,2 @@\n Included\n-Projects\n Visualize and manage issues and pull requests across tables, boards, and roadmaps with custom fields and views that you can arrange to suit your workflow.\n@@ -292,3 +271,2 @@\n Included\n-Milestones\n Track progress on groups of issues or pull requests in a repository, and map groups to overall project goals.\n@@ -300,3 +278,2 @@\n Included\n-Organization and team management\n Manage access to projects on a team-by-team, or individual user, basis.\n@@ -308,3 +285,2 @@\n Included\n-Pages and wikis\n Host documentation and simple websites for your project in a wiki format that contributors can easily edit either on the web or command line.\n@@ -316,3 +292,2 @@\n Included\n-Multiple issue assignees\n Assign more than one person to an issue.\n@@ -325,3 +300,2 @@\n GitHub Secret Protection\n-Push protection\n Prevent secret exposures by proactively blocking secrets before they reach your code.\n@@ -333,3 +307,2 @@\n Included\n-Secret scanning\n Detect and manage exposed secrets across git history, pull requests, issues, and wikis.\n@@ -341,3 +314,2 @@\n Included\n-Provider patterns\n GitHub collaborates with AWS, Azure, and Google Cloud to detect secrets with high accuracy. This minimizes false positives, letting you focus on what matters.\n@@ -349,3 +321,2 @@\n Included\n-Provider notification\n Providers get real-time alerts when their tokens appear in public code, enabling them to notify, quarantine, or revoke secrets.\n@@ -357,3 +328,2 @@\n Public repositories\n-Validity checks\n Prioritize active secrets with validity checks for provider patterns.\n@@ -365,3 +335,2 @@\n Included\n-AI-detected secrets for alerts\n Use AI to detect unstructured secrets, like passwords, across your repositories.\n@@ -373,3 +342,2 @@\n Included\n-AI-detected secrets in push protection\n Use AI to block unstructured secrets at push before they reach your repository.\n@@ -381,3 +349,2 @@\n Usage-based\n-Generic patterns\n Detect tokens from unknown providers, including HTTP authentication headers, connection strings, and private keys.\n@@ -389,3 +356,2 @@\n Included\n-Custom patterns\n Create your own patterns and find organization-specific secrets.\n@@ -397,3 +363,2 @@\n Included\n-Push protection bypass controls\n Manage who can bypass push protection and when.\n@@ -405,3 +370,2 @@\n Included\n-Insights in security overview\n Understand how risk is distributed across your organization with security metrics and insight dashboards.\n@@ -413,3 +377,2 @@\n Included\n-Scan history API\n Review how and when GitHub scans your repositories for secrets.\n@@ -422,10 +385,8 @@\n Code Security\n-Copilot Autofix\n-Free\n-Public repositories\n-Team\n-Included\n-Enterprise\n-Included\n-Third party extensibility for code scanning alerts\n+Free\n+Public repositories\n+Team\n+Included\n+Enterprise\n+Included\n Centralize your findings across all your scanning tools via SARIF upload to GitHub.\n@@ -437,3 +398,2 @@\n Included\n-Contextual vulnerability intelligence and advice\n Quickly remediate with context provided by Copilot Autofix.\n@@ -445,3 +405,2 @@\n Included\n-CodeQL\n Uncover vulnerabilities in your code with our industry-leading semantic code analysis.\n@@ -453,3 +412,2 @@\n Included\n-Security campaigns\n Reduce security debt and burn down your security backlog with security campaigns.\n@@ -461,3 +419,2 @@\n Included\n-Dependency graph\n Get a clear view of your project\u2019s dependencies with a summary of manifest, lock files, and submitted dependencies via the API.\n@@ -469,3 +426,2 @@\n Included\n-Dependency review action\n Catch insecure dependencies before adding them and get insights on licenses, dependents, and age.\n@@ -477,3 +433,2 @@\n Included\n-Dependabot custom auto-triage rules\n Define alert-centric policies to control how Dependabot handles alerts and pull requests.\n@@ -485,3 +440,2 @@\n Included\n-Dependabot security updates with grouped updates\n Automated pull requests that batch dependency updates for known vulnerabilities.\n@@ -493,3 +447,2 @@\n Included\n-Dependabot version updates\n Automated pull requests that keep your dependencies up to date.\n@@ -501,3 +454,2 @@\n Included\n-Insights in security overview",
+   "added": 6,
+   "removed": 74
+  },
+  {
+   "service": "Strava",
+   "page": "pricing",
+   "url": "https://www.strava.com/subscribe",
+   "diff": "@@ -2,2 +2,3 @@\n Up to 60% Off\n+HSA/FSA eligible*\n Subscription\n@@ -8,2 +9,3 @@\n Save 44%\n+HSA/FSA eligible*\n Individual Subscription\n@@ -15,2 +17,3 @@\n 4 Accounts\n+HSA/FSA eligible*\n Family Subscription\n@@ -29,2 +32,4 @@\n Try it free\n+*Truemed is for qualified customers. HSA/FSA tax savings may vary. Learn more at\n+truemed.com/disclosures\n P.S. \u2013 if you\u2019re a teacher, military member, or medical professional, you get 25% off a Strava subscription.",
+   "added": 5,
+   "removed": 0
+  },
+  {
+   "service": "Tinder",
+   "page": "terms",
+   "url": "https://policies.tinder.com/terms/us/en",
+   "diff": "@@ -1,453 +1,418 @@\n-T\u00e9rminos de uso de Tinder\n-En vigor a partir del 1 de marzo de 2026.\n-descargar estos T\u00e9rminos de uso en formato PDF\n-Aqu\u00ed puedes encontrar un breve\n-resumen\n-de nuestros T\u00e9rminos de uso\n-Suscriptores de California:\n-puedes cancelar tu suscripci\u00f3n, sin sanci\u00f3n ni obligaci\u00f3n alguna, en cualquier momento antes de la medianoche del tercer d\u00eda h\u00e1bil siguiente a la fecha en que te suscribiste.\n-Suscripci\u00f3n a Servicios externos:\n-si te suscribiste a trav\u00e9s de un Servicio externo (p. ej., Apple ID o Google Play), puedes realizar la cancelaci\u00f3n a trav\u00e9s de dicho Servicio externo, tal como se estipula de forma m\u00e1s detallada en la Secci\u00f3n 8a.\n-Reembolsos del Apple ID:\n-si te suscribiste a trav\u00e9s de tu Apple ID, los reembolsos se gestionan a trav\u00e9s de Apple, no de Tinder. Puedes solicitar un reembolso a Apple a trav\u00e9s de tu cuenta de Apple ID desde tu tel\u00e9fono o en\n+Tinder Terms of Use\n+download these Terms of Use as a PDF\n+Here is a short\n+summary\n+of our Terms of Use\n+California subscribers:\n+You may cancel your subscription, without penalty or obligation, at any time prior to midnight of the third business day following the date you subscribed.\n+External Service Subscriptions:\n+If you subscribed using an External Service (e.g., Apple ID, Google Play), you must cancel through your External Service, as set forth in more detail in Section 8a.\n+Apple ID Refunds:\n+If you subscribed through your Apple ID, refunds are handled by Apple, not Tinder. You can request a refund from Apple through your Apple ID account on your phone or at\n https://getsupport.apple.com\n-Todos los dem\u00e1s reembolsos:\n-todos los dem\u00e1s usuarios pueden solicitar un reembolso a trav\u00e9s del servicio de a Atenci\u00f3n al cliente de Tinder mediante nuestro Centro de ayuda o enviando una notificaci\u00f3n firmada y fechada, por correo postal o personalmente, en la que t\u00fa, el comprador, indicas que deseas cancelar este Acuerdo o palabras de efecto similar. Tambi\u00e9n incluye tu nombre y direcci\u00f3n de correo electr\u00f3nico, n\u00famero de tel\u00e9fono u otro identificador \u00fanico que hayas usado a fin de registrarte para obtener tu cuenta.\n-Informaci\u00f3n de contacto para cancelaciones/avisos:\n-Tinder, a la atenci\u00f3n de: \"Cancellations\", P.O. Box 25472, Dallas, Texas 75225, USA.\n-Direcci\u00f3n comercial:\n-los negocios de la Empresa se llevan a cabo, de forma parcial, en 8750 N. Central Expressway, Suite 1400, Dallas, TX 75231.\n-Consultas sobre los T\u00e9rminos\n-: si deseas recibir estos T\u00e9rminos de uso (los \"T\u00e9rminos\") por correo electr\u00f3nico, puedes enviar una carta a Terms Inquiries, P.O. Box 25472, Dallas, Texas 75225, USA.\n-Reclamos de consumidores de California:\n-de conformidad con la secci\u00f3n 1789.3 del C\u00f3digo Civil de California, puedes enviar reclamos a la Unidad de Asistencia de Reclamos (Complaint Assistance Unit) de la Divisi\u00f3n de Servicios al Consumidor del Departamento de Asuntos del Consumidor de California. Para ello, puedes comunicarte por escrito a Consumer Information Division, 1625 North Market Blvd., Suite N112 Sacramento, CA 95834 o por tel\u00e9fono al (800) 952-5210.\n-Nota: Incluimos res\u00famenes breves al inicio de varias de las secciones para facilitarte la lectura y comprensi\u00f3n del presente Acuerdo. Los res\u00famenes se proporcionan para mayor comodidad y forman parte de las secciones, pero no reemplazan el texto de cada secci\u00f3n, por lo que de igual modo debes leer cada secci\u00f3n en su totalidad.\n-1. INTRODUCCI\u00d3N\n-Al acceder o utilizar los Servicios de Tinder, aceptas estar sujeto a este Acuerdo de T\u00e9rminos de Uso (los \u201cT\u00e9rminos\u201d o el \u201cAcuerdo\u201d), lo que incluye nuestra\n-Pol\u00edtica de privacidad\n-Reglas de la comunidad\n-Consejos de seguridad\n-, por lo que es importante que leas este Acuerdo y estas pol\u00edticas y procedimientos con atenci\u00f3n antes de crear una cuenta.\n-RESOLUCI\u00d3N DE DISPUTAS:\n-REVISA DETENIDAMENTE LAS DISPOSICIONES SOBRE RESOLUCI\u00d3N DE DISPUTAS EN LA SECCI\u00d3N 15 A CONTINUACI\u00d3N. DICHAS DISPOSICIONES REGIR\u00c1N LA MANERA EN QUE SE ABORDAR\u00c1N LAS DISPUTAS ENTRE T\u00da Y TINDER.\n-LA SECCI\u00d3N 15 EXIGE, SALVO EXCEPCIONES LIMITADAS, QUE TODAS LAS DISPUTAS ENTRE T\u00da Y TINDER SE RESUELVAN MEDIANTE UN ARBITRAJE VINCULANTE Y DEFINITIVO, INCLUSO EN CASO DE DISPUTAS RELACIONADAS CON LA ARBITRABILIDAD. LA SECCI\u00d3N 15 TAMBI\u00c9N INCLUYE UN PROCESO INFORMAL OBLIGATORIO DE RESOLUCI\u00d3N DE DISPUTAS PREVIO AL ARBITRAJE, ELECCI\u00d3N DEL TRIBUNAL DE RECLAMOS MENORES, RENUNCIA A ACCIONES COLECTIVAS Y JUICIO POR JURADO, Y PROCEDIMIENTOS ADICIONALES PARA LA PRESENTACI\u00d3N DE ARBITRAJES COLECTIVOS QUE AFECTAN TUS DERECHOS. EN LOS ARBITRAJES, NORMALMENTE HAY MENOS DESCUBRIMIENTO Y REVISI\u00d3N DE APELACI\u00d3N QUE EN TRIBUNALES.\n-Es posible que actualicemos estos T\u00e9rminos de manera peri\u00f3dica, por lo que debes revisar esta p\u00e1gina con frecuencia para conocer las actualizaciones.\n-Entidades contratantes:\n-Te damos la bienvenida a Tinder.\n-Si vives en el Espacio Econ\u00f3mico Europeo, el Reino Unido o en Suiza\n-, estos T\u00e9rminos de uso se celebran entre t\u00fa y:\n+All Other Refunds:\n+All other users may request a refund by contacting Tinder Customer Service via our Help Center, or by mailing or delivering a signed and dated notice that states that you, the buyer, are canceling this Agreement, or words of similar effect. Please also include your name and the email address, phone number, or other unique identifier you used to sign up for your account.\n+Contact Information for Cancellations/Notices:\n+Tinder, Attn: Cancellations, P.O. Box 25472, Dallas, Texas 75225, USA.\n+Business Address:\n+The Company's business is conducted, in part, at 8750 N. Central Expressway, Suite 1400, Dallas, TX 75231.\n+Terms Inquiries:\n+You may have these Terms of Use (\"Terms\") emailed to you by sending a letter to Terms Inquiries, P.O. Box 25472, Dallas, Texas 75225, USA.\n+California Consumer Complaints:\n+In accordance with Cal. Civ. Code \u00a71789.3, you may report complaints to the Complaint Assistance Unit of the Division of Consumer Services of the California Department of Consumer Affairs by contacting them in writing at Consumer Information Division, 1625 North Market Blvd., Suite N112 Sacramento, CA 95834, or by telephone at (800) 952-5210.\n+Note: We have included brief summaries at the beginning of several sections to make it easier for you to read and understand this Agreement. The summaries are provided for convenience and form a part of, but do not replace, the text of each section, and you should still read each section in its entirety.\n+1. INTRODUCTION\n+By accessing or using Tinder's Services, you agree to be bound by this Terms of Use Agreement (the \"Terms\" or \"Agreement\"), including our\n+Privacy Policy\n+Community Guidelines\n+, and\n+Safety Tips\n+, so it is important that you read this Agreement and these policies and procedures carefully before you create an account.\n+DISPUTE RESOLUTION:\n+PLEASE CAREFULLY REVIEW THE DISPUTE RESOLUTION PROVISIONS IN SECTION 15 BELOW. THESE GOVERN THE MANNER IN WHICH DISPUTES WILL BE ADDRESSED BETWEEN YOU AND TINDER.\n+SECTION 15 REQUIRES WITH LIMITED EXCEPTIONS, THAT ALL DISPUTES BETWEEN YOU AND TINDER SHALL BE RESOLVED BY BINDING AND FINAL ARBITRATION, INCLUDING DISPUTES RELATED TO ARBITRABILITY. SECTION 15 ALSO INCLUDES A MANDATORY PRE-ARBITRATION INFORMAL DISPUTE RESOLUTION PROCESS, SMALL CLAIMS COURT ELECTION, CLASS ACTION AND JURY TRIAL WAIVERS, AND ADDITIONAL PROCEDURES FOR MASS ARBITRATION FILINGS THAT AFFECT YOUR RIGHTS. IN ARBITRATION, THERE IS TYPICALLY LESS DISCOVERY AND APPELLATE REVIEW THAN IN COURT.\n+We may update these Terms from time to time, so check this page regularly for updates.\n+Contracting Entities:\n+Welcome to Tinder.\n+If you live in the European Economic Area, the United Kingdom, or Switzerland\n+, these Terms of Use are between you and:\n MTCH Technology Services Limited (\"MTCH Technology\")\n 10 Earlsfort Terrace Dublin 2, D01 T380 Ireland\n-Si vives en Jap\u00f3n\n-, estos T\u00e9rminos de uso se celebran entre t\u00fa y:\n+If you live in Japan\n+, these Terms of Use apply between you and:\n MG Japan Services GK (\"MG Japan\")\n Sumitomo Fudosan Azabu Bldg. 1-4-1 Mita Minato-ku, Tokyo 108-0073 Japan\n-Si vives en cualquier otro lugar\n-, estos T\u00e9rminos de uso se celebran entre t\u00fa y:\n+If you live anywhere else\n+, these Terms of Use apply between you and:\n Tinder LLC (\"Tinder\")\n 8750 North Central Expressway, Suite 1400 Dallas, TX 75231, USA\n-Los t\u00e9rminos \"nos\", \"nosotros\", \"la Compa\u00f1\u00eda\" y/o \"Tinder\" se refieren a MTCH Technology, MG Japan o Tinder en funci\u00f3n de tu pa\u00eds de residencia. En conjunto, t\u00fa y Tinder podr\u00e1n denominarse las \"Partes\" o, de forma individual, la \"Parte\". Del modo utilizado en este Acuerdo, los t\u00e9rminos \"Tinder\", \"nos\", \"nosotros\", la \"Compa\u00f1\u00eda\" y \"nuestro(a)\" har\u00e1n referencia a Tinder LLC y/o MTCH Technology Services Limited, seg\u00fan corresponda.\n-Al acceder a o usar nuestros Servicios en Tinder.com (el \u201cSitio web\u201d), la aplicaci\u00f3n m\u00f3vil de Tinder (la \u201cApp\u201d) o cualquier otro servicio o plataforma que Tinder pudiera ofrecer (en conjunto, el \u201cServicio\u201d o nuestros \u201cServicios\u201d), aceptas el presente Acuerdo y est\u00e1s legalmente vinculado mediante \u00e9l. El presente Acuerdo se aplica a cualquier persona que use nuestros Servicios o acceda a ellos, independientemente del estado de registro o suscripci\u00f3n.\n-El acceso a nuestros Servicios y el uso que hagas de ellos tambi\u00e9n est\u00e1 sujeto a la\n-Pol\u00edtica de privacidad\n-, la\n-, las\n-Reglas de la comunidad\n-y los\n-Consejos de seguridad\n-, as\u00ed como a cualquier t\u00e9rmino divulgado y aceptado por ti si compras funciones, productos o servicios adicionales de Tinder (\u201cT\u00e9rminos adicionales al momento de la compra\u201d), los cuales se anexan a este Acuerdo a modo de referencia. Si no deseas estar legalmente vinculado por este Acuerdo, no accedas a nuestros Servicios ni hagas uso de ellos.\n-Funciones obligatorias:\n-Nos reservamos el derecho de introducir funciones obligatorias a nuestros Servicios en cualquier momento. Estas funciones pueden estar dise\u00f1adas para optimizar la funcionalidad, la seguridad o la experiencia general del usuario de nuestros Servicios. Como esas funciones ser\u00e1n obligatorias, si no deseas interactuar con ellas, es posible que pierdas el acceso a tu cuenta o te veas obligado a rescindir tu cuenta seg\u00fan lo dispuesto en la Secci\u00f3n 9.\n-Cambios en los t\u00e9rminos:\n-estos t\u00e9rminos pueden sufrir cambios peri\u00f3dicamente. Las notificaciones sobre cambios sustanciales se publicar\u00e1n en esta p\u00e1gina con una fecha de entrada en vigor actualizada. Podemos notificarte sobre un cambio en los T\u00e9rminos por correo electr\u00f3nico, notificaciones dentro de la aplicaci\u00f3n o cualquier otro medio; no obstante, eres responsable de revisar frecuentemente esta p\u00e1gina para conocer cualquier cambio. En la medida m\u00e1xima permitida por la ley aplicable, si accedes de forma continua a nuestros Servicios o los utilizas de forma continua despu\u00e9s de la entrada en vigor de los T\u00e9rminos, eso implica que das tu consentimiento a cualquier cambio, y, como resultado, estar\u00e1s legalmente sujeto a los T\u00e9rminos actualizados. Si no aceptas un cambio realizado a los T\u00e9rminos, debes dejar de acceder a nuestros Servicios o dejar de usarlos de inmediato.\n-Sin perjuicio de lo anterior, cualquier cambio sustancial a la Limitaci\u00f3n de responsabilidad de la Secci\u00f3n 14 y las disposiciones de Resoluci\u00f3n de disputas de la Secci\u00f3n 15, o si as\u00ed lo exige la ley, requerir\u00e1 tu aceptaci\u00f3n expl\u00edcita. Adem\u00e1s, seg\u00fan la legislaci\u00f3n aplicable, nos reservamos el derecho de cambiar la disponibilidad de funciones en nuestros planes de suscripci\u00f3n de cualquier manera y en cualquier momento, seg\u00fan podamos determinarlo a nuestra entera discreci\u00f3n.\n-2. ELEGIBILIDAD DE LA CUENTA; TUS RESPONSABILIDADES\n-Antes de crear una cuenta en Tinder, aseg\u00farate de cumplir con los requisitos necesarios para usar nuestros Servicios. En esta secci\u00f3n tambi\u00e9n se detalla lo que puedes y no puedes hacer a la hora de utilizar los Servicios, as\u00ed como los derechos que le concedes a Tinder.\n-2a. Elegibilidad\n-No est\u00e1s autorizado para crear una cuenta ni usar los Servicios, salvo que todas las siguientes afirmaciones sean verdaderas. Asimismo, al usar nuestros servicios, declaras y garantizas que:\n-Eres una persona natural (es decir, ning\u00fan tipo de persona jur\u00eddica, asociaci\u00f3n ni ning\u00fan otro tipo de entidad comercial) de, al menos, 18 a\u00f1os de edad;\n-Est\u00e1s legalmente habilitado para celebrar un contrato vinculante con Tinder;\n-No est\u00e1s ubicado en ning\u00fan pa\u00eds sujeto a prohibici\u00f3n por parte del Gobierno de EE.UU. o que haya sido designado por el Gobierno de EE.UU. como un pa\u00eds \u201cque apoya al terrorismo\u201d;\n-No est\u00e1s en ninguna lista de personas que tiene prohibido llevar a cabo negocios con los Estados Unidos (por ejemplo, la lista de Nacionales Especialmente Designados del Departamento del Tesoro de EE. UU. o cualquier otra lista de un ente gubernamental similar) ni est\u00e1s sujeto a ning\u00fan otro tipo de prohibici\u00f3n similar);\n-No tienes prohibido por ley el uso de nuestros Servicios;\n-No has cometido, recibido una condena ni has sido declarado culpable ni has aceptado cargos sin reconocer responsabilidad penal por ning\u00fan delito que implique violencia, la amenaza de violencia o conducta sexual inapropiada;\n-No est\u00e1s obligado a registrarte como agresor sexual en ning\u00fan registro de agresores sexuales estatal, federal o local;\n-No tienes ninguna otra cuenta activa en nuestros Servicios; ni\n-No has sido eliminado anteriormente de nuestros Servicios o los servicios de nuestros afiliados, ya sea por nosotros o nuestros afiliados, salvo que hayas obtenido nuestro permiso expl\u00edcito por escrito para crear una nueva cuenta.\n-Si en alg\u00fan momento dejas de cumplir con estos requisitos, se revocar\u00e1 autom\u00e1ticamente toda autorizaci\u00f3n para acceder a nuestros Servicios o sistemas y deber\u00e1s eliminar tu cuenta de inmediato. Adem\u00e1s, nos reservamos el derecho de eliminar tu cuenta y quitarte el acceso a nuestros Servicios, sin previo aviso y a nuestra total discreci\u00f3n.\n-2b. Tus responsabilidades\n-Aceptas:\n-Cumplir con estos T\u00e9rminos y revisar esta p\u00e1gina peri\u00f3dicamente para asegurarte de estar al tanto de cualquier cambio;\n-Cumplir con todas las leyes aplicables, lo que incluye, a modo de ejemplo, leyes de privacidad, leyes de propiedad intelectual, leyes antispam y requisitos normativos;\n-Utilizar la \u00faltima versi\u00f3n del sitio web y/o la aplicaci\u00f3n;\n-Tratar a otros usuarios de manera cort\u00e9s y respetuosa, tanto en nuestros Servicios como fuera de ellos;\n-Comunicarte con respeto hacia nuestros representantes de atenci\u00f3n al cliente o cualquiera de nuestros empleados;\n-Revisar los\n-Consejos de seguridad\n-Revisar y cumplir con las\n-Pautas de la Comunidad\n-, actualizadas de vez en cuando; y\n-Tomar medidas razonables para proteger la seguridad de tu cuenta y tu informaci\u00f3n de inicio de sesi\u00f3n.\n-2c. Conductas prohibidas\n-Acuerdas que no:\n-Tergiversar\u00e1s tu identidad, edad, empleo (actual o anterior), credenciales o afiliaciones con una persona o entidad;\n-Usar\u00e1s los Servicios de una manera que genere da\u00f1os en los Servicios o impida que otros usuarios hagan uso de ellos;\n-Usar\u00e1s nuestros Servicios de una manera que interfiera con la plataforma, los servicios o las redes de nuestros Servicios, o bien que los interrumpa o afecte negativamente;\n-Usar\u00e1s nuestros Servicios con ning\u00fan prop\u00f3sito da\u00f1ino, ilegal o nefario, lo que incluye, a modo de ejemplo, usar alg\u00fan Elemento virtual con el fin de lavar dinero o cometer otros delitos financieros;\n-Acosar\u00e1s, intimidar\u00e1s, acechar\u00e1s, agredir\u00e1s, difamar\u00e1s, da\u00f1ar\u00e1s o de cualquier modo maltratar\u00e1s a ninguna persona;\n-Publicar\u00e1s o compartir\u00e1s contenido prohibido (ver m\u00e1s abajo);\n-Solicitar\u00e1s contrase\u00f1as para cualquier prop\u00f3sito, o informaci\u00f3n de identificaci\u00f3n personal para fines comerciales o ilegales de otros usuarios o difundir la informaci\u00f3n personal de otra persona sin su permiso.\n-Solicitar\u00e1s dinero ni otros art\u00edculos de valor a otro usuario, ya sea a modo de obsequio, pr\u00e9stamo u otra forma de compensaci\u00f3n;\n-Utilizar\u00e1s la cuenta de otro usuario ni compartir\u00e1s tu cuenta con otra persona;\n-Usar\u00e1s nuestros Servicios en relaci\u00f3n con pr\u00e1cticas de fraude, esquemas piramidales u otras similares;\n-Usar\u00e1s nuestros Servicios en relaci\u00f3n con el financiamiento de alguna campa\u00f1a pol\u00edtica o con el prop\u00f3sito de influir en alguna elecci\u00f3n, salvo compartir tus propias opiniones pol\u00edticas;\n-Infringir\u00e1s los t\u00e9rminos de la licencia que Tinder te ha otorgado (consulta la Secci\u00f3n 6 a continuaci\u00f3n);\n-Divulgar\u00e1s informaci\u00f3n privada o de propiedad exclusiva sobre la que no tengas el derecho de divulgaci\u00f3n;\n-Copiar\u00e1s, modificar\u00e1s, transmitir\u00e1s, distribuir\u00e1s ni crear\u00e1s ninguna obra derivada de ning\u00fan Contenido de miembros o Nuestro contenido o de alg\u00fan tipo de material, im\u00e1genes, marcas comerciales, nombres comerciales o marcas de servicio protegidos por derechos de autor, como tampoco ning\u00fan contenido o informaci\u00f3n de propiedad exclusiva accesible a trav\u00e9s de nuestros Servicios, sin el consentimiento previo por escrito de Tinder;\n-Expresar\u00e1s o insinuar\u00e1s que cualquiera de tus declaraciones est\u00e1 avalada por Tinder.\n-Usar\u00e1s ning\u00fan tipo de robot, rastreador, aplicaci\u00f3n de b\u00fasqueda/recuperaci\u00f3n de sitios, proxy ni ning\u00fan otro dispositivo, m\u00e9todo o proceso, manual o autom\u00e1tico, para acceder a, recuperar, indexar, \u201cminar datos\u201d o, de alg\u00fan otro modo, reproducir o eludir la estructura de navegaci\u00f3n o presentaci\u00f3n de nuestros Servicios o su contenido;\n-Cargar\u00e1s virus u otro c\u00f3digo malicioso ni pondr\u00e1s en peligro la seguridad de nuestros Servicios;\n-Falsificar\u00e1s encabezados o, de alg\u00fan otro modo, manipular\u00e1s identificadores para ocultar el origen de cualquier informaci\u00f3n transmitida a nuestros Servicios o a trav\u00e9s de ellos;\n-Incriminar\u00e1s o replicar\u00e1s ninguna parte de nuestros Servicios sin la autorizaci\u00f3n previa por escrito de Tinder;\n-Utilizar\u00e1s metaetiquetas o c\u00f3digos u otros dispositivos que contengan cualquier referencia a Tinder o a la plataforma (o cualquier marca comercial, nombre comercial, marca de servicio, logotipo o eslogan de Tinder) para dirigir a cualquier persona a cualquier otro sitio web para cualquier prop\u00f3sito;\n-Modificar\u00e1s, adaptar\u00e1s, sublicenciar\u00e1s, traducir\u00e1s, vender\u00e1s, realizar\u00e1s ingenier\u00eda inversa, descifrar\u00e1s, descompilar\u00e1s o desensamblar\u00e1s ninguna parte del Servicio, ni provocar\u00e1s que otros lo hagan.\n-Usar\u00e1s o desarrollar\u00e1s aplicaciones o servicios de terceros que interact\u00faen directamente con nuestros Servicios, Contenido de usuarios o informaci\u00f3n sin nuestro consentimiento por escrito, lo que incluye, a modo de ejemplo, sistemas de inteligencia artificial o aprendizaje autom\u00e1tico;\n-Utilizar\u00e1s, acceder\u00e1s o publicar\u00e1s la interfaz de programaci\u00f3n de la aplicaci\u00f3n de Tinder sin nuestro consentimiento por escrito;\n-Sondear\u00e1s, escanear\u00e1s o probar\u00e1s la vulnerabilidad de nuestros Servicios o de cualquier sistema o red.\n-Alentar\u00e1s, promover\u00e1s o aceptar\u00e1s involucrarte en alguna actividad que infrinja estos T\u00e9rminos;\n-Crear\u00e1s ninguna cuenta nueva despu\u00e9s de que hayamos suspendido o rescindido tu cuenta, salvo que recibas nuestro permiso expreso para ello; ni\n-Enviar\u00e1s ninguna denuncia sobre el comportamiento o contenido de un usuario que sea falsa, enga\u00f1osa o que est\u00e9 de alguna otra forma evidentemente infundada, como tampoco abusar\u00e1s de ning\u00fan sistema de denuncias o solicitud de apelaciones de Tinder que est\u00e9 a disposici\u00f3n.\n-La licencia que se te concede en virtud de estas Condiciones y cualquier autorizaci\u00f3n para acceder a los Servicios se revocar\u00e1 autom\u00e1ticamente si realizas cualquiera de los actos mencionados con anterioridad.\n-2d. Contenido prohibido\n-Tinder proh\u00edbe subir o compartir contenido que:\n-Podr\u00eda considerarse razonablemente ofensivo o que pudiera acosar, molestar, avergonzar o alarmar a otra persona;\n-Sea obsceno, pornogr\u00e1fico, violento o que de otra manera pudiera ofender la dignidad humana, o que contenga im\u00e1genes de desnudos;\n-Sea abusivo, insultante, amenazante, discriminatorio o que promueva o fomente el racismo, el sexismo, el odio o la intolerancia;\n-Sea ilegal o promueva o facilite cualquier actividad ilegal, lo que incluye, entre otras, el terrorismo, la trata de personas, el uso de \"mulas\" de dinero, el abuso y la explotaci\u00f3n infantil o la incitaci\u00f3n a la violencia o el odio;\n-Fomente o facilite alguna actividad que pueda derivar en da\u00f1os al usuario u otra persona, lo que incluye, por ejemplo, promover autolesiones, trastornos alimentarios, desaf\u00edos peligrosos, extremismo violento o informaci\u00f3n err\u00f3nea que pueda ser da\u00f1ina;\n-Sea difamatorio, injurioso o falso;\n-Se relacione con actividades comerciales (lo que incluye, por ejemplo, ventas, competencias, empleo u oportunidades de inversi\u00f3n, promociones y publicidad, solicitud de servicios, trabajo sexual, relaciones del tipo \u201csugar daddy\u201d o \u201csugar baby\u201d, enlaces a otros sitios web o n\u00fameros de tel\u00e9fono de l\u00ednea pr\u00e9mium);\n-Implique o facilite la transmisi\u00f3n de \"correo basura\" o spam;\n-Contenga alg\u00fan tipo de programa esp\u00eda; programas publicitarios maliciosos; virus; archivos da\u00f1ados; gusanos inform\u00e1ticos o cualquier otro c\u00f3digo malicioso dise\u00f1ado para interrumpir o da\u00f1ar alg\u00fan software, hardware, sistema de telecomunicaciones, redes, servidores u otros equipos, o bien limitar su funcionalidad; caballos de Troya o alg\u00fan otro material dise\u00f1ado para da\u00f1ar, interceptar maliciosamente o expropiar cualquier dato o informaci\u00f3n personal, o bien interferir con estos, ya sea de Tinder o de alg\u00fan otro tipo;\n-Infrinja los derechos de terceros (lo que incluye, sin car\u00e1cter limitante, derechos de propiedad intelectual y derechos de privacidad);\n-Incluya la imagen de otra persona o sea similar a esta sin el consentimiento de dicha persona (o, en el caso de los menores de edad, sin el consentimiento de sus padres o tutores);\n-Incluya una imagen de un menor de edad, o que sea similar a este, sin estar acompa\u00f1ado de los padres o tutores del menor de edad o sin que est\u00e9 completamente vestido, o que de alguna otra forma represente o implique un menor de edad involucrado en actividades sexuales;\n-Sea inconsecuente con el uso previsto de los Servicios; o\n-Pueda da\u00f1ar la reputaci\u00f3n de Tinder o sus afiliados, lo que significa cargar o compartir contenido en la plataforma de Tinder que difame a Tinder o sus afiliados, o que promueva el uso inapropiado del Servicio o de cualquier servicio prestado por los afiliados de Tinder.\n-Subir o compartir contenido que infrinja estos T\u00e9rminos (\u201cContenido prohibido\u201d) derivar\u00e1 en la suspensi\u00f3n o rescisi\u00f3n inmediata de tu cuenta.\n-3. CONTENIDO\n-Es importante que comprendas tus derechos y responsabilidades respecto del contenido presente en nuestros Servicios, lo que incluye cualquier contenido que proporciones o publiques. Tienes expl\u00edcitamente prohibido publicar contenido inapropiado.\n-Mientras usas nuestros Servicios, tendr\u00e1s acceso a: (i) contenido que subas o proporciones durante el uso de nuestros Servicios, incluso si es sugerido por nuestros Servicios (\u201cTu contenido\u201d); (ii) contenido que otros usuarios suban o proporcionen durante el uso de nuestros Servicios (\u201cContenido de usuarios\u201d); y (iii) contenido que Tinder proporciona en nuestros Servicios y mediante ellos (\u201cNuestro contenido\u201d).\n-Peri\u00f3dicamente, Tinder puede usar, o bien ofrecerte cierta tecnolog\u00eda habilitada por software que utiliza inteligencia artificial o sistemas de aprendizaje autom\u00e1tico (\u201cTecnolog\u00eda de IA\u201d), como parte de los Servicios. Eres exclusivamente responsable de todo el contenido generado por dicha Tecnolog\u00eda de IA que crees, subas o compartas. En este Acuerdo, \u201ccontenido\u201d incluye, sin car\u00e1cter limitante, cualquier texto, imagen, video, audio u otro material presente en nuestros Servicios, lo que incluye la informaci\u00f3n de los perfiles de los usuarios y los mensajes directos entre usuarios, y cualquier contenido generado por la Tecnolog\u00eda de IA que crees, subas o compartas.\n-3a. TU CONTENIDO\n-Eres responsable de Tu contenido. No compartas nada que no quieras que otras personas vean, que pueda infringir este Acuerdo o que pueda exponerte a ti o a nosotros a responsabilidades jur\u00eddicas.\n-Eres exclusivamente responsable de Tu contenido y, por lo tanto, aceptas indemnizarnos, defendernos, liberarnos y eximirnos de cualquier reclamo realizado en relaci\u00f3n con Tu contenido.\n-Declaras y nos garantizas que la informaci\u00f3n que nos proporcionas a nosotros o a cualquier otro usuario es precisa, incluida la informaci\u00f3n que se env\u00eda a trav\u00e9s de fuentes de terceros (si corresponde), y que actualizar\u00e1s la informaci\u00f3n de tu cuenta seg\u00fan sea necesario para garantizar su precisi\u00f3n. El contenido incluido en tu perfil individual debe ser relevante para el uso previsto de nuestros Servicios. No debes subir ning\u00fan tipo de Contenido prohibido, y tu contenido, adem\u00e1s, debe cumplir con las\n-Reglas de la comunidad\n-No debes mostrar ning\u00fan tipo de informaci\u00f3n de contacto personal, bancaria ni de pago entre personas, ya sea tuya o de cualquier otra persona (por ejemplo, nombres, direcciones de casa o c\u00f3digos postales, n\u00fameros de tel\u00e9fono, correos electr\u00f3nicos, URL, tarjetas de cr\u00e9dito o d\u00e9bito, nombres de usuario de pagos entre personas u otros detalles bancarios). Si decides revelar alg\u00fan tipo de informaci\u00f3n personal sobre ti a otros usuarios, lo haces bajo tu propio riesgo. Te recomendamos encarecidamente tener cuidado con la divulgaci\u00f3n de cualquier informaci\u00f3n personal en l\u00ednea.\n-Tu perfil individual estar\u00e1 visible para otras personas del mundo, por lo que debes asegurarte de sentirte c\u00f3modo con compartir Tu contenido antes de publicarlo. Declaras y aceptas que Tu contenido puede ser visto por otros usuarios y que, sin perjuicio de estos T\u00e9rminos, otros usuarios podr\u00edan compartir Tu contenido con terceros. Al subir Tu contenido, nos declaras y garantizas que cuentas con todas las licencias y los derechos necesarios para ello y nos concedes autom\u00e1ticamente una licencia para usar Tu contenido seg\u00fan lo estipulado en la Secci\u00f3n 7 a continuaci\u00f3n.\n-Podemos proporcionar herramientas y funciones para mejorar la expresi\u00f3n individual a trav\u00e9s de Tu contenido y el Contenido de usuarios y estamos desarrollando nuevas tecnolog\u00edas constantemente para mejorar nuestros Servicios. Algunas herramientas o funciones pueden permitirte generar o mejorar contenido en funci\u00f3n de Tu contenido, lo que incluye con el uso de Tecnolog\u00eda de IA. Este a\u00fan seguir\u00e1 siendo Tu contenido y ser\u00e1s responsable de \u00e9l y su exactitud, as\u00ed como del uso que hagas de este en nuestros Servicios, y de cualquier decisi\u00f3n tomada, acciones realizadas o no realizadas en funci\u00f3n de Tu contenido. Ten cuidado a la hora de elegir y compartir Tu contenido.\n-Entiendes y aceptas que podemos analizar, acceder, almacenar y usar Tu contenido, incluidos mensajes y otras comunicaciones, para monitorear, desarrollar, personalizar y mejorar nuestros Servicios, incluso mediante el uso de aprendizaje autom\u00e1tico y otras tecnolog\u00edas automatizadas, de acuerdo con las leyes aplicables.\n-Comprendes y aceptas que podemos supervisar o revisar Tu contenido, y que tenemos el derecho de quitar, eliminar, editar, limitar o bloquear cualquier parte de Tu contenido o evitar el acceso a este, en cualquier momento y a nuestra absoluta discreci\u00f3n. Si Tu contenido est\u00e1 prohibido conforme a las leyes de alguna jurisdicci\u00f3n en la que nuestros Servicios est\u00e9n disponibles, podemos eliminarlo aunque no sea ilegal en tu ubicaci\u00f3n. Asimismo, comprendes y aceptas que no tenemos ninguna obligaci\u00f3n de mostrar ni revisar Tu contenido.\n-3b. CONTENIDO DE MIEMBROS\n-A pesar de que tendr\u00e1s acceso a Contenido de usuarios, este no te pertenece, por lo que no copiar\u00e1s ni usar\u00e1s Contenido de usuarios con ning\u00fan prop\u00f3sito salvo lo que se contempla en estos T\u00e9rminos.\n-Los dem\u00e1s usuarios tambi\u00e9n compartir\u00e1n contenido en nuestros Servicios. El Contenido de miembros pertenece al usuario que public\u00f3 el contenido y se almacena en nuestros servidores, adem\u00e1s de mostrarse seg\u00fan las instrucciones de ese usuario.\n-Debes revisar cuidadosamente y verificar de forma independiente el Contenido de usuarios para comprobar su exactitud. Los dem\u00e1s usuarios pueden usar herramientas para generar o mejorar contenido en funci\u00f3n del Contenido de usuarios que proporcionen. El Contenido de usuarios puede incluir informaci\u00f3n sesgada, incorrecta, da\u00f1ina, ofensiva o enga\u00f1osa. Los dem\u00e1s usuarios son responsables de su Contenido de usuarios, as\u00ed como de todas las decisiones tomadas, acciones realizadas o no realizadas seg\u00fan el uso que hagan del Contenido de usuarios. Tinder renuncia expresamente a toda responsabilidad por dicho Contenido de usuarios.\n-No tienes ning\u00fan derecho relacionado con el Contenido de usuarios y, salvo que Tinder lo autorice expl\u00edcitamente, solo puedes usar el Contenido de usuarios en la medida en que dicho uso est\u00e9 alineado con el prop\u00f3sito de nuestros Servicios de permitirte comunicarte y conocer otras personas. No debes copiar el Contenido de usuarios ni usarlo con fines comerciales, como tampoco para enviar spam, acosar ni realizar amenazas il\u00edcitas. Nos reservamos el derecho de dar de baja tu cuenta si haces uso inapropiado del Contenido de usuarios. Las limitaciones de uso establecidas en la Secci\u00f3n 2 con respecto al Contenido prohibido se aplican al uso que hagas del Contenido de usuarios, as\u00ed como a cualquier otro contenido. Para obtener informaci\u00f3n sobre c\u00f3mo se ordenan los perfiles recomendados, consulta el art\u00edculo\n-El m\u00e9todo detr\u00e1s de nuestro matching\n-3c. NUESTRO CONTENIDO",
+   "added": 400,
+   "removed": 435
+  },
+  {
+   "service": "Figma",
+   "page": "pricing",
+   "url": "https://www.figma.com/pricing/",
+   "diff": "@@ -311,5 +311,5 @@\n 20 tool calls / month\n-200 tool calls / day and 10 calls / min\n-200 tool calls / day and 15 calls / min\n-600 tool calls / day and 20 calls / min\n+5,000 tool calls / day\n+7,500 tool calls / day\n+10,000 tool calls / day\n Embed live Figma designs and prototypes wherever you need them.",
+   "added": 3,
+   "removed": 3
+  },
+  {
+   "service": "Mailchimp",
+   "page": "pricing",
+   "url": "https://mailchimp.com/pricing/marketing/",
+   "diff": "@@ -64,3 +64,2 @@\n Then, starts at\n-$20\n /month\u2020\n@@ -96,3 +95,3 @@\n Phone & Priority Support\n-Custom-Coded and Pre-built Email Templates\n+Popup Forms\n Multivariate and A/B Testing",
+   "added": 1,
+   "removed": 2
+  },
+  {
+   "service": "Calendly",
+   "page": "pricing",
+   "url": "https://calendly.com/pricing",
+   "diff": "@@ -16,3 +16,3 @@\n Standard\n-Add Notetaker & Callie\n+Add Notetaker\n $10\n@@ -34,6 +34,2 @@\n Joins Zoom, Google Meet, Microsoft Teams\n-Callie\n-Beta\n-An AI assistant that schedules over email\n-Ask Callie interactive chat\n Popular plan\n@@ -41,3 +37,3 @@\n Teams\n-Add Notetaker & Callie\n+Add Notetaker\n $16\n@@ -485,3 +481,3 @@\n Which plan is best for me and my team?\n-Choose based on how much work around your meetings you want Calendly to handle. Standard and Teams focus on automating scheduling. Standard Plus and Teams Plus add Notetaker for meeting recaps, action items, and follow-up support, and Callie for email scheduling coordination and meeting prep and recall in Calendly. Enterprise adds admin, security, and scale for larger organizations, with tailored AI capabilities.\n+Choose based on how much work around your meetings you want Calendly to handle. Standard and Teams focus on automating scheduling. Standard Plus and Teams Plus add Notetaker for meeting recaps, action items, and follow-up support, as well as Callie, Calendly\u00e2\u0080\u0099s AI assistant. Enterprise adds admin, security, and scale for larger organizations, with tailored AI capabilities.\n Can we try Calendly with multiple users?",
+   "added": 3,
+   "removed": 7
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -586,2 +586,2 @@\n All rights reserved.\n-Device ID: 54ac4262-9fee-4bd8-9c66-8e40bc253318\n+Device ID: 1119b202-fd20-4eba-a172-54db955f88f7",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "ZWILLING",
+   "page": "terms",
+   "url": "https://www.zwilling.com/us/magazine/faqs-app-exit.html",
+   "diff": "@@ -77,3 +77,3 @@\n Promotion details\n-Get a FREE ZWILLING Gourmet 5-inch Utility Knife, Serrated Edge ($64.99 value) with purchase of $200+. Offer ends on 12/18/2026 at midnight, and available while supplies last.\n+Get a FREE ZWILLING Gourmet 5-inch Utility Knife, Serrated Edge ($64.99 value) with purchase of $200+. Offer ends on 12/31/2026 at midnight, and available while supplies last.\n Subtotal",
+   "added": 1,
+   "removed": 1
+  }
+ ]
+}

@@ -136,21 +136,6 @@
       "statusCode": 301
     },
     {
-      "source": "/services/strava",
-      "destination": "/services.html#strava",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/strava/",
-      "destination": "/services.html#strava",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/strava/index.html",
-      "destination": "/services.html#strava",
-      "statusCode": 301
-    },
-    {
       "source": "/services/tiktok",
       "destination": "/services.html#tiktok",
       "statusCode": 301
