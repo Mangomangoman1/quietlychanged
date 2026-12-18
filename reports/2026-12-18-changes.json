@@ -1,0 +1,248 @@
+[
+ {
+  "service": "X",
+  "page": "terms",
+  "headline": "X updates Terms of Service: JAMS arbitration, 60-day dispute notice, and perjury rule for explicit content",
+  "tldr": "X switches fallback arbitration from AAA to JAMS with a 60-day pre-filing dispute notice, narrows Texas court venue, and requires a perjury affirmation for explicit content.",
+  "impact": 3,
+  "effective": "2027-01-17",
+  "deadline": "Takes effect",
+  "themes": [
+   "forced-arbitration"
+  ],
+  "redline": [
+   {
+    "before": "except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated.",
+    "after": "except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated by JAMS on an individual basis.",
+    "label": "Summary of our Terms · Dispute resolution",
+    "note": "Fallback arbitration shifts from the American Arbitration Association to JAMS, paired with new 25-claim mass arbitration rules and a mandatory 60-day pre-filing notice.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "In particular, for any Content that you input, submit, create, post, generate, or display on or through the Services that contains explicit material, you affirm under penalty of perjury pursuant to Cal. Bus. & Prof. Code § 22614 that everyone depicted (i) consented to their inclusion in the material; (ii) consented to the material being uploaded; and (iii) was not under 18 at the time the material was created.",
+    "label": "Section 3 · Content on the Services (takes effect Jan 1, 2027)",
+    "note": "Posting or generating explicit material on X now carries an under-penalty-of-perjury affirmation of consent and age under California law.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "Before either you or we initiate an arbitration, the party asserting a dispute must first send the other party an individualized written Notice of Dispute. Any Notice of Dispute to us must be sent by mail to SpaceX Super Intelligence LLC, Attn: Legal Department, 800 W Cesar Chavez St., Austin, TX 78701, USA",
+    "label": "Section 6 · Pre-Filing Notice and Informal Dispute Resolution",
+    "note": "Users must mail a personally signed notice and wait 60 days before filing for arbitration; skipping this step allows a court to block the arbitration.",
+    "src": "quoted"
+   }
+  ],
+  "what": "X posted an updated Terms of Service on x.com/en/tos. Most changes take effect January 17, 2027, while the Section 3 content changes take effect earlier, on January 1, 2027.\n\n## Change 1: Arbitration switches to JAMS, plus 60-day notice and mass-arbitration rules\n\nFor users outside the EU, EFTA, and UK, X narrows its Texas court venue clause from \"federal or state courts located in Wichita County or Tarrant County, Texas\" to the \"federal U.S. District Court for the Northern District of Texas or state courts located in Wichita County, Texas\" (dropping Tarrant County state courts).\n\nIf that forum-selection clause is unenforceable, fallback arbitration moves from the American Arbitration Association (AAA) to JAMS (Comprehensive Rules, or Streamlined Rules for claims of $250,000 or less, plus JAMS Consumer Minimum Standards). Claims for injunctive relief may now be pursued in court rather than arbitration.\n\nX adds two new procedural hurdles before and during arbitration:\n- A mandatory 60-day pre-filing Notice of Dispute: claimants must mail an individualized, personally signed written notice to SpaceX Super Intelligence LLC, Attn: Legal Department, 800 W Cesar Chavez St., Austin, TX 78701, USA, and negotiate informally for 60 days (including an individualized phone or video conference if requested). A court can enjoin arbitration if a user skips this step.\n- A 25-claim Mass Arbitration rule: if 25 or more similar arbitration demands are filed by the same or coordinated law firms, JAMS Mass Arbitration Procedures and Guidelines apply.\n\nX also updates its corporate affiliate references in the dispute-resolution and class-action waiver clauses from \"SpaceXAI\" to \"SpaceX Super Intelligence\" (listing SpaceX Super Intelligence, Cursor, and SpaceX entities as third-party beneficiaries), and adds a fallback to its one-year claim deadline (\"the shortest limitation period permitted by applicable law\" if one year is unenforceable).\n\n## Change 2: Perjury affirmation for explicit material (effective January 1, 2027)\n\nSection 3 adds a new warranty for any explicit material that a user inputs, submits, creates, posts, generates, or displays on X: users affirm under penalty of perjury under California Business & Professions Code § 22614 that everyone depicted consented to inclusion, consented to upload, and was not under 18 when the material was created.\n\n## Change 3: Bundled Subscription Terms\n\nSection 4 adds a reference to Bundled Subscription Terms (spacexsi.com/legal/bundled-subscription-terms) for \"X-Subscription subscribers,\" alongside the existing X Premium Terms.",
+  "who": "All X users outside the EU, EFTA, and UK for the dispute-resolution changes (January 17, 2027); anyone posting, uploading, or generating explicit content on X (January 1, 2027); and X-Subscription bundle subscribers.",
+  "url": "https://x.com/en/tos",
+  "actions": [
+   "If you post or generate adult/explicit content on X, note the new under-penalty-of-perjury consent and age rule taking effect January 1, 2027",
+   "If you have a legal dispute with X after January 17, 2027, mail an individualized, signed Notice of Dispute to SpaceX Super Intelligence LLC in Austin, TX and wait 60 days before initiating JAMS arbitration"
+  ],
+  "sources": [
+   [
+    "X Terms of Service (fetched Dec 18, 2026)",
+    "https://x.com/en/tos"
+   ]
+  ]
+ },
+ {
+  "service": "Gemini",
+  "page": "privacy",
+  "headline": "Gemini adds privacy rules for connecting Google Messages on Android",
+  "tldr": "Connecting Google Messages in Android beta syncs encrypted texts to Private AI Compute, but message info shared with Gemini becomes chat history that can train AI models.",
+  "impact": 2,
+  "themes": [
+   "ai-and-your-data"
+  ],
+  "redline": [
+   {
+    "before": "",
+    "after": "Message information that leaves Private AI Compute and is shared with Gemini is saved and handled like your other Gemini history per the Gemini Apps Privacy Notice. This means, depending on your settings, Google uses your chat content, including your messages info that becomes part of it, to train generative AI models.",
+    "label": "Gemini Apps Privacy Hub · Google Messages connected app",
+    "note": "Unused messages stay encrypted in Private AI Compute, but anything pulled into a Gemini chat inherits your Gemini training and history settings.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "Disconnecting Google Messages in Android beta—or deleting or editing a message in the Google Messages app—doesn’t delete message information already shared in past Gemini chats. If you delete or edit a message in Google Messages, your experience in Gemini may not be affected until days later.",
+    "label": "Gemini Apps Privacy Hub · How to control & manage your data",
+    "note": "Deleting a text in Google Messages does not scrub it from past Gemini chats and can take days to reflect in Gemini.",
+    "src": "raw"
+   }
+  ],
+  "what": "Google added a new section to the Gemini Apps Privacy Hub: \"What happens to my data when I use the new Google Messages connected app?\" The feature is opt-in (off by default) for eligible Android users in beta.\n\n## How message syncing works\n\nWhen connected, eligible sent and received texts on your Android phone are encrypted on-device and synced to Google's Private AI Compute—hardware-isolated cloud environments using encryption keys stored on your device. Unused messages stay encrypted there, cannot be accessed by Google, and are not used for model training or human review.\n\n## What happens once Gemini uses a message\n\nOnce message information or summaries leave Private AI Compute and are shared with Gemini to answer a prompt, that information is saved and treated like any other Gemini chat under the Gemini Apps Privacy Notice. Depending on your settings, Google uses chat content—including message details that become part of it—to train generative AI models. Gemini can also share message data with other connected Google or third-party services to complete a request.\n\n## Deletion and disconnecting\n\nDisconnecting Google Messages in Connected Apps settings stops syncing immediately, but neither disconnecting nor deleting or editing a text in Google Messages deletes message details already saved in past Gemini chats. Edits or deletions in Google Messages may also take days to affect Gemini. Conversely, deleting Gemini history does not delete texts in Google Messages.",
+  "who": "Eligible Android users who opt in to connecting Google Messages (Android beta) with Gemini.",
+  "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+  "actions": [
+   "Leave Google Messages disconnected in Gemini Connected Apps settings if you don't want text message context entering Gemini chat history",
+   "If you connect it, review your Gemini Apps Activity / model-training setting and delete sensitive chats separately in Gemini History"
+  ],
+  "sources": [
+   [
+    "Gemini Apps Privacy Hub (fetched Dec 18, 2026)",
+    "https://support.google.com/gemini/answer/13594961?hl=en"
+   ]
+  ]
+ },
+ {
+  "service": "Robinhood",
+  "page": "terms",
+  "headline": "Robinhood adds KPI Binary Options fees and moves 24 Hour Market rules out of its Customer Agreement",
+  "tldr": "Robinhood adds per-contract and exchange fees for KPI Binary Options and removes 11-point 24 Hour Market rules (and its conflict-control clause) from the Customer Agreement.",
+  "impact": 2,
+  "effective": "2026-12-17",
+  "deadline": "Updated",
+  "themes": [
+   "price-creep"
+  ],
+  "redline": [
+   {
+    "before": "",
+    "after": "KPI Binary Options will be charged a per contract fee and are also subject to an exchange fee, as described in the Fee Schedule.",
+    "label": "Customer Agreement · Fees",
+    "note": "Introduces explicit per-contract and exchange fees for KPI Binary Options, referencing the separate Fee Schedule.",
+    "src": "raw"
+   },
+   {
+    "before": "If Robinhood 24 Hour Market trading is available to you and you enter a limit order that is eligible for execution during the Robinhood 24 Hour Market, you understand that (1) such orders could be executed between 12 a.m. and 8 p.m. ET...",
+    "after": "If Robinhood 24 Hour Market trading is available to you, you understand and agree that 24 Hour Market trading is subject to the terms of the Extended Hours Trading Disclosure.",
+    "label": "Customer Agreement · Section 10 (24 Hour Market)",
+    "note": "Replaces 11 specific overnight trading, routing, cancellation, and price-protection terms with a pointer to the separate disclosure.",
+    "src": "raw"
+   },
+   {
+    "before": "If any terms of the Extended Hours Trading Disclosure conflict with any terms of this Agreement, the terms of this Agreement will control.",
+    "after": "",
+    "label": "Customer Agreement · Extended Hours conflict clause",
+    "note": "Deletes the rule that the Customer Agreement overrides the Extended Hours Trading Disclosure when the two conflict.",
+    "src": "quoted"
+   }
+  ],
+  "what": "Robinhood updated its Customer Agreement PDF (revision 20261217-6207471-19754204, replacing 20261102-6079757-19357955) with three substantive changes:\n\n## Change 1: KPI Binary Options fees\n\nAdds a new fee line stating that \"KPI Binary Options will be charged a per contract fee and are also subject to an exchange fee, as described in the Fee Schedule.\"\n\n## Change 2: 24 Hour Market rules moved out, conflict clause removed\n\nRemoves the 11-point paragraph governing 24 Hour Market limit orders (covering trading windows, next-day trade dates, \"not held\" order discretion, routing to 24H Market Makers and 24H ATSs, lack of price protection, and cancel/re-route gaps around overnight sessions) and replaces it with a single sentence stating that 24 Hour Market trading is subject to the separate Extended Hours Trading Disclosure. Robinhood also deletes the sentence that previously guaranteed the Customer Agreement would control if the Extended Hours Trading Disclosure conflicted with it.\n\n## Change 3: Direct-to-exchange options routing\n\nUpdates options execution wording from \"Robinhood routes all options orders to other broker-dealers for execution\" to \"Robinhood routes options orders to other broker-dealers or directly to the exchange on which those options are listed for execution.\"",
+  "who": "Robinhood brokerage customers trading KPI Binary Options, 24 Hour Market stocks, or equity options.",
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf",
+  "actions": [
+   "Check Robinhood's Fee Schedule before trading KPI Binary Options to see the per-contract and exchange fees",
+   "Review the separate Extended Hours Trading Disclosure if you place 24 Hour Market orders, since those rules now live outside the Customer Agreement"
+  ],
+  "sources": [
+   [
+    "Robinhood Customer Agreement PDF (fetched Dec 18, 2026)",
+    "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+   ]
+  ]
+ },
+ {
+  "service": "Netlify",
+  "page": "privacy",
+  "headline": "Netlify will share aggregated public-site data with employers who control your email domain",
+  "tldr": "If your Netlify account uses a work or custom email domain, Netlify may now share aggregated counts and content categories of public sites with that organization—even without domain verification.",
+  "impact": 2,
+  "themes": [],
+  "redline": [
+   {
+    "before": "",
+    "after": "Organizations That Control Your Email Domain: if your account uses an email address on a domain controlled by an organization (other than a domain used to provide email services to the general public, such as gmail.com or outlook.com), we may share with that organization aggregated information about publicly accessible sites created by accounts that use email addresses on that domain, such as how many there are, the general categories they fall into, and the general kinds of content they contain. This information does not identify you or any individual site, and we never share information about private or password-protected sites this way.",
+    "label": "Privacy Policy · Section 4 (Disclosure of Personal Data)",
+    "note": "Previously, Netlify only shared account/site visibility with organizations that had verified their domain; aggregated public-site reporting now applies to unverified corporate domains under Legitimate Interest.",
+    "src": "raw"
+   },
+   {
+    "before": "as described in Section 6.6 (Verified Domains), and as described in the DPA (if applicable).",
+    "after": "as described in Section 6.6 (Verified Domains), to share aggregated, non-identifying information about Customer's publicly accessible sites with the organization that controls the email domain on Customer's account (other than a domain used to provide email services to the general public, such as gmail.com or outlook.com), and as described in the DPA (if applicable).",
+    "label": "Self-Serve Subscription Agreement (Dec 2026) · Customer Content license",
+    "note": "Matching license expansion added to Netlify's Dec 2026 Self-Serve Subscription Agreement.",
+    "src": "quoted"
+   }
+  ],
+  "what": "Netlify updated both its Privacy Policy (Sections 3 and 4) and its Self-Serve Subscription Agreement (dated Dec 2026, replacing Nov 2026) to add a new category of organizational data sharing.\n\n## What changed\n\nPreviously, Netlify's domain-disclosure rule applied only when an organization had verified ownership of its email domain with Netlify (and users could opt out of domain visibility). Now, Netlify adds a separate processing purpose—relying on \"Legitimate Interest\"—for any organization that controls your account's email domain (excluding general public email providers like gmail.com or outlook.com), even if that organization has not verified the domain.\n\nUnder this clause, Netlify may share aggregated, non-identifying information about publicly accessible sites built by accounts on that domain: how many public sites exist, what general categories they fall into, and the general kinds of content they contain. Netlify says it does not identify individual users or individual sites and never includes private or password-protected sites.\n\nNetlify made a matching addition to the Customer Content license in its December 2026 Self-Serve Subscription Agreement.",
+  "who": "Developers and individual users who signed up for Netlify with a work, school, or other non-public domain email address.",
+  "url": "https://www.netlify.com/privacy/",
+  "actions": [
+   "If you use Netlify for personal or side projects, switch your account email from a work domain to a personal email address (such as gmail.com or a domain you own)"
+  ],
+  "sources": [
+   [
+    "Netlify Privacy Policy (fetched Dec 18, 2026)",
+    "https://www.netlify.com/privacy/"
+   ],
+   [
+    "Netlify Self-Serve Subscription Agreement (Dec 2026)",
+    "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+   ]
+  ]
+ },
+ {
+  "service": "Verizon",
+  "page": "privacy",
+  "headline": "Verizon expands privacy policy to cover uploaded videos and adds Louisiana and Oklahoma rights",
+  "tldr": "Verizon adds Louisiana and Oklahoma to its state privacy rights lists, explicitly includes uploaded videos in collected visual data, and notes migrated Frontier Fios TV customers.",
+  "impact": 1,
+  "themes": [],
+  "redline": [
+   {
+    "before": "Audio, electronic, visual, or similar information, including voice recordings of customer service calls, images and message content that you provide for scam detection, and photographs of customer equipment or that you use within our apps.",
+    "after": "Audio, electronic, visual, or similar information, including voice recordings of customer service calls, images and videos you upload, message content that you provide for scam detection, and photographs of customer equipment.",
+    "label": "Full Privacy Policy · Categories of personal information",
+    "note": "Broadens the visual-data category to explicitly include uploaded images and videos.",
+    "src": "raw"
+   },
+   {
+    "before": "Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia Privacy Laws",
+    "after": "Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia Privacy Laws",
+    "label": "Full Privacy Policy · State privacy rights",
+    "note": "Adds Louisiana and Oklahoma residents to state privacy rights, profiling opt-outs, and denial appeal rights.",
+    "src": "raw"
+   }
+  ],
+  "what": "Verizon updated its Full Privacy Policy with four targeted edits:\n- **Louisiana and Oklahoma privacy rights:** Adds Louisiana and Oklahoma residents to the policy's state privacy law disclosures, including access/deletion rights, profiling opt-outs, and appeal rights.\n- **Uploaded videos:** Broadens the \"Audio, electronic, visual, or similar information\" category to explicitly list \"images and videos you upload\" alongside call recordings, scam-detection messages, and equipment photos (used to provide and troubleshoot service, personalize experiences, marketing and advertising, and security/fraud prevention).\n- **Migrated Frontier customers:** Clarifies under Fios TV advertising sections that Verizon Fios TV customers include \"former Frontier customers migrated to Fios TV.\"\n- **Broader Privacy Dashboard access:** Changes Privacy Dashboard instructions from \"Verizon and Verizon Value customers can submit requests\" to \"You can submit requests,\" matching updated scope language covering mobile app users.",
+  "who": "Verizon Wireless, Verizon Value, and Fios TV customers (including migrated Frontier customers), as well as Louisiana and Oklahoma residents.",
+  "url": "https://www.verizon.com/about/privacy/full-privacy-policy",
+  "actions": [
+   "Louisiana and Oklahoma residents can now submit state privacy, profiling opt-out, or appeal requests via Verizon's Privacy Dashboard"
+  ],
+  "sources": [
+   [
+    "Verizon Full Privacy Policy (fetched Dec 18, 2026)",
+    "https://www.verizon.com/about/privacy/full-privacy-policy"
+   ]
+  ]
+ },
+ {
+  "service": "Anthropic Claude",
+  "page": "pricing",
+  "headline": "Anthropic removes beta labels from Claude Motion, Sheets, and Whiteboards on its pricing page",
+  "tldr": "Claude Motion, Claude Sheets, and Claude Whiteboards drop their '(beta)' and 'New' tags on Anthropic's pricing page; plan prices are unchanged.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "redline": [
+   {
+    "before": "Claude Design, Slides, Docs",
+    "after": "Claude Design, Slides, Docs, Sheets and Whiteboards",
+    "label": "Pricing · Plan overview",
+    "note": "Folds Sheets and Whiteboards into the core workspace lineup alongside Design, Slides, and Docs.",
+    "src": "raw"
+   },
+   {
+    "before": "Claude Motion (beta)\nNew\nClaude Sheets (beta)",
+    "after": "Claude Motion\nClaude Sheets",
+    "label": "Pricing · Feature comparison table",
+    "note": "Removes beta and New badges from Motion, Sheets, and Whiteboards across the comparison table.",
+    "src": "raw"
+   }
+  ],
+  "what": "Anthropic updated its Claude pricing page to remove the \"(beta)\" and \"New\" labels from Claude Motion, Claude Sheets, and Claude Whiteboards. Sheets and Whiteboards are now listed directly inside the main \"Claude Design, Slides, Docs, Sheets and Whiteboards\" lineup (and the combined workspace bundle on higher tiers) rather than separately under Claude Data as beta add-ons. No subscription prices changed.",
+  "who": "Claude subscribers and teams comparing plan features on Anthropic's pricing page.",
+  "url": "https://www.anthropic.com/pricing",
+  "sources": [
+   [
+    "Anthropic Claude pricing (fetched Dec 18, 2026)",
+    "https://www.anthropic.com/pricing"
+   ]
+  ]
+ }
+]

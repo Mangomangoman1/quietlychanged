@@ -1,0 +1,1117 @@
+{
+ "date": "2026-12-18",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ],
+  [
+   "Citi",
+   "pricing",
+   "https://www.citi.com/banking/checking-account"
+  ],
+  [
+   "Citi",
+   "terms",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  ],
+  [
+   "USPS",
+   "pricing",
+   "https://pe.usps.com/FuelSurcharge"
+  ],
+  [
+   "SiriusXM",
+   "pricing",
+   "https://www.siriusxm.com/plans/more"
+  ],
+  [
+   "SiriusXM",
+   "terms",
+   "https://www.siriusxm.com/customeragreement"
+  ],
+  [
+   "Gemini",
+   "terms",
+   "https://policies.google.com/terms/generative-ai/use-policy?hl=en-US&gl=US"
+  ],
+  [
+   "Gemini",
+   "privacy",
+   "https://support.google.com/gemini/answer/13594961?hl=en"
+  ],
+  [
+   "Google Chrome",
+   "privacy",
+   "https://support.google.com/chrome/answer/18797212?hl=en"
+  ],
+  [
+   "Capital One",
+   "terms",
+   "https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/"
+  ],
+  [
+   "Grubhub",
+   "terms",
+   "https://www.grubhub.com/legal/terms-of-use"
+  ],
+  [
+   "Grubhub",
+   "privacy",
+   "https://www.grubhub.com/legal/privacy-policy"
+  ],
+  [
+   "Instacart",
+   "terms",
+   "https://www.instacart.com/terms"
+  ],
+  [
+   "Instacart",
+   "privacy",
+   "https://www.instacart.com/privacy"
+  ]
+ ],
+ "failed": [
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go",
+   "SSLError"
+  ],
+  [
+   "Bank of America",
+   "pricing",
+   "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/",
+   "SSLError"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/",
+   "too little text (0 chars; JS-rendered or bot wall)"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Spotify",
+   "page": "pricing",
+   "url": "https://www.spotify.com/us/premium/",
+   "diff": "@@ -6,5 +6,2 @@\n videos\n-Cancel anytime\n-Try 3 months of Premium Individual for $0\n-$12.99 / month after\n Try 3 months for $0",
+   "added": 0,
+   "removed": 3
+  },
+  {
+   "service": "Anthropic Claude",
+   "page": "pricing",
+   "url": "https://www.anthropic.com/pricing",
+   "diff": "@@ -12,3 +12,3 @@\n Create Artifacts\n-Claude Design, Slides, Docs\n+Claude Design, Slides, Docs, Sheets and Whiteboards\n Pro\n@@ -28,3 +28,3 @@\n Hand off and schedule tasks\n-Claude Data, plus Sheets and Whiteboards (beta)\n+Claude Data\n Claude Code\n@@ -115,5 +115,5 @@\n Yes\n-Claude Motion (beta)\n-New\n-Claude Sheets (beta)\n+Claude Motion\n+Claude Sheets\n+Yes\n Yes\n@@ -126,4 +126,4 @@\n Yes\n-New\n-Claude Whiteboards (beta)\n+Claude Whiteboards\n+Yes\n Yes\n@@ -330,4 +330,3 @@\n Claude Code and Claude Duet\n-Claude Design, Slides, and Docs\n-Claude Data, plus Motion, Sheets, and Whiteboards (beta)\n+Claude Design, Slides, Docs, Sheets, Whiteboards, Motion, and Data\n Claude Science\n@@ -410,8 +409,7 @@\n Yes\n-Claude Motion (beta)\n-Yes\n-Yes\n-Yes\n-New\n-Claude Sheets (beta)\n+Claude Motion\n+Yes\n+Yes\n+Yes\n+Claude Sheets\n Yes\n@@ -423,4 +421,3 @@\n Yes\n-New\n-Claude Whiteboards (beta)\n+Claude Whiteboards\n Yes",
+   "added": 14,
+   "removed": 17
+  },
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -28,9 +28,9 @@\n New\n+New\n+New\n+New\n+New\n+New\n+New\n Finale\n-Finale\n-New\n-New\n-New\n-New\n-New\n Live and Upcoming\n@@ -44,10 +44,13 @@\n Upcoming\n-Alice Lloyd vs. Morehead State\n+Morgan State vs. Florida International\n NCAA Women's Basketball \u2022 2026\n Upcoming\n-Campbell vs. East Carolina\n+William & Mary vs. Pennsylvania\n NCAA Women's Basketball \u2022 2026\n Upcoming\n-NCAA Women's Volleyball\n-Christa Cooper Valparaiso Volleyball Introductory Press Conference\n+Penn State-Shenango vs. Youngstown State\n+NCAA Men's Basketball \u2022 2026\n+Upcoming\n+Hawk Talk\n+Hawk Talk with Brandon Schneider\n Upcoming\n@@ -56,13 +59,10 @@\n Upcoming\n-Spanish LALIGA\n-Thu, 12/17 - LALIGA Show\n-Upcoming\n-The Pat McAfee Show\n-The Pat McAfee Show\n+Towson vs. George Mason\n+NCAA Swimming & Diving \u2022 2026\n+Upcoming\n+Charlotte vs. UIC\n+NCAA Men's Basketball \u2022 2026\n Upcoming\n The Rich Eisen Show\n-Thu, 12/17 - The Rich Eisen Show\n-Upcoming\n-Eastern Illinois vs. DePaul\n-NCAA Women's Basketball \u2022 2026\n+The Rich Eisen Show\n Top 10 Series in the US today\n@@ -70,4 +70,2 @@\n Action and Adventure, Fantasy\n-2021\n-Drama, Mystery, Comedy, Crime\n 2026\n@@ -76,2 +74,4 @@\n Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+2021\n+Drama, Mystery, Comedy, Crime\n 2026\n@@ -80,2 +80,6 @@\n Reality, Game Shows\n+2023\n+Animation\n+2026\n+Adult Animation, Comedy, Holiday\n 2021\n@@ -84,6 +88,2 @@\n Adventure, Kids, Animation, Holiday\n-2023\n-Animation\n-2026\n-Adult Animation, Comedy, Holiday\n Top 10 Movies in the US today\n@@ -97,2 +97,6 @@\n Animation, Holiday, Fantasy, Family\n+2026\n+Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+2025\n+Super Heroes, Action and Adventure, Science Fiction\n 2025\n@@ -100,7 +104,3 @@\n 2026\n-Super Heroes, Action and Adventure, Science Fiction, Fantasy\n-2026\n Comedy, Animation\n-2025\n-Super Heroes, Action and Adventure, Science Fiction\n 2002",
+   "added": 29,
+   "removed": 29
+  },
+  {
+   "service": "Microsoft 365",
+   "page": "pricing",
+   "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+   "diff": "@@ -1,2 +1,2 @@\n-See how Copilot powers everything you do in Microsoft 365. Discover more\n+Start Microsoft 365 Premium with 30% off and do more with Copilot. See offer\n Limited-time offer",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Dropbox",
+   "page": "pricing",
+   "url": "https://www.dropbox.com/plans",
+   "diff": "@@ -12,4 +12,7 @@\n For teams and professionals\n-$9.99 / month\n-$15 / user / month\n+$9.99\n+$7.99 / month\n+$19.20 / user / month\n+Get 3 free months. Offer ends January 1.\n+Get 3 free months. Offer ends January 1.\n Buy now\n@@ -34,4 +37,7 @@\n For teams and professionals\n-$15 / user / month\n-$15 / user / month\n+$15\n+$12 / user / month\n+$19.20 / user / month\n+Get 3 free months. Offer ends January 1.\n+Get 3 free months. Offer ends January 1.\n Try for free\n@@ -70,4 +76,7 @@\n For teams and professionals\n-$24 / user / month\n-$15 / user / month\n+$24\n+$19.20 / user / month\n+$19.20 / user / month\n+Get 3 free months. Offer ends January 1.\n+Get 3 free months. Offer ends January 1.\n Try for free\n@@ -103,2 +112,3 @@\n View all features\n+*The displayed monthly price for each plan is its annual purchase price divided by 15 months, which includes the 3 free months offered through this promotion. After the first 15 months, your subscription renews every 12 months at the annual renewal price shown at checkout until you cancel. Offer valid for new subscriptions only.\n Basic\n@@ -129,5 +139,8 @@\n Price\n-$9.99 / month\n-$15 / user / month\n-$24 / user / month\n+$9.99\n+$7.99 / month\n+$15\n+$12 / user / month\n+$24\n+$19.20 / user / month\n Billing structure",
+   "added": 22,
+   "removed": 9
+  },
+  {
+   "service": "X",
+   "page": "terms",
+   "url": "https://x.com/en/tos",
+   "diff": "@@ -1,4 +1,6 @@\n-Terms of Service\n+We've updated our Terms of Service. This version of the Terms will go into effect on <DATE>, except for the Section 3 changes, which take effect on <DATE>. Until then, the\n+current Terms of Service\n+continue to apply.\n Summary of our Terms\n-These Terms of Service (\u00e2\u0080\u009cTerms\u00e2\u0080\u009d) are part of the User Agreement \u00e2\u0080\u0093 a legally binding contract governing your relationship with X.\n+These Terms of Service (\u201cTerms\u201d) are part of the User Agreement \u2013 a legally binding contract governing your relationship with X.\n You should read these Terms in full, but here are a few key things you should take away:\n@@ -7,17 +9,17 @@\n When posting Content and otherwise using the Services, you must comply with this User Agreement and Applicable Law.\n-\u00c2 You are responsible for your use of the Services and your Content. You must comply with the User Agreement, including all applicable policies and rules, and all applicable laws.\n-You must abide by the Services\u00e2\u0080\u0099 acceptable use terms.\n+You are responsible for your use of the Services and your Content. You must comply with the User Agreement, including all applicable policies and rules, and all applicable laws.\n+You must abide by the Services\u2019 acceptable use terms.\n You may not access the Services in any way other than through the currently available, published interfaces that we provide. For example, this means that, except as required by applicable law,\n-you cannot scrape the Services\u00c2 without X\u00e2\u0080\u0099s express written permission, try to work around any technical limitations we impose, or otherwise attempt to disrupt the operation of the Services.\n-Unless you are a recipient of the X Service in the European Union, EFTA States, or the United Kingdom, any disputes between you and us will be resolved by a court in Texas, based on Texas law\u00c2\n-except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated.\n+you cannot scrape the Services without X\u2019s express written permission, try to work around any technical limitations we impose, or otherwise attempt to disrupt the operation of the Services.\n+Unless you are a recipient of the X Service in the European Union, EFTA States, or the United Kingdom, any disputes between you and us will be resolved by a court in Texas, based on Texas law\n+except that if the forum selection clause in these Terms is unenforceable for any reason, then the dispute will be arbitrated by JAMS on an individual basis.\n To the extent permitted by applicable law, you agree to waive any right to bring a class action or other representative action.\n We have broad enforcement rights.\n-X reserves the right to take enforcement actions against you if you do violate these terms, such as, for example, removing your Content, limiting visibility, discontinuing your access to X, or taking legal action. Certain jurisdictions, including the European Union and the United Kingdom, also impose obligations on X to enforce against not only illegal content but also categories of content deemed by law to be \u00e2\u0080\u009charmful\u00e2\u0080\u009d or \u00e2\u0080\u009cunsafe.\u00e2\u0080\u009d As a result, your Content or account may be subject to restrictions in those jurisdictions. We may also suspend or terminate your account for other reasons, such as prolonged inactivity, risk of legal exposure, or commercial inviability.\u00c2\n+X reserves the right to take enforcement actions against you if you do violate these terms, such as, for example, removing your Content, limiting visibility, discontinuing your access to X, or taking legal action. Certain jurisdictions, including the European Union and the United Kingdom, also impose obligations on X to enforce against not only illegal content but also categories of content deemed by law to be \u201charmful\u201d or \u201cunsafe.\u201d As a result, your Content or account may be subject to restrictions in those jurisdictions. We may also suspend or terminate your account for other reasons, such as prolonged inactivity, risk of legal exposure, or commercial inviability.\n There are intellectual property licenses in these Terms.\n-You retain ownership and rights to any of your Content you post or share, and you provide us with a broad, royalty-free license to make your Content available to the rest of the world and to let others do the same. Conversely, we provide you a license to use the software we provide as part of the Services, such as the X mobile application, solely for the purpose of enabling you to use and enjoy the benefit of the Services.\u00c2\n+You retain ownership and rights to any of your Content you post or share, and you provide us with a broad, royalty-free license to make your Content available to the rest of the world and to let others do the same. Conversely, we provide you a license to use the software we provide as part of the Services, such as the X mobile application, solely for the purpose of enabling you to use and enjoy the benefit of the Services.\n Your use of the Services is at your own risk.\n-We provide the Services on an \u00e2\u0080\u009cAS IS\u00e2\u0080\u009d and \u00e2\u0080\u009cAS AVAILABLE\u00e2\u0080\u009d basis, and we disclaim all warranties, responsibility, and liability to you or others to the extent permitted by law. You may be exposed to offensive or harmful Content posted by other users. The Services may change from time to time, and we may limit or terminate availability of the Services or particular features to you or other users at any time.\u00c2\n+We provide the Services on an \u201cAS IS\u201d and \u201cAS AVAILABLE\u201d basis, and we disclaim all warranties, responsibility, and liability to you or others to the extent permitted by law. You may be exposed to offensive or harmful Content posted by other users. The Services may change from time to time, and we may limit or terminate availability of the Services or particular features to you or other users at any time.\n You have remedies and redress mechanisms, but our liability is limited.\n-You have a right to terminate this agreement at any time by deactivating your account and discontinuing use of the Services.\u00c2 Depending on your country of residence, we may not be liable for certain types of damages as described in the agreement, and in any event, our aggregate liability shall not exceed the greater of $100 USD or the amount you paid us, if any, in the past six months for the Services giving rise to the claim. Further, if you believe that your Content has been displayed on the Services in an unauthorized manner that constitutes copyright infringement, the reporting process is detailed in these Terms.\n+You have a right to terminate this agreement at any time by deactivating your account and discontinuing use of the Services. Depending on your country of residence, we may not be liable for certain types of damages as described in the agreement, and in any event, our aggregate liability shall not exceed the greater of $100 USD or the amount you paid us, if any, in the past six months for the Services giving rise to the claim. Further, if you believe that your Content has been displayed on the Services in an unauthorized manner that constitutes copyright infringement, the reporting process is detailed in these Terms.\n If you are a recipient of the X Service in the United Kingdom,\n@@ -36,3 +38,3 @@\n Privacy Policy\n-, our\u00c2\n+, our\n Rules and Policies\n@@ -44,17 +46,12 @@\n Privacy Policy\n-, our\u00c2\n+, our\n Rules and Policies\n , and all incorporated policies.\n-X Terms of Service\n+>x<\n+Terms of Service\n If you live outside the European Union, EFTA States, or the United Kingdom, including if you live in the United States\n-These Terms of Service (\u00e2\u0080\u009cTerms\u00e2\u0080\u009d) govern your relationship with us and your and other users\u00e2\u0080\u0099 access to and use of, and anything otherwise relating to, our or our corporate affiliates\u00e2\u0080\u0099 services, including our various websites, SMS, APIs, email notifications, applications, buttons, widgets, ads, commerce services, and our other services\u00c2 (collectively, the \u00e2\u0080\u009cServices\u00e2\u0080\u009d), and any information, text, links, graphics, photos, audio, videos, or other materials or arrangements of materials uploaded, downloaded or appearing on the Services (collectively referred to as \u00e2\u0080\u009cContent\u00e2\u0080\u009d). By using the Services you agree to be bound by these Terms.\n-These Terms are an agreement between you and X Corp., which provides X and the Services, with its principal place of business at 800 W Cesar Chavez St., Austin, TX 78701, USA. The words \u00e2\u0080\u009cwe,\u00e2\u0080\u009d \u00e2\u0080\u009cus,\u00e2\u0080\u009d and \u00e2\u0080\u009cour\u00e2\u0080\u009d mean X Corp.\n+These Terms of Service (\u201cTerms\u201d) govern your relationship with us and your and other users\u2019 access to and use of, and anything otherwise relating to, our or our corporate affiliates\u2019 services, including our various websites, SMS, APIs, email notifications, applications, buttons, widgets, ads, commerce services, and our other services (collectively, the \u201cServices\u201d), and any information, text, links, graphics, photos, audio, videos, or other materials or arrangements of materials uploaded, downloaded or appearing on the Services (collectively referred to as \u201cContent\u201d). By using the Services you agree to be bound by these Terms.\n+These Terms are an agreement between you and X Corp., which provides X and the Services, with its principal place of business at 800 W Cesar Chavez St., Austin, TX 78701, USA. The words \u201cwe,\u201d \u201cus,\u201d and \u201cour\u201d mean X Corp.\n 1. Who May Use the Services\n-2. Privacy\n-3. Content on the Services\n-4. Using the Services\n-5. Disclaimers and Limitations of Liability\n-6. General\n-1. Who May Use the Services\n-You may use the Services only if you agree to form a binding contract with us and are not a person barred from receiving services under the laws of the applicable jurisdiction. In any case, you must be at least 13 years old to use the Services. If you are (i) accepting these Terms and/or using the Services, which constitutes acceptance of these Terms, or (ii) accepting these Terms in order to authorize the use of the Services on behalf of a minor (being any person under the age of majority in any given country), company, organization, government, or other legal entity, you represent and warrant that you are authorized to do so or, as the case may be, have the authority to bind such minor and/or entity to these Terms. The words \u00e2\u0080\u009cyou\u00e2\u0080\u009d and \u00e2\u0080\u009cyour\u00e2\u0080\u009d as used in these Terms shall refer either to the person accepting these Terms or such minor (as defined in (i)) and/or the entity referenced in (ii), as applicable.\n+You may use the Services only if you agree to form a binding contract with us and are not a person barred from receiving services under the laws of the applicable jurisdiction. In any case, you must be at least 13 years old to use the Services. If you are (i) accepting these Terms and/or using the Services, which constitutes acceptance of these Terms, or (ii) accepting these Terms in order to authorize the use of the Services on behalf of a minor (being any person under the age of majority in any given country), company, organization, government, or other legal entity, you represent and warrant that you are authorized to do so or, as the case may be, have the authority to bind such minor and/or entity to these Terms. The words \u201cyou\u201d and \u201cyour\u201d as used in these Terms shall refer either to the person accepting these Terms or such minor (as defined in (i)) and/or the entity referenced in (ii), as applicable.\n 2. Privacy\n@@ -65,3 +62,3 @@\n 3. Content on the Services\n-You are responsible for your use of the Services, including any features that perform autonomous actions, and for any Content, including anything referenced therein, you provide, create, post, or otherwise utilize, including any inputs, prompts, outputs, and/or information obtained or created through the Services. It is your responsibility to comply with all applicable laws, rules, policies, and regulations that are applicable to you, autonomous actions on your behalf, or your Content, including on a third party\u00e2\u0080\u0099s or our affiliates\u00e2\u0080\u0099 services. You should only provide, create, or generate Content that you are comfortable sharing with others.\n+You are responsible for your use of the Services, including any features that perform autonomous actions, and for any Content, including anything referenced therein, you provide, create, post, or otherwise utilize, including any inputs, prompts, outputs, and/or information obtained or created through the Services. It is your responsibility to comply with all applicable laws, rules, policies, and regulations that are applicable to you, autonomous actions on your behalf, or your Content, including on a third party\u2019s or our affiliates\u2019 services. You should only provide, create, or generate Content that you are comfortable sharing with others.\n Any use or reliance on any Content or materials posted via the Services or obtained by you through the Services is at your own risk. We do not endorse, support, represent or guarantee the completeness, truthfulness, accuracy, or reliability of any Content or communications posted or otherwise obtained via the Services or endorse any alleged facts or opinions expressed via the Services. You understand that by using the Services, you may be exposed to Content that might be offensive, harmful, inaccurate or otherwise inappropriate, or in some cases, postings that have been mislabeled or are otherwise deceptive. All Content, including anything referenced therein, is the sole responsibility of the person who posted, generated, inputted, or created such Content. We may not monitor or control the Content posted, generated, inputted, or created via the Services, and we cannot take responsibility for such Content.\n@@ -70,3 +67,3 @@\n https://help.x.com/rules-and-policies/x-report-violation#specific-violations\n-,\u00c2 and\n+, and\n https://help.x.com/managing-your-account/suspended-x-accounts\n@@ -79,3 +76,3 @@\n Austin, TX 78701\n-Reports:\u00c2\n+Reports:\n https://help.x.com/forms/ipi\n@@ -84,3 +81,306 @@\n Your Rights and Grant of Rights in the Content\n-You retain your rights to any Content, including anything referenced therein, you submit, input, create, generate, post, or display on or through the Services. What\u00e2\u0080\u0099s yours is yours \u00e2\u0080\u0094 you own your Content (and your incorporated audio, photos, and videos are considered part of the Content).\n+You retain your rights to any Content, including anything referenced therein, you submit, input, create, generate, post, or display on or through the Services. What\u2019s yours is yours \u2014 you own your Content (and your incorporated audio, photos, and videos are considered part of the Content).\n+In choosing to submit, input, create, generate, post, or display Content on or through the Services, you grant us a worldwide, non-exclusive, royalty-free license (with the right to sublicense) to use, copy, reproduce, process, adapt, modify, publish, transmit, display, upload, download, and distribute such Content, including anything referenced therein, in any and all media or distribution methods now known or later developed, for any purpose. For clarity, these rights include, for example, curating, transforming, and translating. This license authorizes us to make your Content available to the rest of the world and to let others do the same. You agree that this license includes the right for us to (i) analyze text and other information you provide and to otherwise provide, promote, and improve the Services, including, for example, for use with and training of our machine learning and artificial intelligence models, whether generative or another type; and (ii) to make Content submitted to or through the Services available to other companies, organizations or individuals, including, for example, for improving the Services and the syndication, broadcast, distribution, repost, promotion or publication of such Content on other media and services, subject to our terms and conditions for such Content use. Such additional uses by us, or other companies, organizations or individuals, is made with no compensation paid to you with respect to the Content that you submit, post, transmit or otherwise make available through the Services as the use of the Services by you is hereby agreed as being sufficient compensation for the Content and grant of rights herein.\n+We have an evolving set of rules for how ecosystem partners can interact with your Content on the Services. These rules exist to enable an open ecosystem with your rights in mind. You understand that we may modify or adapt your Content as it is distributed, syndicated, published, or broadcast by us and our partners and/or make changes to your Content in order to adapt the Content to different media.\n+You represent and warrant that you have, or have obtained, all rights, licenses, consents, permissions, power and/or authority necessary to grant the rights granted herein for any Content that you input, submit, create, post, generate, or display on or through the Services.\n+In particular, for any Content that you input, submit, create, post, generate, or display on or through the Services that contains explicit material, you affirm under penalty of perjury pursuant to Cal. Bus. & Prof. Code \u00a7 22614 that everyone depicted (i) consented to their inclusion in the material; (ii) consented to the material being uploaded; and (iii) was not under 18 at the time the material was created.\n+You also agree and warrant that such Content does not contain material subject to copyright or other proprietary rights, unless you have obtained the necessary permissions or are otherwise legally entitled to post or otherwise use the material and to grant us the license described above.\n+4. Using the Services\n+Please review our\n+Rules and Policies\n+, which are part of the User Agreement and outline conduct that is prohibited on the Services, as well as categories of content deemed by law to be harmful or unsafe in certain jurisdictions. You may use the Services only in compliance with these Terms and all applicable laws, rules and regulations. X takes enforcement actions when Content or user behavior is in violation of our\n+Rules and Policies\n+or in relation to sensitive media. You can review X\u2019s enforcement options and how you can appeal our enforcement decision\n+here\n+The Services evolve constantly. As such, the Services may change from time to time, at our discretion. We may stop (permanently or temporarily) providing the Services or any features within the Services to you or to users generally. We also retain the right to create limits on use and storage at our sole discretion at any time. We may also remove or refuse to distribute any Content on the Services, limit distribution or visibility of any Content on the service, suspend or terminate users, and reclaim usernames without liability to you.\n+In consideration for our granting you access to and use of the Services, you agree that we and our third-party providers and partners may place advertising on the Services or in connection with the display of Content or information from the Services whether submitted by you or others. We also reserve the right to access, read, preserve, and disclose any information as we reasonably believe is necessary to (i) satisfy any applicable law, regulation, legal process or governmental request; (ii) enforce the Terms, including investigation of potential violations hereof; (iii) detect, prevent, or otherwise address fraud, security or technical issues; (iv) respond to user support requests; or (v) protect the rights, property or safety of X, its users and the public. We do not disclose personally-identifying information to third parties except in accordance with our\n+Privacy Policy\n+Certain services or features may be offered on X for which additional terms and conditions may apply in connection with your use of those services. By using or paying for any of these additional services, you agree to any additional terms applicable to those services, and those additional terms become part of our agreement with you. If any of the applicable additional terms conflict with these Terms, the additional terms will prevail while you are using those services to which they apply.\n+If you use paid features, products, or services of the Services, you agree to the applicable terms:\n+Terms for Paid Services\n+https://legal.x.com/purchaser-terms\n+) for X Premium subscribers, or the\n+Bundled Subscription Terms\n+https://spacexsi.com/legal/bundled-subscription-terms\n+) for X-Subscription subscribers.\n+If you use developer features, products, or services of the Services, including but not limited to\n+X for Websites\n+https://docs.x.com/x-for-websites/overview\n+X Cards\n+https://docs.x.com/x-ads-api/creatives/reference#cards\n+Public API\n+https://docs.x.com/overview\n+), or\n+Sign in with X\n+https://docs.x.com/fundamentals/authentication/guides/log-in-with-x\n+), you agree to our\n+Developer Agreement\n+https://docs.x.com/developer-terms/agreement\n+) and\n+Developer Policy\n+https://docs.x.com/developer-terms/policy\n+). If you want to reproduce, modify, create derivative works, distribute, sell, transfer, publicly display, publicly perform, transmit, or otherwise use the Services or Content on the Services, you must use the interfaces and instructions we provide, except as permitted through the Services, these Terms, or the terms provided on\n+https://docs.x.com/developer-terms\n+. Otherwise, all such actions are strictly prohibited. If you are a security researcher, you are required to comply with the rules of our\n+Vulnerability Reporting Program\n+https://hackerone.com/x\n+). The requirements set out in the preceding paragraph may not apply to those participating in our Vulnerability Reporting Program.\n+If you use advertising features, products, or services of the Services in any way, including but not limited to self-service and managed service offerings, you agree that your use of the advertising features, products, and services as well as your advertisements are subject to the terms of our\n+Master Services Agreement\n+https://ads.x.com/terms\n+Your Account\n+You may need to create an account to use the Services. You are responsible for safeguarding your account, so use a strong password and limit its use to this account, and use two-factor authentication via an authenticator app or security key. We cannot and will not be liable for any loss or damage arising from your failure to comply with the above.\n+You can control most communications from the Services. We may need to provide you with certain communications, such as service announcements and administrative messages. These communications are considered part of the Services and your account, and you may not be able to opt-out from receiving them. If you added your phone number to your account and you later change or deactivate that phone number, you must update your account information to help prevent us from communicating with anyone who acquires your old number.\n+Your License to Use the Services\n+We give you a personal, worldwide, royalty-free, non-assignable and non-exclusive license to use the software provided to you as part of the Services. This license cannot be assigned, gifted, sold, shared or transferred in any other manner to any other individual or entity without X\u2019s express written consent. This license has the sole purpose of enabling you to use and enjoy the benefit of the Services as provided on X, in the manner permitted by these Terms.\n+The Services are protected by copyright, trademark, and other laws of both the United States and other countries. Nothing in the Terms gives you a right to use the X name or Twitter name or any of the X or Twitter trademarks, logos, domain names, other distinctive brand features, and other proprietary rights, and you may not do so without our express written consent. All right, title, and interest in and to the Services (excluding Content provided by users) are and will remain our and our licensors' exclusive property. Any feedback, comments, or suggestions you may provide regarding X, or the Services is entirely voluntary and we will be free to use such feedback, comments or suggestions as we see fit and without any obligation to you.\n+Misuse of the Services\n+You also agree not to misuse the Services, for example, by interfering with them or accessing them using a method other than the interface and the instructions that we provide. You agree that you will not work around any technical limitations in the software provided to you as part of the Services, or reverse engineer, decompile or disassemble the software, except and only to the extent that applicable law expressly permits. You may not do any of the following while accessing or using the Services: (i) access, tamper with, or use non-public areas of the Services, our computer systems, or the technical delivery systems of our providers; (ii) probe, scan, or test the vulnerability of any system or network or breach or circumvent any security or authentication measures; (iii) access or search or attempt to access or search the Services by any means (automated or otherwise) other than through our currently available, published interfaces that are provided by us (and only pursuant to the applicable terms and conditions), unless you have been specifically allowed to do so in a separate agreement with us (NOTE: crawling or scraping the Services in any form, for any purpose without our prior written consent is expressly prohibited); (iv) attempt to circumvent, manipulate, or disable systems and Services, including through \"jailbreaking\", \u201cprompt engineering or injection\", or other methods intended to override or manipulate safety, security or other platform controls; (v) forge any TCP/IP packet header or any part of the header information in any email or posting; (vi) in any way use the Services to send altered, deceptive or false source-identifying information; (vii) engage in any conduct that violates our\n+Authenticity Policy\n+, including the misuse of X reporting features or forms, or any other conduct that violates our\n+Rules and Policies\n+; or (viii) interfere with, or disrupt, (or attempt to do so), the access of any user, host or network, including, without limitation, sending a virus, overloading, flooding, spamming, mail-bombing the Services, or by scripting the creation of Content in such a manner as to interfere with or create an undue burden on the Services. It is also a violation of these Terms to facilitate or assist others in violating these Terms, including by distributing products or services that enable or encourage violation of these Terms.\n+Ending These Terms\n+You may end your legal agreement with us at any time by deactivating your accounts and discontinuing your use of the Services. See\n+https://help.x.com/managing-your-account/how-to-deactivate-x-account\n+for instructions on how to deactivate your account and the Privacy Policy for more information on what happens to your information.\n+We may suspend or terminate your account or cease providing you with all or part of the Services at any time if we reasonably believe: (i) you have violated these Terms or our\n+Rules and Policies\n+; (ii) you create risk or possible legal exposure for us; (iii) your account should be removed due to unlawful conduct; (iv) your account should be removed due to prolonged inactivity; or (v) our provision of the Services to you is no longer commercially viable. We will make reasonable efforts to notify you by the email address associated with your account or the next time you attempt to access your account, depending on the circumstances. To the extent permitted by law, we may also terminate your account or cease providing you with all or part of the Services for any other reason or no reason at our convenience. In all such cases, the Terms shall terminate, including, without limitation, your license to use the Services, except that the following sections shall continue to apply: 2, 3, 5, 6, and the misuse provisions of Section 4 (\u201cMisuse of the Services\u201d). If you believe your account was terminated in error you can file an appeal following the steps found in our\n+Help Center\n+https://help.x.com/forms/account-access/appeals\n+). For the avoidance of doubt, these Terms survive the deactivation or termination of your account.\n+5. Disclaimers and Limitations of Liability\n+The Services are Available \"AS-IS\"\n+Your access to and use of the Services or any Content are at your own risk. You understand and agree that the Services are provided to you on an \u201cAS IS\u201d and \u201cAS AVAILABLE\u201d basis. The \u201cX Entities\u201d refers to X Corp., its parents, affiliates, related companies, officers, directors, employees, agents, representatives, partners, and licensors. Without limiting the foregoing, to the maximum extent permitted under applicable law, THE X ENTITIES DISCLAIM ALL WARRANTIES AND CONDITIONS, WHETHER EXPRESS OR IMPLIED, OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENT. The X Entities make no warranty or representation and disclaim all responsibility and liability for: (i) the completeness, accuracy, availability, timeliness, security or reliability of the Services or any Content; (ii) any harm to your computer system, loss of data, or other harm that results from your access to or use of the Services or any Content; (iii) the deletion of, or the failure to store or to transmit, any Content and other communications maintained by the Services; and (iv) whether the Services will meet your requirements or be available on an uninterrupted, secure, or error-free basis. No advice or information, whether oral or written, obtained from the X Entities or through the Services, will create any warranty or representation not expressly made herein.\n+Limitation of Liability\n+NOTWITHSTANDING ANY OTHER TERMS TO THE CONTRARY, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE X ENTITIES SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, RELIANCE OR ANY LOSS OF PROFITS OR REVENUES, WHETHER INCURRED DIRECTLY OR INDIRECTLY, OR ANY LOSS OF DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, RESULTING FROM (i) YOUR ACCESS TO OR USE OF OR INABILITY TO ACCESS OR USE THE SERVICES; (ii) ANY CONDUCT OR CONTENT OF ANY USER OR THIRD PARTY ON THE SERVICES, INCLUDING WITHOUT LIMITATION, ANY DEFAMATORY, OFFENSIVE OR ILLEGAL CONDUCT OF OTHER USERS OR THIRD PARTIES; (iii) ANY CONTENT OBTAINED FROM THE SERVICES; OR (iv) UNAUTHORIZED ACCESS, USE OR ALTERATION OF YOUR TRANSMISSIONS OR CONTENT. IN NO EVENT SHALL THE AGGREGATE LIABILITY OF THE X ENTITIES EXCEED THE GREATER OF ONE HUNDRED U.S. DOLLARS (U.S. $100.00) OR THE AMOUNT YOU PAID US, IF ANY, IN THE PAST SIX MONTHS FOR THE SERVICES GIVING RISE TO THE CLAIM. THE LIMITATIONS OF THIS SUBSECTION SHALL APPLY TO ANY THEORY OF LIABILITY, WHETHER BASED ON WARRANTY, CONTRACT, STATUTE, TORT (INCLUDING NEGLIGENCE) OR OTHERWISE, AND WHETHER OR NOT THE X ENTITIES HAVE BEEN INFORMED OF THE POSSIBILITY OF ANY SUCH DAMAGE, AND EVEN IF A REMEDY SET FORTH HEREIN IS FOUND TO HAVE FAILED OF ITS ESSENTIAL PURPOSE. IN THE EVENT ANY PORTION OF THESE LIMITATION OF LIABILITY PROVISIONS IS DEEMED UNENFORCEABLE AS A MATTER OF LAW, THAT LIMITATION SHALL INSTEAD BE THE GREATEST LIMITATION PERMITTED BY LAW.\n+BY AGREEING TO THESE TERMS OR USING THE SERVICES, YOU AGREE, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THAT THE X ENTITIES ARE NOT RESPONSIBLE OR LIABLE TO YOU OR OTHERS FOR THE ACTIONS OR CONDUCT OF USERS AND THIRD PARTIES ON THE SERVICES, OR FOR ANY CONTENT USERS AND THIRD PARTIES SHARE ON THE SERVICES, INCLUDING OFFENSIVE, DEFAMATORY, ILLEGAL OR OTHER OBJECTIONABLE CONTENT.\n+Liquidated Damages\n+Protecting our users\u2019 data and our system resources is important to us. You further agree that, to the extent permitted by applicable law, if you violate the Terms, or you induce or knowingly facilitate others to do so, in addition to all other legal remedies available to us, you will be jointly and severally liable to us for liquidated damages as follows for requesting, viewing, or accessing more than 1,000,000 posts (including reply posts, video posts, image posts, and any other posts) in any 24-hour period - $15,000 USD per 1,000,000 posts. You agree that these amounts are (i) a reasonable estimate of our damages; (ii) not a penalty; and (iii) not otherwise limiting of our ability to recover from you or others under any legal or equitable theory or claim, including but not limited to statutory damages and/or equitable relief. You further agree that repeated violations of these Terms will irreparably harm and entitle us to injunctive and/or other equitable relief, in addition to monetary damages.\n+6. General\n+We may revise these Terms from time to time. The most current version of the Terms, which will always be at\n+https://x.com/tos\n+, will govern our relationship with you. We will try to notify you of material revisions, for example via a service notification or an email to the email associated with your account. By continuing to access or use the Services after those revisions become effective, you agree to be bound by the revised Terms.\n+Governing Law; Jurisdiction and Venue; Arbitration.\n+The laws of the State of Texas, excluding its choice of law provisions, will govern these Terms and any dispute that arises between you and us, notwithstanding any other agreement between you and us to the contrary. Notwithstanding any other agreement to the contrary, all disputes related to these Terms, the Services, or any patents \u2014 including without limitation disputes related to or arising from any Content (whether your or others\u2019 Content), or your or others\u2019 use of the Services or the complete or partial termination thereof \u2014 shall be brought and must proceed exclusively in the federal U.S. District Court for the Northern District of Texas or state courts located in Wichita County, Texas, United States, and you and we consent to personal jurisdiction in those forums and waive any objection as to inconvenient forum.\n+If, for any reason, the forum selection clause in the above paragraph is deemed unenforceable as to your dispute, then you and we agree to binding arbitration of the dispute administered by JAMS under its Comprehensive Arbitration Rules and Procedures or, if the amount in controversy is $250,000 USD or less (not including interest or attorneys\u2019 fees), its Streamlined Arbitration Rules and Procedures, in each case as modified by these Terms (the \u201cJAMS Rules\u201d), and, where applicable, the JAMS Policy on Consumer Arbitrations Pursuant to Pre-Dispute Clauses Minimum Standards of Procedural Fairness (the \u201cJAMS Consumer Minimum Standards\u201d), before an arbitrator who shall be a retired federal district or appellate court judge, selected in accordance with the JAMS Rules, including the procedure by which each party may strike and rank arbitrator candidates. The arbitration shall be conducted in the English language in Tarrant County, Texas, except as required by law or the JAMS Consumer Minimum Standards. The arbitrator shall have the authority to grant any provisional or permanent remedy or relief that would be available from a court of competent jurisdiction, except that the arbitrator shall be prohibited from granting injunctive relief, and any claim for injunctive relief may instead be pursued in a court of competent jurisdiction. The arbitrator\u2019s award shall be final and binding, and the parties waive any right to appeal the award to the maximum extent permitted by law. Except as required by law, the arbitration shall be confidential and neither a party nor the arbitrator may disclose the existence, content, or results of any arbitration hereunder without the prior written consent of all parties. Each party shall bear its own costs of the arbitration, including attorneys\u2019 fees, unless the arbitrator determines that a party\u2019s claims or defenses were frivolous or brought in bad faith, in which case the arbitrator may award costs and reasonable attorneys\u2019 fees to the prevailing party.\n+The parties agree that any arbitration shall be conducted on an individual basis only, and not as a class, collective, or representative action. The arbitrator shall have no authority to consolidate claims or to preside over any form of class, collective, or representative proceeding, provided that, if twenty-five (25) or more similar Demands for Arbitration are filed against us or our corporate affiliates by individual claimants represented by the same law firm or law firms acting in coordination, you and we agree that the JAMS Mass Arbitration Procedures and Guidelines, as in effect when the first such Demands are filed (the \u201cMass Arbitration Procedures\u201d), shall apply and that such Demands shall constitute a \u201cMass Arbitration\u201d under the Mass Arbitration Procedures. In a Mass Arbitration, JAMS may designate a Process Administrator, and the Process Administrator and arbitrator(s) may administer, coordinate, batch, or consolidate such Demands for procedural, administrative, scheduling, arbitrator-appointment, information-exchange, and hearing purposes as provided in the Mass Arbitration Procedures, and fees shall be assessed under the applicable JAMS Mass Arbitration Fee Schedule, subject to the JAMS Consumer Minimum Standards. Any such coordination or consolidation shall not constitute a class, collective, or representative proceeding; each claimant\u2019s claims shall be decided on their individual merits, and any relief shall be awarded only to the individual claimant.\n+Pre-Filing Notice and Informal Dispute Resolution.\n+Before either you or we initiate an arbitration, the party asserting a dispute must first send the other party an individualized written Notice of Dispute. Any Notice of Dispute to us must be sent by mail to SpaceX Super Intelligence LLC, Attn: Legal Department, 800 W Cesar Chavez St., Austin, TX 78701, USA; any Notice of Dispute to you will be sent to the email address or physical address associated with your account (or, if none, the most recent contact information we have on file for you). The Notice of Dispute must include: (a) the claimant\u2019s full name, physical address, email address, and any username or account information associated with the Service; (b) a description of the nature and factual basis of the claim or dispute; and (c) the specific relief sought, including any monetary amount. The Notice of Dispute must be personally signed by the claimant (if an individual) or by an authorized representative (for SpaceX Super Intelligence). After receipt of a complete Notice of Dispute, you and we agree to negotiate in good faith for sixty (60) days to try to resolve the dispute informally. During that sixty (60) day period, if either party requests, the parties shall hold an individualized telephone or videoconference to discuss the dispute; each party\u2019s counsel may participate in the conference, and the claimant shall also participate personally if requested. Any applicable statutes of limitations (including the limitations periods in this Section 6) and any arbitration filing-fee deadlines shall be tolled while the parties engage in this informal dispute-resolution process. Completing this sixty (60) day notice and informal dispute-resolution process is a condition precedent to initiating arbitration. If either party initiates arbitration without first satisfying this condition precedent, a court of competent jurisdiction may enforce it (including by enjoining the filing or prosecution of an arbitration demand), and in any Mass Arbitration the JAMS Process Administrator may also determine whether this condition precedent has been met and how to proceed if it has not.\n+For the avoidance of doubt, the choice of law, forum selection, and arbitration provisions of this section shall apply regardless of whether a dispute or any claims contained therein are based in contract, tort, statute, common law, or otherwise, and the choice of law, forum selection, and arbitration provisions of this section shall apply to pending and future disputes and shall apply to your dispute regardless of when the conduct relating to the dispute arose or occurred. The choice of law, forum selection, and arbitration provisions of this section shall also extend to disputes involving our U.S. corporate affiliates, including but not limited to any U.S. SpaceX Super Intelligence, Cursor, or SpaceX entities, who are intended third-party beneficiaries of this paragraph and who also consent to jurisdiction and venue in the courts specified in this section and to the arbitration provision in this section.\n+If you are a federal, state, or local government entity in the United States using the Services in your official capacity and legally unable to accept the controlling law, jurisdiction or venue clauses above, then those clauses do not apply to you. For such U.S. federal government entities, these Terms and any action related thereto will be governed by the laws of the United States of America (without reference to conflict of laws) and, in the absence of federal law and to the extent permitted under federal law, the laws of the State of Texas (excluding choice of law).\n+Class Action and Jury Trial Waiver.\n+WHERE PERMITTED BY APPLICABLE LAW, BY ENTERING INTO THESE TERMS, YOU AND X ARE EACH WAIVING THE RIGHT TO A TRIAL BY JURY OR TO BRING, JOIN, OR PARTICIPATE IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, PRIVATE ATTORNEY GENERAL ACTION, OR OTHER REPRESENTATIVE PROCEEDING OF ANY KIND AS A PLAINTIFF OR CLASS MEMBER. THE FOREGOING APPLIES TO ALL USERS (BOTH NATURAL PERSONS AND ENTITIES), REGARDLESS OF WHETHER YOU HAVE OBTAINED OR USED THE SERVICE FOR PERSONAL, COMMERCIAL, OR OTHER PURPOSES. TO THE EXTENT PERMITTED BY LAW, YOU ALSO WAIVE THE RIGHT TO PARTICIPATE AS A PLAINTIFF OR CLASS MEMBER IN ANY PURPORTED CLASS ACTION, COLLECTIVE ACTION, OR REPRESENTATIVE ACTION PROCEEDING AGAINST OUR CORPORATE AFFILIATES, INCLUDING BUT NOT LIMITED TO ANY SPACEX SUPER INTELLIGENCE, CURSOR, OR SPACEX ENTITY.\n+Limitations Period.\n+You and X agree that you must initiate any proceeding or action asserting a federal claim within one (1) year of the date of the occurrence of the event or facts giving rise to a dispute that is arising out of or related to these Terms or the Services, or if such limitation period is unenforceable under applicable law, then the shortest limitation period permitted by applicable law. You and X agree that you must initiate any proceeding or action asserting a state law claim within two (2) years and one day of the date of the occurrence of the event or facts giving rise to a dispute that is arising out of or related to these Terms or the Services. Otherwise, to the extent permitted by applicable law, you forever waive the right to pursue any claim or cause of action, of any kind or character, based on such events or facts, and such claims or causes of action are permanently barred.\n+In the event that any provision of these Terms is held to be invalid or unenforceable, then that provision will be limited or eliminated to the minimum extent necessary, and the remaining provisions of these Terms will remain in full force and effect. Our failure to enforce any right or provision of these Terms will not be deemed a waiver of such right or provision.\n+The X User Agreement is written in English but is made available in multiple languages through translations. X strives to make the translations as accurate as possible to the original English version. However, in case of any discrepancies or inconsistencies, the English language version of the X User Agreement shall take precedence. You acknowledge that English shall be the language of reference for interpreting and constructing the terms of the X User Agreement.\n+If you have any questions about these Terms, please contact\n+Archive of Previous Terms\n+>x<\n+Terms of Service\n+If you live in the European Union, EFTA States, or the United Kingdom\n+These Terms of Service (\u201cTerms\u201d) govern your relationship with us and your and other users\u2019 access to and use of, and anything otherwise relating to, our or our corporate affiliates\u2019 services, including our various websites, SMS, APIs, email notifications, applications, buttons, widgets, ads, commerce services, and our other services (collectively, the \u201cServices\u201d), and any information, text, links, graphics, photos, audio, videos, or other materials or arrangements of materials uploaded, downloaded or appearing on the Services (collectively referred to as \u201cContent\u201d). By using the Services you agree to be bound by these Terms.\n+These Terms are an agreement between you and X Internet Unlimited Company (Co. number 503351, VAT number IE9803175Q), an Irish company, which provides X and the Services, with its registered office at One Cumberland Place, Fenian Street Dublin 2, D02 AX07, Ireland. The words \u201cwe,\u201d \u201cus,\u201d and \u201cour\u201d mean X Internet Unlimited Company.\n+1. Who May Use the Services\n+You may use the Services only if you agree to form a binding contract with us and are not a person barred from receiving services under the laws of the applicable jurisdiction. In any case, you must be at least 13 years old to use the Services. If you are (i) accepting these Terms and/or using the Services, which constitutes acceptance of these Terms, or (ii) accepting these Terms in order to authorize the use of the Services on behalf of a minor (being any person under the age of majority in any given country), company, organization, government, or other legal entity, you represent and warrant that you are authorized to do so or, as the case may be, have the authority to bind such minor and/or entity to these Terms. The words \u201cyou\u201d and \u201cyour\u201d as used in these Terms shall refer either to the person accepting these Terms or such minor (as defined in (i)) and/or the entity referenced in (ii), as applicable.\n+2. Privacy\n+Our\n+Privacy Policy\n+https://x.com/privacy\n+) describes how we handle the information you provide to us when you use the Services. You understand that through your use of the Services you consent to the collection and use (as set forth in the Privacy Policy) of this information, including the transfer of this information to the United States, Ireland, and/or other countries for storage, processing and use by us and our affiliates.\n+3. Content on the Services\n+You are responsible for your use of the Services, including any features that perform autonomous actions, and for any Content, including anything referenced therein, you provide, create, post, or otherwise utilize, including any inputs, prompts, outputs, and/or information obtained or created through the Services. It is your responsibility to comply with all applicable laws, rules, policies, and regulations that are applicable to you, autonomous actions on your behalf, or your Content, including on a third party\u2019s or affiliates\u2019 services. You should only provide, create, or generate Content that you are comfortable sharing with others.\n+Any use or reliance on any Content or materials posted via the Services or obtained by you through the Services is at your own risk. We do not endorse, support, represent or guarantee the completeness, truthfulness, accuracy, or reliability of any Content or communications posted or otherwise obtained via the Services or endorse any alleged facts or opinions expressed via the Services. You understand that by using the Services, you may be exposed to Content that might be offensive, harmful, inaccurate or otherwise inappropriate, or in some cases, postings that have been mislabeled or are otherwise deceptive. Content recommendations are made based on a combination of factors: how you engage with the Services, the topics you have indicated that you are interested in, and likes of other users with your similar interests. Adjustments can be made in your settings, and additional information can be found in our Help Center (\n+https://help.x.com/resources/recommender-systems\n+). All Content, including anything referenced therein, is the sole responsibility of the person who posted, generated, inputted, or created such Content. We may not monitor or control the Content posted, generated, inputted, or created via the Services, and we cannot take responsibility for such Content.\n+We reserve the right to remove Content that violates the User Agreement, including for example, copyright or trademark violations or other intellectual property misappropriation, impersonation, unlawful conduct, or harassment. Certain jurisdictions, including the European Union and the United Kingdom, impose obligations on us to enforce against categories of content deemed by law to be harmful or unsafe, such as bullying and humiliating content, content that promotes or encourages feeding or eating disorders, as well as content that encourages or makes available knowledge of methods of self-harm and suicide. As a result, your Content may be subject to restrictions as required by these jurisdictions. Information regarding specific policies and the process for reporting or appealing violations can be found in our Help Center (",
+   "added": 377,
+   "removed": 84
+  },
+  {
+   "service": "X",
+   "page": "privacy",
+   "url": "https://x.com/en/privacy",
+   "diff": "@@ -1,14 +1,16 @@\n-X Privacy Policy\n Before you scroll, read this\n-It\u00e2\u0080\u0099s really hard to make everyone happy with a Privacy Policy. Most people who use X want something short and easy to understand. While we wish we could fit everything you need to know into a post, our regulators ask us to meet our legal obligations by describing them all in a lot of detail.\n-With that in mind, we\u00e2\u0080\u0099ve written our Privacy Policy as simply as possible to empower you to make informed decisions when you use X by making sure you understand and have control over the information we collect, how it\u00e2\u0080\u0099s used, and when it\u00e2\u0080\u0099s shared.\u00c2\n+It\u2019s really hard to make everyone happy with a Privacy Policy. Most people who use X want something short and easy to understand. While we wish we could fit everything you need to know into a post, our regulators ask us to meet our legal obligations by describing them all in a lot of detail.\n+With that in mind, we\u2019ve written our Privacy Policy as simply as possible to empower you to make informed decisions when you use X by making sure you understand and have control over the information we collect, how it\u2019s used, and when it\u2019s shared.\n So if you skip reading every word of the Privacy Policy, at least know this:\n-X is a public platform\n-Learn what\u00e2\u0080\u0099s viewable & searchable\n+>x<\n+is a public platform\n+Learn what\u2019s viewable & searchable\n We collect some data\n about you\n-Learn\u00c2 what we collect & how\n+Learn what we collect & how\n Affiliate services may have their own policies\n Learn about affiliates\n-We use your data to make X better\n+We use your data to make\n+>x<\n+better\n Learn how we make your info work\n@@ -18,19 +20,8 @@\n Learn how to contact us\n-Privacy Policy\n-1. Information We Collect\n-2. How We Use Information\n-3. Sharing Information\n-4. How Long We Keep Information\n-5. Take Control\n-6. Your Rights And Ours\n-7. X's Audience\n-8. Changes To This Privacy Policy\n-9. General\n-10. How To Contact X\n 1. Information We Collect\n The information we collect when you use X falls into three categories.\n-1.1 Information you provide us.\n+1.1 Information you provide us\n To use some of our products and services you need to have an account, and to create an account, you need to provide us certain information. Likewise, if you use our paid products and services, we cannot provide them to you without getting payment information. Basically, certain information is necessary if you want to use many of our products and services.\n Personal accounts.\n-If you create an account, you must provide us with some information so that we can provide our services to you. This includes a display name (for example, \u00e2\u0080\u009cCreators\u00e2\u0080\u009d); a username (for example, @XCreators); a password; an email address or phone number; a date of birth; your display language; and third-party single sign-in information (if you choose this sign-in method). You can also choose to share your location in your profile and posts, and to upload your address book to X to help find people you may know. Your profile information, which includes your display name and username, is always public, but you can use either your real name or a pseudonym. And remember, you can create multiple X accounts, for example, to express different parts of your identity, professional or otherwise.\u00c2\n+If you create an account, you must provide us with some information so that we can provide our services to you. This includes a display name (for example, \u201cCreators\u201d); a username (for example, @XCreators); a password; an email address or phone number; a date of birth; your display language; and third-party single sign-in information (if you choose this sign-in method). You can also choose to share your location in your profile and posts, and to upload your address book to X to help find people you may know. Your profile information, which includes your display name and username, is always public, but you can use either your real name or a pseudonym. And remember, you can create multiple X accounts, for example, to express different parts of your identity, professional or otherwise.\n Professional Accounts.\n@@ -38,3 +29,3 @@\n Professional Account\n-, you also need to provide us with a professional category, and may provide us with other information, including street address, contact email address, and contact phone number, all of which will always be public.\u00c2\n+, you also need to provide us with a professional category, and may provide us with other information, including street address, contact email address, and contact phone number, all of which will always be public.\n Payment information.\n@@ -42,3 +33,3 @@\n Preferences.\n-\u00c2 When you set your preferences using your\u00c2\n+When you set your preferences using your\n settings\n@@ -48,4 +39,5 @@\n Job applications / recommendations.\n-\u00c2 We may collect and use your personal information (such as your biographical information, employment history, educational history, employment preferences, skills and abilities, and job search activity and engagement, in addition to the information we already collect as disclosed in the \u00e2\u0080\u009cInformation we collect when you use X\u00e2\u0080\u009d section of our Privacy Policy below) to recommend potential jobs to you, to share with potential employers when you apply for a job, to enable connections for professional opportunities, and to show you more relevant advertising.\n-1.2 Information we collect when you use X.\n+We may collect and use your personal information (such as your biographical information, employment history, educational history, employment preferences, skills and abilities, and job search activity and engagement, in addition to the information we already collect as disclosed in the \u201cInformation we collect when you use X\u201d section of our Privacy Policy below) to recommend potential jobs to you, to share with potential employers when you apply for a job, to enable connections for professional opportunities, and to show you more relevant advertising.\n+1.2 Information we collect when you use\n+>x<\n When you use our services, we collect information about how you use our products and services. We use that information to provide you with products and services, to help keep X more secure and respectful for everyone, and more relevant to you.\n@@ -53,7 +45,7 @@\n We collect information about your activity on X, including:\n-Posts and other content you post (including the date, application, and version of X) and information about your broadcast activity (e.g., Spaces), including broadcasts you\u00e2\u0080\u0099ve created and when you created them, your lists, bookmarks, and Communities you are a part of.\n-Your interactions with other users\u00e2\u0080\u0099 content, such as reposts, likes, bookmarks, shares, downloads, replies, if other users mention or tag you in content or if you mention or tag them, and broadcasts you\u00e2\u0080\u0099ve participated in (including your viewing history, listening, commenting, speaking, and reacting).\n-How you interact with others on the platform, such as people you follow and people who follow you, metadata related to\u00c2\n+Posts and other content you post (including the date, application, and version of X) and information about your broadcast activity (e.g., Spaces), including broadcasts you\u2019ve created and when you created them, your lists, bookmarks, and Communities you are a part of.\n+Your interactions with other users\u2019 content, such as reposts, likes, bookmarks, shares, downloads, replies, if other users mention or tag you in content or if you mention or tag them, and broadcasts you\u2019ve participated in (including your viewing history, listening, commenting, speaking, and reacting).\n+How you interact with others on the platform, such as people you follow and people who follow you, metadata related to\n Encrypted Messages\n-, and when you use\u00c2\n+, and when you use\n Direct Messages\n@@ -68,8 +60,8 @@\n Information about your device and its settings, such as device and advertising ID, operating system, carrier, language, memory, apps installed, and battery level.\n-Your device address book, if you\u00e2\u0080\u0099ve chosen to share it with us.\n+Your device address book, if you\u2019ve chosen to share it with us.\n Location information.\n-When you use X, we collect some information about your approximate location to provide the service you expect, including showing you relevant ads. You can also choose to share your current precise location or places where you\u00e2\u0080\u0099ve previously used X by enabling these settings in your account.\n+When you use X, we collect some information about your approximate location to provide the service you expect, including showing you relevant ads. You can also choose to share your current precise location or places where you\u2019ve previously used X by enabling these settings in your account.\n Inferred identity.\n We may collect or receive information that we use to infer your identity as detailed below:\n-When you sign into X on a browser or device, we will associate that browser or device with your account. Subject to your settings, we may also associate your account with browsers or devices other than those you use to sign into X (or associate your signed-out device or browser with other browsers or devices or X-generated identi\u00ef\u00ac\u0081ers).\n+When you sign into X on a browser or device, we will associate that browser or device with your account. Subject to your settings, we may also associate your account with browsers or devices other than those you use to sign into X (or associate your signed-out device or browser with other browsers or devices or X-generated identi\ufb01ers).\n When you provide other information to X, including an email address or phone number, we associate that information with your X account. Subject to your settings, we may also use this information in order to infer other information about you and/or your identity, for example by associating your account with hashes of email addresses that share common components with the email address you have provided to X.\n@@ -79,3 +71,3 @@\n Advertisements.\n-When you view or interact with ads we serve on or o\u00ef\u00ac\u0080 X, we may collect information about those views or interactions (e.g., watching a video ad or preroll, clicking on an ad, interacting with reposts of or replies to an ad).\n+When you view or interact with ads we serve on or o\ufb00 X, we may collect information about those views or interactions (e.g., watching a video ad or preroll, clicking on an ad, interacting with reposts of or replies to an ad).\n here\n@@ -83,3 +75,3 @@\n When you view our content on third-party websites that integrate X content, such as embedded timelines or post buttons, we may receive log information that includes the web page you visited.\n-1.3 Information we receive from third parties.\n+1.3 Information we receive from third parties\n When you use other online products and services, they may share information about that usage with us.\n@@ -90,3 +82,3 @@\n Other third parties, account connections, and integrations.\n-\u00c2 We may receive information about you from third parties who are not our ad partners, such as other X users, developers, and partners who help us evaluate the safety and quality of content on our platform, our\n+We may receive information about you from third parties who are not our ad partners, such as other X users, developers, and partners who help us evaluate the safety and quality of content on our platform, our\n corporate affiliates\n@@ -94,6 +86,6 @@\n 2. How We Use Information\n-Breaking down how we use the information we collect is not simple because of the way the systems that bring our services to you work. For example, the same piece of information may be used differently for different purposes to ultimately deliver a single service. We think it\u00e2\u0080\u0099s most useful to describe the five main ways we use information and if you have questions that are not answered, you can always\n+Breaking down how we use the information we collect is not simple because of the way the systems that bring our services to you work. For example, the same piece of information may be used differently for different purposes to ultimately deliver a single service. We think it\u2019s most useful to describe the five main ways we use information and if you have questions that are not answered, you can always\n contact us\n . Here we go:\n-2.1 Operate, improve, and personalize our services.\n+2.1 Operate, improve, and personalize our services\n We use the information we collect to provide and operate X products and services. We also use the information we collect to improve and personalize our products and services so that you have a better experience on X, including by showing you more relevant content and ads, suggesting people and topics to follow, enabling and helping you discover\n@@ -106,9 +98,9 @@\n , which helps make ads on X more relevant to you. We also use this information to measure the effectiveness of ads and to help recognize your devices to serve you ads on and off of X. Some of our ad partners also enable us to collect similar information directly from their website or app by integrating our advertising technology. Information shared by ad partners and affiliates or collected by X from the websites and apps of ad partners and affiliates may be combined with the other information you share with X and that X receives, generates, or infers about you, as described elsewhere in our Privacy Policy.\n-2.2 Foster safety and security.\n+2.2 Foster safety and security\n We use information we collect to provide for the safety and security of our users, our products, services, and your account. This includes verifying your identity, authenticating your account, estimating or verifying your age as may be required under law, and defending against fraud, unauthorized use, and illegal activity. We also use the information to evaluate and affect the safety and quality of content on X - this includes investigating and enforcing our policies and terms, as well as applicable law.\n-2.3 Measure, analyze and make our services better.\n+2.3 Measure, analyze and make our services better\n We use the information we collect to measure and analyze the effectiveness of our products and services and to better understand how you use them in order to make them better.\n-2.4 Communicate with you about our services.\n-We use the information we collect to communicate with you about our products and services, including about product updates and changes to our policies and terms. If you\u00e2\u0080\u0099re open to hearing from us, we may also send you marketing messages from time to time.\n-2.5 Research.\n+2.4 Communicate with you about our services\n+We use the information we collect to communicate with you about our products and services, including about product updates and changes to our policies and terms. If you\u2019re open to hearing from us, we may also send you marketing messages from time to time.\n+2.5 Research\n We use information you share with us, or that we collect to conduct research, surveys, product testing, and troubleshooting to help us operate and improve our products and services.\n@@ -116,5 +108,5 @@\n You should know the ways we share your information, why we share it, and how you can control it. There are five general ways we share your information.\n-3.1 When you post and share.\n+3.1 When you post and share\n With the general public\n-.\u00c2 You are directing us to disclose that information as broadly as possible. X content, including your profile information (e.g., name/pseudonym, username, profile pictures), is available for viewing by the general public. The public does not need to be signed in to view some content on X. They may also find X content off of X: for example, from search query results on Internet search engines or videos downloaded and reshared elsewhere (depending on your\n+. You are directing us to disclose that information as broadly as possible. X content, including your profile information (e.g., name/pseudonym, username, profile pictures), is available for viewing by the general public. The public does not need to be signed in to view some content on X. They may also find X content off of X: for example, from search query results on Internet search engines or videos downloaded and reshared elsewhere (depending on your\n settings\n@@ -127,5 +119,5 @@\n Direct Messages\n-. Please keep in mind that if you\u00e2\u0080\u0099ve shared information like Direct Messages or protected posts with someone else who accesses X through a third-party service, the information may be shared with the third-party service.\n+. Please keep in mind that if you\u2019ve shared information like Direct Messages or protected posts with someone else who accesses X through a third-party service, the information may be shared with the third-party service.\n With partners.\n-\u00c2 Depending on your\n+Depending on your\n settings\n@@ -133,8 +125,8 @@\n Help Center\n-. You can control whether X shares your personal information with these partners by using the \u00e2\u0080\u009cData sharing with business partners\u00e2\u0080\u009d option in your\n+. You can control whether X shares your personal information with these partners by using the \u201cData sharing with business partners\u201d option in your\n Privacy and Safety settings\n-.\u00c2 (This setting does not control sharing described elsewhere in this Privacy Policy, such as when we share information with our service providers, or through partnerships other than as described in this\n+. (This setting does not control sharing described elsewhere in this Privacy Policy, such as when we share information with our service providers, or through partnerships other than as described in this\n Help Center\n article.)\n-3.2 With third parties and third-party integrations.\n+3.2 With third parties and third-party integrations\n With service providers.\n@@ -142,3 +134,3 @@\n service providers\n-that perform functions and provide services on our behalf, including payment services providers who facilitate payments; service providers that host our various blogs and wikis; service providers that help us understand the use of our services; applicant tracking system providers to send and receive applicant and job data to potential employers; service providers supporting age assurance solutions; and those that provide fraud detection services.\u00c2\n+that perform functions and provide services on our behalf, including payment services providers who facilitate payments; service providers that host our various blogs and wikis; service providers that help us understand the use of our services; applicant tracking system providers to send and receive applicant and job data to potential employers; service providers supporting age assurance solutions; and those that provide fraud detection services.\n With advertisers.\n@@ -153,3 +145,3 @@\n settings\n-, or if you decide to share your data, we may share or disclose your information with third parties. If you do not opt out, in some instances the recipients of the information may use it for their own independent purposes in addition to those stated in X\u00e2\u0080\u0099s Privacy Policy, including, for example, to train their artificial intelligence models, whether generative or otherwise.\u00c2\n+, or if you decide to share your data, we may share or disclose your information with third parties. If you do not opt out, in some instances the recipients of the information may use it for their own independent purposes in addition to those stated in X\u2019s Privacy Policy, including, for example, to train their artificial intelligence models, whether generative or otherwise.\n Through our APIs.\n@@ -161,3 +153,3 @@\n https://developer.x.com\n-3.3 When required by law, to prevent harm, or in the public interest.\n+3.3 When required by law, to prevent harm, or in the public interest\n We may preserve, use, share, or disclose your information if we believe that it is reasonably necessary to:\n@@ -166,3 +158,3 @@\n protect the safety of any person, protect the safety or integrity of our platform, including to help prevent spam, abuse, or malicious actors on our services;\n-explain why we have removed content or accounts from our services (e.g., for a violation of\u00c2\n+explain why we have removed content or accounts from our services (e.g., for a violation of\n our Rules\n@@ -171,3 +163,3 @@\n We may also use different signals and your data to infer, preserve, use, share, or disclose your age and identity information in order to comply with regulatory requirements as well as for safety, security, fraud, know-your-customer, know-your-business, and identity verification, as the case may be. We may also share or disclose your age and identity information with our partners, service providers, and others for these purposes.\n-3.4 With our affiliates.\n+3.4 With our affiliates\n We may share information amongst our\n@@ -175,3 +167,3 @@\n to provide our products and services.\n-3.5 As a result of a change in ownership.\n+3.5 As a result of a change in ownership\n We may share, sell, or transfer information about you in connection with a merger, acquisition, reorganization, sale of assets, or bankruptcy. This Privacy Policy will apply to your personal information that is shared with (before and after the close of any transaction) or transferred to the new entity.\n@@ -180,3 +172,3 @@\n We keep your profile information, such as your display name, user name, password and email address for the duration of your account. We cannot provide you with our products and services without retaining this information.\n-We keep your usage information, such as the content you post, your interactions with other users\u00e2\u0080\u0099 content and how you interact with others on the platform for the duration of your account or until such content is removed.\n+We keep your usage information, such as the content you post, your interactions with other users\u2019 content and how you interact with others on the platform for the duration of your account or until such content is removed.\n We keep your payment information, including your credit or debit card number and billing address for the duration you use our paid products and services. Records of transactions will be kept for longer, in accordance with applicable law.\n@@ -184,3 +176,3 @@\n here\n-We keep information about your views or interactions with ads on or off X, as well as how you interact with our content on third-party sites for up to 12 months.\u00c2\n+We keep information about your views or interactions with ads on or off X, as well as how you interact with our content on third-party sites for up to 12 months.\n We keep information shared by ad and business partners for up to 12 months.\n@@ -198,3 +190,3 @@\n 5. Take Control\n-5.1 Access, correction, and portability.\n+5.1 Access, correction, and portability\n You can access, correct, or modify the information you provided to us by editing your profile and adjusting your account",
+   "added": 76,
+   "removed": 91
+  },
+  {
+   "service": "Venmo",
+   "page": "terms",
+   "url": "https://venmo.com/legal/us-user-agreement/",
+   "diff": "@@ -1,13 +1,2 @@\n Venmo Legal Agreements\n-Privacy Statement\n-User Agreement\n-Venmo Long Form Disclosure\n-Licenses\n-Consent\n-Helpful Information\n-Approved Business Account Addendum\n-Mastercard Cardholder Agreement\n-Venmo Mastercard Privacy Policy\n-Cryptocurrency Terms & Conditions\n-Open Source Attribution\n User Agreement",
+   "added": 0,
+   "removed": 11
+  },
+  {
+   "service": "Mailchimp",
+   "page": "pricing",
+   "url": "https://mailchimp.com/pricing/marketing/",
+   "diff": "@@ -95,3 +95,3 @@\n Phone & Priority Support\n-Popup Forms\n+Custom-Coded and Pre-built Email Templates\n Multivariate and A/B Testing",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Verizon",
+   "page": "privacy",
+   "url": "https://www.verizon.com/about/privacy/full-privacy-policy",
+   "diff": "@@ -12,3 +12,3 @@\n Verizon\n-This policy applies to Verizon Wireless and Verizon Value customers, and to the visitors of websites where this policy is posted, including for example, within mobile apps we offer. Verizon Value includes Clearway Wireless for Business, GoSmart Mobile, Net10 Wireless, Page Plus, SafeLink Wireless, Simple Mobile, Straight Talk, Total Wireless, Tracfone, Visible and Walmart Family Mobile.\n+This policy applies to Verizon Wireless and Verizon Value customers, users of our mobile apps and visitors of websites where this policy is posted. Verizon Value includes Clearway Wireless for Business, GoSmart Mobile, Net10 Wireless, Page Plus, SafeLink Wireless, Simple Mobile, Straight Talk, Total Wireless, Tracfone, Visible and Walmart Family Mobile.\n the ways that you interact with us\n@@ -325,2 +325,3 @@\n Verizon Fios TV customers\n+(including former Frontier customers migrated to Fios TV)\n Where will I see ads?\n@@ -364,2 +365,3 @@\n Verizon Fios TV customers\n+(including former Frontier customers migrated to Fios TV)\n Where will I see ads?\n@@ -642,3 +644,3 @@\n Do I have specific rights under state privacy laws?\n-You have specific rights under state laws, including California, Colorado, Connecticut, Delaware, Illinois, Indiana, Iowa, Kentucky, Maine, Maryland, Minnesota, Montana, Nebraska, Nevada, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah, Virginia and Washington privacy laws.\n+You have specific rights under state laws, including California, Colorado, Connecticut, Delaware, Illinois, Indiana, Iowa, Kentucky, Louisiana, Maine, Maryland, Minnesota, Montana, Nebraska, Nevada, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, Utah, Virginia and Washington privacy laws.\n California Consumer Privacy Act\n@@ -667,3 +669,3 @@\n Geolocation data from our network and, when you permit it, our apps. We use this information for purposes including business operations; security and fraud protection and prevention; to personalize your experiences and our marketing; and for the specific purposes we describe to you when you opt in.\n-Audio, electronic, visual, or similar information, including voice recordings of customer service calls, images and message content that you provide for scam detection, and photographs of customer equipment or that you use within our apps. We use this information to troubleshoot service, improve our service and for quality assurance, help us better understand our customers and our markets, personalize your experiences, authenticate you, provide marketing and advertising, test for bias, create business insights and for security and fraud prevention.\n+Audio, electronic, visual, or similar information, including voice recordings of customer service calls, images and videos you upload, message content that you provide for scam detection, and photographs of customer equipment. We use this information to provide and troubleshoot service, improve our service and for quality assurance, help us better understand our customers and our markets, personalize your experiences, authenticate you, provide marketing and advertising, test for bias, create business insights and for security and fraud prevention.\n Professional or employment-related information. We use this information for business operations; security and fraud prevention; and for the purposes described to you when you provided it.\n@@ -694,3 +696,3 @@\n You can request access to specific pieces and categories of personal information we collect.\n-Verizon and Verizon Value customers can submit requests by using our\n+You can submit requests by using our\n Privacy Dashboard\n@@ -802,3 +804,3 @@\n or by calling 1-866-403-3606.\n-Verizon and Verizon Value customers can submit requests using our\n+You can submit requests using our\n Privacy Dashboard\n@@ -903,4 +905,4 @@\n Washington, DC 20005\n-Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia Privacy Laws\n-Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia have comprehensive privacy laws that provide residents with additional specific rights.\n+Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia Privacy Laws\n+Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, Utah and Virginia have comprehensive privacy laws that provide residents with additional specific rights.\n Your right to know what personal information we collect, how we use\n@@ -917,3 +919,3 @@\n Genetic, biometric and health information for limited purposes such as some Verizon apps allow you to provide health information to your trusted or emergency contacts. Another Verizon service uses voice recognition technology to allow you to secure your Verizon accounts. You may also opt in to facial recognition identity verification when you request to purchase certain products and services.\n-Audio, electronic, visual or similar information, such as voice recordings of customer service calls, images and message content you provide for scam detection, and photographs of customer equipment. We use this information to troubleshoot service, improve our service and for quality assurance, help us better understand our customers and our markets, personalize your experiences, authenticate you, provide marketing and advertising, test for bias, create business insights and for security and fraud prevention.\n+Audio, electronic, visual or similar information, such as voice recordings of customer service calls, images and videos you upload, message content you provide for scam detection, and photographs of customer equipment. We use this information to provide and troubleshoot service, improve our service and for quality assurance, help us better understand our customers and our markets, personalize your experiences, authenticate you, provide marketing and advertising, test for bias, create business insights and for security and fraud prevention.\n Other information that may identify, relate to, describe, or is capable of being associated with you, for example, in limited circumstances, we may collect your insurance policy number if it is needed for processing damage claims, or information that you provide when you interact with us in stores or online chats.\n@@ -931,3 +933,3 @@\n You can request access to specific personal information we have about you.\n-Verizon and Verizon Value customers can submit requests using our\n+You can submit requests using our\n Privacy Dashboard\n@@ -981,3 +983,3 @@\n Program Terms and Conditions\n-Residents of Colorado, Connecticut, Delaware, Indiana, Kentucky, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, and Virginia have the right to tell us not to use personal information to create profiles about you that we use to inform decisions that have legal or similarly significant effects.\n+Residents of Colorado, Connecticut, Delaware, Indiana, Kentucky, Louisiana, Maryland, Minnesota, Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, and Virginia have the right to tell us not to use personal information to create profiles about you that we use to inform decisions that have legal or similarly significant effects.\n We do not use personal information to profile you to further decisions that have legal or similarly significant effects.\n@@ -1038,4 +1040,4 @@\n Some states allow you to appeal\n-a denial of your request to exercise the privacy rights provided by the state law. If you are a resident of Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Maryland, Minnesota,\n-Montana, Nebraska, New Hampshire, New Jersey, Oregon, Rhode Island, Tennessee, Texas, or Virginia and we deny your request, you can appeal the denial as follows:\n+a denial of your request to exercise the privacy rights provided by the state law. If you are a resident of Colorado, Connecticut, Delaware, Indiana, Iowa, Kentucky, Louisiana, Maryland, Minnesota,\n+Montana, Nebraska, New Hampshire, New Jersey, Oklahoma, Oregon, Rhode Island, Tennessee, Texas, or Virginia and we deny your request, you can appeal the denial as follows:\n Verizon Wireless or Home services customers: follow the instructions listed in the denial communication, submit a request through our",
+   "added": 14,
+   "removed": 12
+  },
+  {
+   "service": "Robinhood",
+   "page": "terms",
+   "url": "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf",
+   "diff": "@@ -53,3 +53,3 @@\n Robinhood offers services.\n-20261102-6079757-19357955\n+20261217-6207471-19754204\n 2.2.\n@@ -122,3 +122,3 @@\n subject to a lien. Robinhood may in its discretion recoup or offset funds across a customer\u2019s individual\n-20261102-6079757-19357955\n+20261217-6207471-19754204\n Account and Joint Account, including the sale of customer securities and positions, such as when\n@@ -186,3 +186,3 @@\n dividends and are likely to be taxed at a higher rate than the preferential qualified dividend rate. You\n-20261102-6079757-19357955\n+20261217-6207471-19754204\n represent that you have determined such participation is in the Minor\u2019s best interest after considering\n@@ -247,3 +247,3 @@\n duties under Applicable Law.\n-20261102-6079757-19357955\n+20261217-6207471-19754204\n 2.9\n@@ -310,3 +310,3 @@\n such changes in writing within ten days. You agree that this Agreement, the account application, and any\n-20261102-6079757-19357955\n+20261217-6207471-19754204\n other document you furnish in connection with your Account is Robinhood\u2019s property.\n@@ -384,3 +384,3 @@\n Orders and instructions.\n-20261102-6079757-19357955\n+20261217-6207471-19754204\n Any instruction or order given for your Account, including via the Platform or using your Account username\n@@ -449,3 +449,3 @@\n Representative\u201d), subject to any conditions that Robinhood may require. You are solely responsible for any\n-20261102-6079757-19357955\n+20261217-6207471-19754204\n risks associated with your Third Party Authorized Representative, including any actions, decisions, or\n@@ -511,3 +511,3 @@\n health status; (4) to confirm the identity of any legal guardian, executor, trustee or holder of a power of\n-20261102-6079757-19357955\n+20261217-6207471-19754204\n attorney; or (5) for any other reasons as permitted by FINRA Rule 2165. You further agree that: (1) the\n@@ -571,3 +571,3 @@\n A PEP is an individual who is/was or is an immediate family member (spouse, parent, sibling, children, in- law,\n-20261102-6079757-19357955\n+20261217-6207471-19754204\n or dependent) or close associate (someone who is closely connected to the individual either socially or\n@@ -626,30 +626,4 @@\n limitations, which you agree to read and understand before placing such orders.\n-If Robinhood 24 Hour Market trading is available to you and you enter a limit order that is eligible for\n-execution during the Robinhood 24 Hour Market, you understand that (1) such orders could be executed\n-between 12 a.m. and 8 p.m. ET on a full trading day (i.e., Monday - Friday except for holidays and half- days\n-observed by national securities exchanges), between 12 a.m. and 5 p.m. ET on a half-day (i.e., a half-day\n-observed by national securities exchanges), and between 8 p.m. and 12 a.m. ET (the last four hours) on the\n-day before either a full trading day or a half-day; (2) the trade date for an order that is executed between 8\n-20261102-6079757-19357955\n-p.m. and 12 a.m. ET (the last four hours of a day) is the following full trading day or half-day (including for\n-purposes of clearance, settlement, tax reporting, dividends, and other corporate actions); (3) you are\n-responsible for the risks associated with the entry of such orders, and such risks include the risks of\n-Extended Hours Trading described in the Extended Hours Trading Disclosure; (4) Robinhood deems each\n-such order to be a \u201cnot held\u201d order, i.e., an order with respect to which you have granted Robinhood\n-discretion with respect to the price and time of execution; (5) Robinhood will route such orders to one or more\n-market centers (each a \u201c24H Market Maker\u201d), which may execute an order on a principal basis or route the\n-order for execution to one or more other market centers; (6) between 8 p.m. and 4 a.m. ET (\u201cOvernight\n-Hours\u201d), Robinhood will route such orders to one or more 24H Market Makers, which may execute an order\n-on a principal basis or route the order for execution to one or more alternative trading systems (each a \u201c24H\n-ATS\u201d); (7) the 24H ATSs are not required to display prices publicly and may have very limited liquidity and/or\n-high volatility; (8) such an order may not be price protected and so may be executed by a market center at a\n-price that is worse than prices available at other execution venues; (9) if the order is unexecuted as of the\n-beginning of, or shortly before, the next Overnight Hours session, the order will be canceled and, subject to\n-the order\u2019s time-in-force instructions, re-routed to one or more 24H Market Makers, which may execute the\n-order on a principal basis or route the order for execution to one or more 24H ATSs; (10) if the order is\n-unexecuted as of the end of, or shortly before the end of, the Overnight Hours session, the order will be\n-canceled and, subject to the order\u2019s time-in-force instructions, re-routed to one or more 24H Market Makers,\n-which may execute the order on a principal basis or route the order for execution to another market center;\n-and (11) if the order is canceled and re-routed as described in (9) or (10) above, the order will not be eligible\n-for execution during the period of time between the cancelation of the order and its re-routing.\n+If Robinhood 24 Hour Market trading is available to you, you understand and agree that 24 Hour Market\n+trading is subject to the terms of the Extended Hours Trading Disclosure.\n As a customer of Robinhood, you understand that you have the ability to place certain orders in a queue for\n@@ -657,2 +631,3 @@\n order in which they are received, and orders based on Queued Orders are sent out for execution after the\n+20261217-6207471-19754204\n the next day of trading. If you submit a single or multiple Queued Order requests to buy one or more\n@@ -677,8 +652,10 @@\n Options markets are structurally different from equities markets in that all options trades must occur on an\n-exchange. Robinhood routes all options orders to other broker-dealers for execution. Executing brokerdealers, at their discretion and subject to their best execution obligations, may handle orders by routing\n-them to exchanges, participating in price improvement mechanisms on those exchanges, or directing orders\n-to other market makers or floor brokers for execution on an exchange. In the course of such handling and in\n-light of prevailing market conditions, an order may be displayed on an exchange at a price superior to the\n-order\u2019s limit price at order entry. The above practices by executing broker-dealers may affect execution\n-speed and the likelihood of execution and may involve the risk of adverse market movement.\n+exchange. Robinhood routes options orders to other broker-dealers or directly to the exchange on which\n+those options are listed for execution. Executing broker-dealers, at their discretion and subject to their best\n+execution obligations, may handle orders by routing them to exchanges, participating in price improvement\n+mechanisms on those exchanges, or directing orders to other market makers or floor brokers for execution\n+on an exchange. In the course of such handling and in light of prevailing market conditions, an order may be\n+displayed on an exchange at a price superior to the order\u2019s limit price at order entry. The above practices by\n+executing broker-dealers may affect execution speed and the likelihood of execution and may involve the\n+risk of adverse market movement.\n You understand that Robinhood may implement certain risk controls to assist in minimizing adverse market\n@@ -692,3 +669,2 @@\n executions, reports of executions, and updating of quotations in trading Bulletin Board Stocks. Robinhood\n-20261102-6079757-19357955\n Financial in its sole discretion may require limit orders on certain Bulletin Board Stock transactions.\n@@ -715,2 +691,3 @@\n responsible for any third-party website or anything contained on or connected with any third-party\n+20261217-6207471-19754204\n website.\n@@ -755,3 +732,2 @@\n EMPLOYEES AND AGENTS, AND THE PROVIDERS (COLLECTIVELY, THE \u201cROBINHOOD PARTIES\u201d) WILL\n-20261102-6079757-19357955\n NOT BE RESPONSIBLE TO YOU OR TO THIRD PARTIES FOR ANY LOSSES YOU INCUR (MEANING\n@@ -780,2 +756,3 @@\n shall not be construed as limiting your rights under FINRA rules or regulations or under applicable\n+20261217-6207471-19754204\n law to (i) bring a claim against Robinhood in any forum, including arbitration, that you would be\n@@ -820,3 +797,2 @@\n government restrictions, force majeure (as defined in this Agreement), market data availability or quality,\n-20261102-6079757-19357955\n exchange rulings or suspension of trading. This Agreement does not seek indemnification for costs or\n@@ -844,2 +820,3 @@\n SEC website and the FINRA website.\n+20261217-6207471-19754204\n 15.2. Closed-End Funds.\n@@ -883,3 +860,2 @@\n Robinhood of the death of any Trustee or Grantor. Upon receipt of notice of a Trustee's death, Robinhood\n-20261102-6079757-19357955\n may immediately restrict that Trustee's access to the Trust Account and may restrict the Trust Account\n@@ -907,2 +883,3 @@\n United States Person (including a U.S. resident alien) as such term is defined in section 7701(a)(30) of the\n+20261217-6207471-19754204\n Internal Revenue Code of 1986, as amended (\u201cU.S. Person\u201d). If a correct Taxpayer Identification Number is\n@@ -945,3 +922,2 @@\n market center for execution, Robinhood\u2019s order-routing policies, taking into consideration the factors\n-20261102-6079757-19357955\n referenced above, are designed to seek favorable transaction processing for customers. The nature and\n@@ -952,11 +928,12 @@\n You understand that Robinhood does not charge fees or commissions for executing buy and sell orders for\n-equities and equity options. Index options will be charged a per contract fee. You understand that other fees\n-may apply. The current fees are included in the Fee Schedule available on the Platform. You agree to pay\n-any such fees at the then-prevailing rate. You acknowledge that the prevailing fees may change and that\n-change may occur without notice. You agree to be bound by such changes once they are posted in the fee\n-schedule available on the Platform. Robinhood reserves the right to vary rates and fees among customers in\n-connection with special offers, promotions, arrangements, or account criteria such as account value/balance\n-or customer loyalty. You also agree to pay all applicable federal, state, local, and foreign taxes, and any\n-fees, costs, or expenses incurred by Robinhood in connection with collection of any unpaid balance due on\n-your Account, including attorney\u2019s fees allowed by law.\n+equities and equity options. Index options will be charged a per contract fee. KPI Binary Options will be\n+charged a per contract fee and are also subject to an exchange fee, as described in the Fee Schedule. You\n+understand that other fees may apply. The current fees are included in the Fee Schedule available on the\n+Platform. You agree to pay any such fees at the then-prevailing rate. You acknowledge that the prevailing\n+fees may change and that change may occur without notice. You agree to be bound by such changes once\n+they are posted in the fee schedule available on the Platform. Robinhood reserves the right to vary rates and\n+fees among customers in connection with special offers, promotions, arrangements, or account criteria such\n+as account value/balance or customer loyalty. You also agree to pay all applicable federal, state, local, and\n+foreign taxes, and any fees, costs, or expenses incurred by Robinhood in connection with collection of any\n+unpaid balance due on your Account, including attorney\u2019s fees allowed by law.\n You authorize Robinhood to automatically debit your Account for any fees, charges or other amounts owed\n@@ -967,5 +944,6 @@\n Robinhood may decline to extend margin for any fee or charge.\n+20261217-6207471-19754204\n 21.\n+21.1.\n ACH Transactions.\n-21.1.\n Debit Transactions.\n@@ -1008,3 +986,2 @@\n be deemed to have been made on the next Business Day.\n-20261102-6079757-19357955\n You agree that Robinhood may use any means which Robinhood, in its sole discretion, considers suitable to\n@@ -1027,2 +1004,3 @@\n stock traded OTC has a corporate action that results in fractional shares, Robinhood may sell any fractional\n+20261217-6207471-19754204\n portion of the OTC security.\n@@ -1044,3 +1022,3 @@\n Robinhood Financial deems limit orders that are eligible for execution during the Robinhood 24 Hour Market to\n-be not held, as discussed in Section 10.\n+be not held, as discussed in Robinhood\u2019s Extended Hours Trading Disclosure.\n An equity order you enter may be a market order or a limit order with a preset limit price, as described in\n@@ -1065,3 +1043,2 @@\n before the issuer\u2019s announced payment date. Robinhood may modify, suspend, or discontinue Early\n-20261102-6079757-19357955\n Dividends at any time without prior notice. If Robinhood suspends or discontinues one or more Early\n@@ -1087,2 +1064,3 @@\n three Business Days after you notify Robinhood of your intention to enroll an eligible security through the\n+20261217-6207471-19754204\n Platform. \u201cEligible Security\u201d means all shares available for fractional investing through Robinhood. You\n@@ -1127,3 +1105,2 @@\n participation in the DRIP will not affect any obligations that may result from transactions initiated prior to\n-20261102-6079757-19357955\n Robinhood\u2019s receipt and processing of your notice.\n@@ -1148,2 +1125,3 @@\n Dividend reinvestment may result in your owning interests in Fractional Shares of a security. You will be\n+20261217-6207471-19754204\n entitled to receive future dividend payments on your Fractional Shares, although other corporate actions may\n@@ -1188,3 +1166,2 @@\n notice.\n-20261102-6079757-19357955\n Orders to invest in a security pursuant to your instructions provided in connection with your participation\n@@ -1208,2 +1185,3 @@\n receive future dividend payments on your Fractional Shares, although other corporate actions may result in",
+   "added": 74,
+   "removed": 97
+  },
+  {
+   "service": "Roblox",
+   "page": "terms",
+   "url": "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "diff": "@@ -3116,67 +3116,67 @@\n Roblox Terms\n-TE - Roblox \u0c09\u0c2a\u0c2f\u0c4b\u0c17 \u0c28\u0c3f\u0c2c\u0c02\u0c27\u0c28\u0c32\u0c41 20261101.pdf\n-900 KB\n+TE - Roblox \u0c09\u0c2a\u0c2f\u0c4b\u0c17 \u0c28\u0c3f\u0c2c\u0c02\u0c27\u0c28\u0c32\u0c41 20261210.pdf\n+2 MB\n Download\n-HI - Roblox \u092a\u094d\u0932\u0948\u091f\u092b\u093c\u0949\u0930\u094d\u092e \u0915\u0947 \u0909\u092a\u092f\u094b\u0917 \u0915\u0940 \u0936\u0930\u094d\u0924\u0947\u0902 20261101.pdf\n-900 KB\n+HI - Roblox \u092a\u094d\u0932\u0948\u091f\u092b\u093c\u0949\u0930\u094d\u092e \u0915\u0947 \u0909\u092a\u092f\u094b\u0917 \u0915\u0940 \u0936\u0930\u094d\u0924\u0947\u0902 20261210.pdf\n+2 MB\n Download\n-AR - \u0634\u0631\u0648\u0637 \u0627\u0633\u062a\u062e\u062f\u0627\u0645 Roblox 20261101.pdf\n+AR - \u0634\u0631\u0648\u0637 \u0627\u0633\u062a\u062e\u062f\u0627\u0645 Roblox 20261210.pdf\n+2 MB\n+Download\n+ZH-TW - Roblox \u4f7f\u7528\u689d\u6b3e 20261210.pdf\n+4 MB\n+Download\n+VI - \u0110ie\u0302\u0300u khoa\u0309n Su\u031b\u0309 du\u0323ng cu\u0309a Roblox 20261210.pdf\n 1 MB\n Download\n-ZH-TW - Roblox \u4f7f\u7528\u689d\u6b3e 20261101.pdf\n+ZH-CN - Roblox\u4f7f\u7528\u6761\u6b3e 20261210.pdf\n+3 MB\n+Download\n+TR - Roblox Kullan\u0131m Kos\u0327ullar\u0131 20261210.pdf\n 1 MB\n Download\n-VI - \u0110ie\u0302\u0300u khoa\u0309n Su\u031b\u0309 du\u0323ng cu\u0309a Roblox 20261101.pdf\n-900 KB\n-Download\n-ZH-CN - Roblox\u4f7f\u7528\u6761\u6b3e 20261101.pdf\n-1000 KB\n-Download\n-TR - Roblox Kullan\u0131m Kos\u0327ullar\u0131 20261101.pdf\n-500 KB\n-Download\n-ES - Te\u0301rminos de uso de Roblox 20261101.pdf\n-400 KB\n-Download\n-EN-US Roblox Terms of Use 20261101.pdf\n-400 KB\n-Download\n-TA - Roblox \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1 \u0bb5\u0bbf\u0ba4\u0bbf\u0bae\u0bc1\u0bb1\u0bc8\u0b95\u0bb3\u0bcd 20261101.pdf\n-900 KB\n-Download\n-PL - Warunki korzystania z Roblox 20261101.pdf\n-600 KB\n-Download\n-TH - \u0e02\u0e49\u0e2d\u0e01\u0e33\u0e2b\u0e19\u0e14\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19\u0e02\u0e2d\u0e07 Roblox 20261101.pdf\n-700 KB\n-Download\n-ID - Roblox Ketentuan Penggunaan 20261101.pdf\n-400 KB\n-Download\n-IT - Condizioni di utilizzo di Roblox 20261101.pdf\n-400 KB\n-Download\n-DE - Nutzungsbedingungen von Roblox 20261101.pdf\n-400 KB\n-Download\n-KO - Roblox \u110b\u1175\u110b\u116d\u11bc \u110b\u1163\u11a8\u1100\u116a\u11ab 20261101.pdf\n+ES - Te\u0301rminos de uso de Roblox 20261210.pdf\n 1 MB\n Download\n-MR - Roblox \u0935\u093e\u092a\u0930\u093e\u091a\u094d\u092f\u093e \u0905\u091f\u0940 20261101.pdf\n-800 KB\n-Download\n-JA - Roblox\u5229\u7528\u898f\u7d04 20261101.pdf\n+EN-US - Roblox Terms of Use 20261210.pdf\n 1 MB\n Download\n-NL - Roblox past het gebruiksvoorwaarden 20261101.pdf\n-400 KB\n+TA - Roblox \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1 \u0bb5\u0bbf\u0ba4\u0bbf\u0bae\u0bc1\u0bb1\u0bc8\u0b95\u0bb3\u0bcd 20261210.pdf\n+1 MB\n Download\n-FR - Conditions d'utilisation de Roblox 20261101.pdf\n-400 KB\n+PL - Warunki korzystania z Roblox 20261210.pdf\n+1 MB\n Download\n-PT-BR - Termos de Uso da Roblox 20261101.pdf\n-400 KB\n+TH - \u0e02\u0e49\u0e2d\u0e01\u0e33\u0e2b\u0e19\u0e14\u0e01\u0e32\u0e23\u0e43\u0e0a\u0e49\u0e07\u0e32\u0e19\u0e02\u0e2d\u0e07 Roblox 20261210.pdf\n+1 MB\n Download\n-BN-IN - Roblox \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0\u09c7\u09b0 \u09b6\u09b0\u09cd\u09a4\u09be\u09ac\u09b2\u09c0 20261101.pdf\n-800 KB\n+ID - Roblox Ketentuan Penggunaan 20261210.pdf\n+1 MB\n+Download\n+IT - Condizioni di utilizzo di Roblox 20261210.pdf\n+1 MB\n+Download\n+DE - Nutzungsbedingungen von Roblox 20261210.pdf\n+1 MB\n+Download\n+KO - Roblox \u110b\u1175\u110b\u116d\u11bc \u110b\u1163\u11a8\u1100\u116a\u11ab 20261210.pdf\n+2 MB\n+Download\n+MR - Roblox \u0935\u093e\u092a\u0930\u093e\u091a\u094d\u092f\u093e \u0905\u091f\u0940 20261210.pdf\n+2 MB\n+Download\n+JA - Roblox\u5229\u7528\u898f\u7d04 20261210.pdf\n+3 MB\n+Download\n+NL - Roblox past het gebruiksvoorwaarden 20261210.pdf\n+1 MB\n+Download\n+FR - Conditions d'utilisation de Roblox 20261210.pdf\n+1 MB\n+Download\n+PT-BR - Termos de Uso da Roblox 20261210.pdf\n+1 MB\n+Download\n+BN-IN - Roblox \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0\u09c7\u09b0 \u09b6\u09b0\u09cd\u09a4\u09be\u09ac\u09b2\u09c0 20261210.pdf\n+2 MB\n Download",
+   "added": 52,
+   "removed": 52
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -586,2 +586,2 @@\n All rights reserved.\n-Device ID: 1119b202-fd20-4eba-a172-54db955f88f7\n+Device ID: 5a31e0c9-eeb4-4f3c-93c7-df16b4d482c9",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Netlify",
+   "page": "terms",
+   "url": "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/",
+   "diff": "@@ -31,12 +31,4 @@\n those sites and applications, and AI Inputs and AI Outputs (as defined in Section 7.1).\n-\u201cDPA\u201d\n-means\n-the\n-Netlify\n-Data\n-Processing\n-Agreement\n-available\n-https://www.netlify.com/pdf/netlify-dpa.pdf, as updated from time to time, or such other data processing\n-agreement as the parties may execute.\n+\u201cDPA\u201d means the Netlify Data Processing Agreement available at https://www.netlify.com/pdf/netlifydpa.pdf, as updated from time to time, or such other data processing agreement as the parties may\n+execute.\n \u201cIntellectual Property Rights\u201d means all patents, copyrights, trademarks, service marks, trade secrets,\n@@ -45,3 +37,3 @@\n Self-Serve Subscription Agreement\u200b\n-Nov 2026\n+Dec 2026\n \u201cNetlify Service Guides\u201d means the application programming interfaces, software development kits,\n@@ -92,5 +84,5 @@\n rights; or (d) use the Services to store code, files, scripts, agents, or programs intended to cause\n-Self-Serve Subscription Agreement\u200b\n-Nov 2026\n harm, including viruses, worms, malware, or Trojan horses. Customer will respond promptly to any\n+Self-Serve Subscription Agreement\u200b\n+Dec 2026\n reasonable request by Netlify in the event of any actual or anticipated breach of this Section 2.5.\n@@ -143,3 +135,3 @@\n Self-Serve Subscription Agreement\u200b\n-Nov 2026\n+Dec 2026\n prior notice to allow it to seek a protective order or other remedy and reasonably cooperates with\n@@ -148,11 +140,10 @@\n 4.1\u200b\n-Plans and Fees. Customer may select either a plan for which Netlify charges subscription or\n-usage-based fees (a \u201cPaid Plan\u201d) or a plan that Netlify offers with no subscription or usage-based\n-fees (the \u201cFree Usage Tier\u201d). If Customer selects a Paid Plan, Customer will pay the fees for that Paid\n-Plan and any usage-based fees for use exceeding the capacity included in it, as described in the\n-applicable plan description (collectively, \u201cFees\u201d). Customer will not be charged for use on the Free\n-Usage Tier, and Netlify may pause the affected Services if that use exceeds the capacity included in\n-the Free Usage Tier. Customer may upgrade to any other plan that Netlify then offers at any time\n-during the Subscription Term, and may downgrade to any other plan, including the Free Usage Tier,\n-effective at the end of the then-current Subscription Term.\n+Plans and Fees. Customer may select either a plan for which Netlify charges subscription or usagebased fees (a \u201cPaid Plan\u201d) or a plan that Netlify offers with no subscription or usage-based fees (the\n+\u201cFree Usage Tier\u201d). If Customer selects a Paid Plan, Customer will pay the fees for that Paid Plan and\n+any usage-based fees for use exceeding the capacity included in it, as described in the applicable\n+plan description (collectively, \u201cFees\u201d). Customer will not be charged for use on the Free Usage Tier,\n+and Netlify may pause the affected Services if that use exceeds the capacity included in the Free\n+Usage Tier. Customer may upgrade to any other plan that Netlify then offers at any time during the\n+Subscription Term, and may downgrade to any other plan, including the Free Usage Tier, effective at\n+the end of the then-current Subscription Term.\n 4.2\u200b\n@@ -161,6 +152,4 @@\n plan description, including by purchasing credits in advance that are drawn down as the Services are\n-used. Except as expressly provided in this Agreement, all Fees are non-cancellable and\n-non-refundable, including if Customer terminates before the end of the Subscription Term. If\n-Customer terminates, Customer will continue to have access to the Services through the end of the\n-then-current Subscription Term.\n+used. Except as expressly provided in this Agreement, all Fees are non-cancellable and nonrefundable, including if Customer terminates before the end of the Subscription Term. If Customer\n+terminates, Customer will continue to have access to the Services through the end of the thencurrent Subscription Term.\n 4.3\u200b\n@@ -190,3 +179,3 @@\n Self-Serve Subscription Agreement\u200b\n-Nov 2026\n+Dec 2026\n Intellectual Property Rights and Customer Content\n@@ -205,9 +194,11 @@\n enforce this Agreement, to comply with applicable law, as described in Section 6.6 (Verified\n-Domains), and as described in the DPA (if applicable). Netlify will not use Customer Content,\n-including in aggregated or de-identified form, to train or fine-tune artificial intelligence or machine\n-learning models, whether Netlify\u2019s or a third party\u2019s, unless Customer expressly opts in. Netlify will\n-maintain appropriate administrative, technical, and physical security measures to protect Customer\n-Content against unauthorized access, disclosure, and loss, as further described at\n-https://www.netlify.com/security/. Customer is solely responsible for creating backup copies of\n-Customer Content at its sole expense.\n+Domains), to share aggregated, non-identifying information about Customer\u2019s publicly accessible\n+sites with the organization that controls the email domain on Customer\u2019s account (other than a\n+domain used to provide email services to the general public, such as gmail.com or outlook.com), and\n+as described in the DPA (if applicable). Netlify will not use Customer Content, including in aggregated\n+or de-identified form, to train or fine-tune artificial intelligence or machine learning models, whether\n+Netlify\u2019s or a third party\u2019s, unless Customer expressly opts in. Netlify will maintain appropriate\n+administrative, technical, and physical security measures to protect Customer Content against\n+unauthorized access, disclosure, and loss, as further described at https://www.netlify.com/security/.\n+Customer is solely responsible for creating backup copies of Customer Content at its sole expense.\n 6.3\u200b\n@@ -239,5 +230,5 @@\n it owns or controls may ask Netlify to verify its ownership or control of that domain. If Netlify verifies\n+Self-Serve Subscription Agreement\u200b\n+Dec 2026\n that an organization owns or controls the domain of the email address associated with Customer\u2019s\n-Self-Serve Subscription Agreement\u200b\n-Nov 2026\n account, Netlify may disclose to that organization the existence of Customer\u2019s account, its plan type,\n@@ -259,17 +250,10 @@\n direct contractual relationship with Customer. The terms of service and usage policies that apply to\n-each\n-model\n-(\u201cModel\n-Terms\u201d)\n-are\n-listed\n-https://docs.netlify.com/build/build-with-ai/security-and-privacy-for-ai-features/#current-providers.\n-Netlify may add or change Model Providers in accordance with the DPA or on reasonable prior\n-notice. Customer will comply, and will require its end users to comply, with the applicable Model\n-Terms, including any use restrictions, age requirements, and geographic restrictions, and Customer\u2019s\n-access to each AI model is conditioned on compliance with its Model Terms. Customer is responsible\n-for determining whether each AI model and its Model Terms are suitable for Customer\u2019s use. Netlify\n-or the applicable Model Provider may suspend access to an AI model if its Model Terms are violated.\n-Each Model Provider, not Netlify, determines where it processes AI Inputs and AI Outputs, which may\n-be outside the United States.\n+each AI model (\u201cModel Terms\u201d) are listed at https://docs.netlify.com/build/build-with-ai/securityand-privacy-for-ai-features/#current-providers. Netlify may add or change Model Providers in\n+accordance with the DPA or on reasonable prior notice. Customer will comply, and will require its\n+end users to comply, with the applicable Model Terms, including any use restrictions, age\n+requirements, and geographic restrictions, and Customer\u2019s access to each AI model is conditioned on\n+compliance with its Model Terms. Customer is responsible for determining whether each AI model\n+and its Model Terms are suitable for Customer\u2019s use. Netlify or the applicable Model Provider may\n+suspend access to an AI model if its Model Terms are violated. Each Model Provider, not Netlify,\n+determines where it processes AI Inputs and AI Outputs, which may be outside the United States.\n 7.2\u200b\n@@ -295,3 +279,3 @@\n Self-Serve Subscription Agreement\u200b\n-Nov 2026\n+Dec 2026\n discontinue Beta Services at any time (including Customer Content stored as part of the Beta\n@@ -340,3 +324,3 @@\n Self-Serve Subscription Agreement\u200b\n-Nov 2026\n+Dec 2026\n Indemnification\n@@ -387,3 +371,3 @@\n Self-Serve Subscription Agreement\u200b\n-Nov 2026\n+Dec 2026\n 10\u200b\n@@ -433,3 +417,3 @@\n Self-Serve Subscription Agreement\u200b\n-Nov 2026\n+Dec 2026\n 11.3\u200b Termination for Breach. For Paid Plan Customers, either party may terminate this Agreement if the\n@@ -478,3 +462,3 @@\n Self-Serve Subscription Agreement\u200b\n-Nov 2026\n+Dec 2026\n 13.2\u200b Third-Party Software. The Services may contain features designed to interoperate with Third-Party\n@@ -523,3 +507,3 @@\n Self-Serve Subscription Agreement\u200b\n-Nov 2026\n+Dec 2026\n jurisdiction of those courts for that purpose. The United Nations Convention on Contracts for the\n@@ -550,6 +534,5 @@\n to its subject matter. It replaces and supersedes all prior or contemporaneous written and oral\n-agreements with respect to its subject matter, including the terms of any previously agreed-to\n-non-disclosure agreement. Any other terms or pre-printed terms on or attached to any purchase\n-order, invoice, quote, or acknowledgement Customer provides will be void and of no effect unless\n-signed by an authorized representative of Netlify.\n+agreements with respect to its subject matter, including the terms of any previously agreed-to nondisclosure agreement. Any other terms or pre-printed terms on or attached to any purchase order,\n+invoice, quote, or acknowledgement Customer provides will be void and of no effect unless signed by\n+an authorized representative of Netlify.\n 17.5\u200b Independent Contractors. The relationship of the parties is that of independent contractors; neither\n@@ -567,3 +550,3 @@\n Self-Serve Subscription Agreement\u200b\n-Nov 2026\n+Dec 2026\n modifications will be deemed accepted by Customer and will take effect thirty (30) days after Netlify\n@@ -577,2 +560,2 @@\n Self-Serve Subscription Agreement\u200b\n-Nov 2026\n+Dec 2026",
+   "added": 47,
+   "removed": 64
+  },
+  {
+   "service": "Netlify",
+   "page": "privacy",
+   "url": "https://www.netlify.com/privacy/",
+   "diff": "@@ -83,2 +83,6 @@\n Performance of a Contract; Legitimate Interest. You can opt out of domain visibility at any time (see Section 8).\n+Purpose of Processing\n+: Sharing aggregated site information with organizations. If your account uses an email address on a domain controlled by an organization, we may share with that organization aggregated, non-identifying information about publicly accessible sites created by accounts that use email addresses on that domain, as described in Section 4.\n+Legal Basis:\n+Legitimate Interest\n 4. Disclosure of Personal Data\n@@ -101,2 +105,4 @@\n : if your account uses an email address on a domain controlled by an organization that has verified that domain with us, we may show that organization\u2019s authorized administrators that your account exists, its plan type, and the names, URLs, and last deploy dates of your publicly accessible sites. We do not show your name, email address, username, payment information, site content, or any private or password-protected site. Each verified organization must agree to limit its use of this information to administering and securing its use of the Netlify Services, and not to use it for marketing, resale, or further disclosure. If the organization also has a subscription agreement with us, your account may move into it after notice to you, after which the organization can access and manage your account and its content.\n+Organizations That Control Your Email Domain\n+: if your account uses an email address on a domain controlled by an organization (other than a domain used to provide email services to the general public, such as gmail.com or outlook.com), we may share with that organization aggregated information about publicly accessible sites created by accounts that use email addresses on that domain, such as how many there are, the general categories they fall into, and the general kinds of content they contain. This information does not identify you or any individual site, and we never share information about private or password-protected sites this way.\n 5. International Transfer of Personal Data",
+   "added": 6,
+   "removed": 0
+  },
+  {
+   "service": "Citi",
+   "page": "pricing",
+   "url": "https://www.citi.com/banking/checking-account",
+   "diff": "@@ -47,4 +47,2 @@\n Start your application\n-Apply in person\n-Schedule an appointment\n Looking for a lower-cost checking account?",
+   "added": 0,
+   "removed": 2
+  },
+  {
+   "service": "Gemini",
+   "page": "privacy",
+   "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+   "diff": "@@ -45,2 +45,3 @@\n How is my data used to make calls & send messages with Connected Apps in Gemini?\n+What happens to my data when I use the new Google Messages connected app?\n Tasks in Gemini\n@@ -709,2 +710,39 @@\n is off.\n+What happens to my data when I use the new Google Messages connected app?\n+If you\u2019re an eligible user and choose to connect\n+Google Messages in Android beta\n+on your Android phone (off by default):\n+Your eligible sent and received messages on your Android phone are encrypted on your device and synced to\n+Google\u2019s Private AI Compute\n+Gemini can receive data based on your messages from Private AI Compute to help respond to you. Data shared may relate to topics you find sensitive. Unused data remains private to you.\n+When you connect Google Messages in Android beta with Gemini\n+Private AI Compute & what is shared with Gemini:\n+Private AI Compute stores your synced messages in encrypted cloud storage within protected, hardware-isolated environments, using encryption keys stored on your device. Safeguards within Private AI Compute are designed to ensure Gemini only has access to relevant information to assist you, such as summarized texts or specific messages when you explicitly ask for them. The data shared with Gemini is subject to the\n+Google Privacy Policy\n+and the\n+Gemini Apps Privacy Notice\n+. Unused messages stay encrypted in Private AI Compute, where they can\u2019t be seen or accessed by anyone, including Google.\n+End-to-end encryption:\n+Connecting Google Messages in Android beta doesn\u2019t change how end-to-end encryption works for eligible messages as they travel between your phone and the phone you message.\n+Learn more about how end-to-end encryption in Google Messages provides more security\n+Model training & human review:\n+Unused messages in Private AI Compute are not used to train generative AI models or seen by human reviewers. Connecting Google Messages in Android beta doesn\u2019t let Google train generative AI models directly on your entire message history.\n+Message information that leaves Private AI Compute and is shared with Gemini is saved and handled like your other Gemini history per the\n+Gemini Apps Privacy Notice\n+. This means, depending on your settings, Google uses your chat content, including your messages info that becomes part of it, to train generative AI models.\n+Gemini could share messages data with other Google and third-party services you have connected. Data that Gemini shares with other Google services to complete a request is used per the\n+Google Privacy Policy\n+, including for product improvement. Third-party services process data according to their own privacy policies.\n+How to control & manage your data\n+If you want to remove message details or summaries already shared in past Gemini chats, you can review and delete your history any time in\n+Gemini History\n+. You can also manage or delete information in your\n+memory summary\n+. You can also\n+control whether your chat content is used to train generative AI models\n+You can disconnect Google Messages in Android beta at any time in Connected Apps settings.\n+Learn how to manage Connected Apps in Gemini\n+and\n+learn more about connecting or disconnecting Google Messages\n+When you disconnect Google Messages in Android beta in Gemini, syncing to Private AI Compute and sharing with Gemini stop immediately. Disconnecting Google Messages in Android beta\u2014or deleting or editing a message in the Google Messages app\u2014doesn\u2019t delete message information already shared in past Gemini chats. If you delete or edit a message in Google Messages, your experience in Gemini may not be affected until days later. Conversely, deleting your Gemini history doesn\u2019t delete your messages in Google Messages.\n Tasks in Gemini",
+   "added": 38,
+   "removed": 0
+  }
+ ]
+}

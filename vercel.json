@@ -196,21 +196,6 @@
       "statusCode": 301
     },
     {
-      "source": "/services/x",
-      "destination": "/services.html#x",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/x/",
-      "destination": "/services.html#x",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/x/index.html",
-      "destination": "/services.html#x",
-      "statusCode": 301
-    },
-    {
       "source": "/index.html",
       "destination": "/",
       "statusCode": 301

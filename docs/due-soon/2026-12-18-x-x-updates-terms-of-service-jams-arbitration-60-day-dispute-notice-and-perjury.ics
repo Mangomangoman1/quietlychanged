@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:X · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-18-x-x-updates-terms-of-service-jams-arbitration-60-day-disput
+ e-notice-and-perjury@quietlychanged.com
+DTSTAMP:20261218T131641Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:X: Takes effect
+DESCRIPTION:X switches fallback arbitration from AAA to JAMS with a 60-day
+  pre-filing dispute notice\, narrows Texas court venue\, and requires a p
+ erjury affirmation for explicit content.\n\nhttps://quietlychanged.com/ch
+ anges/2026-12-18-x-x-updates-terms-of-service-jams-arbitration-60-day-dis
+ pute-notice-and-perjury/
+URL:https://quietlychanged.com/changes/2026-12-18-x-x-updates-terms-of-ser
+ vice-jams-arbitration-60-day-dispute-notice-and-perjury/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: X — Takes effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Robinhood · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-18-robinhood-robinhood-adds-kpi-binary-options-fees-and-moves-
+ 24-hour-market-rules@quietlychanged.com
+DTSTAMP:20261218T131641Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Robinhood: Updated
+DESCRIPTION:Robinhood adds per-contract and exchange fees for KPI Binary O
+ ptions and removes 11-point 24 Hour Market rules (and its conflict-contro
+ l clause) from the Customer Agreement.\n\nhttps://quietlychanged.com/chan
+ ges/2026-12-18-robinhood-robinhood-adds-kpi-binary-options-fees-and-moves
+ -24-hour-market-rules/
+URL:https://quietlychanged.com/changes/2026-12-18-robinhood-robinhood-adds
+ -kpi-binary-options-fees-and-moves-24-hour-market-rules/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Robinhood — Updated
+END:VALARM
+END:VEVENT
+END:VCALENDAR
