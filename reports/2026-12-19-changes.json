@@ -1,0 +1,47 @@
+[
+ {
+  "service": "Instacart",
+  "page": "privacy",
+  "headline": "Instacart updates Privacy Policy to train AI models on your data and cover AI assistants, voice recordings, and agent platforms",
+  "tldr": "Instacart's Dec 18 Privacy Policy lets it train AI models on your personal information, collects AI chat logs, voice recordings, and uploaded photos, and covers data sharing with connected AI agent platforms.",
+  "impact": 2,
+  "effective": "2026-12-18",
+  "deadline": "Took effect",
+  "themes": [
+   "ai-and-your-data"
+  ],
+  "redline": [
+   {
+    "before": "",
+    "after": "We use your Personal Information to provide, develop, and improve features that use artificial intelligence (AI) and machine learning, such as our AI assistant and chatbots, including to train our AI and machine learning models.",
+    "label": "Section 2 · Information Uses — Develop and use artificial intelligence",
+    "note": "A new subsection explicitly authorizes Instacart to train its AI and machine learning models on your personal information, with no dedicated AI-training opt-out listed.",
+    "src": "raw"
+   },
+   {
+    "before": "We collect any other information that you choose to provide during your interactions with our Services, including your responses to surveys that you choose to participate in (for example customer satisfaction surveys) or information that you provide directly to us regarding an experience with one of our retailers.",
+    "after": "We collect any information that you choose to provide during your interactions with our Services, including AI assistant conversation logs, audio recording if you use our speech to text features, photos you upload (such as when capturing your shopping list), your responses to surveys that you choose to participate in (for example customer satisfaction surveys), or information that you provide directly to us regarding an experience with one of our retailers.",
+    "label": "Section 1 · Information We Collect — Information you submit",
+    "note": "Adds AI assistant conversation logs, speech-to-text audio recordings, and uploaded photos (such as shopping lists) to the personal data Instacart collects.",
+    "src": "raw"
+   },
+   {
+    "before": "We also share your Personal Information with Instacart partners whose services we have integrated into our own, or those who have integrated certain Instacart services into their sites or applications, such as your contact and order information.",
+    "after": "We also share your Personal Information with Instacart partners whose services we have integrated into our own, or those who have integrated certain Instacart services into their sites, applications, AI assistants or agent platforms you choose to use. Depending on which services you use, we may share information such as your contact, order, delivery, cart, search, and other activity information.",
+    "label": "Section 3 · Information Disclosures — Instacart partners",
+    "note": "Connecting an external AI assistant or agent platform lets Instacart exchange your cart, search, order, delivery, and activity data with that partner.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "Disconnect any linked AI assistant or agent platform if you do not want your cart, search, and order activity shared with it.",
+   "Submit an opt-out of sale/targeted advertising or a deletion request through Instacart's privacy portal or by emailing customerprivacy@instacart.com, and enable Global Privacy Control (GPC) in your browser.",
+   "Avoid using speech-to-text or uploading photos with personal details if you do not want voice recordings or images stored and used under the updated policy."
+  ],
+  "what": "Instacart updated its Privacy Policy on December 18, 2026 to cover AI assistants, agentic shopping integrations, voice recordings, and AI model training.\n\nChange 1: AI model training on your Personal Information. Section 2 (Information Uses) adds a new \"Develop and use artificial intelligence\" subsection stating Instacart uses your Personal Information to provide, develop, and improve AI and machine learning features, \"including to train our AI and machine learning models.\" Section 11 (Your Privacy Choices) does not list a standalone opt-out for AI training.\n\nChange 2: AI chat logs, speech-to-text audio, and uploaded photos. Under \"Information you submit\" (Section 1) and the Summary Table (Section 4), Instacart now explicitly collects AI assistant conversation logs, voice/audio recordings when you use speech-to-text features, and photos you upload (such as when capturing a shopping list).\n\nChange 3: Two-way data sharing with AI assistants and agent platforms. The policy's scope now explicitly covers \"partner integrations, and any AI or agentic features we may offer.\" When you connect an external AI assistant or agent platform to your Instacart account, that platform can send your requests, cart, and search information to Instacart, and Instacart can share your contact, order, delivery, cart, search, and other activity information back. The policy notes you can disconnect a connected AI assistant or agent platform at any time.\n\nChange 4: Personalized item-level savings, age-range checks, and business admin sharing. Section 2 expands personalization to specify using past purchase history or loyalty account status to offer \"personalized savings at the item or order level through coupons, promotions, and other discounts.\" Section 1 adds that, where legally required, Instacart may obtain your age range from third parties such as an app store. Section 3 adds loyalty numbers and delivery-location photos to the data shared with personal shoppers, adds an \"Instacart Business integrations\" clause letting business account admins direct Instacart to share order and digital receipt data with third parties they select, and removes the former standalone Restaurant Orders and Payment Processors sections. Under California disclosures (Section 12), sensitive Personal Information use is broadened to \"for permissible business purposes under applicable law, including as necessary to provide the Services.\"",
+  "who": "Instacart customers in the U.S. and Canada, especially anyone using Instacart's AI assistant, speech-to-text, photo shopping lists, connected third-party AI agents, or an Instacart Business account",
+  "url": "https://www.instacart.com/privacy",
+  "seo_title": "Instacart Privacy Policy update Dec 18, 2026: AI training, voice recordings, and AI agent sharing",
+  "seo_desc": "Instacart updated its Privacy Policy on Dec 18, 2026 to allow AI model training on personal data, collect AI chat logs, voice recordings, and uploaded photos, and share cart/order data with connected AI agent platforms."
+ }
+]

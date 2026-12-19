@@ -1,0 +1,1086 @@
+{
+ "date": "2026-12-19",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Bank of America",
+   "pricing",
+   "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ],
+  [
+   "Citi",
+   "pricing",
+   "https://www.citi.com/banking/checking-account"
+  ],
+  [
+   "Citi",
+   "terms",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  ],
+  [
+   "USPS",
+   "pricing",
+   "https://pe.usps.com/FuelSurcharge"
+  ],
+  [
+   "SiriusXM",
+   "pricing",
+   "https://www.siriusxm.com/plans/more"
+  ],
+  [
+   "SiriusXM",
+   "terms",
+   "https://www.siriusxm.com/customeragreement"
+  ],
+  [
+   "Gemini",
+   "terms",
+   "https://policies.google.com/terms/generative-ai/use-policy?hl=en-US&gl=US"
+  ],
+  [
+   "Gemini",
+   "privacy",
+   "https://support.google.com/gemini/answer/13594961?hl=en"
+  ],
+  [
+   "Capital One",
+   "terms",
+   "https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/"
+  ],
+  [
+   "Grubhub",
+   "terms",
+   "https://www.grubhub.com/legal/terms-of-use"
+  ],
+  [
+   "Grubhub",
+   "privacy",
+   "https://www.grubhub.com/legal/privacy-policy"
+  ],
+  [
+   "Instacart",
+   "terms",
+   "https://www.instacart.com/terms"
+  ],
+  [
+   "Instacart",
+   "privacy",
+   "https://www.instacart.com/privacy"
+  ]
+ ],
+ "failed": [
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/",
+   "too little text (0 chars; JS-rendered or bot wall)"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html",
+   "HTTP 202"
+  ],
+  [
+   "Google Chrome",
+   "privacy",
+   "https://support.google.com/chrome/answer/18797212?hl=en",
+   "HTTP 429"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Spotify",
+   "page": "pricing",
+   "url": "https://www.spotify.com/us/premium/",
+   "diff": "@@ -6,2 +6,5 @@\n videos\n+Cancel anytime\n+Try 3 months of Premium Individual for $0\n+$12.99 / month after\n Try 3 months for $0",
+   "added": 3,
+   "removed": 0
+  },
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -29,10 +29,20 @@\n New\n-New\n-New\n-New\n-New\n-New\n Finale\n+New\n+New\n+New\n+New\n+New\n+New\n Live and Upcoming\n ESPN Select includes ESPN+ only; ESPN Unlimited includes all ESPN networks and services. Terms apply.\n+LIVE\n+Sevilla FC vs. Racing Santander (Matchday #17)\n+Spanish LALIGA \u2022 2026\n+LIVE\n+Perth Glory vs. Western Sydney Wanderers FC\n+Australian A-League Women \u2022 2026\n+LIVE\n+Alemannia Aachen vs. MSV Duisburg\n+German 3. Liga \u2022 2026\n LIVE\n@@ -41,17 +51,2 @@\n Upcoming\n-The Golics\n-The Golics\n-Upcoming\n-Morgan State vs. Florida International\n-NCAA Women's Basketball \u2022 2026\n-Upcoming\n-William & Mary vs. Pennsylvania\n-NCAA Women's Basketball \u2022 2026\n-Upcoming\n-Penn State-Shenango vs. Youngstown State\n-NCAA Men's Basketball \u2022 2026\n-Upcoming\n-Hawk Talk\n-Hawk Talk with Brandon Schneider\n-Upcoming\n Grand Slam of Curling: Players' Cup\n@@ -59,10 +54,16 @@\n Upcoming\n-Towson vs. George Mason\n-NCAA Swimming & Diving \u2022 2026\n+Valencia CF vs. RCD Espanyol (Matchday #17)\n+Spanish LALIGA \u2022 2026\n Upcoming\n-Charlotte vs. UIC\n-NCAA Men's Basketball \u2022 2026\n+Excelsior vs. AZ\n+Dutch Eredivisie \u2022 2026\n Upcoming\n-The Rich Eisen Show\n-The Rich Eisen Show\n+FC Ingolstadt 04 vs. SV Meppen\n+German 3. Liga \u2022 2026\n+Upcoming\n+PFL Lyon\n+Professional Fighters League \u2022 2026\n+Upcoming\n+North Carolina Central vs. Florida International\n+NCAA Women's Basketball \u2022 2026\n Top 10 Series in the US today\n@@ -74,6 +75,6 @@\n Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+2026\n+Drama, Super Heroes, Science Fiction\n 2021\n Drama, Mystery, Comedy, Crime\n-2026\n-Drama, Super Heroes, Science Fiction\n 2026\n@@ -82,8 +83,8 @@\n Animation\n-2026\n-Adult Animation, Comedy, Holiday\n-2021\n-Sitcom, Comedy\n 2022\n Adventure, Kids, Animation, Holiday\n+2026\n+Music, Award Shows & Events, Holiday\n+2026\n+Adult Animation, Comedy, Holiday\n Top 10 Movies in the US today\n@@ -93,8 +94,10 @@\n Comedy\n+2004\n+Animation, Holiday, Fantasy, Family\n 1994\n Comedy, Fantasy\n-2004\n-Animation, Holiday, Fantasy, Family\n 2026\n Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+2002\n+Comedy, Crime\n 2025\n@@ -103,8 +106,6 @@\n Super Heroes, Action and Adventure, Science Fiction\n-2026\n-Comedy, Animation\n 2002\n Comedy, Fantasy\n-2002\n-Comedy, Crime\n+2026\n+Comedy, Animation\n Choose your plan",
+   "added": 39,
+   "removed": 38
+  },
+  {
+   "service": "Microsoft 365",
+   "page": "pricing",
+   "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+   "diff": "@@ -1,2 +1,2 @@\n-Start Microsoft 365 Premium with 30% off and do more with Copilot. See offer\n+See how Copilot powers everything you do in Microsoft 365. Discover more\n Limited-time offer",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Audible",
+   "page": "pricing",
+   "url": "https://www.audible.com/ep/memberbenefits",
+   "diff": "@@ -50,4 +50,2 @@\n $229.50/year\n-LIMITED TIME OFFER | $99 for a year of Premium\n-New and former members only, terms apply.\n Frequently Asked Questions",
+   "added": 0,
+   "removed": 2
+  },
+  {
+   "service": "Figma",
+   "page": "privacy",
+   "url": "https://www.figma.com/legal/privacy/",
+   "diff": "@@ -32,7 +32,3 @@\n 1. ABOUT\n-Figma, Inc. and its affiliates\u2019 (\u201c\n-Figma\n-,\u201d and \u201c\n-our\n-\u201d) goal is to make design accessible to all. This Privacy Policy will help you understand how we collect, use and disclose your personal information and assist you in exercising the privacy rights available to you.\n+Figma, Inc. and its affiliates\u2019 (\u201cFigma,\u201d \u201cwe,\u201d \u201cus,\u201d and \u201cour\u201d) goal is to make design accessible to all. This Privacy Policy will help you understand how we collect, use and disclose your personal information and assist you in exercising the privacy rights available to you.\n Capitalized terms not defined in this Privacy Policy have the meanings set forth in our\n@@ -40,4 +36,3 @@\n 2. SCOPE\n-This Privacy Policy applies to personal information processed by us, including on our websites (e.g., figma.com, designsystems.com and any other websites that we own or operate), our mobile applications, our application program interfaces, our design tool services, and our related online and offline offerings (collectively, the \u201c\n-Services\n+This Privacy Policy applies to personal information processed by us, including on our websites (e.g., figma.com, designsystems.com and any other websites that we own or operate), our mobile applications, our application program interfaces, our design tool services, and our related online and offline offerings (collectively, the \u201cServices\u201d).\n This Privacy Policy does not apply to any third-party websites, services or applications, even if they are accessible through our Services. In addition, a separate privacy notice, available upon request if it applies to you, governs processing relating to our current employees and contractors.\n@@ -54,8 +49,6 @@\n We may post job openings and opportunities on the Services. If you reply to one of these postings or otherwise provide us with your candidacy information, we will collect and process the information you provide to us.\n-Customer Content\n-. We collect applications and materials that are developed by you on the Services or uploaded to the Services by you or by third parties acting on your behalf. Customer Content may include personal information such as any names you use in your designs or your voice if you use any Figma voice features.\n-Usage Data\n-. We collect and analyze data and other information relating to the access, use, and performance of the Services (\u201c\n-Usage Data\n-\u201d). Examples of Usage Data include technical logs, metadata, telemetry data, Technical Data, as defined below, and usage information about Customer Content, such as how many times it is accessed. For clarity, Usage Data excludes Customer Content itself. Usage Data may include personal information such as information about your interactions with other users.\n+Customer Content.\n+We collect applications and materials that are developed by you on the Services or uploaded to the Services by you or by third parties acting on your behalf. Customer Content may include personal information such as any names you use in your designs or your voice if you use any Figma voice features.\n+Usage Data.\n+We collect and analyze data and other information relating to the access, use, and performance of the Services (\u201cUsage Data\u201d). Examples of Usage Data include technical logs, metadata, telemetry data, Technical Data, as defined below, and usage information about Customer Content, such as how many times it is accessed. For clarity, Usage Data excludes Customer Content itself. Usage Data may include personal information such as information about your interactions with other users.\n Customer Service Information (including Training and Quality Assurance).\n@@ -69,4 +62,2 @@\n With your permission, we may also collect information about your operating system\u2019s installed fonts in connection with providing the Services to you.\n-Technologies\n-\u201d) to automatically collect information through the Services. Technologies are essentially small data files placed on your device that allow us and our partners to record certain pieces of information whenever you visit or interact with our Services.\n Pixel Tags/Web Beacons.\n@@ -88,4 +79,3 @@\n We use your personal information for a variety of business purposes, including: as enumerated below. Each section starts by describing how we use the data, followed by which of your data we may use for such purpose, and ending with the legal basis for such data use.\n-1. Providing and managing the Services or information requested\n-, such as:\n+1. Providing and managing the Services or information requested, such as:\n account creation;\n@@ -100,8 +90,6 @@\n Legal Basis: Performance of the contract with you. Necessary for our legitimate interests to recover debts due to us. Necessary for our legitimate interests to respond to and communicate with you (where we do not have a contractual relationship or legal obligation to do so). Necessary to comply with a legal obligation (including national data protection and consumer protection laws, for example to respond to requests in relation to personal information processed about the individual)\n-2. Communicating with you\n-about your account, activities on our Services and Privacy Policy or terms of service changes.\n+2. Communicating with you about your account, activities on our Services and Privacy Policy or terms of service changes.\n This includes: the processing of your Account Information Communication Information, Customer Content, Student Account Information, Sweepstakes, Contests, Surveys and Events Information and Customer Service Information.\n Legal Basis: Performance of the contract with you. Necessary to comply with a legal obligation (including national data protection and consumer protection laws).\n-3. Administering and protecting our business and Services\n-(including troubleshooting, data analysis, testing, system maintenance, support, reporting, internal quality control and safety and hosting of data).\n+3. Administering and protecting our business and Services (including troubleshooting, data analysis, testing, system maintenance, support, reporting, internal quality control and safety and hosting of data).\n This includes: the processing of your Account Information, Communication Information, Technical Information, Customer Content, Usage Data, Student Account Information and Customer Service Information\n@@ -130,4 +118,3 @@\n Legal Basis: Necessary for our legitimate interests (to study how customers use our products/services, to develop them, to grow our business and to inform our marketing strategy). If required by marketing laws, we seek consent before serving advertisements to individuals and in such cases consent is our lawful basis for sending marketing to you. Please see Section 8 for your options on how to opt out of our marketing communications.\n-10.\n-Collecting information through the device-based settings which you have enabled.\n+10. Collecting information through the device-based settings which you have enabled.\n This includes: the processing of Customer Content in connection with your use of the Services) and any media you choose to share in connection with a bug report.\n@@ -153,4 +140,4 @@\n Content can be made publicly available by you or others collaborating on it, and in such cases any information about you included in such content is also publicly available and can be indexed by search engines. You can check at any time whether particular content is public or private by viewing the content\u2019s settings. In addition, in connection with your posting of content on Figma Community, we will publicly disclose your profile picture, name, user handle, and Twitter (or other social networking site) handle (to the extent you have provided us with this information).\n-Service Providers\n-. We may disclose personal information we collect about you to our service providers. The categories of service providers to whom we entrust personal information include service providers for: (i) the provision of the Services; (ii) the provision of information, products, and other services you have requested; (iii) marketing and advertising; (iv) payment and transaction processing; (v) customer service activities; and (vi) the provision of IT and related services. Third-party services include, for example, reCAPTCHA and anti-spam services provided by Arkose Labs which are subject to their\n+Service Providers.\n+We may disclose personal information we collect about you to our service providers. The categories of service providers to whom we entrust personal information include service providers for: (i) the provision of the Services; (ii) the provision of information, products, and other services you have requested; (iii) marketing and advertising; (iv) payment and transaction processing; (v) customer service activities; and (vi) the provision of IT and related services. Third-party services include, for example, reCAPTCHA and anti-spam services provided by Arkose Labs which are subject to their\n Privacy Policy\n@@ -168,4 +155,4 @@\n If you access the Services on behalf of an organization (such as with your organization\u2019s domain) or have your account paid for by another party, we will disclose your information to that organization or paying party at its request and give such organization certain rights over your information. For example, your organization may request that we provide extra security controls around your account to protect information about your organization or your organization may request that we link your Figma account with your organization\u2019s account to enhance collaboration. If you are the administrator of a team, organization or other account holder within the Services, we may disclose your contact information to current or past Service users related to you, for the purpose of facilitating Service-related requests. Please note that your information may also be subject to your organization\u2019s privacy policy, and we are not responsible for the privacy or security practices of our customers.\n-Community Creators\n-. If you acquire any resources from third-party creators on Figma Community (available at\n+Community Creators.\n+If you acquire any resources from third-party creators on Figma Community (available at\n www.figma.com/community\n@@ -180,4 +167,6 @@\n 6. INTERNATIONAL DATA TRANSFERS\n-The personal information we process may be transferred to, processed and stored in jurisdictions which may have data protection laws that are different from the laws where you are located (and, in some cases, may not be as protective), and may be subject to access requests from governments, courts, or law enforcement in those \u200ejurisdictions according to applicable laws. We endeavor to safeguard your personal information in accordance with the requirements of applicable laws.\n-Specifically, all personal information we process is transferred to, processed and stored in the United States, where our headquarters and our main servers are located. Our group affiliates and our third party service providers and partners operate in the geographies identified on https://www.figma.com/sub-processors/. This means that when we collect your personal information, we will process it in any of these countries.\n+The personal information we process may be transferred to, processed and stored in jurisdictions which may have data protection laws that are different from the laws where you are located (and, in some cases, may not be as protective), and may be subject to access requests from governments, courts, or law enforcement in those jurisdictions according to applicable laws. We endeavor to safeguard your personal information in accordance with the requirements of applicable laws.\n+Specifically, all personal information we process is transferred to, processed and stored in the United States, where our headquarters and our main servers are located. Our group affiliates and our third party service providers and partners operate in the geographies identified on\n+https://www.figma.com/sub-processors/\n+. This means that when we collect your personal information, we will process it in any of these countries.\n Where we transfer your personal information to countries and territories outside of the European Economic Area (\u201cEEA\u201d), Switzerland and the UK which have been formally recognized as providing an adequate level of protection for personal information, we rely on the relevant \u201cadequacy decisions\u201d and \u201cadequacy regulations\u201d from the European Commission, Swiss and UK authorities.\n@@ -209,3 +198,4 @@\n We may send you push notifications through our mobile application. You may at any time opt out from receiving these types of communications by changing the settings on your mobile device.\n-. Learn more about how you can manage your AI features and content training\n+AI.\n+Learn more about how you can manage your AI features and content training\n here\n@@ -221,2 +211,3 @@\n Please note you must separately opt out in each browser and on each device.\n+\u201cDo Not Track\u201d and \u201cGlobal Privacy Consent\u201d.\n 9. YOUR PRIVACY RIGHTS\n@@ -243,13 +234,22 @@\n 13. SUPPLEMENTAL NOTICE FOR CALIFORNIA RESIDENTS\n-This Supplemental Notice for California Residents supplements our Privacy Policy and only applies to our processing of personal information that is subject to the California Consumer Privacy Act of 2018 (as amended from time to time) (\u201cCCPA\u201d). The CCPA provides California residents with the right to know what categories of personal information Figma has collected about them,whether Figma disclosed that personal information for a business purpose (e.g., to a service provider), whether Figma \u201csold\u201d that personal information, and whether Figma \u201cshared\u201d that personal information for \u201ccross-context behavioral advertising\u201d in the preceding 12 months. California residents can find this information above, in the respective sections of this Privacy Policy, and below:\n+This Supplemental Notice for California Residents supplements our Privacy Policy and only applies to our processing of personal information that is subject to the California Consumer Privacy Act of 2018 (as amended from time to time) (\u201cCCPA\u201d). The CCPA provides California residents with the right to know what categories of personal information Figma has collected about them, whether Figma disclosed that personal information for a business purpose (e.g., to a service provider), whether Figma \u201csold\u201d that personal information, and whether Figma \u201cshared\u201d that personal information for \u201ccross-context behavioral advertising\u201d in the preceding 12 months. California residents can find this information above, in the respective sections of this Privacy Policy, and below:\n Figma collects the following Categories of Personal Information:\n-Identifiers: A real name, alias, postal address, unique personal identifier, online identifier, Internet Protocol address, email address, or other similar identifiers.\n-Personal information categories listed in the California Customer Records statute (Cal. Civ. Code \u00a7 1798.80(e)): A name, signature, address, telephone number or employment. personal information does not include publicly available information that is lawfully made available to the general public from federal, state, or local government records. Note: Some personal information included in this category may overlap with other categories.\n-Protected classification characteristics under California or federal law: Age (40 years or older), race, color, ancestry, national origin, citizenship, religion or creed, marital status, medical condition, physical or mental disability, sex (including gender, gender identity, gender expression, pregnancy or childbirth and related medical conditions), sexual orientation, veteran or military status.\n-Commercial information: Records of products or services purchased or obtained from Figma.\n-Internet or other electronic network activity: Information on a consumer's interaction with websites, applications, or advertisements related to the Services.\n-Geolocation data: Physical location.\n-Sensory data: Audio, electronic, visual, or similar information.\n-Inferences drawn from other personal information to create a profile about a consumer: Profile reflecting a consumer's preferences or characteristics as they relate to the Services.\n-Personal information that reveals a consumer\u2019s account log-in, financial account, debit card, or credit card number in combination with any required security or access code, password, or credentials allowing access to an account: Figma account credentials, payment information. For clarification, Figma does not process your credit card information, but instead uses a third party, Stripe.\n+Identifiers:\n+A real name, alias, postal address, unique personal identifier, online identifier, Internet Protocol address, email address, or other similar identifiers.\n+Personal information categories listed in the California Customer Records statute (Cal. Civ. Code \u00a7 1798.80(e)):\n+A name, signature, address, telephone number or employment. personal information does not include publicly available information that is lawfully made available to the general public from federal, state, or local government records. Note: Some personal information included in this category may overlap with other categories.\n+Protected classification characteristics under California or federal law:\n+Age (40 years or older), race, color, ancestry, national origin, citizenship, religion or creed, marital status, medical condition, physical or mental disability, sex (including gender, gender identity, gender expression, pregnancy or childbirth and related medical conditions), sexual orientation, veteran or military status.\n+Commercial information:\n+Records of products or services purchased or obtained from Figma.\n+Internet or other electronic network activity:\n+Information on a consumer's interaction with websites, applications, or advertisements related to the Services.\n+Geolocation data:\n+Physical location.\n+Sensory data:\n+Audio, electronic, visual, or similar information.\n+Inferences drawn from other personal information to create a profile about a consumer:\n+Profile reflecting a consumer's preferences or characteristics as they relate to the Services.\n+Personal information that reveals a consumer\u2019s account log-in, financial account, debit card, or credit card number in combination with any required security or access code, password, or credentials allowing access to an account:\n+Figma account credentials, payment information. For clarification, Figma does not process your credit card information, but instead uses a third party, Stripe.\n Figma Discloses to the following Categories of Third Parties for a Business Purpose:\n@@ -271,7 +271,7 @@\n Additional Disclosures for California Residents\n-Notice of Right to Opt-Out of \u201cSale\u201d of Personal Information and/or \u201cSharing\u201d for \u201cCross-Context Behavioral Advertising\u201d\n+Notice of Right to Opt-Out of \u201cSale\u201d of Personal Information and/or \u201cSharing\u201d for \u201cCross-Context Behavioral Advertising\u201d.\n Disclosure Regarding Individuals Under the Age of 16.\n Figma does not have actual knowledge of any \u201csale\u201d of personal information of minors under 16 years of age. Figma does not have actual knowledge of any \u201csharing\u201d of personal information of minors under 16 years of age for \u201ccross-context behavioral advertising.\u201d\n-Disclosure Regarding Sensitive Personal Information\n-. Figma only uses and discloses \u201csensitive personal information\u201d as defined by the CCPA for the following purposes:\n+Disclosure Regarding Sensitive Personal Information.\n+Figma only uses and discloses \u201csensitive personal information\u201d as defined by the CCPA for the following purposes:\n To perform the services or provide the goods reasonably expected by an average consumer who requests those goods or services.\n@@ -282,3 +282,4 @@\n Additional Privacy Rights for California Residents\n-Non-Discrimination. California residents have the right not to receive discriminatory treatment by us for the exercise of their rights conferred by the CCPA.\n+Non-Discrimination.\n+California residents have the right not to receive discriminatory treatment by us for the exercise of their rights conferred by the CCPA.\n If you are a California resident and would like to exercise any of your rights under the CCPA (including the rights included in Section 9 of the Privacy Policy above), please contact us as set forth below. We will process such requests in accordance with applicable laws.\n@@ -305,9 +306,3 @@\n Exhibit A \u2013 Supplemental Privacy Policy for Children\n-This Supplemental Privacy Policy for Children governs Figma\u2019s collection, use and disclosure of personal information from children (individuals under the age of thirteen in the United States, under 16 in California and the EU, under 18 in Japan, or as otherwise defined by applicable law) who are students of Figma\u2019s educational institution customers (each a \u201c\n-Child\n-\u201d and collectively \u201c\n-Children\n-\u201d). This Supplemental Privacy Policy for Children supplements Figma\u2019s Privacy Policy to notify parents, guardians, schools, and/or school districts (each a \u201c\n-Responsible Parent\n-\u201d) of:\n+This Supplemental Privacy Policy for Children governs Figma\u2019s collection, use and disclosure of personal information from children (individuals under the age of thirteen in the United States, under 16 in California and the EU, under 18 in Japan, or as otherwise defined by applicable law) who are students of Figma\u2019s educational institution customers (each a \u201cChild\u201d and collectively \u201cChildren\u201d). This Supplemental Privacy Policy for Children supplements Figma\u2019s Privacy Policy to notify parents, guardians, schools, and/or school districts (each a \u201cResponsible Parent\u201d) of:\n The types of personal information Figma may collect from Children;\n@@ -322,5 +317,3 @@\n Figma only uses personal information collected from Children to provide the Services. In particular:\n-Where artificial intelligence-enabled functionality (\u201c\n-AI services\n-\u201d) are available and enabled, Figma does not use personal information collected from Children to train, fine-tune, or otherwise develop or improve any AI services, (nor will we permit our service providers to do so) including large language models.\n+Where artificial intelligence-enabled functionality (\u201cAI services\u201d) are available and enabled, Figma does not use personal information collected from Children to train, fine-tune, or otherwise develop or improve any AI services, (nor will we permit our service providers to do so) including large language models.\n Figma does not use Children\u2019s personal information for marketing purposes, including to serve targeted or interest-based advertisements to Children or measure advertising effectiveness.\n@@ -329,3 +322,3 @@\n Figma may disclose a Child\u2019s personal information:\n-To the general public., if link sharing or posting to Figma Community is turned on . Content can be made publicly available by a Child or others collaborating on it, and in such cases any information about a Child included in such content is also publicly available and can be indexed by search engines. A Child can check at any time whether particular content is public or private by viewing the content\u2019s settings. In addition, in connection with a Child\u2019s posting of content on Figma Community, Figma will publicly disclose the Child\u2019s profile picture, name, user handle, and other online handle(s) (to the extent a Child has provided us with this information).\n+To the general public, if link sharing or posting to Figma Community is turned on. Content can be made publicly available by a Child or others collaborating on it, and in such cases any information about a Child included in such content is also publicly available and can be indexed by search engines. A Child can check at any time whether particular content is public or private by viewing the content\u2019s settings. In addition, in connection with a Child\u2019s posting of content on Figma Community, Figma will publicly disclose the Child\u2019s profile picture, name, user handle, and other online handle(s) (to the extent a Child has provided us with this information).\n To other users of the Services that a Child disclose to or interacts with.\n@@ -340,3 +333,4 @@\n In addition, if Figma is involved in a merger, divestiture, restructuring, reorganization, dissolution, or other sale or transfer of some or all of Figma\u2019s assets, whether as a going concern or as part of bankruptcy, liquidation, or similar proceeding or event, Figma may transfer the Children\u2019s personal information it has collected or maintain to the buyer or other successor.\n-Figma K12 Educational Accounts & Domain Capture. Figma for Education\u2019s Enterprise accounts have domain capture functionality enabled by default in order to protect against unauthorized access from users with a different email domain. With domain capture enabled your name, email and profile picture (if you upload one) will be disclosed to other users across your Figma organization. This should be noted if email domains are shared across multiple educational institutions.\n+Figma K12 Educational Accounts & Domain Capture.\n+Figma for Education\u2019s Enterprise accounts have domain capture functionality enabled by default in order to protect against unauthorized access from users with a different email domain. With domain capture enabled your name, email and profile picture (if you upload one) will be disclosed to other users across your Figma organization. This should be noted if email domains are shared across multiple educational institutions.\n Third-Party Operators",
+   "added": 50,
+   "removed": 56
+  },
+  {
+   "service": "Mailchimp",
+   "page": "pricing",
+   "url": "https://mailchimp.com/pricing/marketing/",
+   "diff": "@@ -95,3 +95,3 @@\n Phone & Priority Support\n-Custom-Coded and Pre-built Email Templates\n+Popup Forms\n Multivariate and A/B Testing",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Paramount+",
+   "page": "pricing",
+   "url": "https://www.paramountplus.com/",
+   "diff": "@@ -35,6 +35,6 @@\n LIVE SPORTS\n-Stream the NFL on CBS, UFC, UEFA Champions League, and Zuffa Boxing. Upgrade to the Premium plan to watch even more sports on your local CBS station.\n+Stream the NFL on CBS, UFC, UEFA Champions League, Zuffa Boxing, and more. Don't miss Bears vs. Bills live December 19 at 8:20PM ET.\n GET STARTED\n BLOCKBUSTER MOVIES\n-Watch the latest movies like Scary Movie 6, Avatar Aang: The Last Airbender, and jackass: best and last.\n+Watch the latest movies like Coyote vs. Acme, Scary Movie 6, and Avatar Aang: The Last Airbender.\n GET STARTED",
+   "added": 2,
+   "removed": 2
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -586,2 +586,2 @@\n All rights reserved.\n-Device ID: 5a31e0c9-eeb4-4f3c-93c7-df16b4d482c9\n+Device ID: b05df391-d2f6-4200-a9fb-14854bff0f80",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "ZWILLING",
+   "page": "terms",
+   "url": "https://www.zwilling.com/us/magazine/faqs-app-exit.html",
+   "diff": "@@ -2,2 +2,3 @@\n Shop End-of-Year Sale + Free utility knife with purchase\n+In a Holiday Rush? Visit your local ZWILLING Retail Store\n \u2714\ufe0e\ufe0eFree shipping above $79 \u2714\ufe0e\ufe0eQuality since 1731",
+   "added": 1,
+   "removed": 0
+  },
+  {
+   "service": "Runna",
+   "page": "terms",
+   "url": "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription",
+   "diff": "@@ -26,2 +26,3 @@\n Related Articles\n+Top Tips for Staying Motivated and Accountable for Your Training\n Strava + Runna Subscription Guide\n@@ -29,3 +30,2 @@\n New to Running, Return to Running and Path to parkrun plans\n-In-app Community\n Strava + Runna Subscription Guide",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Citi",
+   "page": "pricing",
+   "url": "https://www.citi.com/banking/checking-account",
+   "diff": "@@ -47,2 +47,4 @@\n Start your application\n+Apply in person\n+Schedule an appointment\n Looking for a lower-cost checking account?",
+   "added": 2,
+   "removed": 0
+  },
+  {
+   "service": "Gemini",
+   "page": "privacy",
+   "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+   "diff": "@@ -104,3 +104,3 @@\n as well as\n-Instructions for Gemini (\u201cSaved Info\u201din some locales)\n+Instructions for Gemini (\u201cSaved Info\u201d in some locales)\n Information we collect as you use Gemini Apps\n@@ -746,3 +746,3 @@\n learn more about connecting or disconnecting Google Messages\n-When you disconnect Google Messages in Android beta in Gemini, syncing to Private AI Compute and sharing with Gemini stop immediately. Disconnecting Google Messages in Android beta\u2014or deleting or editing a message in the Google Messages app\u2014doesn\u2019t delete message information already shared in past Gemini chats. If you delete or edit a message in Google Messages, your experience in Gemini may not be affected until days later. Conversely, deleting your Gemini history doesn\u2019t delete your messages in Google Messages.\n+When you disconnect Google Messages in Android beta in Gemini, syncing to Private AI Compute and sharing with Gemini stop. Disconnecting Google Messages in Android beta\u2014or deleting or editing a message in the Google Messages app\u2014doesn\u2019t delete message information already shared in past Gemini chats. If you delete or edit a message in Google Messages, your experience in Gemini may not be affected until days later. Conversely, deleting your Gemini history doesn\u2019t delete your messages in Google Messages.\n Tasks in Gemini",
+   "added": 2,
+   "removed": 2
+  },
+  {
+   "service": "Instacart",
+   "page": "privacy",
+   "url": "https://www.instacart.com/privacy",
+   "diff": "@@ -2,38 +2,34 @@\n 1. Information We Collect\n-2. Payment Processors and Partners\n-3. Information Uses\n-4. Information Disclosures\n-5. Summary Table\n-6. Prescription Deliveries (Not Available on Instacart White Labels)\n-7. Restaurant Orders (Not Available on Instacart White Label Sites)\n-8. Children\u2019s Privacy\n-9. Third-Party Websites\n-10. Information Security\n-11. Cross-Border Transfers\n-12. Information Retention\n-13. Your Privacy Choices\n-14. Supplemental Disclosures for Residents of California\n-15. Disclosures for Residents of Nevada\n-16. Disclosures for Residents of Canada\n-17. Changes to this Privacy Policy\n-18. Contact Information\n+2. Information Uses\n+3. Information Disclosures\n+4. Summary Table\n+5. Prescription Deliveries (Not Available on Instacart White Labels)\n+6. Children\u2019s Privacy\n+7. Third-Party Websites\n+8. Information Security\n+9. Cross-Border Transfers\n+10. Information Retention\n+11. Your Privacy Choices\n+12. Supplemental Disclosures for Residents of California\n+13. Disclosures for Residents of Nevada\n+14. Disclosures for Residents of Canada\n+15. Changes to this Privacy Policy\n+16. Contact Information\n Privacy Policy\n 1. Information We Collect\n-2. Payment Processors and Partners\n-3. Information Uses\n-4. Information Disclosures\n-5. Summary Table\n-6. Prescription Deliveries (Not Available on Instacart White Labels)\n-7. Restaurant Orders (Not Available on Instacart White Label Sites)\n-8. Children\u2019s Privacy\n-9. Third-Party Websites\n-10. Information Security\n-11. Cross-Border Transfers\n-12. Information Retention\n-13. Your Privacy Choices\n-14. Supplemental Disclosures for Residents of California\n-15. Disclosures for Residents of Nevada\n-16. Disclosures for Residents of Canada\n-17. Changes to this Privacy Policy\n-18. Contact Information\n+2. Information Uses\n+3. Information Disclosures\n+4. Summary Table\n+5. Prescription Deliveries (Not Available on Instacart White Labels)\n+6. Children\u2019s Privacy\n+7. Third-Party Websites\n+8. Information Security\n+9. Cross-Border Transfers\n+10. Information Retention\n+11. Your Privacy Choices\n+12. Supplemental Disclosures for Residents of California\n+13. Disclosures for Residents of Nevada\n+14. Disclosures for Residents of Canada\n+15. Changes to this Privacy Policy\n+16. Contact Information\n Privacy Policy\n@@ -44,3 +40,3 @@\n Instacart White Labels\n-\u201d) where this Privacy Policy is linked (the \u201c\n+\u201d), partner integrations, and any AI or agentic features we may offer where this Privacy Policy is linked (the \u201c\n Services\n@@ -57,3 +53,3 @@\n We describe choices and rights you may have with respect to our use and disclosure of your Personal Information, including with respect to how we sell or share certain categories of Personal Information, and how you may exercise these rights, including your right to opt out, under \u201c\n-Your Privacy Choices\n+Your Privacy Rights\n To help you better understand the practices described in this Privacy Policy, we have provided a table format that summarizes the information under \u201c\n@@ -62,3 +58,2 @@\n Information We Collect\n-Payment Processors and Partners\n Information Uses\n@@ -67,3 +62,2 @@\n Prescription Deliveries (Not Available on Instacart White Labels)\n-Restaurant Orders (Not Available on Instacart White Label Sites)\n Children\u2019s Privacy\n@@ -75,3 +69,3 @@\n Supplemental Disclosures for Residents of California\n-Disclosures for Residents of Nevada\n+Additional Disclosure for Residents of Nevada\n Disclosures for Residents of Canada\n@@ -93,4 +87,3 @@\n Payment information\n-. If you place an order through the Services, we collect your billing address and method of payment. Additional details regarding the processing of your payment information can be found\n-below\n+. If you place an order through the Services, we collect your billing address and method of payment.\n Fresh Funds\n@@ -99,10 +92,10 @@\n . When you place an order for delivery, you may communicate with your personal shopper via the Services about product replacements and other questions you or your personal shopper may have regarding the order. We collect the information contained in those communications.\n+Information you submit\n+. We collect any information that you choose to provide during your interactions with our Services, including AI assistant conversation logs, audio recording if you use our speech to text features, photos you upload (such as when capturing your shopping list), your responses to surveys that you choose to participate in (for example customer satisfaction surveys), or information that you provide directly to us regarding an experience with one of our retailers.\n+Customer service interactions\n+. If you interact or communicate with our customer service representatives, we collect the information you provide during such interactions.\n+Information about other people\n+. In some cases, you may provide information to us about other people. For example, you may refer a friend to Instacart or send an Instacart gift delivery or gift card to someone. In these cases, we collect the recipient\u2019s name, email, and delivery address, as applicable. You may also participate in Family Accounts and provide us information about your association with another Instacart customer. When you provide someone else\u2019s information via the Services, you are responsible for ensuring that you have permission to share their information with Instacart. You may not provide Personal Information about children under the age of 18.\n Information you make public\n . If you post in a public space on the Services or otherwise choose to make your Personal Information public on the Services (e.g., by sharing a recipe publicly on the Services), we collect such information. If you choose to share Personal Information publicly through the Services, please understand that we cannot control the actions of third parties who may access or collect this information.\n-Customer service interactions\n-. If you interact or communicate with our customer service representatives, we collect the information you provide during such interactions.\n-Other information\n-. We collect any other information that you choose to provide during your interactions with our Services, including your responses to surveys that you choose to participate in (for example customer satisfaction surveys) or information that you provide directly to us regarding an experience with one of our retailers.\n-Information about other people\n-. In some cases, you may provide information to us about other people. For example, you may refer a friend to Instacart or send an Instacart gift delivery or gift card to someone. In these cases, we collect the recipient\u2019s name, email, and delivery address, as applicable. You may also participate in Family Accounts and provide us information about your association with another Instacart customer. When you provide someone else\u2019s information via the Services, you are responsible for ensuring that you have permission to share their information with Instacart. You may not provide Personal Information about children under the age of 18.\n Information Collected by Automated Means\n@@ -110,3 +103,3 @@\n Browser and activity information\n-. When you access the Services, we collect information about your activity and interactions with the Services. This includes the products with which you engage or place in your cart, information related to your orders, the pages that you navigate to, and the frequency and duration of your use of the Services. We also collect information regarding your interactions with our chat bots, emails, texts, notifications, or other marketing from us (e.g., whether you opened or clicked).\n+. When you access the Services, we collect information about your activity and interactions with the Services. This includes the products with which you engage or place in your cart, information related to your orders, the pages that you navigate to, and the frequency and duration of your use of the Services. We also collect information regarding your interactions with our AI assistant, emails, texts, notifications, or other marketing from us (e.g., whether you opened or clicked).\n We also may use third party services that employ software code to record users\u2019 interactions with the Services. Session replays include users\u2019 clicks, mouse movements, scrolls, and keystrokes/key touches during those sessions. These replays help us diagnose usability problems and identify areas for improvement.\n@@ -135,5 +128,5 @@\n Service providers and other vendors\n-. We receive Personal Information from our service providers and other vendors that we engage to perform services for us, including those that provide market research, delivery services, map services, email, or SMS communication platforms, or who assist us with providing, operating, or maintaining parts of our Services. This also includes our vendor who processes and fulfills your restaurant orders that are linked to your Instacart account.\n+. We receive Personal Information from our service providers and other vendors that we engage to perform services for us, including those that provide market research, delivery services, map services, email, or SMS communication platforms, or who assist us with providing, operating, or maintaining parts of our Services.\n Instacart partners\n-. Partners who have implemented or integrated certain Instacart services on their websites or applications may also let us collect information about your use of their sites or applications or share such information with us. This includes websites or applications that use Instacart\u2019s APIs through which users can create or access their Instacart accounts and Instacart experiences that are embedded in a partner\u2019s application. For example, if you use an Instacart Shoppable Recipe button on another site, we will receive information about your use of that button and of the third-party website or application.\n+. Partners who have implemented or integrated Instacart services within their websites, applications, AI assistants or agent platforms, or whose services we have integrated into our own, may share information about you with us when you access or interact with those services. For example, when you use an Instacart-powered grocery delivery service within a partner\u2019s application or website, that partner may provide us with information such as your contact details, order information, and other activity information; when you choose to connect an AI assistant or agent platform to your Instacart account, it may share information with us, such as your requests and cart and search information; and when you use an Instacart Shoppable Recipe button on another site, we will receive information about your use of that button and of the third-party website or application.\n Marketing and Advertising partners\n@@ -141,4 +134,3 @@\n Co-branded partners. Partners with whom we operate co-branded businesses, offer co-branded products.\n-Payment partners. We receive payment information from our payment providers, processors and partners (see\n-below\n+Payment partners. We receive payment information from our payment providers, processors and partners.\n Fraud and dispute partners. We may receive Personal Information about you from partners who assist us in fraud prevention or in connection with claims or disputes.\n@@ -148,2 +140,3 @@\n Other Instacart Services account owners. If other Instacart Services account owners invite you to place orders or request other services through their accounts, such as Family Accounts or Instacart Business Accounts, we collect information about your activities on those accounts.\n+Where legally required, we may also obtain your age range information from third parties (such as an app store) to ensure you meet the age requirement to use our Services.\n Other Instacart customers, if they refer you to our Services, send you a gift or other order delivery through our Services.\n@@ -151,11 +144,8 @@\n Publicly available sources.\n-2. Payment Processors and Partners\n-When you pay for orders using a credit card or other payment method on our Services, your credit card or other payment information is collected and processed by our third-party payment processors. For example, if you pay with a credit card, the payment information that you provide through the Services is transmitted directly to our payment processor. We may receive certain information about your payment card from our payment processors, such as the last 4 digits of your card number and its expiration month and year. Certain Services allow you to place restaurant orders. Where available, if you place a restaurant order, our restaurant partner will collect and process your credit card or other payment information in order to fulfill the order.\n-We also make available opportunities to pay for orders via other payment partners that may redirect you to their websites to submit your payment information. For instance, if you use an online payment system provider to make purchases through the Services, you will be directed to their websites to provide your payment information. These payment providers\u2019 privacy policies apply to the information you provide to them through their website.\n-3. Information Uses\n+2. Information Uses\n We use the Personal Information we collect or otherwise obtain about you for the following purposes:\n Provide and manage the Services\n-. We use your Personal Information in connection with the provision, administration, and management of the Services, including the operation of our websites and mobile applications.\n+. We use your Personal Information in connection with the provision, administration, and management of the Services, including the operation of our websites and mobile applications, and creation and management of your user accounts.\n Process your transactions\n-. If you place an order through the Services, we will use your Personal Information to process your payment and facilitate the delivery of your order. This may include information provided to us by our payment processors and partners, as explained above.\n+. If you place an order through the Services, we will use your Personal Information to process your payment and facilitate the delivery of your order. This may include information provided to us by our payment processors and partners.\n Provide customer support\n@@ -165,8 +155,10 @@\n Carry out our marketing and provide you with targeted advertising\n-Your Privacy Choices\n+Your Privacy Rights\n below.\n Customize and personalize the Services\n-. We use your Personal Information to help us understand which parts of the Services are of most interest to you and customize or personalize your experience. Based on how you browse, use, or otherwise interact with the Services, we display content, advertising, recommendations, digital coupons and otherwise personalize the Services to you.\n+. We use your Personal Information to understand which parts of the Services are of most interest to you and customize your experience, including displaying relevant content, product recommendations, and advertising tailored to your preferences. This includes using Personal Information, such as your past purchase history or loyalty account status, to offer personalized savings at the item or order level through coupons, promotions, and other discounts.\n Identify usage trends and improve the Services\n . We use your Personal Information to help us (or our service providers and partners) conduct research and analytics about your use of the Services and identify usage trends. We also use your Personal Information to identify issues, test new features or changes in our features, and improve the Services.\n+Develop and use artificial intelligence\n+. We use your Personal Information to provide, develop, and improve features that use artificial intelligence (AI) and machine learning, such as our AI assistant and chatbots, including to train our AI and machine learning models.\n Maintain security and prevent fraud\n@@ -183,3 +175,3 @@\n In some circumstances we may deidentify Personal Information in accordance with applicable laws or receive such information from a third party and treat that deidentified data as non-Personal Information; in such cases, we will maintain and use the information in deidentified form and will not attempt to reidentify the information unless permitted by applicable laws.\n-4. Information Disclosures\n+3. Information Disclosures\n We may disclose your Personal Information to the categories of recipients listed below. The specific Personal Information we may share with the categories of recipients listed below depends on how you interact with our Services. For instance, browsing our Services without an account involves different information collection and disclosure practices than activities like creating an account, placing orders, or seeking customer support.\n@@ -190,7 +182,5 @@\n Instacart partners\n-. We also share your Personal Information with Instacart partners whose services we have integrated into our own, or those who have integrated certain Instacart services into their sites or applications, such as your contact and order information. These integrations may also let us collect information about your use of these partners\u2019 sites or applications with us.\n+. We also share your Personal Information with Instacart partners whose services we have integrated into our own, or those who have integrated certain Instacart services into their sites, applications, AI assistants or agent platforms you choose to use. Depending on which services you use, we may share information such as your contact, order, delivery, cart, search, and other activity information. Your use of partner services may also be subject to the partner\u2019s own privacy policy. You can disconnect a connected AI assistant or agent platform at any time.\n Payment processors\n-. We use payment processors as described\n-here\n-, and disclose your Personal Information to such payment processors when you place an order through the Services.\n+. We use payment processors and disclose your Personal Information to such payment processors when you place an order through the Services.\n Fraud prevention partners\n@@ -199,3 +189,3 @@\n . We may disclose your Personal Information (such as contact information, device information, browser and activity information, and general location) to our marketing and advertising partners, including social media platforms, third-party advertising networks, other websites and publishers, and other parties so we can both market our products to you and provide advertising services to other companies (e.g., to assist in serving and measuring our or their advertisements).\n-Your Privacy Choices\n+Your Privacy Rights\n below.\n@@ -204,10 +194,8 @@\n Personal shoppers\n-. If you place an order through the Services, we will disclose your Personal Information to the personal shopper who will pick it up and deliver it to you. Such information includes order information, delivery preferences, name, address and precise geolocation. Please note that the shopper will no longer have access to your Personal Information once your order has been delivered.\n+. If you place an order through the Services, we will disclose your Personal Information to the personal shopper who will pick it up and deliver it to you. For example, we may share your name, order information, delivery preferences, loyalty number, address, delivery-location photos and precise geolocation. Please note that the shopper will not have access to your Personal Information once your order has been delivered.\n Retailers\n-Instacart Services Generally. We may disclose your Personal Information to our retailers to provide and maintain the Services. For example, we may disclose your order information to a retailer with whom you placed an order so their personnel can prepare your order for your shopper, a courier or for you to pick-up. We may also disclose your Personal Information to retailers to enable us to verify your participation in their loyalty programs or to obtain your loyalty number where you do not submit it to us directly. This enables us to make sure you see loyalty pricing if available and that eligible purchases are credited to your loyalty account. In certain cases, we may be required by law to provide certain of your information to our retailers. For example, if available in your region, when you buy alcohol using the Services, we may be required by law to share certain information with the retailer who makes the sale, including name, delivery address, government-issued ID information, the quantity, brand, price, proof, and volume of the alcohol purchased.\n-Instacart White Labels. If you use an Instacart White Label Site, we may share with the retailer information collected from your interactions on that White Label Site, including your contact information, your order details, and information that we combine from other sources.\n-Restaurant orders\n-(not applicable to Instacart White Labels). We disclose your Personal Information in connection with your restaurant orders as further detailed in\n-Restaurant Orders\n-below.\n+Instacart Services Generally\n+. We may disclose your Personal Information to our retailers to provide and maintain the Services. For example, we may disclose your order information to a retailer with whom you placed an order so their personnel can prepare your order for your shopper, a courier or for you to pick-up. We may also disclose your Personal Information to retailers to enable us to verify your participation in their loyalty programs or to obtain your loyalty number where you do not submit it to us directly. This enables us to make sure you see loyalty pricing if available, that eligible purchases are credited to your loyalty account, and that loyalty-related offers and communications you receive are relevant to you. In certain cases, we may be required by law to provide certain of your information to our retailers. For example, if available in your region, when you buy alcohol using the Services, we may be required by law to share certain information with the retailer who makes the sale, including name, delivery address, government-issued ID information, the quantity, brand, price, proof, and volume of the alcohol purchased.\n+Instacart White Labels",
+   "added": 107,
+   "removed": 114
+  }
+ ]
+}
