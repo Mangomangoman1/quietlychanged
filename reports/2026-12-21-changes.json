@@ -1,0 +1,58 @@
+[
+ {
+  "service": "Proton",
+  "page": "privacy",
+  "headline": "Proton adds a standalone Proton Translate Privacy Policy alongside its new translation tool",
+  "tldr": "Proton added a Dec 21 Privacy Policy for its new Proton Translate tool, limiting data collection to account email and payment info while naming five third-party processors.",
+  "impact": 1,
+  "effective": "2026-12-21",
+  "deadline": "Took effect",
+  "themes": [],
+  "redline": [
+   {
+    "before": "",
+    "after": "Proton Translate Policy",
+    "label": "Privacy Policy · Product-specific policies",
+    "note": "Proton's main privacy hub now links to a standalone privacy policy for Proton Translate, dated December 21, 2026.",
+    "src": "raw"
+   },
+   {
+    "before": "",
+    "after": "Our overriding policy is to collect as little user information (personal data included) as possible to ensure a private user experience when using the Services.",
+    "label": "Proton Translate Privacy Policy · Section 2",
+    "note": "Limits data collection to account email and payment details, states the apps do not track device location, and does not list translation text as collected data.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "If you use Proton Translate via integrations with separate services provided by Proton AG, that usage may be subject to Proton's Privacy Policy in addition to this Privacy Policy.",
+    "label": "Proton Translate Privacy Policy · Section 2.2",
+    "note": "Using Proton Translate through other Proton apps can bring Proton's broader privacy policy into play.",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "Read the standalone Proton Translate Privacy Policy at proton.me/translate/privacy-policy if you use the tool with a Proton account.",
+   "If you subscribe to Proton and want minimal payment metadata, note that Proton accepts anonymous cash or Bitcoin in addition to cards processed through Stripe, PayPal, or Chargebee."
+  ],
+  "what": "Proton updated its main [Privacy Policy](https://proton.me/legal/privacy) page on December 21, 2026 to list a new standalone [Proton Translate Privacy Policy](https://proton.me/translate/privacy-policy) (last modified December 21, 2026), published alongside its new [Proton Translate](https://translate.proton.me/) web tool.\n\nChange 1: Minimal data collection, no location tracking. Governed by Swiss law and operated by Proton AG, the policy states: \"Our overriding policy is to collect as little user information (personal data included) as possible to ensure a private user experience when using the Services.\" Listed data collection is limited to account creation (your linked email address) and payment information (last 4 digits of a credit card, or anonymous cash/Bitcoin), plus fraud and abuse detection. It states Proton's applications \"do not access or track any location-based information from your device\" and does not list translated text or documents as collected data.\n\nChange 2: Cross-service coverage and third-party processors. Section 2.2 notes: \"If you use Proton Translate via integrations with separate services provided by Proton AG, that usage may be subject to Proton's Privacy Policy in addition to this Privacy Policy.\" Section 3.1 lists five third-party processors limited to customer support and payment processing: Zendesk (US), Stripe (US), PayPal group (US, Singapore), Chargebee (US), and Atlassian (EU, US, UK).\n\nOther changes: Section 4 states Proton will only disclose limited account data if legally obligated by a binding request from competent authorities. Section 6 reserves the right to modify the policy at any time, with continued use constituting consent.",
+  "who": "Proton account holders and anyone using Proton's new Proton Translate web tool",
+  "url": "https://proton.me/legal/privacy",
+  "sources": [
+   [
+    "Proton Privacy Policy",
+    "https://proton.me/legal/privacy"
+   ],
+   [
+    "Proton Translate Privacy Policy",
+    "https://proton.me/translate/privacy-policy"
+   ],
+   [
+    "Proton Translate",
+    "https://translate.proton.me/"
+   ]
+  ],
+  "seo_title": "Proton adds Proton Translate Privacy Policy (Dec 21, 2026)",
+  "seo_desc": "Proton added a standalone Proton Translate Privacy Policy on Dec 21, 2026 covering its new translation tool, limiting data collection to account email and payment details."
+ }
+]

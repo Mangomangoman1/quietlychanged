@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Proton · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-21-proton-proton-adds-a-standalone-proton-translate-privacy-po
+ licy-alongside-its-n@quietlychanged.com
+DTSTAMP:20261221T131412Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Proton: Took effect
+DESCRIPTION:Proton added a Dec 21 Privacy Policy for its new Proton Transl
+ ate tool\, limiting data collection to account email and payment info whi
+ le naming five third-party processors.\n\nhttps://quietlychanged.com/chan
+ ges/2026-12-21-proton-proton-adds-a-standalone-proton-translate-privacy-p
+ olicy-alongside-its-n/
+URL:https://quietlychanged.com/changes/2026-12-21-proton-proton-adds-a-sta
+ ndalone-proton-translate-privacy-policy-alongside-its-n/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Proton — Took effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR
