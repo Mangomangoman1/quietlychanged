@@ -1712,5 +1712,67 @@
    "https://support.google.com/chrome/answer/18797212?hl=en",
    "HTTP 429; kept"
   ]
+ ],
+ "flaky_2026-12-22": [
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/",
+   "HTTP 403; kept"
+  ],
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403; kept"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403; kept"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403; kept"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars); kept"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en",
+   "HTTP 429; kept"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en",
+   "HTTP 429; kept"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/",
+   "too little text (0 chars); kept"
+  ],
+  [
+   "Gemini",
+   "privacy",
+   "https://support.google.com/gemini/answer/13594961?hl=en",
+   "HTTP 429; kept"
+  ],
+  [
+   "Google Chrome",
+   "privacy",
+   "https://support.google.com/chrome/answer/18797212?hl=en",
+   "HTTP 429; kept"
+  ]
  ]
 }

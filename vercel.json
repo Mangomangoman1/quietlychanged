@@ -136,21 +136,6 @@
       "statusCode": 301
     },
     {
-      "source": "/services/tiktok",
-      "destination": "/services.html#tiktok",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/tiktok/",
-      "destination": "/services.html#tiktok",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/tiktok/index.html",
-      "destination": "/services.html#tiktok",
-      "statusCode": 301
-    },
-    {
       "source": "/services/tinder",
       "destination": "/services.html#tinder",
       "statusCode": 301
