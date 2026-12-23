@@ -76,21 +76,6 @@
       "statusCode": 301
     },
     {
-      "source": "/services/muse",
-      "destination": "/services.html#muse",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/muse/",
-      "destination": "/services.html#muse",
-      "statusCode": 301
-    },
-    {
-      "source": "/services/muse/index.html",
-      "destination": "/services.html#muse",
-      "statusCode": 301
-    },
-    {
       "source": "/services/patreon",
       "destination": "/services.html#patreon",
       "statusCode": 301

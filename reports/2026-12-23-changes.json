@@ -1,0 +1,72 @@
+[
+  {
+    "service": "Muse",
+    "page": "privacy",
+    "url": "https://choosemuse.com/pages/privacy",
+    "headline": "Muse adds Microsoft Clarity session replay and heatmaps to its website privacy policy",
+    "tldr": "Interaxon updated Muse's Privacy Policy to add Microsoft Clarity, which records website visits via session replay and heatmaps.",
+    "impact": 2,
+    "themes": [
+      "ads-and-tracking"
+    ],
+    "who": "Visitors to Muse's websites (choosemuse.com and meditationstudioapp.com) and Muse headband customers.",
+    "redline": [
+      {
+        "label": "Privacy Policy · Analytics Tracking Technologies",
+        "before": "We use third party web and mobile analytics services such as Google Analytics and Firebase Analytics, to help us analyze how visitors use the Products.",
+        "after": "We use third party web and mobile analytics services such as Google Analytics, Microsoft Clarity and Firebase Analytics, to help us analyze how visitors use the Products. Microsoft Clarity records visits to our websites (session replay and heatmaps); see the Microsoft Privacy Statement.",
+        "note": "Adds Microsoft Clarity session replay and heatmaps to website analytics, governed by Microsoft's Privacy Statement.",
+        "src": "raw"
+      }
+    ],
+    "actions": [
+      "Contact Interaxon's Data Privacy Officer at http://choosemuse.com/contactsupport (or PrivacyEU@choosemuse.com in the EU/EEA) to exercise privacy rights or object to tracking",
+      "Use browser tracking protections or review Microsoft's Privacy Statement if you want to limit Microsoft Clarity session replay on choosemuse.com"
+    ],
+    "what": "Interaxon Inc. updated the Analytics Tracking Technologies section of [Muse's Privacy Policy](https://choosemuse.com/pages/privacy) (seen in our December 23 fetch) to add Microsoft Clarity alongside Google Analytics and Firebase Analytics.\n\nPreviously, the section named only Google Analytics and Firebase Analytics as examples of third-party web and mobile analytics services. The revised paragraph adds Microsoft Clarity and states: \"Microsoft Clarity records visits to our websites (session replay and heatmaps); see the Microsoft Privacy Statement.\"\n\nWhat stays the same: The rest of the Analytics Tracking Technologies paragraph is unchanged—third-party analytics providers may still operate directly on or through Muse's products using their own tracking technologies to measure pages visited, session duration, and error messages, and Interaxon still links to Google Analytics opt-out tools and the Digital Advertising Alliance of Canada (youradchoices.ca) for interest-based ads.",
+    "seo_title": "Muse Privacy Policy: adds Microsoft Clarity session replay and heatmaps (Dec 23, 2026)",
+    "seo_desc": "Interaxon updated Muse's Privacy Policy on Dec 23, 2026 to add Microsoft Clarity session replay and heatmaps for website visitors."
+  },
+  {
+    "service": "Slack",
+    "page": "pricing",
+    "url": "https://slack.com/pricing",
+    "headline": "Slack restores 'Slack CRM' as included free with Business+ and expands its CRM feature list",
+    "tldr": "Nearly three weeks after pulling the wording, Slack restored \"Includes Slack CRM\" free with Business+ ($15/user/mo yearly) and expanded its AI CRM feature list.",
+    "impact": 1,
+    "themes": [
+      "plan-shuffles"
+    ],
+    "who": "Teams on or evaluating Slack Business+ ($15/user/month billed annually, $18 monthly) and Enterprise+.",
+    "redline": [
+      {
+        "label": "Pricing · Business+ plan card",
+        "before": "",
+        "after": "Includes Slack CRM",
+        "note": "Restores the Business+ Slack CRM inclusion copy that Slack added on Dec 4 and removed on Dec 5.",
+        "src": "raw"
+      },
+      {
+        "label": "Pricing · FAQ",
+        "before": "",
+        "after": "Slack CRM is a simple way for small businesses to get started with a CRM. It’s included in Business+ at no extra cost. Not ready to buy? Try Business+ free for 30 days. Slack CRM is built on Salesforce, the world’s #1 AI CRM.",
+        "note": "Confirms Slack CRM is included with Business+ at no extra cost, with a 30-day Business+ free trial.",
+        "src": "raw"
+      },
+      {
+        "label": "Pricing · Feature comparison table",
+        "before": "CRM capabilities",
+        "after": "Slack CRM",
+        "note": "Renames the section and replaces three generic rows with Sales Tracker, Pre-built Slackbot Skills, Deal channels, Meeting insights (all Upon Request), and Access Salesforce in Slack.",
+        "src": "raw"
+      }
+    ],
+    "actions": [
+      "Existing Business+ teams can request Slack CRM access from Slack (the new CRM rows are listed as Upon Request)",
+      "New teams evaluating Slack CRM can use the 30-day free trial of Business+ before paying $15/user/month annually ($18 monthly)"
+    ],
+    "what": "Slack updated its [pricing page](https://slack.com/pricing) (seen in our December 23 fetch) to bring back \"Includes Slack CRM\" on its Business+ plan ($15/user/month billed annually, $18 monthly) nearly three weeks after briefly adding the wording on December 4 and removing it on December 5.\n\nThe Business+ card now includes an \"Add Slack CRM — Free\" callout describing it as \"A conversational CRM in Slack, with Slackbot as an AI agent to keep deals up to date,\" built on Salesforce, and a new FAQ entry reiterates that it is included in Business+ at no extra cost with a 30-day free trial of Business+.\n\nIn the feature comparison table, Slack renamed the \"CRM capabilities\" section to \"Slack CRM\" (marked New) and replaced its three prior rows (Track leads & deals, Manage support emails, Prepare for meetings) with four new rows—Sales Tracker, Pre-built Slackbot Skills (Meeting Prep, Lead or Account Research, and Pipeline Updates reviewing CRM data, connected email or calendar, and Slack), Deal channels, and Meeting insights—plus \"Access Salesforce in Slack\" for existing Salesforce customers.\n\nWhat stays the same: Base plan prices (Free, Pro at $7.25/user/month yearly, Business+ at $15/user/month yearly, Enterprise+ via sales) did not change, and all four Slack CRM feature rows remain marked \"Upon Request.\"",
+    "seo_title": "Slack pricing: restores free Slack CRM on Business+ with expanded AI features (Dec 23, 2026)",
+    "seo_desc": "Slack restored 'Includes Slack CRM' free with Business+ ($15/user/month yearly) on Dec 23, 2026 and expanded its Slackbot AI CRM feature table."
+  }
+]
