@@ -1837,3 +1837,11 @@ Samuel approved at 5:09 PM MT Nov 15 ("Send the 5 Hinge pitches now as drafted")
 - Commit 2a00b134f, SEO 422 -> 426 (0 missing), Vercel gitSource + projectSettings -> dpl_EZcjK7FRPp2NKYGpRzEvKDXbz1Lq READY, live 200 (home, report, all 3 articles), IndexNow 200 (92 URLs). blocked.json flaky_2026-12-22.
 - X draft: social/2026-12-22/o1-tiktok-under-13-privacy.txt + 01-tiktok-under-13-data-retention.png handed to parent to publish as @QuietlyChanged via box browser.
 
+## 2026-12-23 daily report
+- Tracker: 185 ok / 8 failed (Canva terms, PayPal terms+privacy, Roblox terms HTTP 403; Shein terms, Toyota privacy bot wall/JS; Booking.com terms HTTP 202; Google Chrome privacy HTTP 429; Fitbit & Gemini recovered), 12 raw diffs.
+- 2 changes:
+  1. **Muse** (privacy, impact 2, ads-and-tracking): Interaxon updated Muse's Privacy Policy (choosemuse.com/pages/privacy) under Analytics Tracking Technologies to add Microsoft Clarity alongside Google Analytics and Firebase Analytics, noting "Microsoft Clarity records visits to our websites (session replay and heatmaps); see the Microsoft Privacy Statement."
+  2. **Slack** (pricing, impact 1, plan-shuffles): Nearly three weeks after pulling the Dec 4 wording on Dec 5, Slack restored "Includes Slack CRM" / "Free with Business+. Built on Salesforce." ($15/user/month yearly), added a matching FAQ entry with a 30-day Business+ trial, and replaced its 3 generic CRM table rows with Sales Tracker, Pre-built Slackbot Skills, Deal channels, Meeting insights (all "Upon Request"), and Access Salesforce in Slack.
+- Noise (10): Disney+ live sports/Top 10 rotation, Reddit and Peacock language dropdowns, Shopify Dublin DPO office address update, Venmo legal sidebar menu toggle, Xbox Game Pass nav links, AT&T Print/policy center UI text, Tubi random device ID, Hunter blog sidebar, ZWILLING order-check widget.
+- Commit 0bc54f7cb, SEO 426 -> 429 (0 missing), Vercel gitSource + projectSettings -> dpl_96KCky4xo2i9khGmkTkrnhT99goV READY, live 200 (home, report, both articles), IndexNow 200 (92 URLs). blocked.json flaky_2026-12-23.
+- X draft: social/2026-12-23/o1-muse-clarity-session-replay.txt + 01-muse-clarity-session-replay.png handed to parent to publish as @QuietlyChanged via box browser.
