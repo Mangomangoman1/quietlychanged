@@ -1852,3 +1852,10 @@ Samuel approved at 5:09 PM MT Nov 15 ("Send the 5 Hinge pitches now as drafted")
 - Noise (12): Slack pricing page reverted to Dec 22 "CRM capabilities" layout (confirmed live active A/B test serving both with/without "Includes Slack CRM" free on Business+ simultaneously); USPS Postal Explorer Fuel Surcharge page inserted "the base postage of" to match the Nov 19 Federal Register final rule already covered Dec 4; Spotify trial copy rewrap; Disney+ live sports/Top 10 rotation; Venmo legal sidebar menu; Wells Fargo HTML extraction formatting shift; HBO Max help link reorder; AT&T Print/policy center chrome; Tubi random device ID; Logos expired CHRISTMASJOY holiday banner (ended Dec 23); Hunter blog sidebar; Runna related-article/feedback widget.
 - Commit 6dadd2cf5, SEO 429 -> 430 (0 missing), Vercel gitSource + projectSettings -> dpl_ESGkC34JdWfZS36xPGDaJbiPwNgD READY, live 200 (home + 2026-12-24 report), IndexNow 200 (92 URLs). blocked.json flaky_2026-12-24.
 - No X post; quiet day (no message to Samuel).
+
+## 2026-12-25 daily report
+- Tracker: 183 ok / 10 failed (Canva terms, PayPal terms+privacy, Roblox terms HTTP 403; Shein terms, Toyota privacy bot wall/JS; Fitbit terms+privacy, Gemini privacy, Google Chrome privacy HTTP 429), 6 raw diffs.
+- No changes today (0 changes).
+- Noise (6): Slack pricing flipped back to the "Includes Slack CRM" free-on-Business+ variant of its active A/B test (confirmed Dec 24); Mailchimp known "$20" and feature-row ("Popup Forms" <-> "Custom-Coded and Pre-built Email Templates") flip-flop; Disney+ live sports/Top 10 rotation; Venmo legal sidebar menu toggle; Paramount+ movie promo title/verb swap ("Watch"/"Scary Movie 6" -> "Stream"/"Heart of the Beast"); Tubi random device ID.
+- Commit 734662288, SEO 430 -> 431 (0 missing), Vercel gitSource + projectSettings -> dpl_4MmEpU751e3k1PEt31osGQffJs2m READY, live 200 (home + 2026-12-25 report), IndexNow 200 (92 URLs). blocked.json flaky_2026-12-25.
+- No X post; quiet day (no message to Samuel).
