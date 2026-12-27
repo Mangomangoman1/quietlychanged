@@ -1,0 +1,27 @@
+[
+ {
+  "service": "YouTube TV",
+  "page": "pricing",
+  "headline": "YouTube TV cuts its free trial to 2 days on every plan, down from 5",
+  "tldr": "YouTube TV's plans page now offers a 2-day free trial on every plan, down from 5 days on Dec 26. Monthly prices did not change.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://tv.youtube.com/learn/explore-plans/",
+  "who": "People thinking about trying YouTube TV",
+  "redline": [
+   {
+    "before": "5-day free trial",
+    "after": "2-day free trial",
+    "label": "Plans · every plan card",
+    "note": "The trial has bounced from 10 to 5 to 2 to 21 to 10 to 5 and now back to 2 days since mid-November.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "Check the trial length shown at signup and set a reminder to cancel before day 2 if you do not want to be billed"
+  ],
+  "what": "Every plan card on YouTube TV's [plans page](https://tv.youtube.com/learn/explore-plans/) dropped from \"5-day free trial\" to \"2-day free trial\" (seen in our December 27 fetch). Monthly prices on the cards did not change: the main 100+ channel plan still lists $89.99/mo, and the other cards list $54.99/mo to $77.99/mo.\n\nHow it compares: we logged the trial at 10 days in mid-November, 5 days after that, 2 days on November 26, 21 days on December 1, 10 days on December 11, and 5 days on December 22. The 5-day offer lasted five days before returning to 2 days."
+ }
+]
