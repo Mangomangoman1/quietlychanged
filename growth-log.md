@@ -1866,3 +1866,11 @@ Samuel approved at 5:09 PM MT Nov 15 ("Send the 5 Hinge pitches now as drafted")
 - Noise (7): Spotify Premium Individual 3-line promo collapsed into one sentence with identical terms; Slack pricing flipped back from the "Includes Slack CRM" free-on-Business+ variant of its active A/B test; Mailchimp known "$20" and feature-row ("Custom-Coded and Pre-built Email Templates" <-> "Popup Forms") flip-flop; Disney+ live sports/Top 10 rotation; Venmo legal sidebar menu toggle; HBO Max related help article link swap; Tubi random device ID.
 - Commit 5780d0b78, SEO 431 -> 432 (0 missing), Vercel gitSource + projectSettings -> dpl_5UNjFV6rdDe4WtSfB7qC8r8PDmvc READY, live 200 (home + 2026-12-26 report), IndexNow 200 (92 URLs). blocked.json flaky_2026-12-26.
 - No X post; quiet day (no message to Samuel).
+
+## 2026-12-27 — Daily report
+- Tracker: 183 ok, 10 failed (Canva terms 403, PayPal terms & privacy 403, Roblox terms 403, Shein terms 23 chars, Toyota privacy 0 chars, Fitbit terms & privacy 429, Gemini privacy 429, Google Chrome privacy 429), 8 raw diffs.
+- 1 change: YouTube TV free trial cut to 2 days on every plan, down from 5 (impact 1, plan-shuffles).
+- Noise (7): Spotify promo copy reflow; Slack pricing back to "Includes Slack CRM" A/B variant; Disney+ live sports/Top 10 rotation; Venmo legal sidebar toggle; Paramount+ dropped "LIVE SPORTS" marketing line; Logos "12 Days of Logos" promo banner; Tubi random device ID.
+- Commit ba1b1fce6, SEO 432 -> 434 (0 missing), Vercel gitSource + projectSettings -> dpl_4sn2KH5APhFPV7WBdoMpMVYvkgdW READY, live 200 (home, report, article), IndexNow 200 (92 URLs). blocked.json flaky_2026-12-27.
+- No X post (minor, repeated trial bounce); no message to Samuel (minor-only day).
+
