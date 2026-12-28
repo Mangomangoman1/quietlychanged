@@ -1874,3 +1874,9 @@ Samuel approved at 5:09 PM MT Nov 15 ("Send the 5 Hinge pitches now as drafted")
 - Commit ba1b1fce6, SEO 432 -> 434 (0 missing), Vercel gitSource + projectSettings -> dpl_4sn2KH5APhFPV7WBdoMpMVYvkgdW READY, live 200 (home, report, article), IndexNow 200 (92 URLs). blocked.json flaky_2026-12-27.
 - No X post (minor, repeated trial bounce); no message to Samuel (minor-only day).
 
+## 2026-12-28 — Daily report
+- Tracker: 183 ok, 10 failed (Canva terms 403, PayPal terms & privacy 403, Roblox terms 403, Shein terms 23 chars, Fitbit terms & privacy 429, Toyota privacy 0 chars, Gemini privacy 429, Google Chrome privacy 429), 5 raw diffs.
+- No changes today (0 changes).
+- Noise (5): Spotify Premium Individual promo line reappeared with the same offer; Disney+ live sports/Top 10 rotation; Venmo legal sidebar toggle; Paramount+ restored its live sports marketing line; Tubi random device ID.
+- Commit 5824f0fc7, SEO 434 -> 435 (0 missing), Vercel gitSource + projectSettings -> dpl_6dXpHZDVMVRG9Xy57m1PSLorwj2S READY, live 200 (home + 2026-12-28 report), IndexNow 200 (92 URLs). blocked.json flaky_2026-12-28.
+- No X post; quiet day (no message to Samuel).
