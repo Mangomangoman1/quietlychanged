@@ -1,0 +1,43 @@
+[
+ {
+  "service": "Cash App",
+  "page": "privacy",
+  "headline": "Cash App's ad network is now live: your card transactions and location can be used to show you ads for other brands",
+  "tldr": "Cash App's Dec 31 Privacy Notice drops the 'starting on or after' wording: it may now use your card transactions, shopping history and location to target ads for other brands. You can opt out.",
+  "impact": 2,
+  "effective": "2026-12-31",
+  "deadline": "Took effect",
+  "themes": [
+   "ads-and-tracking"
+  ],
+  "url": "https://cash.app/legal/us/en-us/privacy",
+  "who": "Cash App customers in the US, especially Cash App Card users",
+  "redline": [
+   {
+    "before": "Starting on or after <DATE>: In connection with our commerce media network, we may use data about your activity, such as your shopping history, app browsing behavior, card transactions, and general location information to show you personalized advertisements for other brands outside of Cash App.",
+    "after": "In connection with our commerce media network, we may use data about your activity, such as your shopping history, app browsing behavior, card transactions, and general location information to show you personalized advertisements for other brands outside of Cash App.",
+    "label": "Privacy Notice · How we use your information",
+    "note": "The commerce media network was listed as a future plan since at least October; the 'starting on or after' qualifier is gone in the notice effective Dec 31.",
+    "src": "raw"
+   },
+   {
+    "before": "Starting on or after <DATE>: In connection with our commerce media network, we may share your information such as interest categories, masked identifiers, and device data, with advertising technology providers",
+    "after": "In connection with our commerce media network, we may share your information such as interest categories, masked identifiers, and device data, with advertising technology providers",
+    "label": "Privacy Notice · With advertising partners",
+    "note": "Interest categories, masked identifiers and device data can now go to ad-tech providers for ads outside Cash App.",
+    "src": "raw"
+   },
+   {
+    "before": "With Others with Your Consent",
+    "after": "With Others with Your Consent or Direction",
+    "label": "Privacy Notice · Sharing heading",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "Opt out of commerce media ads in Cash App: Account & Settings, then Privacy",
+   "Download a copy of your data at cash.app/account (web), under Privacy settings, 'Download your info'"
+  ],
+  "what": "Cash App's [Privacy Notice](https://cash.app/legal/us/en-us/privacy), now marked \"Effective: December 31, 2026\", removed the \"Starting on or after\" lead-in from both of its commerce media network clauses. Those clauses had been in the notice as an upcoming practice in every snapshot we've taken since October 13; as of today they read as current policy.\n\nChange 1: Cash App says it \"may use data about your activity, such as your shopping history, app browsing behavior, card transactions, and general location information to show you personalized advertisements for other brands outside of Cash App.\"\n\nChange 2: It \"may share your information such as interest categories, masked identifiers, and device data, with advertising technology providers (such as analytics providers and advertising platforms) who help us show you personalized ads for other brands outside of Cash App.\"\n\nOther changes: the heading \"With Others with Your Consent\" now reads \"With Others with Your Consent or Direction\", and the privacy-rights section adds a self-serve route to get your data: log into cash.app/account in a web browser, open Privacy settings and click \"Download your info\". Other requests still go to cash.app/support or 1-800-969-1940.\n\nWhat you can do: the notice says you can opt out of (or, where the law requires, opt into) targeted advertising and related data sharing for the commerce media network by going to \"Account & Settings\" in your account and clicking \"Privacy\"."
+ }
+]

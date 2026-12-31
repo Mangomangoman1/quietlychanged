@@ -1,0 +1,317 @@
+A lightweight task system with prices to match
+Pass on the heavy tools and have Todoist hold it all together.
+347K+ ★★★★★ reviews
+Prices in
+USD
+Plans
+Beginner
+Get things out of your head for free
+Get started
+Manage subscription
+Capture, organize, and plan tasks:
+5 team projects
+Quick Add, including Ramble
+Integrations, including ChatGPT, Claude, calendar, and email
+Official MCP server
+API calls
+Access across devices
+SOC2 Type II compliance
+Todoist Comms
+Pro
+Give your daily routines structure
+per month
+$60 billed yearly
+per month
+billed monthly
+Start for free
+Manage subscription
+Everything in Beginner, plus:
+300 personal projects
+Calendar and table layouts
+Task duration
+Custom task reminders
+150 filter views
+Full reporting history
+Unlimited AI-powered task capture, including Ramble
+Deadlines
+Todoist Automations
+Beta
+Business
+Bring your team into the system and keep work moving
+plus local tax
+per user/month, $96 billed yearly
+$10
+plus local tax
+per user/month, billed monthly
+Start for free
+Manage subscription
+Everything in Pro for every member, plus:
+Up to 500 team projects
+Advanced project insights
+People tab
+Calendar and table layouts for team projects
+Full team activity reporting
+Shared project templates
+1,000 team members & guests
+Team project folders
+Team roles & permissions
+Centralized team billing
+Billing cycle
+Prices in
+USD
+Compare plans
+Read the plans FAQ
+Beginner
+Get started
+Manage subscription
+Pro
+per month
+$60 billed yearly
+per month
+billed monthly
+Start for free
+Manage subscription
+Business
+plus local tax
+per user/month, $96 billed yearly
+$10
+plus local tax
+per user/month, billed monthly
+Start for free
+Manage subscription
+Capture tasks from anywhere
+Capture tasks from anywhere
+Beginner
+Pro
+Business
+Quick Add
+Available
+Available
+Available
+AI-powered task capture, including Ramble
+10 sessions/month
+Unlimited
+Unlimited
+Recurring tasks
+Available
+Available
+Available
+Assigned tasks
+Available
+Available
+Available
+Dates & times
+Available
+Available
+Available
+Priority levels
+Available
+Available
+Available
+Sub-tasks
+Available
+Available
+Available
+Labels
+Available
+Available
+Available
+Comments
+Available
+Available
+Available
+Task descriptions
+Available
+Available
+Available
+Task capture from email
+Not available
+Available
+Available
+Task duration
+Not available
+Available
+Available
+Task deadlines
+Not available
+Available
+Available
+Build your task system
+Build your task system
+Beginner
+Pro
+Business
+A team workspace
+Available
+Available
+Available
+120+ integrations
+Available
+Available
+Available
+Connected calendars
+File uploads
+5 MB
+100 MB
+100 MB
+Todoist MCP server
+Available
+Available
+Available
+Todoist API
+Available
+Available
+Available
+ChatGPT and Claude connectors
+Available
+Available
+Available
+Project templates
+Available
+Available
+Shared templates, too
+Team projects
+Up to 500
+Personal projects
+300
+300 for each member
+People per personal project
+SOC2 Type II compliance
+Available
+Available
+Available
+Task reminders
+Available
+Available
+Available
+People per team
+1,000, max 5 guests
+1,000, max 5 guests
+1,000, guests included
+Team roles & permissions
+Admins only
+Admins only
+Admins and members
+Custom reminders
+Not available
+Available
+Available
+Auto backups
+Not available
+Available
+Available
+Centralized team billing
+Not available
+Not available
+Available
+Get visibility across your team
+Get visibility across your team
+Beginner
+Pro
+Business
+Reporting history
+1 week
+Full
+Full
+Team activity reporting
+1 week
+1 week
+Full
+Project insights
+Not available
+For personal projects
+For team projects, too
+Advanced project insights
+Not available
+Not available
+Available
+People tab
+Not available
+Not available
+Available
+Customize your views
+Customize your views
+Beginner
+Pro
+Business
+Custom filters
+150
+150 for each member
+Custom team filters
+150
+Filters in your own words
+Available
+Available
+Available
+Themes
+Productivity visualizations
+Available
+Available
+Available
+List layout
+Available
+Available
+Available
+Board layout
+Available
+In label, filter, and personal project views
+In team projects, too
+Calendar layout
+Not available
+In label, filter, and personal project views
+In team projects, too
+Table layout
+Not available
+In label, filter, and personal project views
+In team projects, too
+Team project folders
+Not available
+Not available
+Available
+Automate your routines
+Beta
+Automate your routines
+Beginner
+Pro
+Business
+Todoist Automations
+Not available
+Available
+Available
+Todoist Automations MCP server
+Not available
+Available
+Available
+Run history and error details
+Not available
+Available
+Available
+Approval steps
+Not available
+Available
+Available
+AI steps
+Not available
+Available
+Available
+Automations in team workspace
+Not available
+Not available
+Available
+Make team chat actionable
+Make team chat actionable
+Beginner
+Pro
+Business
+Todoist Comms
+Available
+Available
+Available
+Todoist Comms MCP server
+Available
+Available
+Available
+Message history
+1 month
+1 month
+Full

@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cash App · QuietlyChanged
+BEGIN:VEVENT
+UID:2026-12-31-cash-app-cash-app-s-ad-network-is-now-live-your-card-transa
+ ctions-and-location@quietlychanged.com
+DTSTAMP:20261231T131813Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Cash App: Took effect
+DESCRIPTION:Cash App's Dec 31 Privacy Notice drops the 'starting on or aft
+ er' wording: it may now use your card transactions\, shopping history and
+  location to target ads for other brands. You can opt out.\n\nhttps://qui
+ etlychanged.com/changes/2026-12-31-cash-app-cash-app-s-ad-network-is-now-
+ live-your-card-transactions-and-location/
+URL:https://quietlychanged.com/changes/2026-12-31-cash-app-cash-app-s-ad-n
+ etwork-is-now-live-your-card-transactions-and-location/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Cash App — Took effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR
