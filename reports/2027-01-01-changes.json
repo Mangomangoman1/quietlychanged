@@ -1,0 +1,145 @@
+[
+ {
+  "service": "Cash App",
+  "page": "terms",
+  "headline": "Cash App's Feb 1 bitcoin terms let it route your trades to outside exchanges and market makers, with no promise of the best price",
+  "tldr": "From Feb 1, 2027, Cash App may execute your bitcoin buys and sells through third parties instead of selling to you itself, and says you may not get the quoted or best price.",
+  "impact": 2,
+  "effective": "2027-02-01",
+  "deadline": "Takes effect",
+  "themes": [
+   "not-our-problem"
+  ],
+  "url": "https://cash.app/legal/us/en-us/tos",
+  "who": "Cash App customers who buy, sell, auto-invest or withdraw bitcoin",
+  "redline": [
+   {
+    "before": "",
+    "after": "Click here to see terms applicable starting February 1, 2027",
+    "label": "Terms of Service · IX. Virtual Currency Services",
+    "note": "The current terms now link to a new Virtual Currency section effective February 1, 2027.",
+    "src": "quoted"
+   },
+   {
+    "before": "A “Buy” transaction is a sale from the Company to you.",
+    "after": "Depending on the order type and execution method, your Buy will generally be executed by us as agent on your behalf, with one or more third parties, and in limited cases, Trades submitted to us may be fulfilled by us as your counterparty.",
+    "label": "Virtual Currency Terms · Buying",
+    "note": "Cash App stops being the default seller of your bitcoin and becomes a router to third parties.",
+    "src": "quoted"
+   },
+   {
+    "before": "",
+    "after": "We do not guarantee that we will be able to locate liquidity or a counterparty for any transaction, that your transaction will execute, or that you will receive the best available price.",
+    "label": "Virtual Currency Terms · Third-party counterparties",
+    "src": "quoted"
+   }
+  ],
+  "actions": [
+   "Read the new Virtual Currency terms before Feb 1, 2027 at cash.app/us/en/legal/temp-virtual-currency-feb-2027",
+   "Check the executed price on each bitcoin receipt, which the terms say may differ from the quote",
+   "Double-check any Bitcoin Auto-Withdrawal address before enabling it; transfers to a wrong address are permanent"
+  ],
+  "what": "Cash App's [Terms of Service](https://cash.app/legal/us/en-us/tos) now open section IX, Virtual Currency Services, with a link: \"Click here to see terms applicable starting February 1, 2027.\" We compared the linked [new Virtual Currency terms](https://cash.app/us/en/legal/temp-virtual-currency-feb-2027) (marked \"Effective February 1, 2027\") with today's section IX.\n\nChange 1: who you trade with. Today's terms say \"A “Buy” transaction is a sale from the Company to you\" and that the Company buys back what you sell. The new terms say trades \"will generally be executed by us as agent on your behalf, with one or more third parties. In limited cases, Trades submitted to us may be fulfilled by us as your counterparty.\" Cash App \"may route or arrange your order with exchanges, market makers, liquidity providers, or other trading venues or counterparties (which may include affiliates), and we may split orders and execute in multiple fills.\"\n\nChange 2: price. \"We do not guarantee that we will be able to locate liquidity or a counterparty for any transaction, that your transaction will execute, or that you will receive the best available price.\" Orders \"may be filled at market prices substantially different from the price at the time you submitted your order\", and Cash App \"may reject your order\" if it can't fill near your requested price. The Conversion Rate is now an \"estimated price (or quote)\" and may include a spread from the third party plus \"an additional margin or “spread” charged by the Company\". You \"may also be subject to third-party charges, such as network fees or fees charged by exchanges, brokers, market makers... which may not be disclosed separately from our own.\"\n\nChange 3: custody. Bitcoin \"held in your Virtual Currency Account or third party accounts\" is custodial, held for your benefit.\n\nOther changes: a new Bitcoin Auto-Withdrawal program lets you schedule recurring bitcoin transfers to an approved outside wallet. The terms say transfers are \"irreversible once broadcast\" and Cash App is \"not able to recover funds sent to an incorrect address\".\n\nWhat stays the same: Cash App still says its responsibility is limited to \"ordinary diligence\" and you have no claim for lost bitcoin \"unless you prove that the loss was not caused or contributed to by you.\""
+ },
+ {
+  "service": "Cloudflare",
+  "page": "pricing",
+  "headline": "Cloudflare raises R2 storage to $0.0185 per GB-month from $0.015; existing pay-as-you-go accounts pay it from March 15",
+  "tldr": "Cloudflare R2 Standard storage now costs $0.0185 per GB-month, up about 23% from $0.015. New subscribers pay it now; existing pay-as-you-go accounts switch March 15, 2027.",
+  "impact": 2,
+  "effective": "2027-03-15",
+  "deadline": "Existing accounts pay from",
+  "themes": [
+   "price-creep"
+  ],
+  "url": "https://www.cloudflare.com/plans/",
+  "who": "Developers and businesses storing data in Cloudflare R2 Standard storage",
+  "redline": [
+   {
+    "before": "$0.015 / GB-month",
+    "after": "$0.0185 / GB-month",
+    "label": "Plans · R2 Standard storage",
+    "note": "About a 23% increase per stored gigabyte.",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "Check how much R2 Standard storage you hold in the Cloudflare dashboard and estimate the new bill at $0.0185/GB-month",
+   "Consider moving rarely read data to R2 Infrequent Access ($0.01/GB-month, with $0.01/GB retrieval)",
+   "Budget for the new rate before March 15, 2027 if your pay-as-you-go subscription started before Jan 1, 2027"
+  ],
+  "what": "Cloudflare's [plans page](https://www.cloudflare.com/plans/) now lists R2 Standard storage at \"$0.0185 / GB-month\" in both places it previously said \"$0.015 / GB-month\".\n\nCloudflare's [R2 pricing docs](https://developers.cloudflare.com/r2/pricing/) (checked Jan 1) spell out the rollout: \"New pay-as-you-go subscriptions: If you subscribe or re-subscribe on or after January 1, 2027, you pay $0.0185 / GB-month from the start. Existing pay-as-you-go subscriptions: If your subscription started before January 1, 2027, you keep the $0.015 / GB-month rate until March 15, 2027, then pay $0.0185 / GB-month. Contract customers: Your current contract rates stay the same until your contract renews.\"\n\nWhat stays the same: \"All other R2 rates stay the same, and egress remains free.\" Class A operations stay $4.50 per million and Class B $0.36 per million; Infrequent Access storage stays $0.01 / GB-month.\n\nFor scale: 1 TB (1,000 GB) of Standard storage goes from $15 to $18.50 a month."
+ },
+ {
+  "service": "YouTube TV",
+  "page": "pricing",
+  "headline": "YouTube TV's free trial is back to 21 days on every plan, a week after dropping to 2",
+  "tldr": "YouTube TV's plans page now offers a 21-day free trial on every plan, up from 2 days. The trial length has changed several times in recent weeks.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://tv.youtube.com/learn/explore-plans/",
+  "who": "People thinking about trying YouTube TV",
+  "redline": [
+   {
+    "before": "2-day free trial",
+    "after": "21-day free trial",
+    "label": "Explore plans · every plan card",
+    "src": "raw"
+   }
+  ],
+  "actions": [
+   "If you want a long trial, check the length shown at checkout before signing up; it has changed often"
+  ],
+  "what": "Every plan card on YouTube TV's [Explore plans page](https://tv.youtube.com/learn/explore-plans/) changed \"2-day free trial\" to \"21-day free trial\", including the $71.99, $62.99, $89.99, $69.99, $54.99 and $77.99 a month plans. Plan prices did not change.\n\nThe trial has moved repeatedly on this page: we logged cuts to 10 days, then 5, then 2 days (Dec 27) before today's jump back to 21."
+ },
+ {
+  "service": "Spotify",
+  "page": "pricing",
+  "headline": "Spotify's Premium free trial drops back to 1 month as its 3-month holiday offer ends",
+  "tldr": "Spotify's 3-months-free Premium Individual offer has ended. New users now get 1 month for $0, then $12.99 a month.",
+  "impact": 1,
+  "themes": [
+   "plan-shuffles"
+  ],
+  "url": "https://www.spotify.com/us/premium/",
+  "who": "People who have never tried Spotify Premium",
+  "redline": [
+   {
+    "before": "Premium Individual only. $0 for 3 months, then $12.99 per month after. Offer only available if you haven't tried Premium before.",
+    "after": "Premium Individual only. $0 for 1 month, then $12.99 per month after. Offer only available if you haven't tried Premium before.",
+    "label": "Premium · Individual offer",
+    "src": "raw"
+   }
+  ],
+  "what": "Spotify's [Premium page](https://www.spotify.com/us/premium/) changed every \"Try 3 months for $0\" to \"Try 1 month for $0\" and removed the \"Offer ends\" line. The price after the trial stays $12.99 a month, and the offer is still only for people who haven't tried Premium before."
+ },
+ {
+  "service": "Robinhood",
+  "page": "pricing",
+  "headline": "Robinhood's fee schedule lists a roughly 10x higher Consolidated Audit Trail fee on options and stock trades",
+  "tldr": "Robinhood's pass-through CAT regulatory fee rises to $0.0031 per options contract from $0.0003. It's rounded to the penny, so small trades may still pay $0.",
+  "impact": 1,
+  "themes": [
+   "price-creep"
+  ],
+  "url": "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf",
+  "who": "Robinhood customers who trade options or stocks, especially in large quantities",
+  "redline": [
+   {
+    "before": "Consolidated Audit Trail $0.0003 per options contract",
+    "after": "Consolidated Audit Trail $0.0031 per options contract",
+    "label": "Fee Schedule · Regulatory Trading Fees",
+    "src": "raw"
+   },
+   {
+    "before": "$0.000003 per share of listed equities",
+    "after": "$0.000031 per share of listed equities",
+    "label": "Fee Schedule · CAT Fee, equities",
+    "src": "raw"
+   }
+  ],
+  "what": "Robinhood Financial's [fee schedule](https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf) now lists the Consolidated Audit Trail (\"CAT\") Fee at $0.0031 per options contract (was $0.0003), $0.000031 per share of listed equities (was $0.000003) and $0.00000031 per share of OTC equities (was $0.00000003).\n\nThe schedule says the CAT fee is \"a charge assessed to industry members, such as broker-dealers like Robinhood, to fund the operational costs of the CAT system\", and that it is \"rounded to the nearest penny (unless the fee is less than one cent, in which case it is rounded down to 0).\" So a 100-contract options trade would go from about $0.03 to about $0.31. Regulatory fees \"are set by law and regulation and are subject to change without notice.\""
+ }
+]

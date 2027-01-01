@@ -2190,5 +2190,43 @@
    "https://www.booking.com/content/terms.html",
    "HTTP 202; kept"
   ]
+ ],
+ "flaky_2027-01-01": [
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/",
+   "HTTP 403; kept"
+  ],
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403; kept"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403; kept"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403; kept"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars); kept"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/",
+   "too little text (0 chars); kept"
+  ]
  ]
 }

@@ -1,0 +1,1108 @@
+{
+ "date": "2027-01-01",
+ "ok": [
+  [
+   "Netflix",
+   "pricing",
+   "https://help.netflix.com/en/node/24926"
+  ],
+  [
+   "Netflix",
+   "terms",
+   "https://help.netflix.com/legal/termsofuse"
+  ],
+  [
+   "Netflix",
+   "privacy",
+   "https://help.netflix.com/legal/privacy"
+  ],
+  [
+   "Spotify",
+   "pricing",
+   "https://www.spotify.com/us/premium/"
+  ],
+  [
+   "Spotify",
+   "terms",
+   "https://www.spotify.com/us/legal/end-user-agreement/"
+  ],
+  [
+   "Spotify",
+   "privacy",
+   "https://www.spotify.com/us/legal/privacy-policy/"
+  ],
+  [
+   "Anthropic Claude",
+   "pricing",
+   "https://www.anthropic.com/pricing"
+  ],
+  [
+   "Anthropic Claude",
+   "terms",
+   "https://www.anthropic.com/legal/consumer-terms"
+  ],
+  [
+   "Anthropic Claude",
+   "privacy",
+   "https://www.anthropic.com/legal/privacy"
+  ],
+  [
+   "Disney+",
+   "pricing",
+   "https://www.disneyplus.com/"
+  ],
+  [
+   "Disney+",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "Hulu",
+   "terms",
+   "https://www.hulu.com/terms"
+  ],
+  [
+   "Hulu",
+   "privacy",
+   "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  ],
+  [
+   "YouTube",
+   "terms",
+   "https://www.youtube.com/t/terms"
+  ],
+  [
+   "YouTube TV",
+   "pricing",
+   "https://tv.youtube.com/learn/explore-plans/"
+  ],
+  [
+   "Google",
+   "terms",
+   "https://policies.google.com/terms?hl=en"
+  ],
+  [
+   "Google",
+   "privacy",
+   "https://policies.google.com/privacy?hl=en"
+  ],
+  [
+   "Google One",
+   "pricing",
+   "https://one.google.com/about/plans"
+  ],
+  [
+   "Apple",
+   "pricing",
+   "https://www.apple.com/apple-one/"
+  ],
+  [
+   "Apple",
+   "terms",
+   "https://www.apple.com/legal/internet-services/itunes/us/terms.html"
+  ],
+  [
+   "Apple",
+   "privacy",
+   "https://www.apple.com/legal/privacy/en-ww/"
+  ],
+  [
+   "Microsoft 365",
+   "pricing",
+   "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+  ],
+  [
+   "Microsoft 365",
+   "terms",
+   "https://www.microsoft.com/en-us/servicesagreement"
+  ],
+  [
+   "Microsoft 365",
+   "privacy",
+   "https://privacy.microsoft.com/en-us/privacystatement"
+  ],
+  [
+   "Amazon Prime",
+   "terms",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=G2B9L3YR7LR8J4XP"
+  ],
+  [
+   "Amazon Prime",
+   "privacy",
+   "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ"
+  ],
+  [
+   "Dropbox",
+   "pricing",
+   "https://www.dropbox.com/plans"
+  ],
+  [
+   "Dropbox",
+   "terms",
+   "https://www.dropbox.com/terms"
+  ],
+  [
+   "Dropbox",
+   "privacy",
+   "https://www.dropbox.com/privacy"
+  ],
+  [
+   "Zoom",
+   "pricing",
+   "https://zoom.us/pricing"
+  ],
+  [
+   "Zoom",
+   "terms",
+   "https://www.zoom.com/en/trust/terms/"
+  ],
+  [
+   "Zoom",
+   "privacy",
+   "https://www.zoom.com/en/trust/privacy/privacy-statement/"
+  ],
+  [
+   "Slack",
+   "pricing",
+   "https://slack.com/pricing"
+  ],
+  [
+   "Slack",
+   "terms",
+   "https://slack.com/terms-of-service/user"
+  ],
+  [
+   "Slack",
+   "privacy",
+   "https://slack.com/trust/privacy/privacy-policy"
+  ],
+  [
+   "Notion",
+   "pricing",
+   "https://www.notion.com/pricing"
+  ],
+  [
+   "GitHub",
+   "pricing",
+   "https://github.com/pricing"
+  ],
+  [
+   "GitHub",
+   "terms",
+   "https://docs.github.com/en/site-policy/github-terms/github-terms-of-service"
+  ],
+  [
+   "GitHub",
+   "privacy",
+   "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+  ],
+  [
+   "Canva",
+   "privacy",
+   "https://www.canva.com/policies/privacy-policy/"
+  ],
+  [
+   "Reddit",
+   "terms",
+   "https://redditinc.com/policies/user-agreement"
+  ],
+  [
+   "X",
+   "terms",
+   "https://x.com/en/tos"
+  ],
+  [
+   "X",
+   "privacy",
+   "https://x.com/en/privacy"
+  ],
+  [
+   "TikTok",
+   "terms",
+   "https://www.tiktok.com/legal/page/us/terms-of-service/en"
+  ],
+  [
+   "TikTok",
+   "privacy",
+   "https://www.tiktok.com/legal/page/us/privacy-policy/en"
+  ],
+  [
+   "Discord",
+   "pricing",
+   "https://discord.com/nitro"
+  ],
+  [
+   "Discord",
+   "terms",
+   "https://discord.com/terms"
+  ],
+  [
+   "Discord",
+   "privacy",
+   "https://discord.com/privacy"
+  ],
+  [
+   "Lyft",
+   "terms",
+   "https://www.lyft.com/terms"
+  ],
+  [
+   "Lyft",
+   "privacy",
+   "https://www.lyft.com/privacy"
+  ],
+  [
+   "DoorDash",
+   "terms",
+   "https://help.doordash.com/legal/document?type=cx-terms-and-conditions&region=US&locale=en-US"
+  ],
+  [
+   "DoorDash",
+   "privacy",
+   "https://help.doordash.com/legal/document?type=cx-privacy-policy&region=US&locale=en-US"
+  ],
+  [
+   "Airbnb",
+   "terms",
+   "https://www.airbnb.com/help/article/2908"
+  ],
+  [
+   "Airbnb",
+   "privacy",
+   "https://www.airbnb.com/help/article/3175"
+  ],
+  [
+   "Delta",
+   "pricing",
+   "https://www.delta.com/us/en/baggage/checked-baggage/overview"
+  ],
+  [
+   "Delta",
+   "terms",
+   "https://www.delta.com/us/en/legal/contract-of-carriage-dgr"
+  ],
+  [
+   "Peacock",
+   "terms",
+   "https://www.peacocktv.com/terms"
+  ],
+  [
+   "Peacock",
+   "privacy",
+   "https://www.nbcuniversal.com/privacy"
+  ],
+  [
+   "Grammarly",
+   "pricing",
+   "https://www.grammarly.com/plans"
+  ],
+  [
+   "Grammarly",
+   "terms",
+   "https://www.grammarly.com/terms"
+  ],
+  [
+   "Grammarly",
+   "privacy",
+   "https://www.grammarly.com/privacy-policy"
+  ],
+  [
+   "1Password",
+   "pricing",
+   "https://1password.com/pricing"
+  ],
+  [
+   "1Password",
+   "terms",
+   "https://1password.com/legal/terms-of-service"
+  ],
+  [
+   "1Password",
+   "privacy",
+   "https://1password.com/legal/privacy"
+  ],
+  [
+   "Proton",
+   "pricing",
+   "https://proton.me/pricing"
+  ],
+  [
+   "Proton",
+   "terms",
+   "https://proton.me/legal/terms"
+  ],
+  [
+   "Proton",
+   "privacy",
+   "https://proton.me/legal/privacy"
+  ],
+  [
+   "Cloudflare",
+   "pricing",
+   "https://www.cloudflare.com/plans/"
+  ],
+  [
+   "Cloudflare",
+   "terms",
+   "https://www.cloudflare.com/website-terms/"
+  ],
+  [
+   "Cloudflare",
+   "privacy",
+   "https://www.cloudflare.com/privacypolicy/"
+  ],
+  [
+   "Squarespace",
+   "pricing",
+   "https://www.squarespace.com/pricing"
+  ],
+  [
+   "Squarespace",
+   "terms",
+   "https://www.squarespace.com/terms-of-service"
+  ],
+  [
+   "Squarespace",
+   "privacy",
+   "https://www.squarespace.com/privacy"
+  ],
+  [
+   "Shopify",
+   "pricing",
+   "https://www.shopify.com/pricing"
+  ],
+  [
+   "Shopify",
+   "terms",
+   "https://www.shopify.com/legal/terms"
+  ],
+  [
+   "Shopify",
+   "privacy",
+   "https://www.shopify.com/legal/privacy"
+  ],
+  [
+   "Patreon",
+   "pricing",
+   "https://www.patreon.com/pricing"
+  ],
+  [
+   "Patreon",
+   "terms",
+   "https://www.patreon.com/policy/legal"
+  ],
+  [
+   "Venmo",
+   "terms",
+   "https://venmo.com/legal/us-user-agreement/"
+  ],
+  [
+   "Venmo",
+   "privacy",
+   "https://venmo.com/legal/us-privacy-policy/"
+  ],
+  [
+   "Cash App",
+   "terms",
+   "https://cash.app/legal/us/en-us/tos"
+  ],
+  [
+   "Cash App",
+   "privacy",
+   "https://cash.app/legal/us/en-us/privacy"
+  ],
+  [
+   "Strava",
+   "pricing",
+   "https://www.strava.com/subscribe"
+  ],
+  [
+   "Strava",
+   "terms",
+   "https://www.strava.com/legal/terms"
+  ],
+  [
+   "Strava",
+   "privacy",
+   "https://www.strava.com/legal/privacy"
+  ],
+  [
+   "Tinder",
+   "terms",
+   "https://policies.tinder.com/terms/us/en"
+  ],
+  [
+   "LinkedIn",
+   "terms",
+   "https://www.linkedin.com/legal/user-agreement"
+  ],
+  [
+   "LinkedIn",
+   "privacy",
+   "https://www.linkedin.com/legal/privacy-policy"
+  ],
+  [
+   "Pinterest",
+   "terms",
+   "https://policy.pinterest.com/en/terms-of-service"
+  ],
+  [
+   "Pinterest",
+   "privacy",
+   "https://policy.pinterest.com/en/privacy-policy"
+  ],
+  [
+   "Steam",
+   "terms",
+   "https://store.steampowered.com/subscriber_agreement/"
+  ],
+  [
+   "Steam",
+   "privacy",
+   "https://store.steampowered.com/privacy_agreement/"
+  ],
+  [
+   "Xbox Game Pass",
+   "pricing",
+   "https://www.xbox.com/en-US/xbox-game-pass"
+  ],
+  [
+   "PlayStation Plus",
+   "terms",
+   "https://www.playstation.com/en-us/legal/psn-terms-of-service/"
+  ],
+  [
+   "Audible",
+   "pricing",
+   "https://www.audible.com/ep/memberbenefits"
+  ],
+  [
+   "Evernote",
+   "pricing",
+   "https://evernote.com/compare-plans"
+  ],
+  [
+   "Evernote",
+   "terms",
+   "https://evernote.com/legal/terms-of-service"
+  ],
+  [
+   "Evernote",
+   "privacy",
+   "https://evernote.com/privacy/policy"
+  ],
+  [
+   "Figma",
+   "pricing",
+   "https://www.figma.com/pricing/"
+  ],
+  [
+   "Figma",
+   "terms",
+   "https://www.figma.com/legal/tos/"
+  ],
+  [
+   "Figma",
+   "privacy",
+   "https://www.figma.com/legal/privacy/"
+  ],
+  [
+   "Wix",
+   "pricing",
+   "https://www.wix.com/plans"
+  ],
+  [
+   "Wix",
+   "terms",
+   "https://www.wix.com/about/terms-of-use"
+  ],
+  [
+   "Wix",
+   "privacy",
+   "https://www.wix.com/about/privacy"
+  ],
+  [
+   "Bitwarden",
+   "pricing",
+   "https://bitwarden.com/pricing/"
+  ],
+  [
+   "Bitwarden",
+   "terms",
+   "https://bitwarden.com/terms/"
+  ],
+  [
+   "Bitwarden",
+   "privacy",
+   "https://bitwarden.com/privacy/"
+  ],
+  [
+   "Mailchimp",
+   "pricing",
+   "https://mailchimp.com/pricing/marketing/"
+  ],
+  [
+   "Mailchimp",
+   "privacy",
+   "https://www.intuit.com/privacy/statement/"
+  ],
+  [
+   "Calendly",
+   "pricing",
+   "https://calendly.com/pricing"
+  ],
+  [
+   "Calendly",
+   "privacy",
+   "https://calendly.com/legal/privacy-notice"
+  ],
+  [
+   "Todoist",
+   "pricing",
+   "https://todoist.com/pricing"
+  ],
+  [
+   "Todoist",
+   "terms",
+   "https://doist.com/terms-of-service"
+  ],
+  [
+   "Todoist",
+   "privacy",
+   "https://doist.com/privacy"
+  ],
+  [
+   "Signal",
+   "terms",
+   "https://signal.org/legal/"
+  ],
+  [
+   "Vimeo",
+   "terms",
+   "https://vimeo.com/terms"
+  ],
+  [
+   "Vimeo",
+   "privacy",
+   "https://vimeo.com/privacy"
+  ],
+  [
+   "Mozilla",
+   "pricing",
+   "https://www.mozilla.org/en-US/products/vpn/pricing/"
+  ],
+  [
+   "Mozilla",
+   "terms",
+   "https://www.mozilla.org/en-US/about/legal/terms/mozilla/"
+  ],
+  [
+   "Mozilla",
+   "privacy",
+   "https://www.mozilla.org/en-US/privacy/firefox/"
+  ],
+  [
+   "Bank of America",
+   "terms",
+   "https://www.bankofamerica.com/online-banking/service-agreement.go"
+  ],
+  [
+   "Bank of America",
+   "pricing",
+   "https://www.bankofamerica.com/salesservices/deposits/resources/personal-schedule-fees/"
+  ],
+  [
+   "Wells Fargo",
+   "terms",
+   "https://www.wellsfargo.com/online-banking/online-access-agreement/"
+  ],
+  [
+   "Verizon",
+   "pricing",
+   "https://www.verizon.com/support/surcharges/"
+  ],
+  [
+   "Verizon",
+   "terms",
+   "https://www.verizon.com/support/verizon-dollars-legal/"
+  ],
+  [
+   "Verizon",
+   "privacy",
+   "https://www.verizon.com/about/privacy/full-privacy-policy"
+  ],
+  [
+   "Robinhood",
+   "terms",
+   "https://cdn.robinhood.com/assets/robinhood/legal/Robinhood-Customer-Agreement.pdf"
+  ],
+  [
+   "Robinhood",
+   "pricing",
+   "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf"
+  ],
+  [
+   "Oura",
+   "terms",
+   "https://ouraring.com/terms-and-conditions"
+  ],
+  [
+   "Rocket Money",
+   "terms",
+   "https://www.rocketmoney.com/terms"
+  ],
+  [
+   "HBO Max",
+   "pricing",
+   "https://help.hbomax.com/plans"
+  ],
+  [
+   "Paramount+",
+   "pricing",
+   "https://www.paramountplus.com/"
+  ],
+  [
+   "Apple TV",
+   "pricing",
+   "https://www.apple.com/apple-tv-plus/"
+  ],
+  [
+   "Google Play",
+   "terms",
+   "https://play.google.com/intl/en_us/about/play-terms/index.html"
+  ],
+  [
+   "Fitbit",
+   "terms",
+   "https://support.google.com/product-documentation/answer/14816019?hl=en"
+  ],
+  [
+   "Fitbit",
+   "privacy",
+   "https://support.google.com/product-documentation/answer/14815921?hl=en"
+  ],
+  [
+   "AT&T",
+   "terms",
+   "https://www.att.com/legal/terms.consumerServiceAgreement.html"
+  ],
+  [
+   "Cricket Wireless",
+   "terms",
+   "https://www.cricketwireless.com/terms"
+  ],
+  [
+   "California",
+   "terms",
+   "https://cdtfa.ca.gov/industry/retailers-and-purchasers-of-digital-products/"
+  ],
+  [
+   "Xero",
+   "terms",
+   "https://www.xero.com/us/legal/terms/"
+  ],
+  [
+   "Xero",
+   "privacy",
+   "https://www.xero.com/us/legal/privacy/"
+  ],
+  [
+   "Grindr",
+   "terms",
+   "https://trust.grindr.com/en-US/legal/2026-terms-of-service"
+  ],
+  [
+   "Grindr",
+   "privacy",
+   "https://trust.grindr.com/en-US/privacy"
+  ],
+  [
+   "Social Security",
+   "privacy",
+   "https://www.federalregister.gov/documents/search?conditions%5Bagencies%5D%5B%5D=social-security-administration&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22system+of+records%22&order=newest"
+  ],
+  [
+   "Tubi",
+   "privacy",
+   "https://tubitv.com/static/privacy"
+  ],
+  [
+   "Calm",
+   "terms",
+   "https://www.calm.com/terms"
+  ],
+  [
+   "Calm",
+   "privacy",
+   "https://www.calm.com/privacy-policy"
+  ],
+  [
+   "Stripe",
+   "privacy",
+   "https://stripe.com/privacy"
+  ],
+  [
+   "JetBlue",
+   "pricing",
+   "https://www.jetblue.com/legal/fees"
+  ],
+  [
+   "JetBlue",
+   "terms",
+   "https://www.jetblue.com/legal/flights-terms"
+  ],
+  [
+   "BeReal",
+   "privacy",
+   "https://bereal.com/privacy"
+  ],
+  [
+   "BeReal",
+   "terms",
+   "https://bereal.com/terms"
+  ],
+  [
+   "Booking.com",
+   "terms",
+   "https://www.booking.com/content/terms.html"
+  ],
+  [
+   "Netlify",
+   "terms",
+   "https://www.netlify.com/pdf/self-serve-subscription-agreement.pdf/"
+  ],
+  [
+   "Netlify",
+   "privacy",
+   "https://www.netlify.com/privacy/"
+  ],
+  [
+   "Vrew",
+   "terms",
+   "https://docs.channel.io/vrew-us/en/articles/Changes-to-the-Terms-of-Service-and-Privacy-Policy-on-December-1-2026-1da280cc"
+  ],
+  [
+   "Muse",
+   "privacy",
+   "https://choosemuse.com/pages/privacy"
+  ],
+  [
+   "Emotiv",
+   "privacy",
+   "https://id.emotivcloud.com/eoidc/privacy/privacy_policy/"
+  ],
+  [
+   "Dave & Buster's",
+   "privacy",
+   "https://www.daveandbusters.com/us/en/terms-of-use/privacy-policy"
+  ],
+  [
+   "Chase",
+   "terms",
+   "https://static.chasecdn.com/content/dam/legal-agreements/library/en/dsa1_la/versions/dsa1_la.pdf"
+  ],
+  [
+   "Temu",
+   "terms",
+   "https://www.temu.com/terms-of-use.html"
+  ],
+  [
+   "Temu",
+   "privacy",
+   "https://www.temu.com/privacy-and-cookie-policy.html"
+  ],
+  [
+   "remove.bg",
+   "terms",
+   "https://www.remove.bg/gtc"
+  ],
+  [
+   "cPanel",
+   "pricing",
+   "https://www.cpanel.net/pricing/"
+  ],
+  [
+   "Logos",
+   "pricing",
+   "https://www.logos.com/subscription-faq"
+  ],
+  [
+   "discovery+",
+   "pricing",
+   "https://help.discoveryplus.com/hc/en-us/articles/44191391175703-discovery-plan-price-changes"
+  ],
+  [
+   "Hinge",
+   "terms",
+   "https://hinge.co/terms"
+  ],
+  [
+   "Hinge",
+   "privacy",
+   "https://hinge.co/privacy"
+  ],
+  [
+   "Hunter",
+   "terms",
+   "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking"
+  ],
+  [
+   "KYMCO",
+   "terms",
+   "https://kymcousa.com/kymco-noodoe-system-discontinuation/"
+  ],
+  [
+   "ZWILLING",
+   "terms",
+   "https://www.zwilling.com/us/magazine/faqs-app-exit.html"
+  ],
+  [
+   "Nedap PowerRouter",
+   "terms",
+   "https://www.powerrouter.com/en/discontinuation-mypowerrouter-com/"
+  ],
+  [
+   "Runna",
+   "pricing",
+   "https://www.runna.com/en-gb/pricing"
+  ],
+  [
+   "Runna",
+   "terms",
+   "https://support.runna.com/en/articles/18298149-changes-to-our-uk-subscription"
+  ],
+  [
+   "Citi",
+   "pricing",
+   "https://www.citi.com/banking/checking-account"
+  ],
+  [
+   "Citi",
+   "terms",
+   "https://www.citi.com/content/dam/cfs/mobile/assets/JRS/popups/ao/CDAA.pdf"
+  ],
+  [
+   "USPS",
+   "pricing",
+   "https://pe.usps.com/FuelSurcharge"
+  ],
+  [
+   "SiriusXM",
+   "pricing",
+   "https://www.siriusxm.com/plans/more"
+  ],
+  [
+   "SiriusXM",
+   "terms",
+   "https://www.siriusxm.com/customeragreement"
+  ],
+  [
+   "Gemini",
+   "terms",
+   "https://policies.google.com/terms/generative-ai/use-policy?hl=en-US&gl=US"
+  ],
+  [
+   "Gemini",
+   "privacy",
+   "https://support.google.com/gemini/answer/13594961?hl=en"
+  ],
+  [
+   "Google Chrome",
+   "privacy",
+   "https://support.google.com/chrome/answer/18797212?hl=en"
+  ],
+  [
+   "Capital One",
+   "terms",
+   "https://www.capitalone.com/bank/disclosures/checking-accounts/online-checking-account/"
+  ],
+  [
+   "Grubhub",
+   "terms",
+   "https://www.grubhub.com/legal/terms-of-use"
+  ],
+  [
+   "Grubhub",
+   "privacy",
+   "https://www.grubhub.com/legal/privacy-policy"
+  ],
+  [
+   "Instacart",
+   "terms",
+   "https://www.instacart.com/terms"
+  ],
+  [
+   "Instacart",
+   "privacy",
+   "https://www.instacart.com/privacy"
+  ]
+ ],
+ "failed": [
+  [
+   "Canva",
+   "terms",
+   "https://www.canva.com/policies/terms-of-use/",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "terms",
+   "https://www.paypal.com/us/legalhub/paypal/useragreement-full",
+   "HTTP 403"
+  ],
+  [
+   "PayPal",
+   "privacy",
+   "https://www.paypal.com/us/legalhub/paypal/privacy-full",
+   "HTTP 403"
+  ],
+  [
+   "Roblox",
+   "terms",
+   "https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use",
+   "HTTP 403"
+  ],
+  [
+   "Shein",
+   "terms",
+   "https://m.shein.com/us/Terms-and-Conditions-a-399.html",
+   "too little text (23 chars; JS-rendered or bot wall)"
+  ],
+  [
+   "Toyota",
+   "privacy",
+   "https://www.toyota.com/support/privacy-notice/",
+   "too little text (0 chars; JS-rendered or bot wall)"
+  ]
+ ],
+ "changes": [
+  {
+   "service": "Spotify",
+   "page": "pricing",
+   "url": "https://www.spotify.com/us/premium/",
+   "diff": "@@ -7,9 +7,8 @@\n Cancel anytime\n-Try 3 months of Premium Individual for $0\n+Try 1 month of Premium Individual for $0\n $12.99 / month after\n-Try 3 months for $0\n+Try 1 month for $0\n View all plans\n-Premium Individual only. $0 for 3 months, then $12.99 per month after. Offer only available if you haven't tried Premium before.\n+Premium Individual only. $0 for 1 month, then $12.99 per month after. Offer only available if you haven't tried Premium before.\n Terms apply.\n-Offer ends <DATE>.\n Premium\n@@ -28,7 +27,6 @@\n Repeat songs, play albums in any order, and skip as many times as you want.\n-Try 3 months for $0\n+Try 1 month for $0\n View all plans\n-$0 for 3 months, then $12.99 per month after. Offer only available if you haven't tried Premium before.\n+$0 for 1 month, then $12.99 per month after. Offer only available if you haven't tried Premium before.\n Terms apply.\n-Offer ends <DATE>.\n Premium\n@@ -61,6 +59,6 @@\n Marshmello pumping up the crowd at Spotify House in Nashville.\n-$0 for 3 months\n+$0 for 1 month\n Premium\n Individual\n-$0 for 3 months\n+$0 for 1 month\n $12.99 / month after\n@@ -69,6 +67,5 @@\n Cancel anytime\n-Try 3 months for $0\n-$0 for 3 months, then $12.99 per month after. Offer only available if you haven't tried Premium before.\n+Try 1 month for $0\n+$0 for 1 month, then $12.99 per month after. Offer only available if you haven't tried Premium before.\n Terms apply.\n-Offer ends <DATE>.\n $0 for 1 month",
+   "added": 9,
+   "removed": 12
+  },
+  {
+   "service": "Disney+",
+   "page": "pricing",
+   "url": "https://www.disneyplus.com/",
+   "diff": "@@ -32,2 +32,5 @@\n New\n+New\n+New\n+New\n Live and Upcoming\n@@ -35,31 +38,31 @@\n LIVE\n-U.S. Collegiate Selects vs. Frolunda HC (Championship)\n-Spengler Cup \u2022 2026\n-Upcoming\n-Hawk Talk\n-Hawk Talk with Bill Self\n-Upcoming\n-The Rich Eisen Show\n-Thu, 12/31 - The Rich Eisen Show\n-Upcoming\n-ESPN FC Daily\n-S3:E365 Thu, 12/31 - ESPN FC\n-Upcoming\n-LSU New Orleans vs. East Texas A&M\n-NCAA Women's Basketball \u2022 2026\n-Upcoming\n-Wright State vs. IU Indianapolis\n-NCAA Women's Basketball \u2022 2026\n-Upcoming\n-UT Rio Grande Valley vs. Incarnate Word\n-NCAA Women's Basketball \u2022 2026\n-Upcoming\n-Marquette vs. Providence\n-NCAA Women's Basketball \u2022 2026\n-Upcoming\n-Southern Illinois vs. Evansville\n-NCAA Women's Basketball \u2022 2026\n-Upcoming\n-Sarah Lawrence vs. Columbia\n-NCAA Men's Basketball \u2022 2026\n+2026/27 World Darts Championship (Quarterfinals)\n+Professional Darts Corporation \u2022 2027\n+Upcoming\n+St. Thomas (MN) vs. Providence\n+NCAA Women's Hockey \u2022 2027\n+Upcoming\n+Siena vs. Iona\n+NCAA Women's Basketball \u2022 2027\n+Upcoming\n+Oregon State vs. Princeton\n+NCAA Women's Basketball \u2022 2027\n+Upcoming\n+Manhattan vs. Merrimack\n+NCAA Women's Basketball \u2022 2027\n+Upcoming\n+Sacred Heart vs. Niagara\n+NCAA Women's Basketball \u2022 2027\n+Upcoming\n+Marist vs. Canisius\n+NCAA Women's Basketball \u2022 2027\n+Upcoming\n+UIC vs. Belmont\n+NCAA Women's Basketball \u2022 2027\n+Upcoming\n+UNC Asheville vs. South Carolina Upstate\n+NCAA Men's Basketball \u2022 2027\n+Upcoming\n+Gardner-Webb vs. Winthrop\n+NCAA Men's Basketball \u2022 2027\n Top 10 Series in the US today\n@@ -73,2 +76,4 @@\n Action and Adventure, Fantasy\n+2026\n+Animals & Nature, Docuseries\n 2021\n@@ -76,11 +81,9 @@\n 2026\n-Animals & Nature, Docuseries\n-2026\n Drama, Super Heroes, Science Fiction\n 2026\n-Documentaries, News, Reality, Biography, Crime\n-2026\n-Action and Adventure, Animation, Anime, Fantasy\n+News\n 2021\n-Sitcom, Comedy\n+Super Heroes, Action and Adventure, Animation\n+2018\n+Drama, Procedural, Cops & Detectives\n Top 10 Movies in the US today\n@@ -88,9 +91,7 @@\n Action and Adventure, Comedy, Fantasy\n-2017\n-Action and Adventure, Comedy, Fantasy\n+2013\n+Animation, Musicals, Fantasy\n 1990\n Comedy\n-2013\n-Animation, Musicals, Fantasy\n-2012\n+2019\n Super Heroes, Action and Adventure, Science Fiction, Fantasy\n@@ -100,8 +101,10 @@\n Super Heroes, Action and Adventure, Science Fiction, Fantasy\n-2025\n-Super Heroes, Action and Adventure, Science Fiction\n-2015\n-Super Heroes, Action and Adventure, Science Fiction\n+2012\n+Super Heroes, Action and Adventure, Science Fiction, Fantasy\n+2006\n+Comedy, Animation, Sports\n 2025\n Comedy, Animation, Cops & Detectives\n+2007\n+Comedy, Animation\n Watch Super Bowl LXI and more on Disney+",
+   "added": 47,
+   "removed": 44
+  },
+  {
+   "service": "YouTube TV",
+   "page": "pricing",
+   "url": "https://tv.youtube.com/learn/explore-plans/",
+   "diff": "@@ -11,3 +11,3 @@\n 50+ channels\n-2-day free trial\n+21-day free trial\n $71.99/mo\n@@ -20,3 +20,3 @@\n 70+ channels\n-2-day free trial\n+21-day free trial\n $62.99/mo\n@@ -29,3 +29,3 @@\n 100+ channels\n-2-day free trial\n+21-day free trial\n $89.99/mo\n@@ -39,3 +39,3 @@\n 50+ channels\n-2-day free trial\n+21-day free trial\n $71.99/mo\n@@ -48,3 +48,3 @@\n 100+ channels\n-2-day free trial\n+21-day free trial\n $89.99/mo\n@@ -65,3 +65,3 @@\n 50+ channels\n-2-day free trial\n+21-day free trial\n $71.99/mo\n@@ -74,3 +74,3 @@\n 80+ channels\n-2-day free trial\n+21-day free trial\n $69.99/mo\n@@ -83,3 +83,3 @@\n 100+ channels\n-2-day free trial\n+21-day free trial\n $89.99/mo\n@@ -92,3 +92,3 @@\n 50+ channels\n-2-day free trial\n+21-day free trial\n $54.99/mo\n@@ -101,3 +101,3 @@\n 70+ channels\n-2-day free trial\n+21-day free trial\n $62.99/mo\n@@ -110,3 +110,3 @@\n 100+ channels\n-2-day free trial\n+21-day free trial\n $89.99/mo\n@@ -119,3 +119,3 @@\n 80+ channels\n-2-day free trial\n+21-day free trial\n $69.99/mo\n@@ -128,3 +128,3 @@\n 100+ channels\n-2-day free trial\n+21-day free trial\n $89.99/mo\n@@ -137,3 +137,3 @@\n 90+ channels\n-2-day free trial\n+21-day free trial\n $77.99/mo",
+   "added": 14,
+   "removed": 14
+  },
+  {
+   "service": "Amazon Prime",
+   "page": "privacy",
+   "url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+   "diff": "@@ -1 +1,5 @@\n+Help & Customer Service\n+Find more solutions\n+Security and Privacy\n+Legal Policies\n Amazon.com Privacy Notice\n@@ -4,10 +8,4 @@\n of this Privacy Notice.\n-We know that you care how information about you is used and shared, and we appreciate\n-your trust that we will do so carefully and sensibly. This Privacy Notice describes\n-how Amazon.com and its affiliates (collectively \"Amazon\") collect and process your\n-personal information through Amazon products, services, stores, website and physical\n-locations, devices and applications that reference this Privacy Notice (together \"Amazon\n-Services\").\n-By using Amazon Services, you are consenting to the practices described in this Privacy\n-Notice.\n+We know that you care how information about you is used and shared, and we appreciate your trust that we will do so carefully and sensibly. This Privacy Notice describes how Amazon.com and its affiliates (collectively \"Amazon\") collect and process your personal information through Amazon products, services, stores, website and physical locations, devices and applications that reference this Privacy Notice (together \"Amazon Services\").\n+By using Amazon Services, you are consenting to the practices described in this Privacy Notice.\n Please read our\n@@ -16,4 +14,3 @@\n Consumer Health Data Privacy Disclosure\n-for additional information about the processing of your personal data and your rights\n-under applicable U.S. state data privacy laws.\n+for additional information about the processing of your personal data and your rights under applicable U.S. state data privacy laws.\n What Personal Information About Customers Does Amazon Collect?\n@@ -31,21 +28,9 @@\n What Personal Information About Customers Does Amazon Collect?\n-We collect your personal information in order to provide and continually improve our\n-products and services.\n+We collect your personal information in order to provide and continually improve our products and services.\n Here are the types of personal information we collect:\n Information You Give Us:\n-We receive and store any information you provide in relation to Amazon Services.\n-You can choose not to provide certain information, but then you might not be able\n-to take advantage of many of our Amazon Services.\n+We receive and store any information you provide in relation to Amazon Services. You can choose not to provide certain information, but then you might not be able to take advantage of many of our Amazon Services.\n Automatic Information:\n-We automatically collect and store certain types of information about your use of\n-Amazon Services, including information about your interaction with products, content,\n-and other unique identifiers, and we obtain certain types of information when your\n-web browser or device accesses Amazon Services and other content served by or on behalf\n-of Amazon on other websites. Our physical stores may use cameras, computer vision,\n-sensors, and other technology to gather information about your activity in the store,\n-such as the products and services you interact with.\n Information from Other Sources:\n-We might receive information about you from other sources. For example, our carriers\n-may provide us with updated delivery and address information, which we use to keep\n-our records current and make delivery of your future purchases easier.\n+We might receive information about you from other sources. For example, our carriers may provide us with updated delivery and address information, which we use to keep our records current and make delivery of your future purchases easier.\n See\n@@ -53,14 +38,7 @@\n For What Purposes Does Amazon Use Your Personal Information?\n-We use your personal information to operate, provide, develop, and improve the products\n-and services that we offer our customers. These purposes include:\n+We use your personal information to operate, provide, develop, and improve the products and services that we offer our customers. These purposes include:\n Purchase and delivery of products and services.\n-We use your personal information to take and handle orders, deliver products and\n-services, process payments, and communicate with you about orders, products and services,\n-and promotional offers.\n+We use your personal information to take and handle orders, deliver products and services, process payments, and communicate with you about orders, products and services, and promotional offers.\n Provide, troubleshoot, and improve Amazon Services.\n-We use your personal information to provide functionality, analyze performance, fix\n-errors, and improve the usability and effectiveness of the Amazon Services. In so\n-doing, we use machine learning and artificial intelligence to support and enhance\n-the customer experience across our products and services. This includes using data\n-to develop or deploy our generative AI models and services. See our\n+We use your personal information to provide functionality, analyze performance, fix errors, and improve the usability and effectiveness of the Amazon Services. In so doing, we use machine learning and artificial intelligence to support and enhance the customer experience across our products and services. This includes using data to develop or deploy our generative AI models and services. See our\n Generative AI Development Disclosure\n@@ -68,21 +46,12 @@\n Recommendations and personalization.\n-We use your personal information to recommend features, products, and services that\n-might be of interest to you, identify your preferences, and personalize your experience\n-with Amazon Services.\n+We use your personal information to recommend features, products, and services that might be of interest to you, identify your preferences, and personalize your experience with Amazon Services.\n Provide voice, image and camera services.\n-When you use our voice, image and camera services, we use your voice input, images,\n-videos, and other personal information to respond to your requests, provide the requested\n-service to you, and improve our services. You can read more about\n+When you use our voice, image and camera services, we use your voice input, images, videos, and other personal information to respond to your requests, provide the requested service to you, and improve our services. You can read more about\n Alexa, Echo Devices, and Your Privacy\n Comply with legal obligations.\n-In certain cases, we collect and use your personal information to comply with laws.\n-For instance, we collect from sellers information regarding place of establishment\n-and bank account information for identity verification and other purposes.\n+In certain cases, we collect and use your personal information to comply with laws. For instance, we collect from sellers information regarding place of establishment and bank account information for identity verification and other purposes.\n Communicate with you.\n-We use your personal information to communicate with you in relation to Amazon Services\n-via different channels (for example, by phone, email or chat).\n+We use your personal information to communicate with you in relation to Amazon Services via different channels (for example, by phone, email or chat).\n Advertising.\n-We use your personal information to display interest-based ads for features, products,\n-and services that might be of interest to you. We do not use information that personally\n-identifies you to display interest-based ads. To learn more, please read our\n+We use your personal information to display interest-based ads for features, products, and services that might be of interest to you. We do not use information that personally identifies you to display interest-based ads. To learn more, please read our\n Interest-Based Ads\n@@ -90,65 +59,24 @@\n Fraud Prevention and Credit Risks.\n-We use personal information to prevent and detect fraud and abuse in order to protect\n-the security of our customers, Amazon, and others. We may also use scoring methods\n-to assess and manage credit risks.\n-To enable our systems to recognize your browser or device and to provide and improve\n+We use personal information to prevent and detect fraud and abuse in order to protect the security of our customers, Amazon, and others. We may also use scoring methods to assess and manage credit risks.\n Does Amazon Share Your Personal Information?\n-Information about our customers is an important part of our business, and we are not\n-in the business of selling our customers' personal information to others. We share\n-customers' personal information only as described below and with subsidiaries Amazon.com,\n-Inc. controls that either are subject to this Privacy Notice or follow practices at\n-least as protective as those described in this Privacy Notice.\n+Information about our customers is an important part of our business, and we are not in the business of selling our customers' personal information to others. We share customers' personal information only as described below and with subsidiaries Amazon.com, Inc. controls that either are subject to this Privacy Notice or follow practices at least as protective as those described in this Privacy Notice.\n Transactions involving Third Parties:\n-We make available to you services, products, applications, or skills provided by\n-third parties for use on or through Amazon Services. For example, you can order products\n-from third parties through our stores, download applications from third-party application\n-providers from our App Store, and enable third-party skills through our Alexa services.\n-We also offer services or sell product lines jointly with third-party businesses,\n-such as co-branded credit cards. You can tell when a third party is involved in your\n-transactions, and we share customers' personal information related to those transactions\n-with that third party.\n+We make available to you services, products, applications, or skills provided by third parties for use on or through Amazon Services. For example, you can order products from third parties through our stores, download applications from third-party application providers from our App Store, and enable third-party skills through our Alexa services. We also offer services or sell product lines jointly with third-party businesses, such as co-branded credit cards. You can tell when a third party is involved in your transactions, and we share customers' personal information related to those transactions with that third party.\n Third-Party Service Providers:\n-We employ other companies and individuals to perform functions on our behalf. Examples\n-include fulfilling orders for products or services, delivering packages, sending postal\n-mail and email, removing repetitive information from customer lists, analyzing data,\n-providing marketing assistance, providing search results and links (including paid\n-listings and links), processing payments, transmitting content, scoring, assessing\n-and managing credit risk, and providing customer service. These third-party service\n-providers have access to personal information needed to perform their functions, but\n-may not use it for other purposes.\n+We employ other companies and individuals to perform functions on our behalf. Examples include fulfilling orders for products or services, delivering packages, sending postal mail and email, removing repetitive information from customer lists, analyzing data, providing marketing assistance, providing search results and links (including paid listings and links), processing payments, transmitting content, scoring, assessing and managing credit risk, and providing customer service. These third-party service providers have access to personal information needed to perform their functions, but may not use it for other purposes.\n Business Transfers:\n-As we continue to develop our business, we might sell or buy other businesses or services.\n-In such transactions, customer information generally is one of the transferred business\n-assets but remains subject to the promises made in any pre-existing Privacy Notice\n-(unless, of course, the customer consents otherwise). Also, in the unlikely event\n-that Amazon.com, Inc. or substantially all of its assets are acquired, customer information\n-will of course be one of the transferred assets.\n+As we continue to develop our business, we might sell or buy other businesses or services. In such transactions, customer information generally is one of the transferred business assets but remains subject to the promises made in any pre-existing Privacy Notice (unless, of course, the customer consents otherwise). Also, in the unlikely event that Amazon.com, Inc. or substantially all of its assets are acquired, customer information will of course be one of the transferred assets.\n Protection of Amazon and Others:\n-We release account and other personal information when we believe release is appropriate\n-to comply with the law; enforce or apply our\n-Conditions of Use\n-and other agreements; or protect the rights, property, or safety of Amazon, our users,\n-or others. This includes exchanging information with other companies and organizations\n-for fraud protection and credit risk reduction.\n-Other than as set out above, you will receive notice when personal information about\n-you might be shared with third parties, and you will have an opportunity to choose\n-not to share the information.\n+We release account and other personal information when we believe release is appropriate to comply with the law; enforce or apply our\n+Conditions of Use\n+and other agreements; or protect the rights, property, or safety of Amazon, our users, or others. This includes exchanging information with other companies and organizations for fraud protection and credit risk reduction.\n+Other than as set out above, you will receive notice when personal information about you might be shared with third parties, and you will have an opportunity to choose not to share the information.\n How Secure Is Information About Me?\n We design our systems with your security and privacy in mind.\n-We work to protect the security of your personal information during transmission by\n-using encryption protocols and software.\n-We follow the Payment Card Industry Data Security Standard (PCI DSS) when handling\n-credit card data.\n-We maintain physical, electronic, and procedural safeguards in connection with the\n-collection, storage, and disclosure of customer personal information. Our security\n-procedures mean that we may ask to verify your identity before we disclose personal\n-information to you.\n-Our devices offer security features to protect them against unauthorized access and\n-loss of data. You can control these features and configure them based on your needs.\n-Learn more about how to manage the security settings of your device at\n+We work to protect the security of your personal information during transmission by using encryption protocols and software.\n+We follow the Payment Card Industry Data Security Standard (PCI DSS) when handling credit card data.\n+We maintain physical, electronic, and procedural safeguards in connection with the collection, storage, and disclosure of customer personal information. Our security procedures mean that we may ask to verify your identity before we disclose personal information to you.\n+Our devices offer security features to protect them against unauthorized access and loss of data. You can control these features and configure them based on your needs. Learn more about how to manage the security settings of your device at\n Digital Services and Device Support\n-It is important for you to protect against unauthorized access to your password and\n-to your computers, devices, and applications. We recommend using a unique password\n-for your Amazon account that is not used for other online accounts. Consider enhancing\n-your security by following the guidance at our\n+It is important for you to protect against unauthorized access to your password and to your computers, devices, and applications. We recommend using a unique password for your Amazon account that is not used for other online accounts. Consider enhancing your security by following the guidance at our\n Your Security\n@@ -159,6 +87,3 @@\n Third-Party Advertisers and Links to Other Websites:\n-Amazon Services may include third-party advertising and links to other websites and\n-apps. Third-party advertising partners may collect information about you when you\n-interact with their content, advertising, and services. For more information about\n-third-party advertising at Amazon, including interest-based ads, please read our\n+Amazon Services may include third-party advertising and links to other websites and apps. Third-party advertising partners may collect information about you when you interact with their content, advertising, and services. For more information about third-party advertising at Amazon, including interest-based ads, please read our\n Interest-Based Ads\n@@ -167,43 +92,19 @@\n Use of Third-Party Advertising Services:\n-We provide ad companies with information that allows them to serve you with more\n-useful and relevant Amazon ads and to measure their effectiveness. We never share\n-your name or other information that directly identifies you when we do this. Instead,\n-from applying irreversible cryptography to other information like an email address.\n-For example, if you have already downloaded one of our apps, we will share your advertising\n-identifier and data about that event so that you will not be served an ad to download\n-the app again. While we do not share your specific shopping actions like purchases,\n-product views, or searches with ad companies, we may share an advertising identifier\n-and an estimate of the value of the ads they show you on our behalf so they can serve\n-you with more effective Amazon ads. Some ad companies also use this information to\n-serve you relevant ads from other advertisers. You can learn more about how to opt-out\n-of personalized advertising (such as cross-context behavioral advertising) by visiting\n Your Ads Privacy Choices\n What Information Can I Access in My Account?\n-You can access your information, including your name, address, payment options, profile",
+   "added": 122,
+   "removed": 236
+  },
+  {
+   "service": "Dropbox",
+   "page": "pricing",
+   "url": "https://www.dropbox.com/plans",
+   "diff": "@@ -12,7 +12,4 @@\n For teams and professionals\n-$9.99\n-$7.99 / month\n-$19.20 / user / month\n-Get 3 free months. Offer ends January 1.\n-Get 3 free months. Offer ends January 1.\n+$9.99 / month\n+$15 / user / month\n Buy now\n@@ -37,7 +34,4 @@\n For teams and professionals\n-$15\n-$12 / user / month\n-$19.20 / user / month\n-Get 3 free months. Offer ends January 1.\n-Get 3 free months. Offer ends January 1.\n+$15 / user / month\n+$15 / user / month\n Try for free\n@@ -76,7 +70,4 @@\n For teams and professionals\n-$24\n-$19.20 / user / month\n-$19.20 / user / month\n-Get 3 free months. Offer ends January 1.\n-Get 3 free months. Offer ends January 1.\n+$24 / user / month\n+$15 / user / month\n Try for free\n@@ -112,3 +103,2 @@\n View all features\n-*The displayed monthly price for each plan is its annual purchase price divided by 15 months, which includes the 3 free months offered through this promotion. After the first 15 months, your subscription renews every 12 months at the annual renewal price shown at checkout until you cancel. Offer valid for new subscriptions only.\n Basic\n@@ -139,8 +129,5 @@\n Price\n-$9.99\n-$7.99 / month\n-$15\n-$12 / user / month\n-$24\n-$19.20 / user / month\n+$9.99 / month\n+$15 / user / month\n+$24 / user / month\n Billing structure",
+   "added": 9,
+   "removed": 22
+  },
+  {
+   "service": "Zoom",
+   "page": "pricing",
+   "url": "https://zoom.us/pricing",
+   "diff": "@@ -71,3 +71,3 @@\n Zoom on Instagram\n-Copyright \u00a92026 Zoom Communications, Inc. All rights reserved.\n+Copyright \u00a92027 Zoom Communications, Inc. All rights reserved.\n Terms",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Grammarly",
+   "page": "pricing",
+   "url": "https://www.grammarly.com/plans",
+   "diff": "@@ -1,2 +1,2 @@\n-Try Pro for \u00a30 today\n+Great Writing Starts With a Plan\n Trusted by over 40 million people and 50,000 organizations",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Cloudflare",
+   "page": "pricing",
+   "url": "https://www.cloudflare.com/plans/",
+   "diff": "@@ -374,3 +374,3 @@\n 10 GB-month\n-$0.015 / GB-month\n+$0.0185 / GB-month\n Standard Class A operations\n@@ -397,3 +397,3 @@\n Paid\n-$0.015 / GB-month\n+$0.0185 / GB-month\n Standard Class A operations",
+   "added": 2,
+   "removed": 2
+  },
+  {
+   "service": "Cash App",
+   "page": "terms",
+   "url": "https://cash.app/legal/us/en-us/tos",
+   "diff": "@@ -882,2 +882,5 @@\n IX. Virtual Currency Services\n+Click\n+here\n+to see terms applicable starting <DATE>\n The value of virtual currency can change quickly and dramatically, and can result in sudden and substantial losses including loss of the entire value of the virtual currency. You should therefore carefully consider whether transacting or holding Virtual Currency is suitable for you in light of your financial condition.",
+   "added": 3,
+   "removed": 0
+  },
+  {
+   "service": "Audible",
+   "page": "pricing",
+   "url": "https://www.audible.com/ep/memberbenefits",
+   "diff": "@@ -50,4 +50,2 @@\n $229.50/year\n-LIMITED TIME OFFER | $99 for a year of Premium\n-New and former members only, terms apply.\n Frequently Asked Questions",
+   "added": 0,
+   "removed": 2
+  },
+  {
+   "service": "Robinhood",
+   "page": "pricing",
+   "url": "https://cdn.robinhood.com/assets/robinhood/legal/RHF%20Fee%20Schedule.pdf",
+   "diff": "@@ -112,3 +112,3 @@\n 0.30%\n-20261214-6198660-19726504\n+20261231-6231768-19829832\n Regulatory Trading Fees\n@@ -127,6 +127,6 @@\n $0.04 per options contract (buys and sells).\n-Consolidated Audit Trail $0.0003 per options contract\n+Consolidated Audit Trail $0.0031 per options contract\n (\u201cCAT\u201d) Feevii\n-$0.000003 per share of listed equities\n-$0.00000003 per share of OTC equities\n+$0.000031 per share of listed equities\n+$0.00000031 per share of OTC equities\n Note:\n@@ -219,3 +219,3 @@\n margin.\n-20261214-6198660-19726504\n+20261231-6231768-19829832\n Robinhood Gold\n@@ -294,2 +294,2 @@\n settles.\n-20261214-6198660-19726504\n+20261231-6231768-19829832",
+   "added": 6,
+   "removed": 6
+  },
+  {
+   "service": "Tubi",
+   "page": "privacy",
+   "url": "https://tubitv.com/static/privacy",
+   "diff": "@@ -583,5 +583,5 @@\n Halloween Is Over, but Terror on Tubi Is Just Getting Started\n-Copyright \u00a9 2026 Tubi, Inc.\n+Copyright \u00a9 2027 Tubi, Inc.\n Tubi is a registered trademark of Tubi, Inc.\n All rights reserved.\n-Device ID: a273a228-6afd-4269-bd2b-e93478792b03\n+Device ID: 8c089f4e-7c31-40b7-8c6b-5319ea53bf41",
+   "added": 2,
+   "removed": 2
+  },
+  {
+   "service": "Booking.com",
+   "page": "terms",
+   "url": "https://www.booking.com/content/terms.html",
+   "diff": "@@ -1481,3 +1481,3 @@\n Extranet Log-in\n-Copyright \u00a9 1996\u20132026\n+Copyright \u00a9 1996\u20132027\n Booking.com\u2122. All rights reserved.",
+   "added": 1,
+   "removed": 1
+  },
+  {
+   "service": "Hunter",
+   "page": "terms",
+   "url": "https://www.hunterfan.com/blogs/hunter-blog/important-update-to-huntersmart%E2%84%A2-google-home-and-amazon-alexa-connectivity-via-app-to-app-linking",
+   "diff": "@@ -1,2 +1,24 @@\n BLOG CATEGORIES\n+Ceiling Light\n+Blog Category\n+Design Inspiration\n+Blog Category\n+How To\n+Blog Category\n+Huntervention\n+Blog Category\n+Ideas\n+Blog Category\n+Indoor Ceiling Fan\n+Blog Category\n+Newsroom\n+Blog Category\n+Outdoor Ceiling Fans\n+Blog Category\n+Press Release\n+Blog Category\n+Smart Home\n+Blog Category\n+Ceiling Fan Tips\n+Blog Category\n Important Update to HunterSMART\u2122 Google Home and Amazon Alexa Connectivity via App-to-App Linking",
+   "added": 22,
+   "removed": 0
+  },
+  {
+   "service": "ZWILLING",
+   "page": "terms",
+   "url": "https://www.zwilling.com/us/magazine/faqs-app-exit.html",
+   "diff": "@@ -1,11 +1,8 @@\n SKIP TO MAIN CONTENT\n-Shop End-of-Year Sale + Free personalization. Offer ends 12/31 midnight.\n-Skip the wait! Visit your local ZWILLING Retail Store\n \u2714\ufe0e\ufe0eFree shipping above $79 \u2714\ufe0e\ufe0eQuality since 1731\n Popular Searches\n-End-of-Year Sale\n-Personalization\n+Steak Knives\n Knife Sets\n-Steak Knives\n Cutting Boards\n+Hybrid Cookware\n Woks",
+   "added": 2,
+   "removed": 5
+  },
+  {
+   "service": "Citi",
+   "page": "pricing",
+   "url": "https://www.citi.com/banking/checking-account",
+   "diff": "@@ -47,4 +47,2 @@\n Start your application\n-Apply in person\n-Schedule an appointment\n Looking for a lower-cost checking account?",
+   "added": 0,
+   "removed": 2
+  }
+ ]
+}

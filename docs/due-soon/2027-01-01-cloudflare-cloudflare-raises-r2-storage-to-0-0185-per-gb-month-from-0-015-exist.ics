@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cloudflare · QuietlyChanged
+BEGIN:VEVENT
+UID:2027-01-01-cloudflare-cloudflare-raises-r2-storage-to-0-0185-per-gb-mo
+ nth-from-0-015-exist@quietlychanged.com
+DTSTAMP:20270101T131150Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Cloudflare: Existing accounts pay from
+DESCRIPTION:Cloudflare R2 Standard storage now costs $0.0185 per GB-month\
+ , up about 23% from $0.015. New subscribers pay it now\; existing pay-as-
+ you-go accounts switch March 15\, 2027.\n\nhttps://quietlychanged.com/cha
+ nges/2027-01-01-cloudflare-cloudflare-raises-r2-storage-to-0-0185-per-gb-
+ month-from-0-015-exist/
+URL:https://quietlychanged.com/changes/2027-01-01-cloudflare-cloudflare-ra
+ ises-r2-storage-to-0-0185-per-gb-month-from-0-015-exist/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Cloudflare — Existing accounts pay from
+END:VALARM
+END:VEVENT
+END:VCALENDAR

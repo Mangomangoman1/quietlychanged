@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//QuietlyChanged//Deadlines//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Cash App · QuietlyChanged
+BEGIN:VEVENT
+UID:2027-01-01-cash-app-cash-app-s-feb-1-bitcoin-terms-let-it-route-your-t
+ rades-to-outside-exc@quietlychanged.com
+DTSTAMP:20270101T131150Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Cash App: Takes effect
+DESCRIPTION:From Feb 1\, 2027\, Cash App may execute your bitcoin buys and
+  sells through third parties instead of selling to you itself\, and says 
+ you may not get the quoted or best price.\n\nhttps://quietlychanged.com/c
+ hanges/2027-01-01-cash-app-cash-app-s-feb-1-bitcoin-terms-let-it-route-yo
+ ur-trades-to-outside-exc/
+URL:https://quietlychanged.com/changes/2027-01-01-cash-app-cash-app-s-feb-
+ 1-bitcoin-terms-let-it-route-your-trades-to-outside-exc/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Tomorrow: Cash App — Takes effect
+END:VALARM
+END:VEVENT
+END:VCALENDAR
